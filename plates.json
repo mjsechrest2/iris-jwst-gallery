@@ -2886,20 +2886,6 @@
   {
     "plate": 207,
     "label": "Plate 207",
-    "name": "Arp 299",
-    "constellation": "RA 172.1\u00b0, Dec +58.6\u00b0",
-    "distance": "Deep 773s+ (LW)",
-    "category": "Galaxies",
-    "pid": "3348",
-    "filters": "F277W / F410M / F480M",
-    "edition": "Pristine",
-    "img": "images/plate_207.jpg",
-    "thumb": "thumbs/plate_207.jpg",
-    "size": "577\u00d7465"
-  },
-  {
-    "plate": 208,
-    "label": "Plate 208",
     "name": "NGC 3521",
     "constellation": "RA 166.5\u00b0, Dec -0.0\u00b0",
     "distance": "Deep 257s+ (LW)",
@@ -2907,13 +2893,13 @@
     "pid": "9258",
     "filters": "F250M / F335M / F444W",
     "edition": "Pristine",
-    "img": "images/plate_208.jpg",
-    "thumb": "thumbs/plate_208.jpg",
+    "img": "images/plate_207.jpg",
+    "thumb": "thumbs/plate_207.jpg",
     "size": "709\u00d7730"
   },
   {
-    "plate": 209,
-    "label": "Plate 209",
+    "plate": 208,
+    "label": "Plate 208",
     "name": "NGC 6357",
     "constellation": "RA 261.2\u00b0, Dec -34.2\u00b0",
     "distance": "Deep 1073s+ (LW)",
@@ -2921,8 +2907,8 @@
     "pid": "6783",
     "filters": "F335M / F444W / F444W;F470N",
     "edition": "Pristine",
-    "img": "images/plate_209.jpg",
-    "thumb": "thumbs/plate_209.jpg",
+    "img": "images/plate_208.jpg",
+    "thumb": "thumbs/plate_208.jpg",
     "size": "709\u00d7556"
   }
 ]

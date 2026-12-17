@@ -2980,5 +2980,33 @@
     "img": "images/plate_213.jpg",
     "thumb": "thumbs/plate_213.jpg",
     "size": "687\u00d7468"
+  },
+  {
+    "plate": 214,
+    "label": "Plate 214",
+    "name": "HH288 offset",
+    "constellation": "RA 9.3\u00b0, Dec +64.1\u00b0",
+    "distance": "Deep 2405s+ (LW)",
+    "category": "Nebulae & Star Forming",
+    "pid": "4548",
+    "filters": "F356W / F444W / F444W;F466N",
+    "edition": "Pristine",
+    "img": "images/plate_214.jpg",
+    "thumb": "thumbs/plate_214.jpg",
+    "size": "1071\u00d7702"
+  },
+  {
+    "plate": 215,
+    "label": "Plate 215",
+    "name": "PN edge",
+    "constellation": "RA 337.4\u00b0, Dec -20.9\u00b0",
+    "distance": "Deep 1610s+ (LW)",
+    "category": "Nebulae & Star Forming",
+    "pid": "6557",
+    "filters": "F356W / F444W / F444W;F470N",
+    "edition": "Pristine",
+    "img": "images/plate_215.jpg",
+    "thumb": "thumbs/plate_215.jpg",
+    "size": "701\u00d7558"
   }
 ]

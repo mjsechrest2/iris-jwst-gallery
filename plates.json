@@ -658,20 +658,6 @@
     "size": "1264\u00d71241"
   },
   {
-    "plate": 73,
-    "label": "Plate 73",
-    "name": "IC 5332 Spiral",
-    "constellation": "Sculptor",
-    "distance": "~30 million ly",
-    "category": "Galaxies",
-    "pid": "2107",
-    "filters": "F200W / F335M / F360M",
-    "edition": "Pristine",
-    "img": "images/plate_73.jpg",
-    "thumb": "thumbs/plate_73.jpg",
-    "size": "1360\u00d71384"
-  },
-  {
     "plate": 75,
     "label": "Plate 075",
     "name": "Orion Bar (M42)",
@@ -712,20 +698,6 @@
     "img": "images/plate_078.jpg",
     "thumb": "thumbs/plate_078.jpg",
     "size": "1264\u00d71238"
-  },
-  {
-    "plate": 81,
-    "label": "Plate 081",
-    "name": "Messier 106 (NGC 4258)",
-    "constellation": "Canes Venatici",
-    "distance": "~23.7 million ly",
-    "category": "Galaxies",
-    "pid": "2875",
-    "filters": "F070W / F150W / F356W",
-    "edition": "Pristine",
-    "img": "images/plate_081.jpg",
-    "thumb": "thumbs/plate_081.jpg",
-    "size": "1264\u00d71394"
   },
   {
     "plate": 82,
@@ -781,20 +753,6 @@
     "edition": "Pristine",
     "img": "images/plate_088.jpg",
     "thumb": "thumbs/plate_088.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
-    "plate": 89,
-    "label": "Plate 089",
-    "name": "NGC 2283 Spiral",
-    "constellation": "Canis Major",
-    "distance": "~45 million ly",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_089.jpg",
-    "thumb": "thumbs/plate_089.jpg",
     "size": "1360\u00d71393"
   },
   {
@@ -1036,20 +994,6 @@
     "size": "1360\u00d71393"
   },
   {
-    "plate": 111,
-    "label": "Plate 111",
-    "name": "IC 1954",
-    "constellation": "RA 52.9\u00b0, Dec -51.9\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_111.jpg",
-    "thumb": "thumbs/plate_111.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
     "plate": 112,
     "label": "Plate 112",
     "name": "NGC 4781",
@@ -1092,20 +1036,6 @@
     "size": "1360\u00d71393"
   },
   {
-    "plate": 116,
-    "label": "Plate 116",
-    "name": "NGC 5042",
-    "constellation": "RA 198.9\u00b0, Dec -24.0\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_116.jpg",
-    "thumb": "thumbs/plate_116.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
     "plate": 118,
     "label": "Plate 118",
     "name": "NGC 3344",
@@ -1134,20 +1064,6 @@
     "size": "1360\u00d71322"
   },
   {
-    "plate": 120,
-    "label": "Plate 120",
-    "name": "IR 08572 NW",
-    "constellation": "RA 135.1\u00b0, Dec +39.1\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3368",
-    "filters": "F150W / F277W / F356W",
-    "edition": "Pristine",
-    "img": "images/plate_120.jpg",
-    "thumb": "thumbs/plate_120.jpg",
-    "size": "1360\u00d71321"
-  },
-  {
     "plate": 121,
     "label": "Plate 121",
     "name": "IR 09111",
@@ -1160,20 +1076,6 @@
     "img": "images/plate_121.jpg",
     "thumb": "thumbs/plate_121.jpg",
     "size": "1360\u00d71322"
-  },
-  {
-    "plate": 122,
-    "label": "Plate 122",
-    "name": "IR 15250",
-    "constellation": "RA 231.7\u00b0, Dec +36.0\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3368",
-    "filters": "F150W / F277W / F356W",
-    "edition": "Pristine",
-    "img": "images/plate_122.jpg",
-    "thumb": "thumbs/plate_122.jpg",
-    "size": "1360\u00d71321"
   },
   {
     "plate": 123,
@@ -1216,75 +1118,5 @@
     "img": "images/plate_125.jpg",
     "thumb": "thumbs/plate_125.jpg",
     "size": "1360\u00d71320"
-  },
-  {
-    "plate": 126,
-    "label": "Plate 126",
-    "name": "NGC 7320",
-    "constellation": "RA 339.0\u00b0, Dec +34.0\u00b0",
-    "distance": "Deep 7086s+ Exp",
-    "category": "Galaxies",
-    "pid": "2732",
-    "filters": "F090W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_126.jpg",
-    "thumb": "thumbs/plate_126.jpg",
-    "size": "1264\u00d71143"
-  },
-  {
-    "plate": 127,
-    "label": "Plate 127",
-    "name": "RXJ 2129",
-    "constellation": "RA 322.4\u00b0, Dec +0.1\u00b0",
-    "distance": "Deep 2061s+ Exp",
-    "category": "Protostars & Supernovae",
-    "pid": "2767",
-    "filters": "F115W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_127.jpg",
-    "thumb": "thumbs/plate_127.jpg",
-    "size": "1360\u00d71367"
-  },
-  {
-    "plate": 128,
-    "label": "Plate 128",
-    "name": "NGC 1512",
-    "constellation": "RA 61.0\u00b0, Dec -43.3\u00b0",
-    "distance": "Deep 1632s+ Exp",
-    "category": "Galaxies",
-    "pid": "4793",
-    "filters": "F150W2;F164N / F277W / F444W;F405N",
-    "edition": "Pristine",
-    "img": "images/plate_128.jpg",
-    "thumb": "thumbs/plate_128.jpg",
-    "size": "1264\u00d71275"
-  },
-  {
-    "plate": 129,
-    "label": "Plate 129",
-    "name": "SNH 0pe 2b",
-    "constellation": "RA 171.8\u00b0, Dec +42.5\u00b0",
-    "distance": "Deep 1202s+ Exp",
-    "category": "Galaxies",
-    "pid": "4446",
-    "filters": "F090W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_129.jpg",
-    "thumb": "thumbs/plate_129.jpg",
-    "size": "1264\u00d71296"
-  },
-  {
-    "plate": 130,
-    "label": "Plate 130",
-    "name": "ORIBAR IMAGING MIRI",
-    "constellation": "RA 83.8\u00b0, Dec -5.4\u00b0",
-    "distance": "Deep 1159s+ Exp",
-    "category": "Galaxies",
-    "pid": "1288",
-    "filters": "F187N / F300M / F410M",
-    "edition": "Pristine",
-    "img": "images/plate_130.jpg",
-    "thumb": "thumbs/plate_130.jpg",
-    "size": "1264\u00d71441"
   }
 ]

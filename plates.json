@@ -2854,5 +2854,47 @@
     "img": "images/plate_204.jpg",
     "thumb": "thumbs/plate_204.jpg",
     "size": "707\u00d7729"
+  },
+  {
+    "plate": 205,
+    "label": "Plate 205",
+    "name": "OFF FIELD NIRCam",
+    "constellation": "RA 85.5\u00b0, Dec -69.6\u00b0",
+    "distance": "Deep 429s+ (LW)",
+    "category": "Nebulae & Star Forming",
+    "pid": "5114",
+    "filters": "F300M / F360M / F460M",
+    "edition": "Pristine",
+    "img": "images/plate_205.jpg",
+    "thumb": "thumbs/plate_205.jpg",
+    "size": "671\u00d7458"
+  },
+  {
+    "plate": 206,
+    "label": "Plate 206",
+    "name": "ECHOW1 NIRCAM",
+    "constellation": "RA 349.0\u00b0, Dec +58.3\u00b0",
+    "distance": "Deep 429s+ (LW)",
+    "category": "Galaxies",
+    "pid": "5451",
+    "filters": "F300M / F360M / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_206.jpg",
+    "thumb": "thumbs/plate_206.jpg",
+    "size": "1057\u00d71091"
+  },
+  {
+    "plate": 207,
+    "label": "Plate 207",
+    "name": "NGC 346 SHORT",
+    "constellation": "RA 14.8\u00b0, Dec -72.2\u00b0",
+    "distance": "Deep 289s+ (LW)",
+    "category": "Galaxies",
+    "pid": "1227",
+    "filters": "F277W / F356W / F430M",
+    "edition": "Pristine",
+    "img": "images/plate_207.jpg",
+    "thumb": "thumbs/plate_207.jpg",
+    "size": "671\u00d7460"
   }
 ]

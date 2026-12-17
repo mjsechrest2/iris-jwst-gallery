@@ -2942,20 +2942,6 @@
   {
     "plate": 211,
     "label": "Plate 211",
-    "name": "NGC5194 NIRCAM",
-    "constellation": "RA 202.5\u00b0, Dec +47.2\u00b0",
-    "distance": "Deep 773s+ (LW)",
-    "category": "Galaxies",
-    "pid": "1783",
-    "filters": "F300M / F444W;F405N / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_211.jpg",
-    "thumb": "thumbs/plate_211.jpg",
-    "size": "627\u00d7658"
-  },
-  {
-    "plate": 212,
-    "label": "Plate 212",
     "name": "NGC4449 NIRCAM",
     "constellation": "RA 187.0\u00b0, Dec +44.1\u00b0",
     "distance": "Deep 601s+ (LW)",
@@ -2963,8 +2949,8 @@
     "pid": "1783",
     "filters": "F300M / F444W / F444W;F405N",
     "edition": "Pristine",
-    "img": "images/plate_212.jpg",
-    "thumb": "thumbs/plate_212.jpg",
+    "img": "images/plate_211.jpg",
+    "thumb": "thumbs/plate_211.jpg",
     "size": "725\u00d7737"
   }
 ]

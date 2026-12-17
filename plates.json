@@ -3022,5 +3022,47 @@
     "img": "images/plate_216.jpg",
     "thumb": "thumbs/plate_216.jpg",
     "size": "725\u00d7678"
+  },
+  {
+    "plate": 217,
+    "label": "Plate 217",
+    "name": "IC 1613",
+    "constellation": "RA 16.1\u00b0, Dec +2.2\u00b0",
+    "distance": "Deep 1245s+ (LW)",
+    "category": "Galaxies",
+    "pid": "4783",
+    "filters": "F277W / F356W / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_217.jpg",
+    "thumb": "thumbs/plate_217.jpg",
+    "size": "665\u00d7459"
+  },
+  {
+    "plate": 218,
+    "label": "Plate 218",
+    "name": "COSMIC.EYE",
+    "constellation": "RA 323.8\u00b0, Dec -1.0\u00b0",
+    "distance": "Deep 858s+ (LW)",
+    "category": "Clusters & Lenses",
+    "pid": "4125",
+    "filters": "F277W / F356W / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_218.jpg",
+    "thumb": "thumbs/plate_218.jpg",
+    "size": "687\u00d7468"
+  },
+  {
+    "plate": 219,
+    "label": "Plate 219",
+    "name": "SGAS1050",
+    "constellation": "RA 162.7\u00b0, Dec +0.3\u00b0",
+    "distance": "Deep 858s+ (LW)",
+    "category": "Clusters & Lenses",
+    "pid": "4125",
+    "filters": "F277W / F356W / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_219.jpg",
+    "thumb": "thumbs/plate_219.jpg",
+    "size": "683\u00d7468"
   }
 ]

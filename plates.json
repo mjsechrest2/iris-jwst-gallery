@@ -2952,5 +2952,47 @@
     "img": "images/plate_211.jpg",
     "thumb": "thumbs/plate_211.jpg",
     "size": "725\u00d7737"
+  },
+  {
+    "plate": 212,
+    "label": "Plate 212",
+    "name": "WFC3 ERS FIELD",
+    "constellation": "RA 53.2\u00b0, Dec -27.7\u00b0",
+    "distance": "Deep 2490s+ (LW)",
+    "category": "Clusters & Lenses",
+    "pid": "1176",
+    "filters": "F277W / F410M / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_212.jpg",
+    "thumb": "thumbs/plate_212.jpg",
+    "size": "689\u00d7468"
+  },
+  {
+    "plate": 213,
+    "label": "Plate 213",
+    "name": "MACSJ0329 0211",
+    "constellation": "RA 52.4\u00b0, Dec -2.2\u00b0",
+    "distance": "Deep 1245s+ (LW)",
+    "category": "Clusters & Lenses",
+    "pid": "6882",
+    "filters": "F277W / F356W / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_213.jpg",
+    "thumb": "thumbs/plate_213.jpg",
+    "size": "683\u00d7468"
+  },
+  {
+    "plate": 214,
+    "label": "Plate 214",
+    "name": "CLJ0152 1357",
+    "constellation": "RA 28.2\u00b0, Dec -14.0\u00b0",
+    "distance": "Deep 1245s+ (LW)",
+    "category": "Clusters & Lenses",
+    "pid": "6882",
+    "filters": "F277W / F356W / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_214.jpg",
+    "thumb": "thumbs/plate_214.jpg",
+    "size": "687\u00d7468"
   }
 ]

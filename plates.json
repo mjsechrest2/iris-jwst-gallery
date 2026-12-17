@@ -3050,5 +3050,47 @@
     "img": "images/plate_218.jpg",
     "thumb": "thumbs/plate_218.jpg",
     "size": "683\u00d7468"
+  },
+  {
+    "plate": 219,
+    "label": "Plate 219",
+    "name": "NGC 2903",
+    "constellation": "RA 143.0\u00b0, Dec +21.5\u00b0",
+    "distance": "Deep 858s+ (LW)",
+    "category": "Galaxies",
+    "pid": "4793",
+    "filters": "F277W / F360M / F444W;F405N",
+    "edition": "Pristine",
+    "img": "images/plate_219.jpg",
+    "thumb": "thumbs/plate_219.jpg",
+    "size": "709\u00d7732"
+  },
+  {
+    "plate": 220,
+    "label": "Plate 220",
+    "name": "NGC 3351",
+    "constellation": "RA 161.0\u00b0, Dec +11.7\u00b0",
+    "distance": "Deep 858s+ (LW)",
+    "category": "Galaxies",
+    "pid": "4793",
+    "filters": "F277W / F444W / F444W;F405N",
+    "edition": "Pristine",
+    "img": "images/plate_220.jpg",
+    "thumb": "thumbs/plate_220.jpg",
+    "size": "706\u00d7626"
+  },
+  {
+    "plate": 221,
+    "label": "Plate 221",
+    "name": "NGC 1637",
+    "constellation": "RA 70.4\u00b0, Dec -2.9\u00b0",
+    "distance": "Deep 858s+ (LW)",
+    "category": "Galaxies",
+    "pid": "4793",
+    "filters": "F277W / F360M / F444W;F405N",
+    "edition": "Pristine",
+    "img": "images/plate_221.jpg",
+    "thumb": "thumbs/plate_221.jpg",
+    "size": "709\u00d7731"
   }
 ]

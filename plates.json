@@ -361,35 +361,7 @@
     "edition": "Pristine",
     "img": "images/plate_25.jpg",
     "thumb": "thumbs/plate_25.jpg",
-    "size": "1264\u00d71395"
-  },
-  {
-    "plate": 26,
-    "label": "Plate 26",
-    "name": "Pandora's Cluster (Abell 2744)",
-    "constellation": "Sculptor",
-    "distance": "~3.5 billion ly",
-    "category": "Clusters & Lenses",
-    "pid": "3538",
-    "filters": "F182M / F335M / F460M",
-    "edition": "Pristine",
-    "img": "images/plate_26.jpg",
-    "thumb": "thumbs/plate_26.jpg",
-    "size": "1360\u00d7772"
-  },
-  {
-    "plate": 27,
-    "label": "Plate 27",
-    "name": "Earendel Cluster (WHL0137-08)",
-    "constellation": "Cetus",
-    "distance": "~6.3 billion ly",
-    "category": "Clusters & Lenses",
-    "pid": "2282",
-    "filters": "F090W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_27.jpg",
-    "thumb": "thumbs/plate_27.jpg",
-    "size": "1360\u00d7518"
+    "size": "1264\u00d71492"
   },
   {
     "plate": 28,
@@ -403,7 +375,7 @@
     "edition": "Pristine",
     "img": "images/plate_28.jpg",
     "thumb": "thumbs/plate_28.jpg",
-    "size": "1360\u00d71394"
+    "size": "1360\u00d71367"
   },
   {
     "plate": 29,
@@ -417,35 +389,7 @@
     "edition": "Pristine",
     "img": "images/plate_29.jpg",
     "thumb": "thumbs/plate_29.jpg",
-    "size": "1360\u00d7518"
-  },
-  {
-    "plate": 30,
-    "label": "Plate 30",
-    "name": "Supernova 1987A",
-    "constellation": "Dorado (LMC)",
-    "distance": "~168,000 ly",
-    "category": "Protostars & Supernovae",
-    "pid": "1726",
-    "filters": "F090W / F212N / F444W;F405N",
-    "edition": "Pristine",
-    "img": "images/plate_30.jpg",
-    "thumb": "thumbs/plate_30.jpg",
-    "size": "1264\u00d71303"
-  },
-  {
-    "plate": 31,
-    "label": "Plate 31",
-    "name": "L1527 Protostar",
-    "constellation": "Taurus",
-    "distance": "~460 ly",
-    "category": "Protostars & Supernovae",
-    "pid": "2739",
-    "filters": "F115W / F335M / F444W;F470N",
-    "edition": "Pristine",
-    "img": "images/plate_31.jpg",
-    "thumb": "thumbs/plate_31.jpg",
-    "size": "1360\u00d71397"
+    "size": "1264\u00d71398"
   },
   {
     "plate": 32,
@@ -459,21 +403,7 @@
     "edition": "Pristine",
     "img": "images/plate_32.jpg",
     "thumb": "thumbs/plate_32.jpg",
-    "size": "1360\u00d71235"
-  },
-  {
-    "plate": 33,
-    "label": "Plate 33",
-    "name": "Rho Ophiuchi Core",
-    "constellation": "Ophiuchus",
-    "distance": "~390 ly",
-    "category": "Nebulae & Star Forming",
-    "pid": "2739",
-    "filters": "F115W / F335M / F444W;F470N",
-    "edition": "Pristine",
-    "img": "images/plate_33.jpg",
-    "thumb": "thumbs/plate_33.jpg",
-    "size": "1360\u00d7877"
+    "size": "1359\u00d71186"
   },
   {
     "plate": 34,
@@ -487,21 +417,7 @@
     "edition": "Pristine",
     "img": "images/plate_34.jpg",
     "thumb": "thumbs/plate_34.jpg",
-    "size": "1360\u00d7509"
-  },
-  {
-    "plate": 35,
-    "label": "Plate 35",
-    "name": "Red Spider Nebula (NGC 6537)",
-    "constellation": "Sagittarius",
-    "distance": "~3,000 ly",
-    "category": "Nebulae & Star Forming",
-    "pid": "4571",
-    "filters": "F150W2;F164N / F356W / F444W;F405N",
-    "edition": "Pristine",
-    "img": "images/plate_35.jpg",
-    "thumb": "thumbs/plate_35.jpg",
-    "size": "1360\u00d71395"
+    "size": "1264\u00d71367"
   },
   {
     "plate": 36,
@@ -515,7 +431,7 @@
     "edition": "Pristine",
     "img": "images/plate_36.jpg",
     "thumb": "thumbs/plate_36.jpg",
-    "size": "1360\u00d7510"
+    "size": "1264\u00d71370"
   },
   {
     "plate": 37,
@@ -529,7 +445,7 @@
     "edition": "Pristine",
     "img": "images/plate_37.jpg",
     "thumb": "thumbs/plate_37.jpg",
-    "size": "1360\u00d7772"
+    "size": "1264\u00d71661"
   },
   {
     "plate": 38,
@@ -543,21 +459,7 @@
     "edition": "Pristine",
     "img": "images/plate_38.jpg",
     "thumb": "thumbs/plate_38.jpg",
-    "size": "1360\u00d7508"
-  },
-  {
-    "plate": 39,
-    "label": "Plate 39",
-    "name": "47 Tucanae (NGC 104)",
-    "constellation": "Tucana",
-    "distance": "~14,500 ly",
-    "category": "Star Clusters",
-    "pid": "5896",
-    "filters": "F090W / F322W2 / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_39.jpg",
-    "thumb": "thumbs/plate_39.jpg",
-    "size": "1360\u00d7901"
+    "size": "1264\u00d71370"
   },
   {
     "plate": 40,
@@ -571,7 +473,7 @@
     "edition": "Pristine",
     "img": "images/plate_40.jpg",
     "thumb": "thumbs/plate_40.jpg",
-    "size": "1360\u00d7508"
+    "size": "1264\u00d71354"
   },
   {
     "plate": 41,
@@ -585,7 +487,7 @@
     "edition": "Pristine",
     "img": "images/plate_41.jpg",
     "thumb": "thumbs/plate_41.jpg",
-    "size": "1360\u00d7619"
+    "size": "1264\u00d71276"
   },
   {
     "plate": 42,
@@ -599,35 +501,7 @@
     "edition": "Pristine",
     "img": "images/plate_42.jpg",
     "thumb": "thumbs/plate_42.jpg",
-    "size": "1360\u00d7519"
-  },
-  {
-    "plate": 43,
-    "label": "Plate 43",
-    "name": "Arp 220 Ultraluminous Merger",
-    "constellation": "Serpens",
-    "distance": "~250 million ly",
-    "category": "Galaxies",
-    "pid": "2739",
-    "filters": "F090W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_43.jpg",
-    "thumb": "thumbs/plate_43.jpg",
-    "size": "1360\u00d71423"
-  },
-  {
-    "plate": 44,
-    "label": "Plate 44",
-    "name": "Triangulum Galaxy (M33)",
-    "constellation": "Triangulum",
-    "distance": "~2.7 million ly",
-    "category": "Galaxies",
-    "pid": "2128",
-    "filters": "F090W / F200W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_44.jpg",
-    "thumb": "thumbs/plate_44.jpg",
-    "size": "1264\u00d71344"
+    "size": "1264\u00d71348"
   },
   {
     "plate": 45,
@@ -641,7 +515,7 @@
     "edition": "Pristine",
     "img": "images/plate_45.jpg",
     "thumb": "thumbs/plate_45.jpg",
-    "size": "1360\u00d7509"
+    "size": "1264\u00d71367"
   },
   {
     "plate": 46,
@@ -655,7 +529,7 @@
     "edition": "Pristine",
     "img": "images/plate_46.jpg",
     "thumb": "thumbs/plate_46.jpg",
-    "size": "1360\u00d7509"
+    "size": "1264\u00d71367"
   },
   {
     "plate": 47,
@@ -669,35 +543,7 @@
     "edition": "Pristine",
     "img": "images/plate_47.jpg",
     "thumb": "thumbs/plate_47.jpg",
-    "size": "1360\u00d7656"
-  },
-  {
-    "plate": 48,
-    "label": "Plate 48",
-    "name": "Rho Ophiuchi East",
-    "constellation": "Ophiuchus",
-    "distance": "~390 ly",
-    "category": "Nebulae & Star Forming",
-    "pid": "2739",
-    "filters": "F115W / F335M / F444W;F470N",
-    "edition": "Pristine",
-    "img": "images/plate_48.jpg",
-    "thumb": "thumbs/plate_48.jpg",
-    "size": "1360\u00d7622"
-  },
-  {
-    "plate": 49,
-    "label": "Plate 49",
-    "name": "NGC 7469 Active Spiral",
-    "constellation": "Pegasus",
-    "distance": "~220 million ly",
-    "category": "Galaxies",
-    "pid": "1328",
-    "filters": "F150W / F335M / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_49.jpg",
-    "thumb": "thumbs/plate_49.jpg",
-    "size": "1360\u00d71399"
+    "size": "1264\u00d71350"
   },
   {
     "plate": 50,
@@ -711,91 +557,7 @@
     "edition": "Pristine",
     "img": "images/plate_50.jpg",
     "thumb": "thumbs/plate_50.jpg",
-    "size": "1360\u00d7509"
-  },
-  {
-    "plate": 51,
-    "label": "Plate 51",
-    "name": "Great Barred Spiral (NGC 1365)",
-    "constellation": "Fornax",
-    "distance": "~56 million ly",
-    "category": "Galaxies",
-    "pid": "9246",
-    "filters": "F150W / F300M / F444W;F405N",
-    "edition": "Pristine",
-    "img": "images/plate_51.jpg",
-    "thumb": "thumbs/plate_51.jpg",
-    "size": "1360\u00d71297"
-  },
-  {
-    "plate": 52,
-    "label": "Plate 52",
-    "name": "NGC 1300 Barred Spiral",
-    "constellation": "Eridanus",
-    "distance": "~61 million ly",
-    "category": "Galaxies",
-    "pid": "2107",
-    "filters": "F200W / F335M / F360M",
-    "edition": "Pristine",
-    "img": "images/plate_52.jpg",
-    "thumb": "thumbs/plate_52.jpg",
-    "size": "1264\u00d72315"
-  },
-  {
-    "plate": 53,
-    "label": "Plate 53",
-    "name": "NGC 1433 Spiral",
-    "constellation": "Horologium",
-    "distance": "~46 million ly",
-    "category": "Galaxies",
-    "pid": "4793",
-    "filters": "F150W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_53.jpg",
-    "thumb": "thumbs/plate_53.jpg",
-    "size": "1360\u00d71285"
-  },
-  {
-    "plate": 54,
-    "label": "Plate 54",
-    "name": "NGC 1512 Ringed Spiral",
-    "constellation": "Horologium",
-    "distance": "~38 million ly",
-    "category": "Galaxies",
-    "pid": "4793",
-    "filters": "F150W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_54.jpg",
-    "thumb": "thumbs/plate_54.jpg",
-    "size": "1360\u00d71282"
-  },
-  {
-    "plate": 55,
-    "label": "Plate 55",
-    "name": "Spanish Dancer (NGC 1566)",
-    "constellation": "Dorado",
-    "distance": "~40 million ly",
-    "category": "Galaxies",
-    "pid": "2107",
-    "filters": "F200W / F335M / F360M",
-    "edition": "Pristine",
-    "img": "images/plate_55.jpg",
-    "thumb": "thumbs/plate_55.jpg",
-    "size": "1264\u00d72315"
-  },
-  {
-    "plate": 56,
-    "label": "Plate 56",
-    "name": "NGC 1672 Barred Spiral",
-    "constellation": "Dorado",
-    "distance": "~49 million ly",
-    "category": "Galaxies",
-    "pid": "4793",
-    "filters": "F150W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_56.jpg",
-    "thumb": "thumbs/plate_56.jpg",
-    "size": "1264\u00d71213"
+    "size": "1264\u00d71367"
   },
   {
     "plate": 57,
@@ -809,21 +571,7 @@
     "edition": "Pristine",
     "img": "images/plate_57.jpg",
     "thumb": "thumbs/plate_57.jpg",
-    "size": "1360\u00d71394"
-  },
-  {
-    "plate": 58,
-    "label": "Plate 58",
-    "name": "NGC 1385 Spiral",
-    "constellation": "Fornax",
-    "distance": "~68 million ly",
-    "category": "Galaxies",
-    "pid": "2107",
-    "filters": "F200W / F335M / F360M",
-    "edition": "Pristine",
-    "img": "images/plate_58.jpg",
-    "thumb": "thumbs/plate_58.jpg",
-    "size": "1360\u00d71394"
+    "size": "1360\u00d71393"
   },
   {
     "plate": 59,
@@ -837,7 +585,7 @@
     "edition": "Pristine",
     "img": "images/plate_59.jpg",
     "thumb": "thumbs/plate_59.jpg",
-    "size": "1360\u00d7508"
+    "size": "1264\u00d71370"
   },
   {
     "plate": 60,
@@ -851,63 +599,7 @@
     "edition": "Pristine",
     "img": "images/plate_60.jpg",
     "thumb": "thumbs/plate_60.jpg",
-    "size": "1360\u00d7536"
-  },
-  {
-    "plate": 61,
-    "label": "Plate 61",
-    "name": "NGC 2903 Barred Spiral",
-    "constellation": "Leo",
-    "distance": "~30 million ly",
-    "category": "Galaxies",
-    "pid": "4793",
-    "filters": "F150W / F277W / F444W;F405N",
-    "edition": "Pristine",
-    "img": "images/plate_61.jpg",
-    "thumb": "thumbs/plate_61.jpg",
-    "size": "1360\u00d71280"
-  },
-  {
-    "plate": 62,
-    "label": "Plate 62",
-    "name": "NGC 300 Sculptor Spiral",
-    "constellation": "Sculptor",
-    "distance": "~6.5 million ly",
-    "category": "Galaxies",
-    "pid": "1638",
-    "filters": "F090W / F300M / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_62.jpg",
-    "thumb": "thumbs/plate_62.jpg",
-    "size": "1360\u00d7508"
-  },
-  {
-    "plate": 63,
-    "label": "Plate 63",
-    "name": "Messier 95 (NGC 3351)",
-    "constellation": "Leo",
-    "distance": "~33 million ly",
-    "category": "Galaxies",
-    "pid": "4793",
-    "filters": "F150W / F277W / F444W;F405N",
-    "edition": "Pristine",
-    "img": "images/plate_63.jpg",
-    "thumb": "thumbs/plate_63.jpg",
-    "size": "1360\u00d71289"
-  },
-  {
-    "plate": 64,
-    "label": "Plate 64",
-    "name": "Messier 66 (NGC 3627)",
-    "constellation": "Leo",
-    "distance": "~36 million ly",
-    "category": "Galaxies",
-    "pid": "4793",
-    "filters": "F150W / F277W / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_64.jpg",
-    "thumb": "thumbs/plate_64.jpg",
-    "size": "1360\u00d71177"
+    "size": "1264\u00d71447"
   },
   {
     "plate": 65,
@@ -921,7 +613,7 @@
     "edition": "Pristine",
     "img": "images/plate_65.jpg",
     "thumb": "thumbs/plate_65.jpg",
-    "size": "1360\u00d71403"
+    "size": "1360\u00d71493"
   },
   {
     "plate": 66,
@@ -935,21 +627,7 @@
     "edition": "Pristine",
     "img": "images/plate_66.jpg",
     "thumb": "thumbs/plate_66.jpg",
-    "size": "1360\u00d7799"
-  },
-  {
-    "plate": 67,
-    "label": "Plate 67",
-    "name": "Messier 61 (NGC 4303)",
-    "constellation": "Virgo",
-    "distance": "~52 million ly",
-    "category": "Galaxies",
-    "pid": "2107",
-    "filters": "F200W / F335M / F360M",
-    "edition": "Pristine",
-    "img": "images/plate_67.jpg",
-    "thumb": "thumbs/plate_67.jpg",
-    "size": "1360\u00d71394"
+    "size": "1264\u00d71711"
   },
   {
     "plate": 68,
@@ -963,21 +641,7 @@
     "edition": "Pristine",
     "img": "images/plate_68.jpg",
     "thumb": "thumbs/plate_68.jpg",
-    "size": "1360\u00d71394"
-  },
-  {
-    "plate": 69,
-    "label": "Plate 69",
-    "name": "Lost Galaxy (NGC 4535)",
-    "constellation": "Virgo",
-    "distance": "~52 million ly",
-    "category": "Galaxies",
-    "pid": "2107",
-    "filters": "F200W / F335M / F360M",
-    "edition": "Pristine",
-    "img": "images/plate_69.jpg",
-    "thumb": "thumbs/plate_69.jpg",
-    "size": "1360\u00d71394"
+    "size": "1360\u00d71249"
   },
   {
     "plate": 70,
@@ -991,7 +655,7 @@
     "edition": "Pristine",
     "img": "images/plate_70.jpg",
     "thumb": "thumbs/plate_70.jpg",
-    "size": "1264\u00d72380"
+    "size": "1264\u00d71457"
   },
   {
     "plate": 71,
@@ -1005,21 +669,7 @@
     "edition": "Pristine",
     "img": "images/plate_71.jpg",
     "thumb": "thumbs/plate_71.jpg",
-    "size": "1360\u00d7600"
-  },
-  {
-    "plate": 72,
-    "label": "Plate 72",
-    "name": "NGC 7496 Barred Spiral",
-    "constellation": "Grus",
-    "distance": "~24 million ly",
-    "category": "Galaxies",
-    "pid": "2107",
-    "filters": "F200W / F335M / F360M",
-    "edition": "Pristine",
-    "img": "images/plate_72.jpg",
-    "thumb": "thumbs/plate_72.jpg",
-    "size": "1360\u00d71394"
+    "size": "1264\u00d71241"
   },
   {
     "plate": 73,
@@ -1033,20 +683,6 @@
     "edition": "Pristine",
     "img": "images/plate_73.jpg",
     "thumb": "thumbs/plate_73.jpg",
-    "size": "1360\u00d71394"
-  },
-  {
-    "plate": 74,
-    "label": "Plate 74",
-    "name": "IC 1613 Dwarf Galaxy",
-    "constellation": "Cetus",
-    "distance": "~2.4 million ly",
-    "category": "Galaxies",
-    "pid": "4783",
-    "filters": "F090W / F300M / F444W",
-    "edition": "Pristine",
-    "img": "images/plate_74.jpg",
-    "thumb": "thumbs/plate_74.jpg",
-    "size": "1360\u00d7509"
+    "size": "1360\u00d71384"
   }
 ]

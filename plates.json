@@ -1286,5 +1286,61 @@
     "img": "images/plate_130.jpg",
     "thumb": "thumbs/plate_130.jpg",
     "size": "1264\u00d71239"
+  },
+  {
+    "plate": 131,
+    "label": "Plate 131",
+    "name": "Dwarf Galaxy WLM",
+    "constellation": "ESA/Webb, NASA & CSA",
+    "distance": "JWST JWST",
+    "category": "Galaxies",
+    "pid": "ESA:WLMb",
+    "filters": "Science Release (JWST)",
+    "edition": "Pristine",
+    "img": "images/plate_131.jpg",
+    "thumb": "thumbs/plate_131.jpg",
+    "size": "1418\u00d71457"
+  },
+  {
+    "plate": 132,
+    "label": "Plate 132",
+    "name": "Uranus widefield view",
+    "constellation": "ESA/Webb, NASA & CSA",
+    "distance": "JWST NIRCam",
+    "category": "Solar System & Exoplanets",
+    "pid": "ESA:weic2332b",
+    "filters": "Science Release (NIRCam)",
+    "edition": "Pristine",
+    "img": "images/plate_132.jpg",
+    "thumb": "thumbs/plate_132.jpg",
+    "size": "1418\u00d71241"
+  },
+  {
+    "plate": 133,
+    "label": "Plate 133",
+    "name": "Exposed Cranium Nebula (MIRI)",
+    "constellation": "ESA/Webb, NASA & CSA",
+    "distance": "JWST MIRI",
+    "category": "Nebulae & Star Forming",
+    "pid": "ESA:weic2605d",
+    "filters": "Science Release (MIRI)",
+    "edition": "Pristine",
+    "img": "images/plate_133.jpg",
+    "thumb": "thumbs/plate_133.jpg",
+    "size": "1418\u00d71395"
+  },
+  {
+    "plate": 134,
+    "label": "Plate 134",
+    "name": "Webb Explores a Pair of Merging Galaxies (scaled)",
+    "constellation": "ESA/Webb, NASA & CSA",
+    "distance": "JWST JWST",
+    "category": "Galaxies",
+    "pid": "ESA:potm2210d",
+    "filters": "Science Release (JWST)",
+    "edition": "Pristine",
+    "img": "images/plate_134.jpg",
+    "thumb": "thumbs/plate_134.jpg",
+    "size": "1418\u00d71286"
   }
 ]

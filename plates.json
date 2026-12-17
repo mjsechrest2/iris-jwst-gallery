@@ -2910,5 +2910,33 @@
     "img": "images/plate_208.jpg",
     "thumb": "thumbs/plate_208.jpg",
     "size": "709\u00d7556"
+  },
+  {
+    "plate": 209,
+    "label": "Plate 209",
+    "name": "NGC 5195",
+    "constellation": "RA 202.5\u00b0, Dec +47.3\u00b0",
+    "distance": "Deep 773s+ (LW)",
+    "category": "Galaxies",
+    "pid": "1783",
+    "filters": "F300M / F444W;F405N / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_209.jpg",
+    "thumb": "thumbs/plate_209.jpg",
+    "size": "627\u00d7658"
+  },
+  {
+    "plate": 210,
+    "label": "Plate 210",
+    "name": "NGC 602 (SMC)",
+    "constellation": "RA 22.4\u00b0, Dec -73.6\u00b0",
+    "distance": "Deep 41744s+ (LW)",
+    "category": "Star Clusters",
+    "pid": "7035",
+    "filters": "F277W / F360M / F444W",
+    "edition": "Pristine",
+    "img": "images/plate_210.jpg",
+    "thumb": "thumbs/plate_210.jpg",
+    "size": "723\u00d7738"
   }
 ]

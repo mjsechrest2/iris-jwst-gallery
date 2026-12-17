@@ -588,20 +588,6 @@
     "size": "1264\u00d71370"
   },
   {
-    "plate": 60,
-    "label": "Plate 60",
-    "name": "NGC 2835 Spiral",
-    "constellation": "Hydra",
-    "distance": "~35 million ly",
-    "category": "Galaxies",
-    "pid": "4924",
-    "filters": "F187N / F335M / F444W;F405N",
-    "edition": "Pristine",
-    "img": "images/plate_60.jpg",
-    "thumb": "thumbs/plate_60.jpg",
-    "size": "1264\u00d71447"
-  },
-  {
     "plate": 65,
     "label": "Plate 65",
     "name": "NGC 4214 Irregular Galaxy",
@@ -770,20 +756,6 @@
     "size": "1360\u00d71351"
   },
   {
-    "plate": 84,
-    "label": "Plate 084",
-    "name": "NGC 685 Barred Spiral",
-    "constellation": "Eridanus",
-    "distance": "~64 million ly",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_084.jpg",
-    "thumb": "thumbs/plate_084.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
     "plate": 85,
     "label": "Plate 085",
     "name": "NGC 3621 Grand Spiral",
@@ -795,34 +767,6 @@
     "edition": "Pristine",
     "img": "images/plate_085.jpg",
     "thumb": "thumbs/plate_085.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
-    "plate": 86,
-    "label": "Plate 086",
-    "name": "NGC 4731 Barred Spiral",
-    "constellation": "Virgo",
-    "distance": "~43 million ly",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_086.jpg",
-    "thumb": "thumbs/plate_086.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
-    "plate": 87,
-    "label": "Plate 087",
-    "name": "NGC 3239 Merging Dwarf",
-    "constellation": "Leo",
-    "distance": "~25 million ly",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_087.jpg",
-    "thumb": "thumbs/plate_087.jpg",
     "size": "1360\u00d71393"
   },
   {
@@ -879,20 +823,6 @@
     "edition": "Pristine",
     "img": "images/plate_091.jpg",
     "thumb": "thumbs/plate_091.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
-    "plate": 92,
-    "label": "Plate 092",
-    "name": "NGC 7456 Spiral",
-    "constellation": "Grus",
-    "distance": "~51 million ly",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_092.jpg",
-    "thumb": "thumbs/plate_092.jpg",
     "size": "1360\u00d71393"
   },
   {
@@ -1078,20 +1008,6 @@
     "size": "1360\u00d71393"
   },
   {
-    "plate": 106,
-    "label": "Plate 106",
-    "name": "NGC 4694",
-    "constellation": "RA 192.1\u00b0, Dec +11.0\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_106.jpg",
-    "thumb": "thumbs/plate_106.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
     "plate": 107,
     "label": "Plate 107",
     "name": "NGC 5530",
@@ -1103,34 +1019,6 @@
     "edition": "Pristine",
     "img": "images/plate_107.jpg",
     "thumb": "thumbs/plate_107.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
-    "plate": 108,
-    "label": "Plate 108",
-    "name": "NGC 3596",
-    "constellation": "RA 168.8\u00b0, Dec +14.8\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_108.jpg",
-    "thumb": "thumbs/plate_108.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
-    "plate": 109,
-    "label": "Plate 109",
-    "name": "NGC 0685",
-    "constellation": "RA 26.9\u00b0, Dec -52.8\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_109.jpg",
-    "thumb": "thumbs/plate_109.jpg",
     "size": "1360\u00d71393"
   },
   {
@@ -1176,20 +1064,6 @@
     "size": "1360\u00d71393"
   },
   {
-    "plate": 113,
-    "label": "Plate 113",
-    "name": "NGC 4571",
-    "constellation": "RA 189.2\u00b0, Dec +14.2\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_113.jpg",
-    "thumb": "thumbs/plate_113.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
     "plate": 114,
     "label": "Plate 114",
     "name": "NGC 3626",
@@ -1229,20 +1103,6 @@
     "edition": "Pristine",
     "img": "images/plate_116.jpg",
     "thumb": "thumbs/plate_116.jpg",
-    "size": "1360\u00d71393"
-  },
-  {
-    "plate": 117,
-    "label": "Plate 117",
-    "name": "NGC 3137",
-    "constellation": "RA 152.3\u00b0, Dec -29.1\u00b0",
-    "distance": "JWST NIRCam",
-    "category": "Galaxies",
-    "pid": "3707",
-    "filters": "F150W / F300M / F335M",
-    "edition": "Pristine",
-    "img": "images/plate_117.jpg",
-    "thumb": "thumbs/plate_117.jpg",
     "size": "1360\u00d71393"
   },
   {

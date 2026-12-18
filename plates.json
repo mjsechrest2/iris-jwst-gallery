@@ -3064,5 +3064,19 @@
     "img": "images/plate_219.jpg",
     "thumb": "thumbs/plate_219.jpg",
     "size": "709\u00d7731"
+  },
+  {
+    "plate": 220,
+    "label": "Plate 220",
+    "name": "NGC 1300",
+    "constellation": "RA 49.9\u00b0, Dec -19.4\u00b0",
+    "distance": "Deep 773s+ (LW)",
+    "category": "Galaxies",
+    "pid": "2107",
+    "filters": "F300M / F335M / F360M",
+    "edition": "Pristine",
+    "img": "images/plate_220.jpg",
+    "thumb": "thumbs/plate_220.jpg",
+    "size": "407\u00d7680"
   }
 ]

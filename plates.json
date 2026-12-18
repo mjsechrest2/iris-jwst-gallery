@@ -3372,5 +3372,47 @@
     "img": "images/plate_241.jpg",
     "thumb": "thumbs/plate_241.jpg",
     "size": "620\u00d71022"
+  },
+  {
+    "plate": 242,
+    "label": "Plate 242",
+    "name": "NGC 2174 (HD 42088)",
+    "constellation": "Orion",
+    "distance": "~6,400 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "8683",
+    "filters": "F770W / F1000W / F1280W",
+    "edition": "Pristine v4",
+    "img": "images/plate_242.jpg",
+    "thumb": "thumbs/plate_242.jpg",
+    "size": "620\u00d71069"
+  },
+  {
+    "plate": 243,
+    "label": "Plate 243",
+    "name": "SN 2008S (NGC 6946)",
+    "constellation": "Cepheus",
+    "distance": "~25 Mly",
+    "category": "Protostars & Supernovae",
+    "pid": "8633",
+    "filters": "F560W / F1000W / F1500W",
+    "edition": "Pristine v4",
+    "img": "images/plate_243.jpg",
+    "thumb": "thumbs/plate_243.jpg",
+    "size": "620\u00d71137"
+  },
+  {
+    "plate": 244,
+    "label": "Plate 244",
+    "name": "NGC 7023 (Knot 5)",
+    "constellation": "Cepheus",
+    "distance": "~1,300 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "8007",
+    "filters": "F770W / F1000W / F1130W",
+    "edition": "Pristine v4",
+    "img": "images/plate_244.jpg",
+    "thumb": "thumbs/plate_244.jpg",
+    "size": "620\u00d7544"
   }
 ]

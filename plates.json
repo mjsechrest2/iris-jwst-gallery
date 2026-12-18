@@ -3736,5 +3736,47 @@
     "img": "images/plate_267.jpg",
     "thumb": "thumbs/plate_267.jpg",
     "size": "1867\u00d72048"
+  },
+  {
+    "plate": 268,
+    "label": "Plate 268",
+    "name": "M33 H II Region (PID 6555)",
+    "constellation": "Triangulum",
+    "distance": "~2.7M ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "6555",
+    "filters": "F335M / F444W / F444W;F470N",
+    "edition": "Pristine v4",
+    "img": "images/plate_268.jpg",
+    "thumb": "thumbs/plate_268.jpg",
+    "size": "1783\u00d71970"
+  },
+  {
+    "plate": 269,
+    "label": "Plate 269",
+    "name": "NGC 7129 (NIRCam LW)",
+    "constellation": "Cepheus",
+    "distance": "~3,300 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "12491",
+    "filters": "F335M / F444W / F444W;F470N",
+    "edition": "Pristine v4",
+    "img": "images/plate_269.jpg",
+    "thumb": "thumbs/plate_269.jpg",
+    "size": "2006\u00d72156"
+  },
+  {
+    "plate": 270,
+    "label": "Plate 270",
+    "name": "NGC 3603 Nebula",
+    "constellation": "Carina",
+    "distance": "~20,000 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1225",
+    "filters": "F277W / F430M / F444W;F405N",
+    "edition": "Pristine v4",
+    "img": "images/plate_270.jpg",
+    "thumb": "thumbs/plate_270.jpg",
+    "size": "1822\u00d71844"
   }
 ]

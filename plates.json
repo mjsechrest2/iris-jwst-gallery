@@ -3728,7 +3728,7 @@
     "label": "Plate 267",
     "name": "Cat's Paw Nebula (NGC 6334)",
     "constellation": "Scorpius",
-    "distance": "~4,000-5,500 ly",
+    "distance": "~4,000\u20135,500 ly",
     "category": "Nebulae & Star Forming",
     "pid": "6778",
     "filters": "F277W / F335M / F444W;F470N",

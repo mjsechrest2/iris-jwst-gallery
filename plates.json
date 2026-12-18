@@ -3778,5 +3778,33 @@
     "img": "images/plate_270.jpg",
     "thumb": "thumbs/plate_270.jpg",
     "size": "1822\u00d71844"
+  },
+  {
+    "plate": 271,
+    "label": "Plate 271",
+    "name": "Sh2-305 (S305)",
+    "constellation": "Puppis",
+    "distance": "~13,600 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "4547",
+    "filters": "F300M / F335M / F444W",
+    "edition": "Pristine v4",
+    "img": "images/plate_271.jpg",
+    "thumb": "thumbs/plate_271.jpg",
+    "size": "2056\u00d71822"
+  },
+  {
+    "plate": 272,
+    "label": "Plate 272",
+    "name": "NGC 602 (SMC Cavity)",
+    "constellation": "Hydrus",
+    "distance": "~200,000 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "2662",
+    "filters": "F277W / F335M / F480M",
+    "edition": "Pristine v4",
+    "img": "images/plate_272.jpg",
+    "thumb": "thumbs/plate_272.jpg",
+    "size": "2064\u00d71006"
   }
 ]

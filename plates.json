@@ -3638,5 +3638,19 @@
     "img": "images/plate_260.jpg",
     "thumb": "thumbs/plate_260.jpg",
     "size": "620\u00d71165"
+  },
+  {
+    "plate": 261,
+    "label": "Plate 261",
+    "name": "SN 1987A (MIRI)",
+    "constellation": "Dorado",
+    "distance": "~168,000 ly",
+    "category": "Protostars & Supernovae",
+    "pid": "1232",
+    "filters": "F560W / F1000W / F2550W",
+    "edition": "Pristine v4",
+    "img": "images/plate_261.jpg",
+    "thumb": "thumbs/plate_261.jpg",
+    "size": "620\u00d7600"
   }
 ]

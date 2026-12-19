@@ -1,21 +1,21 @@
 {
   "schema_version": "1.2",
   "audit_date": "2026-12-19",
-  "total_plates": 474,
-  "no_clusters_count": 373,
+  "total_plates": 483,
+  "no_clusters_count": 382,
   "unique_pids": 164,
-  "pure_same_band_plates": 391,
-  "pure_same_band_pct": 82.5,
+  "pure_same_band_plates": 400,
+  "pure_same_band_pct": 82.8,
   "lt3_explicit_filters_count": 18,
   "band_counts": {
     "Mixed": 65,
     "Multi-band": 13,
-    "LW": 261,
-    "SW": 50,
-    "MIRI": 85
+    "LW": 262,
+    "SW": 52,
+    "MIRI": 91
   },
   "categories": {
-    "Protostars & Supernovae": 50,
+    "Protostars & Supernovae": 59,
     "Nebulae & Star Forming": 97,
     "Clusters & Lenses": 101,
     "Galaxies": 206,

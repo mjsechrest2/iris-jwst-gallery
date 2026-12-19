@@ -5906,5 +5906,47 @@
     "img": "images/plate_422.jpg",
     "thumb": "thumbs/plate_422.jpg",
     "size": "1121×1511"
+  },
+  {
+    "plate": 423,
+    "label": "PLATE 423",
+    "name": "Westerlund 2 (Core · LW)",
+    "constellation": "Carina",
+    "distance": "~20,000 ly",
+    "category": "Star Clusters",
+    "pid": "3523",
+    "filters": "F300M / F335M / F410M",
+    "edition": "Pristine v4",
+    "img": "images/plate_423.jpg",
+    "thumb": "thumbs/plate_423.jpg",
+    "size": "693×730"
+  },
+  {
+    "plate": 424,
+    "label": "PLATE 424",
+    "name": "Westerlund 2 (West Nebula · LW)",
+    "constellation": "Carina",
+    "distance": "~20,000 ly",
+    "category": "Star Clusters",
+    "pid": "3523",
+    "filters": "F300M / F335M / F410M",
+    "edition": "Pristine v4",
+    "img": "images/plate_424.jpg",
+    "thumb": "thumbs/plate_424.jpg",
+    "size": "692×730"
+  },
+  {
+    "plate": 425,
+    "label": "PLATE 425",
+    "name": "NGC 346 (SMC Core · LW)",
+    "constellation": "Tucana",
+    "distance": "~200,000 ly",
+    "category": "Star Clusters",
+    "pid": "1227",
+    "filters": "F277W / F335M / F444W",
+    "edition": "Pristine v4",
+    "img": "images/plate_425.jpg",
+    "thumb": "thumbs/plate_425.jpg",
+    "size": "697×733"
   }
 ]

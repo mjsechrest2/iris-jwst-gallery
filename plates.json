@@ -5794,5 +5794,61 @@
     "img": "images/plate_414.jpg",
     "thumb": "thumbs/plate_414.jpg",
     "size": "1738\u00d71509"
+  },
+  {
+    "plate": 415,
+    "label": "Plate 415",
+    "name": "Pillars of Creation \u00b7 M16 (SW)",
+    "constellation": "Serpens",
+    "distance": "~6,500 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "2739",
+    "filters": "F090W / F187N / F200W",
+    "edition": "Pristine v4",
+    "img": "images/plate_415.jpg",
+    "thumb": "thumbs/plate_415.jpg",
+    "size": "1606\u00d7969"
+  },
+  {
+    "plate": 416,
+    "label": "Plate 416",
+    "name": "Pillars of Creation \u00b7 M16 (LW)",
+    "constellation": "Serpens",
+    "distance": "~6,500 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "2739",
+    "filters": "F335M / F444W / F444W;F470N",
+    "edition": "Pristine v4",
+    "img": "images/plate_416.jpg",
+    "thumb": "thumbs/plate_416.jpg",
+    "size": "1618\u00d7931"
+  },
+  {
+    "plate": 417,
+    "label": "Plate 417",
+    "name": "Cosmic Cliffs \u00b7 NGC 3324 (SW)",
+    "constellation": "Carina",
+    "distance": "~7,600 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "2731",
+    "filters": "F090W / F187N / F200W",
+    "edition": "Pristine v4",
+    "img": "images/plate_417.jpg",
+    "thumb": "thumbs/plate_417.jpg",
+    "size": "1609\u00d7959"
+  },
+  {
+    "plate": 418,
+    "label": "Plate 418",
+    "name": "Cosmic Cliffs \u00b7 NGC 3324 (LW)",
+    "constellation": "Carina",
+    "distance": "~7,600 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "2731",
+    "filters": "F335M / F444W / F444W;F470N",
+    "edition": "Pristine v4",
+    "img": "images/plate_418.jpg",
+    "thumb": "thumbs/plate_418.jpg",
+    "size": "1618\u00d7986"
   }
 ]

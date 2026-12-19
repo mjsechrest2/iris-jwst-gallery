@@ -9441,5 +9441,43 @@
     "instrument": "MIRI",
     "exposure": "1432s",
     "is_coord_only": false
+  },
+  {
+    "plate": 498,
+    "label": "Plate 498",
+    "name": "NGC 1326 Starburst Ring (LW)",
+    "constellation": "Fornax",
+    "distance": "~55 Mly",
+    "category": "Galaxies",
+    "pid": "9246",
+    "filters": "F300M / F430M / F444W;F405N",
+    "edition": "MAST L3 · Obsidian",
+    "img": "images/plate_498.jpg",
+    "thumb": "thumbs/plate_498.jpg",
+    "size": "1465×1460",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1675s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 499,
+    "label": "Plate 499",
+    "name": "NGC 1365 Nuclear Core (LW)",
+    "constellation": "Fornax",
+    "distance": "~56 Mly",
+    "category": "Galaxies",
+    "pid": "9246",
+    "filters": "F300M / F430M / F444W;F405N",
+    "edition": "MAST L3 · Obsidian",
+    "img": "images/plate_499.jpg",
+    "thumb": "thumbs/plate_499.jpg",
+    "size": "1466×1460",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1675s",
+    "is_coord_only": false
   }
 ]

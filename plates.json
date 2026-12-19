@@ -5962,5 +5962,19 @@
     "img": "images/plate_426.jpg",
     "thumb": "thumbs/plate_426.jpg",
     "size": "1399×1245"
+  },
+  {
+    "plate": 427,
+    "label": "PLATE 427",
+    "name": "NGC 6822 (Barnard's Galaxy · LW)",
+    "constellation": "Sagittarius",
+    "distance": "~1.6M ly",
+    "category": "Galaxies",
+    "pid": "1234",
+    "filters": "F277W / F356W / F444W",
+    "edition": "Pristine v4",
+    "img": "images/plate_427.jpg",
+    "thumb": "thumbs/plate_427.jpg",
+    "size": "698×734"
   }
 ]

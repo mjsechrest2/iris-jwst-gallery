@@ -1,0 +1,29 @@
+{
+  "audit_date": "2026-12-19",
+  "total_plates": 466,
+  "unique_pids": 163,
+  "pure_same_band_plates": 386,
+  "band_counts": {
+    "Mixed": 65,
+    "Multi-band": 13,
+    "LW": 259,
+    "SW": 48,
+    "MIRI": 81
+  },
+  "categories": {
+    "Protostars & Supernovae": 49,
+    "Nebulae & Star Forming": 91,
+    "Clusters & Lenses": 101,
+    "Galaxies": 205,
+    "Star Clusters": 17,
+    "Solar System": 3
+  },
+  "known_caveats": [
+    "Images are rendered from STScI MAST Level-3 calibrated JPEG preview mosaics (not raw uncalibrated Stage-1 FITS).",
+    "Composites use arcsinh stretching, channel mapping, and tonal contrast adjustments for visual inspection rather than quantitative photometry.",
+    "65 legacy plates (primarily early catalog entries) combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
+    "19 legacy plates list 'NIRCam Multi-band' or <3 filters in source metadata and are explicitly tagged Multi-band / non-pure.",
+    "54 legacy mosaics show minor (>2%) white border/dither step pixels pending future edge-trimming.",
+    "Pairs (446, 461) and (450, 465) are visually similar because they compare F444W broadband vs F444W;F405N Brackett-alpha narrowband on the same galaxies."
+  ]
+}

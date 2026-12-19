@@ -1,8 +1,12 @@
 {
+  "schema_version": "1.2",
   "audit_date": "2026-12-19",
   "total_plates": 466,
+  "no_clusters_count": 365,
   "unique_pids": 163,
-  "pure_same_band_plates": 386,
+  "pure_same_band_plates": 383,
+  "pure_same_band_pct": 82.2,
+  "lt3_explicit_filters_count": 18,
   "band_counts": {
     "Mixed": 65,
     "Multi-band": 13,
@@ -18,12 +22,30 @@
     "Star Clusters": 17,
     "Solar System": 3
   },
+  "metadata_hygiene": {
+    "ra_dec_coordinate_entries": 136,
+    "exposure_migrated_from_distance": 129,
+    "two_filter_legacy_plates": [
+      "Plate 010",
+      "Plate 015"
+    ],
+    "unspecified_lw_composite_plates": [
+      "Plate 233",
+      "Plate 234",
+      "Plate 235"
+    ],
+    "white_edge_legacy_plates_gt2pct": 54,
+    "raw_all_caps_target_names": 57
+  },
   "known_caveats": [
     "Images are rendered from STScI MAST Level-3 calibrated JPEG preview mosaics (not raw uncalibrated Stage-1 FITS).",
-    "Composites use arcsinh stretching, channel mapping, and tonal contrast adjustments for visual inspection rather than quantitative photometry.",
-    "65 legacy plates (primarily early catalog entries) combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
-    "19 legacy plates list 'NIRCam Multi-band' or <3 filters in source metadata and are explicitly tagged Multi-band / non-pure.",
-    "54 legacy mosaics show minor (>2%) white border/dither step pixels pending future edge-trimming.",
-    "Pairs (446, 461) and (450, 465) are visually similar because they compare F444W broadband vs F444W;F405N Brackett-alpha narrowband on the same galaxies."
+    "Composites use arcsinh stretching, RGB channel mapping, border cropping, and tonal contrast adjustments for visual inspection rather than quantitative photometry.",
+    "65 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
+    "18 legacy plates list fewer than 3 explicit filter wavelengths: 13 labeled 'NIRCam Multi-band', 2 two-filter composites (Plate 010, Plate 015), and 3 unspecified LW composites (Plate 233, Plate 234, Plate 235).",
+    "129 legacy entries originally stored integration time (e.g., 1245s+) in the distance field; these are now split cleanly into the dedicated 'exposure' field.",
+    "136 legacy entries store equatorial RA/Dec coordinates instead of constellation names and are labeled 'Coordinates' in the UI.",
+    "Semicolon filter notation (e.g., F444W;F405N) indicates combined broadband + narrowband channels in STScI MAST preview products, not duplicate entries.",
+    "54 legacy mosaics show >2% white border/dither step pixels pending a dedicated edge-trimming pass.",
+    "Pairs (446, 461) and (450, 465) are visually similar because they compare broadband F444W vs. narrowband F444W;F405N (Brackett-alpha) on the same galaxies."
   ]
 }

@@ -13,7 +13,10 @@
     "thumb": "thumbs/plate_001.jpg",
     "size": "1360×1378",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 2,
@@ -29,7 +32,10 @@
     "thumb": "thumbs/plate_002.jpg",
     "size": "1360×1312",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 3,
@@ -45,7 +51,10 @@
     "thumb": "thumbs/plate_003.jpg",
     "size": "1359×1580",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 4,
@@ -61,7 +70,10 @@
     "thumb": "thumbs/plate_004.jpg",
     "size": "1360×1552",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 5,
@@ -77,7 +89,10 @@
     "thumb": "thumbs/plate_005.jpg",
     "size": "1360×1299",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 6,
@@ -93,7 +108,10 @@
     "thumb": "thumbs/plate_006.jpg",
     "size": "1360×1518",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 7,
@@ -109,7 +127,10 @@
     "thumb": "thumbs/plate_007.jpg",
     "size": "1360×1078",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 8,
@@ -125,7 +146,10 @@
     "thumb": "thumbs/plate_008.jpg",
     "size": "1360×1020",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 9,
@@ -141,7 +165,10 @@
     "thumb": "thumbs/plate_009.jpg",
     "size": "1360×1385",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 10,
@@ -157,7 +184,10 @@
     "thumb": "thumbs/plate_010.jpg",
     "size": "1359×1182",
     "band": "LW",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 11,
@@ -173,7 +203,10 @@
     "thumb": "thumbs/plate_011.jpg",
     "size": "1360×1581",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 12,
@@ -189,7 +222,10 @@
     "thumb": "thumbs/plate_012.jpg",
     "size": "1360×1367",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 13,
@@ -205,7 +241,10 @@
     "thumb": "thumbs/plate_013.jpg",
     "size": "1360×1023",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 14,
@@ -221,7 +260,10 @@
     "thumb": "thumbs/plate_014.jpg",
     "size": "1360×1392",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 15,
@@ -237,7 +279,10 @@
     "thumb": "thumbs/plate_015.jpg",
     "size": "1360×1414",
     "band": "SW",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 16,
@@ -253,7 +298,10 @@
     "thumb": "thumbs/plate_016.jpg",
     "size": "1359×799",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 17,
@@ -269,7 +317,10 @@
     "thumb": "thumbs/plate_017.jpg",
     "size": "1360×717",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 18,
@@ -285,7 +336,10 @@
     "thumb": "thumbs/plate_018.jpg",
     "size": "1360×1428",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 19,
@@ -301,7 +355,10 @@
     "thumb": "thumbs/plate_019.jpg",
     "size": "1359×1629",
     "band": "Multi-band",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 20,
@@ -317,7 +374,10 @@
     "thumb": "thumbs/plate_020.jpg",
     "size": "1360×839",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 21,
@@ -333,7 +393,10 @@
     "thumb": "thumbs/plate_021.jpg",
     "size": "1360×839",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 22,
@@ -349,7 +412,10 @@
     "thumb": "thumbs/plate_022.jpg",
     "size": "1360×1391",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 23,
@@ -365,7 +431,10 @@
     "thumb": "thumbs/plate_023.jpg",
     "size": "1360×1199",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 24,
@@ -381,7 +450,10 @@
     "thumb": "thumbs/plate_024.jpg",
     "size": "1360×1392",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 25,
@@ -397,7 +469,10 @@
     "thumb": "thumbs/plate_025.jpg",
     "size": "1360×1634",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 26,
@@ -413,7 +488,10 @@
     "thumb": "thumbs/plate_026.jpg",
     "size": "1264×1492",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 27,
@@ -429,7 +507,10 @@
     "thumb": "thumbs/plate_027.jpg",
     "size": "1359×1186",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 28,
@@ -445,7 +526,10 @@
     "thumb": "thumbs/plate_028.jpg",
     "size": "1264×1367",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 29,
@@ -461,7 +545,10 @@
     "thumb": "thumbs/plate_029.jpg",
     "size": "1264×1370",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 30,
@@ -477,7 +564,10 @@
     "thumb": "thumbs/plate_030.jpg",
     "size": "1264×1370",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 31,
@@ -493,7 +583,10 @@
     "thumb": "thumbs/plate_031.jpg",
     "size": "1264×1354",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 32,
@@ -509,7 +602,10 @@
     "thumb": "thumbs/plate_032.jpg",
     "size": "1264×1276",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 33,
@@ -525,7 +621,10 @@
     "thumb": "thumbs/plate_033.jpg",
     "size": "1264×1348",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 34,
@@ -541,7 +640,10 @@
     "thumb": "thumbs/plate_034.jpg",
     "size": "1264×1367",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 35,
@@ -557,7 +659,10 @@
     "thumb": "thumbs/plate_035.jpg",
     "size": "1264×1367",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 36,
@@ -573,7 +678,10 @@
     "thumb": "thumbs/plate_036.jpg",
     "size": "1264×1367",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 37,
@@ -589,7 +697,10 @@
     "thumb": "thumbs/plate_037.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 38,
@@ -605,7 +716,10 @@
     "thumb": "thumbs/plate_038.jpg",
     "size": "1264×1370",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 39,
@@ -621,7 +735,10 @@
     "thumb": "thumbs/plate_039.jpg",
     "size": "1360×1493",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 40,
@@ -637,7 +754,10 @@
     "thumb": "thumbs/plate_040.jpg",
     "size": "1264×1711",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 41,
@@ -653,7 +773,10 @@
     "thumb": "thumbs/plate_041.jpg",
     "size": "1360×1249",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 42,
@@ -669,7 +792,10 @@
     "thumb": "thumbs/plate_042.jpg",
     "size": "1264×1457",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 43,
@@ -685,7 +811,10 @@
     "thumb": "thumbs/plate_043.jpg",
     "size": "1264×1241",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 44,
@@ -701,7 +830,10 @@
     "thumb": "thumbs/plate_044.jpg",
     "size": "1264×1346",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 45,
@@ -717,7 +849,10 @@
     "thumb": "thumbs/plate_045.jpg",
     "size": "1264×1240",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 46,
@@ -733,7 +868,10 @@
     "thumb": "thumbs/plate_046.jpg",
     "size": "1264×1238",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 47,
@@ -749,7 +887,10 @@
     "thumb": "thumbs/plate_047.jpg",
     "size": "1360×1351",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 48,
@@ -765,7 +906,10 @@
     "thumb": "thumbs/plate_048.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 49,
@@ -781,7 +925,10 @@
     "thumb": "thumbs/plate_049.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 50,
@@ -797,7 +944,10 @@
     "thumb": "thumbs/plate_050.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 51,
@@ -813,7 +963,10 @@
     "thumb": "thumbs/plate_051.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 52,
@@ -829,7 +982,10 @@
     "thumb": "thumbs/plate_052.jpg",
     "size": "1264×1422",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": true
   },
   {
     "plate": 53,
@@ -845,7 +1001,10 @@
     "thumb": "thumbs/plate_053.jpg",
     "size": "1264×1400",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": true
   },
   {
     "plate": 54,
@@ -861,7 +1020,10 @@
     "thumb": "thumbs/plate_054.jpg",
     "size": "1360×1374",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": true
   },
   {
     "plate": 55,
@@ -877,7 +1039,10 @@
     "thumb": "thumbs/plate_055.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": true
   },
   {
     "plate": 56,
@@ -893,7 +1058,10 @@
     "thumb": "thumbs/plate_056.jpg",
     "size": "1360×1293",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 57,
@@ -909,7 +1077,10 @@
     "thumb": "thumbs/plate_057.jpg",
     "size": "1360×1293",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 58,
@@ -925,7 +1096,10 @@
     "thumb": "thumbs/plate_058.jpg",
     "size": "1360×1378",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 59,
@@ -941,7 +1115,10 @@
     "thumb": "thumbs/plate_059.jpg",
     "size": "1264×1286",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 60,
@@ -957,7 +1134,10 @@
     "thumb": "thumbs/plate_060.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 61,
@@ -973,7 +1153,10 @@
     "thumb": "thumbs/plate_061.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 62,
@@ -989,7 +1172,10 @@
     "thumb": "thumbs/plate_062.jpg",
     "size": "1360×1392",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": true
   },
   {
     "plate": 63,
@@ -1005,7 +1191,10 @@
     "thumb": "thumbs/plate_063.jpg",
     "size": "1360×1393",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": true
   },
   {
     "plate": 64,
@@ -1021,7 +1210,10 @@
     "thumb": "thumbs/plate_064.jpg",
     "size": "1360×1313",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": true
   },
   {
     "plate": 65,
@@ -1037,7 +1229,10 @@
     "thumb": "thumbs/plate_065.jpg",
     "size": "1260×1291",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 66,
@@ -1053,7 +1248,10 @@
     "thumb": "thumbs/plate_066.jpg",
     "size": "1260×1291",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 67,
@@ -1069,7 +1267,10 @@
     "thumb": "thumbs/plate_067.jpg",
     "size": "1260×1289",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 68,
@@ -1085,7 +1286,10 @@
     "thumb": "thumbs/plate_068.jpg",
     "size": "1260×1291",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 69,
@@ -1101,7 +1305,10 @@
     "thumb": "thumbs/plate_069.jpg",
     "size": "1260×1291",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 70,
@@ -1117,7 +1324,10 @@
     "thumb": "thumbs/plate_070.jpg",
     "size": "1260×1290",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 71,
@@ -1133,7 +1343,10 @@
     "thumb": "thumbs/plate_071.jpg",
     "size": "1260×1291",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 72,
@@ -1149,7 +1362,10 @@
     "thumb": "thumbs/plate_072.jpg",
     "size": "1260×1291",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 73,
@@ -1165,7 +1381,10 @@
     "thumb": "thumbs/plate_073.jpg",
     "size": "1260×1290",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 74,
@@ -1181,7 +1400,10 @@
     "thumb": "thumbs/plate_074.jpg",
     "size": "1260×1292",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 75,
@@ -1197,7 +1419,10 @@
     "thumb": "thumbs/plate_075.jpg",
     "size": "1217×1291",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 76,
@@ -1213,7 +1438,10 @@
     "thumb": "thumbs/plate_076.jpg",
     "size": "1164×1028",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 77,
@@ -1229,7 +1457,10 @@
     "thumb": "thumbs/plate_077.jpg",
     "size": "1164×1024",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 78,
@@ -1245,7 +1476,10 @@
     "thumb": "thumbs/plate_078.jpg",
     "size": "1164×1021",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 79,
@@ -1261,7 +1495,10 @@
     "thumb": "thumbs/plate_079.jpg",
     "size": "1164×804",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 80,
@@ -1277,7 +1514,10 @@
     "thumb": "thumbs/plate_080.jpg",
     "size": "1164×804",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 81,
@@ -1293,7 +1533,10 @@
     "thumb": "thumbs/plate_081.jpg",
     "size": "1164×1065",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 82,
@@ -1309,7 +1552,10 @@
     "thumb": "thumbs/plate_082.jpg",
     "size": "1164×790",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 83,
@@ -1325,7 +1571,10 @@
     "thumb": "thumbs/plate_083.jpg",
     "size": "1164×804",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 84,
@@ -1341,7 +1590,10 @@
     "thumb": "thumbs/plate_084.jpg",
     "size": "1164×790",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 85,
@@ -1357,7 +1609,10 @@
     "thumb": "thumbs/plate_085.jpg",
     "size": "1164×1028",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 86,
@@ -1373,7 +1628,10 @@
     "thumb": "thumbs/plate_086.jpg",
     "size": "1264×1558",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 87,
@@ -1389,7 +1647,10 @@
     "thumb": "thumbs/plate_087.jpg",
     "size": "1264×1288",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 88,
@@ -1405,7 +1666,10 @@
     "thumb": "thumbs/plate_088.jpg",
     "size": "1264×836",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 89,
@@ -1421,7 +1685,10 @@
     "thumb": "thumbs/plate_089.jpg",
     "size": "1264×1747",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 90,
@@ -1437,7 +1704,10 @@
     "thumb": "thumbs/plate_090.jpg",
     "size": "1264×844",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 91,
@@ -1453,14 +1723,17 @@
     "thumb": "thumbs/plate_091.jpg",
     "size": "1264×1058",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 92,
     "label": "Plate 092",
     "name": "MSA FINAL CAT MSATA",
     "constellation": "RA 214.9°, Dec +52.9°",
-    "distance": "Deep 5669s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "2750",
     "filters": "F277W / F356W / F444W",
@@ -1469,14 +1742,17 @@
     "thumb": "thumbs/plate_092.jpg",
     "size": "671×461",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "5669s+",
+    "is_coord_only": true
   },
   {
     "plate": 93,
     "label": "Plate 093",
     "name": "CLG 0451 03",
     "constellation": "RA 73.5°, Dec -3.0°",
-    "distance": "Deep 3156s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "5058",
     "filters": "F277W / F356W / F444W",
@@ -1485,14 +1761,17 @@
     "thumb": "thumbs/plate_093.jpg",
     "size": "683×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "3156s+",
+    "is_coord_only": true
   },
   {
     "plate": 94,
     "label": "Plate 094",
     "name": "SGRB2 NIRCAM",
     "constellation": "RA 266.8°, Dec -28.4°",
-    "distance": "Deep 3092s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "5365",
     "filters": "F300M / F410M / F480M",
@@ -1501,14 +1780,17 @@
     "thumb": "thumbs/plate_094.jpg",
     "size": "589×604",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "3092s+",
+    "is_coord_only": true
   },
   {
     "plate": 95,
     "label": "Plate 095",
     "name": "NGC1614",
     "constellation": "RA 68.5°, Dec -8.6°",
-    "distance": "Deep 3092s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "6035",
     "filters": "F277W / F410M / F480M",
@@ -1517,14 +1799,17 @@
     "thumb": "thumbs/plate_095.jpg",
     "size": "709×731",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "3092s+",
+    "is_coord_only": true
   },
   {
     "plate": 96,
     "label": "Plate 096",
     "name": "alf PsA",
     "constellation": "RA 344.4°, Dec -29.6°",
-    "distance": "Deep 2630s+ (SW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "9079",
     "filters": "F090W / F182M / F210M",
@@ -1533,14 +1818,17 @@
     "thumb": "thumbs/plate_096.jpg",
     "size": "709×481",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "2630s+",
+    "is_coord_only": true
   },
   {
     "plate": 97,
     "label": "Plate 097",
     "name": "MACSJ0553 3342",
     "constellation": "RA 88.4°, Dec -33.7°",
-    "distance": "Deep 2490s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1549,14 +1837,17 @@
     "thumb": "thumbs/plate_097.jpg",
     "size": "725×589",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2490s+",
+    "is_coord_only": true
   },
   {
     "plate": 98,
     "label": "Plate 098",
     "name": "SPT0311 58 NIRCAM",
     "constellation": "RA 47.8°, Dec -58.4°",
-    "distance": "Deep 2104s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1791",
     "filters": "F300M / F335M / F444W",
@@ -1565,14 +1856,17 @@
     "thumb": "thumbs/plate_098.jpg",
     "size": "689×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2104s+",
+    "is_coord_only": true
   },
   {
     "plate": 99,
     "label": "Plate 099",
     "name": "Colliding galaxy CTR",
     "constellation": "RA 163.1°, Dec +30.1°",
-    "distance": "Deep 2061s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "6556",
     "filters": "F277W / F356W / F444W",
@@ -1581,14 +1875,17 @@
     "thumb": "thumbs/plate_099.jpg",
     "size": "687×678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2061s+",
+    "is_coord_only": true
   },
   {
     "plate": 100,
     "label": "Plate 100",
     "name": "RXJ2129",
     "constellation": "RA 322.4°, Dec +0.1°",
-    "distance": "Deep 2061s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "2767",
     "filters": "F277W / F356W / F444W",
@@ -1597,14 +1894,17 @@
     "thumb": "thumbs/plate_100.jpg",
     "size": "709×731",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2061s+",
+    "is_coord_only": true
   },
   {
     "plate": 101,
     "label": "Plate 101",
     "name": "PLCK G165.7+67.0",
     "constellation": "RA 171.8°, Dec +42.5°",
-    "distance": "Deep 1889s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1176",
     "filters": "F277W / F410M / F444W",
@@ -1613,14 +1913,17 @@
     "thumb": "thumbs/plate_101.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1889s+",
+    "is_coord_only": true
   },
   {
     "plate": 102,
     "label": "Plate 102",
     "name": "GAMA 100033",
     "constellation": "RA 130.6°, Dec +1.6°",
-    "distance": "Deep 1889s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1176",
     "filters": "F277W / F356W / F444W",
@@ -1629,14 +1932,17 @@
     "thumb": "thumbs/plate_102.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1889s+",
+    "is_coord_only": true
   },
   {
     "plate": 103,
     "label": "Plate 103",
     "name": "SGR C",
     "constellation": "RA 266.2°, Dec -29.5°",
-    "distance": "Deep 1739s+ (SW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "4147",
     "filters": "F150W2 / F182M / F212N",
@@ -1645,14 +1951,17 @@
     "thumb": "thumbs/plate_103.jpg",
     "size": "709×566",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "1739s+",
+    "is_coord_only": true
   },
   {
     "plate": 104,
     "label": "Plate 104",
     "name": "NGC 5643",
     "constellation": "RA 218.2°, Dec -44.2°",
-    "distance": "Deep 1632s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4793",
     "filters": "F335M / F360M / F444W",
@@ -1661,14 +1970,17 @@
     "thumb": "thumbs/plate_104.jpg",
     "size": "1071×1091",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1632s+",
+    "is_coord_only": true
   },
   {
     "plate": 105,
     "label": "Plate 105",
     "name": "Double Shell PN",
     "constellation": "RA 112.3°, Dec +20.9°",
-    "distance": "Deep 1546s+ (SW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9548",
     "filters": "F115W / F187N / F212N",
@@ -1677,14 +1989,17 @@
     "thumb": "thumbs/plate_105.jpg",
     "size": "1034×1094",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "1546s+",
+    "is_coord_only": true
   },
   {
     "plate": 106,
     "label": "Plate 106",
     "name": "CONTROLFIELD",
     "constellation": "RA 153.8°, Dec -57.0°",
-    "distance": "Deep 1460s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "3523",
     "filters": "F250M / F322W2 / F444W",
@@ -1693,14 +2008,17 @@
     "thumb": "thumbs/plate_106.jpg",
     "size": "671×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1460s+",
+    "is_coord_only": true
   },
   {
     "plate": 107,
     "label": "Plate 107",
     "name": "PJ0846",
     "constellation": "RA 131.7°, Dec +15.1°",
-    "distance": "Deep 1460s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6782",
     "filters": "F277W / F356W / F444W",
@@ -1709,14 +2027,17 @@
     "thumb": "thumbs/plate_107.jpg",
     "size": "1360×1391",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1460s+",
+    "is_coord_only": true
   },
   {
     "plate": 108,
     "label": "Plate 108",
     "name": "twinkle pointing2 e2",
     "constellation": "RA 189.2°, Dec +62.2°",
-    "distance": "Deep 1460s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "5324",
     "filters": "F277W / F356W / F444W",
@@ -1725,14 +2046,17 @@
     "thumb": "thumbs/plate_108.jpg",
     "size": "667×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1460s+",
+    "is_coord_only": true
   },
   {
     "plate": 109,
     "label": "Plate 109",
     "name": "Protostellar System",
     "constellation": "RA 65.5°, Dec +27.0°",
-    "distance": "Deep 1417s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "9546",
     "filters": "F277W / F335M / F444W",
@@ -1741,14 +2065,17 @@
     "thumb": "thumbs/plate_109.jpg",
     "size": "641×730",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1417s+",
+    "is_coord_only": true
   },
   {
     "plate": 110,
     "label": "Plate 110",
     "name": "MACSJ0025 1222",
     "constellation": "RA 6.4°, Dec -12.4°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1757,14 +2084,17 @@
     "thumb": "thumbs/plate_110.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 111,
     "label": "Plate 111",
     "name": "MACSJ0159 0849",
     "constellation": "RA 30.0°, Dec -8.8°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1773,14 +2103,17 @@
     "thumb": "thumbs/plate_111.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 112,
     "label": "Plate 112",
     "name": "MACSJ0257 2209",
     "constellation": "RA 44.4°, Dec -22.2°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1789,14 +2122,17 @@
     "thumb": "thumbs/plate_112.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 113,
     "label": "Plate 113",
     "name": "MACSJ0308+2645",
     "constellation": "RA 47.2°, Dec +26.8°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1805,14 +2141,17 @@
     "thumb": "thumbs/plate_113.jpg",
     "size": "681×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 114,
     "label": "Plate 114",
     "name": "MACSJ0429 0253",
     "constellation": "RA 67.4°, Dec -2.9°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1821,14 +2160,17 @@
     "thumb": "thumbs/plate_114.jpg",
     "size": "689×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 115,
     "label": "Plate 115",
     "name": "MACSJ0451+0006",
     "constellation": "RA 73.0°, Dec +0.1°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1837,14 +2179,17 @@
     "thumb": "thumbs/plate_115.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 116,
     "label": "Plate 116",
     "name": "MACSJ1206 0847",
     "constellation": "RA 181.6°, Dec -8.8°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1853,14 +2198,17 @@
     "thumb": "thumbs/plate_116.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 117,
     "label": "Plate 117",
     "name": "RXCJ0018+1626",
     "constellation": "RA 4.6°, Dec +16.4°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1869,14 +2217,17 @@
     "thumb": "thumbs/plate_117.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 118,
     "label": "Plate 118",
     "name": "RXCJ0232 4420",
     "constellation": "RA 38.1°, Dec -44.3°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1885,14 +2236,17 @@
     "thumb": "thumbs/plate_118.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 119,
     "label": "Plate 119",
     "name": "RXCJ0911+1746",
     "constellation": "RA 137.8°, Dec +17.8°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1901,14 +2255,17 @@
     "thumb": "thumbs/plate_119.jpg",
     "size": "689×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 120,
     "label": "Plate 120",
     "name": "RXCJ0949+1707",
     "constellation": "RA 147.5°, Dec +17.1°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1917,14 +2274,17 @@
     "thumb": "thumbs/plate_120.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 121,
     "label": "Plate 121",
     "name": "RXCJ2211 0350",
     "constellation": "RA 332.9°, Dec -3.8°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1933,14 +2293,17 @@
     "thumb": "thumbs/plate_121.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 122,
     "label": "Plate 122",
     "name": "SMACSJ2131 4019",
     "constellation": "RA 322.8°, Dec -40.3°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -1949,14 +2312,17 @@
     "thumb": "thumbs/plate_122.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 123,
     "label": "Plate 123",
     "name": "SGAS1110 IFU POS1",
     "constellation": "RA 167.6°, Dec +65.0°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "3843",
     "filters": "F277W / F356W / F444W",
@@ -1965,14 +2331,17 @@
     "thumb": "thumbs/plate_123.jpg",
     "size": "725×630",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 124,
     "label": "Plate 124",
     "name": "AT2026abck",
     "constellation": "RA 268.5°, Dec +65.2°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "16602",
     "filters": "F277W / F356W / F444W",
@@ -1981,14 +2350,17 @@
     "thumb": "thumbs/plate_124.jpg",
     "size": "673×476",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 125,
     "label": "Plate 125",
     "name": "Star Forming Pillar",
     "constellation": "RA 161.5°, Dec -60.1°",
-    "distance": "Deep 1181s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "12591",
     "filters": "F277W / F335M / F444W",
@@ -1997,14 +2369,17 @@
     "thumb": "thumbs/plate_125.jpg",
     "size": "725×679",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1181s+",
+    "is_coord_only": true
   },
   {
     "plate": 126,
     "label": "Plate 126",
     "name": "NGC 300",
     "constellation": "RA 13.6°, Dec -37.5°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "1638",
     "filters": "F277W / F356W / F444W",
@@ -2013,14 +2388,17 @@
     "thumb": "thumbs/plate_126.jpg",
     "size": "673×460",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 127,
     "label": "Plate 127",
     "name": "Requiem2",
     "constellation": "RA 24.5°, Dec -21.9°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6549",
     "filters": "F277W / F356W / F444W",
@@ -2029,14 +2407,17 @@
     "thumb": "thumbs/plate_127.jpg",
     "size": "1071×1091",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 128,
     "label": "Plate 128",
     "name": "3215JOFDH",
     "constellation": "RA 53.1°, Dec -27.9°",
-    "distance": "Deep 8245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "3215",
     "filters": "F250M / F335M / F356W",
@@ -2045,14 +2426,17 @@
     "thumb": "thumbs/plate_128.jpg",
     "size": "671×460",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "8245s+",
+    "is_coord_only": true
   },
   {
     "plate": 129,
     "label": "Plate 129",
     "name": "Galaxy pair CTR",
     "constellation": "RA 94.1°, Dec -21.4°",
-    "distance": "Deep 4262s+ (MIRI)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "6553",
     "filters": "F1130W / F1500W / F770W",
@@ -2061,14 +2445,17 @@
     "thumb": "thumbs/plate_129.jpg",
     "size": "1071×789",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "4262s+",
+    "is_coord_only": true
   },
   {
     "plate": 130,
     "label": "Plate 130",
     "name": "NGC 6302 CENTER",
     "constellation": "RA 258.4°, Dec -37.1°",
-    "distance": "Deep 2775s+ (MIRI)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "1742",
     "filters": "F1000W / F1130W / F770W",
@@ -2077,14 +2464,17 @@
     "thumb": "thumbs/plate_130.jpg",
     "size": "427×550",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "2775s+",
+    "is_coord_only": true
   },
   {
     "plate": 131,
     "label": "Plate 131",
     "name": "POINTING1",
     "constellation": "RA 215.0°, Dec +53.0°",
-    "distance": "Deep 2490s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "8559",
     "filters": "F300M / F360M / F480M",
@@ -2093,14 +2483,17 @@
     "thumb": "thumbs/plate_131.jpg",
     "size": "681×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2490s+",
+    "is_coord_only": true
   },
   {
     "plate": 132,
     "label": "Plate 132",
     "name": "POINTING4",
     "constellation": "RA 214.8°, Dec +52.8°",
-    "distance": "Deep 2490s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "8559",
     "filters": "F300M / F360M / F480M",
@@ -2109,14 +2502,17 @@
     "thumb": "thumbs/plate_132.jpg",
     "size": "689×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2490s+",
+    "is_coord_only": true
   },
   {
     "plate": 133,
     "label": "Plate 133",
     "name": "WR140",
     "constellation": "RA 305.1°, Dec +43.9°",
-    "distance": "Deep 1431s+ (MIRI)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "1349",
     "filters": "F1500W / F2100W / F770W",
@@ -2125,14 +2521,17 @@
     "thumb": "thumbs/plate_133.jpg",
     "size": "549×549",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "1431s+",
+    "is_coord_only": true
   },
   {
     "plate": 134,
     "label": "Plate 134",
     "name": "G286",
     "constellation": "RA 159.6°, Dec -58.3°",
-    "distance": "Deep 2190s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Star Clusters",
     "pid": "3768",
     "filters": "F356W / F444W;F405N / F444W;F470N",
@@ -2141,14 +2540,17 @@
     "thumb": "thumbs/plate_134.jpg",
     "size": "709×515",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2190s+",
+    "is_coord_only": true
   },
   {
     "plate": 135,
     "label": "Plate 135",
     "name": "NIRCAM CENTER",
     "constellation": "RA 90.0°, Dec -20.1°",
-    "distance": "Deep 1889s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1567",
     "filters": "F277W / F356W / F444W",
@@ -2157,14 +2559,17 @@
     "thumb": "thumbs/plate_135.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1889s+",
+    "is_coord_only": true
   },
   {
     "plate": 136,
     "label": "Plate 136",
     "name": "G054.093+01.748",
     "constellation": "RA 291.2°, Dec +19.6°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9438",
     "filters": "F277W / F360M / F480M",
@@ -2173,14 +2578,17 @@
     "thumb": "thumbs/plate_136.jpg",
     "size": "685×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 137,
     "label": "Plate 137",
     "name": "G033.007+01.150",
     "constellation": "RA 281.9°, Dec +0.6°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9438",
     "filters": "F277W / F360M / F480M",
@@ -2189,14 +2597,17 @@
     "thumb": "thumbs/plate_137.jpg",
     "size": "509×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 138,
     "label": "Plate 138",
     "name": "crowded l3",
     "constellation": "RA 268.1°, Dec -26.4°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9438",
     "filters": "F277W / F360M / F480M",
@@ -2205,14 +2616,17 @@
     "thumb": "thumbs/plate_138.jpg",
     "size": "451×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 139,
     "label": "Plate 139",
     "name": "crowded l20",
     "constellation": "RA 276.9°, Dec -11.5°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9438",
     "filters": "F277W / F360M / F480M",
@@ -2221,14 +2635,17 @@
     "thumb": "thumbs/plate_139.jpg",
     "size": "451×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 140,
     "label": "Plate 140",
     "name": "NGC 253",
     "constellation": "RA 11.7°, Dec -25.5°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "1638",
     "filters": "F277W / F356W / F444W",
@@ -2237,14 +2654,17 @@
     "thumb": "thumbs/plate_140.jpg",
     "size": "671×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 141,
     "label": "Plate 141",
     "name": "G007.470+00.050",
     "constellation": "RA 270.5°, Dec -22.5°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9438",
     "filters": "F277W / F360M / F480M",
@@ -2253,14 +2673,17 @@
     "thumb": "thumbs/plate_141.jpg",
     "size": "451×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 142,
     "label": "Plate 142",
     "name": "G028.320+01.243",
     "constellation": "RA 279.6°, Dec -3.5°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9438",
     "filters": "F277W / F360M / F480M",
@@ -2269,14 +2692,17 @@
     "thumb": "thumbs/plate_142.jpg",
     "size": "451×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 143,
     "label": "Plate 143",
     "name": "G040.954+02.473",
     "constellation": "RA 284.3°, Dec +8.3°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "9438",
     "filters": "F277W / F360M / F480M",
@@ -2285,14 +2711,17 @@
     "thumb": "thumbs/plate_143.jpg",
     "size": "451×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 144,
     "label": "Plate 144",
     "name": "SN 2013EJ",
     "constellation": "RA 24.2°, Dec +15.8°",
-    "distance": "Deep 921s+ (MIRI)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "2666",
     "filters": "F1000W / F2100W / F2550W",
@@ -2301,14 +2730,17 @@
     "thumb": "thumbs/plate_144.jpg",
     "size": "536×556",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "921s+",
+    "is_coord_only": true
   },
   {
     "plate": 145,
     "label": "Plate 145",
     "name": "G339.88 1.26",
     "constellation": "RA 253.0°, Dec -46.1°",
-    "distance": "Deep 773s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "3907",
     "filters": "F360M / F444W;F470N / F480M",
@@ -2317,14 +2749,17 @@
     "thumb": "thumbs/plate_145.jpg",
     "size": "587×433",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "773s+",
+    "is_coord_only": true
   },
   {
     "plate": 146,
     "label": "Plate 146",
     "name": "LHA 120 N 159S MIRI",
     "constellation": "RA 85.0°, Dec -69.8°",
-    "distance": "Deep 621s+ (MIRI)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "5114",
     "filters": "F1000W / F1500W / F770W",
@@ -2333,14 +2768,17 @@
     "thumb": "thumbs/plate_146.jpg",
     "size": "709×487",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "621s+",
+    "is_coord_only": true
   },
   {
     "plate": 147,
     "label": "Plate 147",
     "name": "POINTINGTHREE B",
     "constellation": "RA 53.1°, Dec -27.8°",
-    "distance": "Deep 12368s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1180",
     "filters": "F277W / F356W / F444W",
@@ -2349,14 +2787,17 @@
     "thumb": "thumbs/plate_147.jpg",
     "size": "671×466",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "12368s+",
+    "is_coord_only": true
   },
   {
     "plate": 148,
     "label": "Plate 148",
     "name": "UDS cat P8 epoch3",
     "constellation": "RA 34.4°, Dec -5.2°",
-    "distance": "Deep 5669s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6368",
     "filters": "F277W / F356W / F444W",
@@ -2365,14 +2806,17 @@
     "thumb": "thumbs/plate_148.jpg",
     "size": "671×460",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "5669s+",
+    "is_coord_only": true
   },
   {
     "plate": 149,
     "label": "Plate 149",
     "name": "ANTENNAE NIRCAM",
     "constellation": "RA 180.5°, Dec -18.9°",
-    "distance": "Deep 3736s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "2581",
     "filters": "F335M / F360M / F410M",
@@ -2381,14 +2825,17 @@
     "thumb": "thumbs/plate_149.jpg",
     "size": "1071×1085",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "3736s+",
+    "is_coord_only": true
   },
   {
     "plate": 150,
     "label": "Plate 150",
     "name": "SPT0615 57",
     "constellation": "RA 94.0°, Dec -57.8°",
-    "distance": "Deep 2920s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "4212",
     "filters": "F277W / F410M / F444W",
@@ -2397,14 +2844,17 @@
     "thumb": "thumbs/plate_150.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2920s+",
+    "is_coord_only": true
   },
   {
     "plate": 151,
     "label": "Plate 151",
     "name": "SUNBURSTFULL",
     "constellation": "RA 237.5°, Dec -78.2°",
-    "distance": "Deep 1717s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "2555",
     "filters": "F277W / F356W / F444W",
@@ -2413,14 +2863,17 @@
     "thumb": "thumbs/plate_151.jpg",
     "size": "1360×1391",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1717s+",
+    "is_coord_only": true
   },
   {
     "plate": 152,
     "label": "Plate 152",
     "name": "2011JY31",
     "constellation": "RA 296.4°, Dec -18.9°",
-    "distance": "Deep 1374s+ (LW)",
+    "distance": "Solar System / TNO",
     "category": "Solar System",
     "pid": "3979",
     "filters": "F277W / F356W / F444W",
@@ -2429,14 +2882,17 @@
     "thumb": "thumbs/plate_152.jpg",
     "size": "1360×1391",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1374s+",
+    "is_coord_only": true
   },
   {
     "plate": 153,
     "label": "Plate 153",
     "name": "2011JX31",
     "constellation": "RA 293.0°, Dec -20.1°",
-    "distance": "Deep 1374s+ (LW)",
+    "distance": "Solar System / TNO",
     "category": "Solar System",
     "pid": "3979",
     "filters": "F277W / F356W / F444W",
@@ -2445,14 +2901,17 @@
     "thumb": "thumbs/plate_153.jpg",
     "size": "709×729",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1374s+",
+    "is_coord_only": true
   },
   {
     "plate": 154,
     "label": "Plate 154",
     "name": "2012HE85",
     "constellation": "RA 298.1°, Dec -18.3°",
-    "distance": "Deep 1374s+ (LW)",
+    "distance": "Solar System / TNO",
     "category": "Solar System",
     "pid": "3979",
     "filters": "F277W / F356W / F444W",
@@ -2461,14 +2920,17 @@
     "thumb": "thumbs/plate_154.jpg",
     "size": "1069×1091",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1374s+",
+    "is_coord_only": true
   },
   {
     "plate": 155,
     "label": "Plate 155",
     "name": "AS295",
     "constellation": "RA 41.4°, Dec -53.0°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -2477,14 +2939,17 @@
     "thumb": "thumbs/plate_155.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 156,
     "label": "Plate 156",
     "name": "A2813",
     "constellation": "RA 10.9°, Dec -20.6°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -2493,14 +2958,17 @@
     "thumb": "thumbs/plate_156.jpg",
     "size": "681×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 157,
     "label": "Plate 157",
     "name": "A3192",
     "constellation": "RA 59.7°, Dec -29.9°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -2509,14 +2977,17 @@
     "thumb": "thumbs/plate_157.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 158,
     "label": "Plate 158",
     "name": "PLCKG171 40.7",
     "constellation": "RA 48.2°, Dec +8.4°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -2525,14 +2996,17 @@
     "thumb": "thumbs/plate_158.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 159,
     "label": "Plate 159",
     "name": "A2537",
     "constellation": "RA 347.1°, Dec -2.2°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -2541,14 +3015,17 @@
     "thumb": "thumbs/plate_159.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 160,
     "label": "Plate 160",
     "name": "PLCKG004 19.5",
     "constellation": "RA 289.3°, Dec -33.5°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -2557,14 +3034,17 @@
     "thumb": "thumbs/plate_160.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 161,
     "label": "Plate 161",
     "name": "NGC 2403",
     "constellation": "RA 114.6°, Dec +65.6°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "1638",
     "filters": "F277W / F356W / F444W",
@@ -2573,14 +3053,17 @@
     "thumb": "thumbs/plate_161.jpg",
     "size": "673×460",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 162,
     "label": "Plate 162",
     "name": "M 81",
     "constellation": "RA 149.4°, Dec +69.0°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "1638",
     "filters": "F277W / F356W / F444W",
@@ -2589,14 +3072,17 @@
     "thumb": "thumbs/plate_162.jpg",
     "size": "671×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 163,
     "label": "Plate 163",
     "name": "COSMOS cat",
     "constellation": "RA 150.1°, Dec +2.3°",
-    "distance": "Deep 5669s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6368",
     "filters": "F250M / F335M / F480M",
@@ -2605,14 +3091,17 @@
     "thumb": "thumbs/plate_163.jpg",
     "size": "671×461",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "5669s+",
+    "is_coord_only": true
   },
   {
     "plate": 164,
     "label": "Plate 164",
     "name": "SMACSJ2031 4036",
     "constellation": "RA 308.0°, Dec -40.6°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -2621,14 +3110,17 @@
     "thumb": "thumbs/plate_164.jpg",
     "size": "677×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 165,
     "label": "Plate 165",
     "name": "ANDROMEDA INNER",
     "constellation": "RA 11.2°, Dec +41.8°",
-    "distance": "Deep 858s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "3322",
     "filters": "F300M / F356W / F460M",
@@ -2637,14 +3129,17 @@
     "thumb": "thumbs/plate_165.jpg",
     "size": "451×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "858s+",
+    "is_coord_only": true
   },
   {
     "plate": 166,
     "label": "Plate 166",
     "name": "TRIANGULUM OUTER",
     "constellation": "RA 23.4°, Dec +30.5°",
-    "distance": "Deep 858s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "3322",
     "filters": "F300M / F356W / F460M",
@@ -2653,14 +3148,17 @@
     "thumb": "thumbs/plate_166.jpg",
     "size": "669×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "858s+",
+    "is_coord_only": true
   },
   {
     "plate": 167,
     "label": "Plate 167",
     "name": "TRIANGULUM INNER",
     "constellation": "RA 23.5°, Dec +30.6°",
-    "distance": "Deep 858s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "3322",
     "filters": "F300M / F356W / F460M",
@@ -2669,14 +3167,17 @@
     "thumb": "thumbs/plate_167.jpg",
     "size": "669×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "858s+",
+    "is_coord_only": true
   },
   {
     "plate": 168,
     "label": "Plate 168",
     "name": "OMC3 NW",
     "constellation": "RA 83.8°, Dec -5.0°",
-    "distance": "Deep 805s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "5804",
     "filters": "F360M / F444W;F470N / F480M",
@@ -2685,14 +3186,17 @@
     "thumb": "thumbs/plate_168.jpg",
     "size": "725×678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "805s+",
+    "is_coord_only": true
   },
   {
     "plate": 169,
     "label": "Plate 169",
     "name": "ANDROMEDA OUTER",
     "constellation": "RA 11.5°, Dec +42.1°",
-    "distance": "Deep 773s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "3322",
     "filters": "F300M / F356W / F460M",
@@ -2701,14 +3205,17 @@
     "thumb": "thumbs/plate_169.jpg",
     "size": "669×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "773s+",
+    "is_coord_only": true
   },
   {
     "plate": 170,
     "label": "Plate 170",
     "name": "IC348 MOSAIC",
     "constellation": "RA 56.1°, Dec +32.2°",
-    "distance": "Deep 601s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Star Clusters",
     "pid": "1229",
     "filters": "F277W / F360M / F444W",
@@ -2717,14 +3224,17 @@
     "thumb": "thumbs/plate_170.jpg",
     "size": "709×547",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "601s+",
+    "is_coord_only": true
   },
   {
     "plate": 171,
     "label": "Plate 171",
     "name": "JWST NEP TDS FIELD",
     "constellation": "RA 260.7°, Dec +65.8°",
-    "distance": "Deep 5840s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "2738",
     "filters": "F277W / F410M / F444W",
@@ -2733,14 +3243,17 @@
     "thumb": "thumbs/plate_171.jpg",
     "size": "723×542",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "5840s+",
+    "is_coord_only": true
   },
   {
     "plate": 172,
     "label": "Plate 172",
     "name": "ULASJ1120+0641 host",
     "constellation": "RA 170.0°, Dec +6.7°",
-    "distance": "Deep 5239s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "2774",
     "filters": "F360M / F410M / F444W;F405N",
@@ -2749,14 +3262,17 @@
     "thumb": "thumbs/plate_172.jpg",
     "size": "689×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "5239s+",
+    "is_coord_only": true
   },
   {
     "plate": 173,
     "label": "Plate 173",
     "name": "QUASAR SDSS J2054 0005",
     "constellation": "RA 313.5°, Dec -0.1°",
-    "distance": "Deep 4981s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1813",
     "filters": "F277W / F356W / F444W",
@@ -2765,14 +3281,17 @@
     "thumb": "thumbs/plate_173.jpg",
     "size": "669×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "4981s+",
+    "is_coord_only": true
   },
   {
     "plate": 174,
     "label": "Plate 174",
     "name": "QUASAR SDSS J0129 0035",
     "constellation": "RA 22.5°, Dec -0.6°",
-    "distance": "Deep 4981s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1813",
     "filters": "F277W / F356W / F444W",
@@ -2781,14 +3300,17 @@
     "thumb": "thumbs/plate_174.jpg",
     "size": "669×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "4981s+",
+    "is_coord_only": true
   },
   {
     "plate": 175,
     "label": "Plate 175",
     "name": "NGC 5253",
     "constellation": "RA 205.0°, Dec -31.6°",
-    "distance": "Deep 3092s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "5014",
     "filters": "F300M / F360M / F444W;F405N",
@@ -2797,14 +3319,17 @@
     "thumb": "thumbs/plate_175.jpg",
     "size": "725×657",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "3092s+",
+    "is_coord_only": true
   },
   {
     "plate": 176,
     "label": "Plate 176",
     "name": "MIRI6",
     "constellation": "RA 215.0°, Dec +52.9°",
-    "distance": "Deep 2834s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1345",
     "filters": "F277W / F410M / F444W",
@@ -2813,14 +3338,17 @@
     "thumb": "thumbs/plate_176.jpg",
     "size": "665×463",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2834s+",
+    "is_coord_only": true
   },
   {
     "plate": 177,
     "label": "Plate 177",
     "name": "J0313 1806",
     "constellation": "RA 48.4°, Dec -18.1°",
-    "distance": "Deep 2802s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1764",
     "filters": "F250M / F360M / F430M",
@@ -2829,14 +3357,17 @@
     "thumb": "thumbs/plate_177.jpg",
     "size": "705×478",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2802s+",
+    "is_coord_only": true
   },
   {
     "plate": 178,
     "label": "Plate 178",
     "name": "AQUARIUS DIRR",
     "constellation": "RA 311.7°, Dec -12.8°",
-    "distance": "Deep 2490s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4783",
     "filters": "F277W / F356W / F444W",
@@ -2845,14 +3376,17 @@
     "thumb": "thumbs/plate_178.jpg",
     "size": "669×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2490s+",
+    "is_coord_only": true
   },
   {
     "plate": 179,
     "label": "Plate 179",
     "name": "OPH CORE",
     "constellation": "RA 246.6°, Dec -24.4°",
-    "distance": "Deep 2125s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "2739",
     "filters": "F335M / F444W / F444W;F470N",
@@ -2861,14 +3395,17 @@
     "thumb": "thumbs/plate_179.jpg",
     "size": "709×467",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2125s+",
+    "is_coord_only": true
   },
   {
     "plate": 180,
     "label": "Plate 180",
     "name": "SN 2011FE FIELD",
     "constellation": "RA 210.8°, Dec +54.3°",
-    "distance": "Deep 1674s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4087",
     "filters": "F277W / F356W / F444W",
@@ -2877,14 +3414,17 @@
     "thumb": "thumbs/plate_180.jpg",
     "size": "669×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1674s+",
+    "is_coord_only": true
   },
   {
     "plate": 181,
     "label": "Plate 181",
     "name": "GRB241105A",
     "constellation": "RA 66.2°, Dec -49.8°",
-    "distance": "Deep 1546s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "9228",
     "filters": "F277W / F356W / F444W",
@@ -2893,14 +3433,17 @@
     "thumb": "thumbs/plate_181.jpg",
     "size": "1360×1378",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1546s+",
+    "is_coord_only": true
   },
   {
     "plate": 182,
     "label": "Plate 182",
     "name": "GRB230307A",
     "constellation": "RA 60.9°, Dec -75.4°",
-    "distance": "Deep 1546s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "4434",
     "filters": "F277W / F356W / F444W",
@@ -2909,14 +3452,17 @@
     "thumb": "thumbs/plate_182.jpg",
     "size": "1360×1380",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1546s+",
+    "is_coord_only": true
   },
   {
     "plate": 183,
     "label": "Plate 183",
     "name": "Radio Galaxy NIRCam Tile 2",
     "constellation": "RA 201.4°, Dec -43.0°",
-    "distance": "Deep 1460s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "12496",
     "filters": "F277W / F335M / F444W",
@@ -2925,14 +3471,17 @@
     "thumb": "thumbs/plate_183.jpg",
     "size": "579×616",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1460s+",
+    "is_coord_only": true
   },
   {
     "plate": 184,
     "label": "Plate 184",
     "name": "NGC 205",
     "constellation": "RA 10.1°, Dec +41.7°",
-    "distance": "Deep 1460s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4783",
     "filters": "F277W / F356W / F444W",
@@ -2941,14 +3490,17 @@
     "thumb": "thumbs/plate_184.jpg",
     "size": "533×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1460s+",
+    "is_coord_only": true
   },
   {
     "plate": 185,
     "label": "Plate 185",
     "name": "BDF 3299",
     "constellation": "RA 337.1°, Dec -35.2°",
-    "distance": "Deep 1460s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1840",
     "filters": "F277W / F356W / F444W",
@@ -2957,14 +3509,17 @@
     "thumb": "thumbs/plate_185.jpg",
     "size": "709×731",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1460s+",
+    "is_coord_only": true
   },
   {
     "plate": 186,
     "label": "Plate 186",
     "name": "MACSJ0035 2015",
     "constellation": "RA 8.9°, Dec -20.3°",
-    "distance": "Deep 1245s+ (SW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F090W / F150W / F210M",
@@ -2973,14 +3528,17 @@
     "thumb": "thumbs/plate_186.jpg",
     "size": "663×478",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 187,
     "label": "Plate 187",
     "name": "GRB250702B",
     "constellation": "RA 284.7°, Dec -7.9°",
-    "distance": "Deep 5024s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "9447",
     "filters": "F277W / F356W / F444W",
@@ -2989,14 +3547,17 @@
     "thumb": "thumbs/plate_187.jpg",
     "size": "443×464",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "5024s+",
+    "is_coord_only": true
   },
   {
     "plate": 188,
     "label": "Plate 188",
     "name": "HSCJ2236+0032",
     "constellation": "RA 339.2°, Dec +0.5°",
-    "distance": "Deep 4122s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "3859",
     "filters": "F250M / F444W / F480M",
@@ -3005,14 +3566,17 @@
     "thumb": "thumbs/plate_188.jpg",
     "size": "689×469",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "4122s+",
+    "is_coord_only": true
   },
   {
     "plate": 189,
     "label": "Plate 189",
     "name": "PEGASUS DIRR",
     "constellation": "RA 352.2°, Dec +14.7°",
-    "distance": "Deep 1674s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4783",
     "filters": "F277W / F356W / F444W",
@@ -3021,14 +3585,17 @@
     "thumb": "thumbs/plate_189.jpg",
     "size": "669×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1674s+",
+    "is_coord_only": true
   },
   {
     "plate": 190,
     "label": "Plate 190",
     "name": "MACSJ1931 2635",
     "constellation": "RA 293.0°, Dec -26.6°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -3037,14 +3604,17 @@
     "thumb": "thumbs/plate_190.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 191,
     "label": "Plate 191",
     "name": "MACSJ1115+0129",
     "constellation": "RA 169.0°, Dec +1.5°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -3053,14 +3623,17 @@
     "thumb": "thumbs/plate_191.jpg",
     "size": "681×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 192,
     "label": "Plate 192",
     "name": "MACSJ1311 0310",
     "constellation": "RA 197.8°, Dec -3.2°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -3069,14 +3642,17 @@
     "thumb": "thumbs/plate_192.jpg",
     "size": "689×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 193,
     "label": "Plate 193",
     "name": "CETUS DSPH",
     "constellation": "RA 6.5°, Dec -11.1°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4783",
     "filters": "F277W / F356W / F444W",
@@ -3085,14 +3661,17 @@
     "thumb": "thumbs/plate_193.jpg",
     "size": "671×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 194,
     "label": "Plate 194",
     "name": "NGC 147",
     "constellation": "RA 8.2°, Dec +48.4°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4783",
     "filters": "F277W / F356W / F444W",
@@ -3101,14 +3680,17 @@
     "thumb": "thumbs/plate_194.jpg",
     "size": "669×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 195,
     "label": "Plate 195",
     "name": "NGC 4258",
     "constellation": "RA 184.7°, Dec +47.3°",
-    "distance": "Deep 1245s+ (SW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "2875",
     "filters": "F070W / F115W / F150W",
@@ -3117,14 +3699,17 @@
     "thumb": "thumbs/plate_195.jpg",
     "size": "693×478",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 196,
     "label": "Plate 196",
     "name": "NGC 185",
     "constellation": "RA 9.8°, Dec +48.4°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4783",
     "filters": "F277W / F356W / F444W",
@@ -3133,14 +3718,17 @@
     "thumb": "thumbs/plate_196.jpg",
     "size": "669×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 197,
     "label": "Plate 197",
     "name": "BLUEJAY MASTER NORTH",
     "constellation": "RA 150.1°, Dec +2.4°",
-    "distance": "Deep 16491s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "1810",
     "filters": "F277W / F356W / F444W",
@@ -3149,14 +3737,17 @@
     "thumb": "thumbs/plate_197.jpg",
     "size": "669×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "16491s+",
+    "is_coord_only": true
   },
   {
     "plate": 198,
     "label": "Plate 198",
     "name": "BulletCluster",
     "constellation": "RA 104.6°, Dec -55.9°",
-    "distance": "Deep 6399s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "4598",
     "filters": "F277W / F410M / F444W",
@@ -3165,14 +3756,17 @@
     "thumb": "thumbs/plate_198.jpg",
     "size": "725×737",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "6399s+",
+    "is_coord_only": true
   },
   {
     "plate": 199,
     "label": "Plate 199",
     "name": "MOA 2010 BLG 477",
     "constellation": "RA 271.5°, Dec -31.5°",
-    "distance": "Deep 5783s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
     "pid": "6078",
     "filters": "F300M / F430M / F480M",
@@ -3181,14 +3775,17 @@
     "thumb": "thumbs/plate_199.jpg",
     "size": "519×545",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "5783s+",
+    "is_coord_only": true
   },
   {
     "plate": 200,
     "label": "Plate 200",
     "name": "ESO 350 IG 038",
     "constellation": "RA 9.2°, Dec -33.6°",
-    "distance": "Deep 3349s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "8290",
     "filters": "F250M / F300M / F335M",
@@ -3197,14 +3794,17 @@
     "thumb": "thumbs/plate_200.jpg",
     "size": "711×731",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "3349s+",
+    "is_coord_only": true
   },
   {
     "plate": 201,
     "label": "Plate 201",
     "name": "NGC 4214",
     "constellation": "RA 183.9°, Dec +36.3°",
-    "distance": "Deep 1717s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "3510",
     "filters": "F300M / F360M / F444W",
@@ -3213,14 +3813,17 @@
     "thumb": "thumbs/plate_201.jpg",
     "size": "1360×1129",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1717s+",
+    "is_coord_only": true
   },
   {
     "plate": 202,
     "label": "Plate 202",
     "name": "SEXA NRC POS1",
     "constellation": "RA 152.8°, Dec -4.7°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "1619",
     "filters": "F277W / F335M / F444W",
@@ -3229,14 +3832,17 @@
     "thumb": "thumbs/plate_202.jpg",
     "size": "1360×1419",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 203,
     "label": "Plate 203",
     "name": "Lenticular Galaxy Tile",
     "constellation": "RA 190.0°, Dec -11.6°",
-    "distance": "Deep 1181s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "6565",
     "filters": "F277W / F335M / F444W",
@@ -3245,14 +3851,17 @@
     "thumb": "thumbs/plate_203.jpg",
     "size": "675×560",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1181s+",
+    "is_coord_only": true
   },
   {
     "plate": 204,
     "label": "Plate 204",
     "name": "IC4687",
     "constellation": "RA 273.4°, Dec -57.7°",
-    "distance": "Deep 1030s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "3348",
     "filters": "F277W / F410M / F480M",
@@ -3261,14 +3870,17 @@
     "thumb": "thumbs/plate_204.jpg",
     "size": "707×729",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1030s+",
+    "is_coord_only": true
   },
   {
     "plate": 205,
     "label": "Plate 205",
     "name": "OFF FIELD NIRCam",
     "constellation": "RA 85.5°, Dec -69.6°",
-    "distance": "Deep 429s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "5114",
     "filters": "F300M / F360M / F460M",
@@ -3277,14 +3889,17 @@
     "thumb": "thumbs/plate_205.jpg",
     "size": "671×458",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "429s+",
+    "is_coord_only": true
   },
   {
     "plate": 206,
     "label": "Plate 206",
     "name": "ECHOW1 NIRCAM",
     "constellation": "RA 349.0°, Dec +58.3°",
-    "distance": "Deep 429s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "5451",
     "filters": "F300M / F360M / F444W",
@@ -3293,14 +3908,17 @@
     "thumb": "thumbs/plate_206.jpg",
     "size": "1057×1091",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "429s+",
+    "is_coord_only": true
   },
   {
     "plate": 207,
     "label": "Plate 207",
     "name": "NGC 3521",
     "constellation": "RA 166.5°, Dec -0.0°",
-    "distance": "Deep 257s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "9258",
     "filters": "F250M / F335M / F444W",
@@ -3309,14 +3927,17 @@
     "thumb": "thumbs/plate_207.jpg",
     "size": "709×730",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "257s+",
+    "is_coord_only": true
   },
   {
     "plate": 208,
     "label": "Plate 208",
     "name": "NGC 6357",
     "constellation": "RA 261.2°, Dec -34.2°",
-    "distance": "Deep 1073s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "6783",
     "filters": "F335M / F444W / F444W;F470N",
@@ -3325,14 +3946,17 @@
     "thumb": "thumbs/plate_208.jpg",
     "size": "709×556",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1073s+",
+    "is_coord_only": true
   },
   {
     "plate": 209,
     "label": "Plate 209",
     "name": "NGC 5195",
     "constellation": "RA 202.5°, Dec +47.3°",
-    "distance": "Deep 773s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "1783",
     "filters": "F300M / F444W;F405N / F444W",
@@ -3341,14 +3965,17 @@
     "thumb": "thumbs/plate_209.jpg",
     "size": "627×658",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "773s+",
+    "is_coord_only": true
   },
   {
     "plate": 210,
     "label": "Plate 210",
     "name": "NGC 602 (SMC)",
     "constellation": "RA 22.4°, Dec -73.6°",
-    "distance": "Deep 41744s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Star Clusters",
     "pid": "7035",
     "filters": "F277W / F360M / F444W",
@@ -3357,14 +3984,17 @@
     "thumb": "thumbs/plate_210.jpg",
     "size": "723×738",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "41744s+",
+    "is_coord_only": true
   },
   {
     "plate": 211,
     "label": "Plate 211",
     "name": "NGC4449 NIRCAM",
     "constellation": "RA 187.0°, Dec +44.1°",
-    "distance": "Deep 601s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "1783",
     "filters": "F300M / F444W / F444W;F405N",
@@ -3373,14 +4003,17 @@
     "thumb": "thumbs/plate_211.jpg",
     "size": "725×737",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "601s+",
+    "is_coord_only": true
   },
   {
     "plate": 212,
     "label": "Plate 212",
     "name": "MACSJ0329 0211",
     "constellation": "RA 52.4°, Dec -2.2°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -3389,14 +4022,17 @@
     "thumb": "thumbs/plate_212.jpg",
     "size": "683×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 213,
     "label": "Plate 213",
     "name": "CLJ0152 1357",
     "constellation": "RA 28.2°, Dec -14.0°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
@@ -3405,14 +4041,17 @@
     "thumb": "thumbs/plate_213.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 214,
     "label": "Plate 214",
     "name": "HH288 offset",
     "constellation": "RA 9.3°, Dec +64.1°",
-    "distance": "Deep 2405s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "4548",
     "filters": "F356W / F444W / F444W;F466N",
@@ -3421,14 +4060,17 @@
     "thumb": "thumbs/plate_214.jpg",
     "size": "1071×702",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "2405s+",
+    "is_coord_only": true
   },
   {
     "plate": 215,
     "label": "Plate 215",
     "name": "PN edge",
     "constellation": "RA 337.4°, Dec -20.9°",
-    "distance": "Deep 1610s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
     "pid": "6557",
     "filters": "F356W / F444W / F444W;F470N",
@@ -3437,14 +4079,17 @@
     "thumb": "thumbs/plate_215.jpg",
     "size": "701×558",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1610s+",
+    "is_coord_only": true
   },
   {
     "plate": 216,
     "label": "Plate 216",
     "name": "IC 1613",
     "constellation": "RA 16.1°, Dec +2.2°",
-    "distance": "Deep 1245s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4783",
     "filters": "F277W / F356W / F444W",
@@ -3453,14 +4098,17 @@
     "thumb": "thumbs/plate_216.jpg",
     "size": "665×459",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1245s+",
+    "is_coord_only": true
   },
   {
     "plate": 217,
     "label": "Plate 217",
     "name": "COSMIC.EYE",
     "constellation": "RA 323.8°, Dec -1.0°",
-    "distance": "Deep 858s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "4125",
     "filters": "F277W / F356W / F444W",
@@ -3469,14 +4117,17 @@
     "thumb": "thumbs/plate_217.jpg",
     "size": "687×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "858s+",
+    "is_coord_only": true
   },
   {
     "plate": 218,
     "label": "Plate 218",
     "name": "SGAS1050",
     "constellation": "RA 162.7°, Dec +0.3°",
-    "distance": "Deep 858s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Clusters & Lenses",
     "pid": "4125",
     "filters": "F277W / F356W / F444W",
@@ -3485,14 +4136,17 @@
     "thumb": "thumbs/plate_218.jpg",
     "size": "683×468",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "858s+",
+    "is_coord_only": true
   },
   {
     "plate": 219,
     "label": "Plate 219",
     "name": "NGC 1637",
     "constellation": "RA 70.4°, Dec -2.9°",
-    "distance": "Deep 858s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "4793",
     "filters": "F277W / F360M / F444W;F405N",
@@ -3501,14 +4155,17 @@
     "thumb": "thumbs/plate_219.jpg",
     "size": "709×731",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "858s+",
+    "is_coord_only": true
   },
   {
     "plate": 220,
     "label": "Plate 220",
     "name": "NGC 1300",
     "constellation": "RA 49.9°, Dec -19.4°",
-    "distance": "Deep 773s+ (LW)",
+    "distance": "Uncataloged",
     "category": "Galaxies",
     "pid": "2107",
     "filters": "F300M / F335M / F360M",
@@ -3517,7 +4174,10 @@
     "thumb": "thumbs/plate_220.jpg",
     "size": "407×680",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "773s+",
+    "is_coord_only": true
   },
   {
     "plate": 221,
@@ -3533,7 +4193,10 @@
     "thumb": "thumbs/plate_221.jpg",
     "size": "1360×991",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 222,
@@ -3549,7 +4212,10 @@
     "thumb": "thumbs/plate_222.jpg",
     "size": "889×774",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 223,
@@ -3565,7 +4231,10 @@
     "thumb": "thumbs/plate_223.jpg",
     "size": "787×925",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 224,
@@ -3581,7 +4250,10 @@
     "thumb": "thumbs/plate_224.jpg",
     "size": "986×1027",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 225,
@@ -3597,7 +4269,10 @@
     "thumb": "thumbs/plate_225.jpg",
     "size": "947×739",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 226,
@@ -3613,7 +4288,10 @@
     "thumb": "thumbs/plate_226.jpg",
     "size": "1360×1391",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 227,
@@ -3629,7 +4307,10 @@
     "thumb": "thumbs/plate_227.jpg",
     "size": "1360×1391",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 228,
@@ -3645,7 +4326,10 @@
     "thumb": "thumbs/plate_228.jpg",
     "size": "1035×983",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 229,
@@ -3661,7 +4345,10 @@
     "thumb": "thumbs/plate_229.jpg",
     "size": "1360×1389",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 230,
@@ -3677,7 +4364,10 @@
     "thumb": "thumbs/plate_230.jpg",
     "size": "1360×1392",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 231,
@@ -3693,7 +4383,10 @@
     "thumb": "thumbs/plate_231.jpg",
     "size": "1360×1390",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 232,
@@ -3709,7 +4402,10 @@
     "thumb": "thumbs/plate_232.jpg",
     "size": "917×936",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 233,
@@ -3725,7 +4421,10 @@
     "thumb": "thumbs/plate_233.jpg",
     "size": "1055×876",
     "band": "LW",
-    "pure_band": true
+    "pure_band": false,
+    "instrument": "NIRCam (LW)",
+    "exposure": "6699s+",
+    "is_coord_only": false
   },
   {
     "plate": 234,
@@ -3741,7 +4440,10 @@
     "thumb": "thumbs/plate_234.jpg",
     "size": "897×915",
     "band": "LW",
-    "pure_band": true
+    "pure_band": false,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1889s+",
+    "is_coord_only": false
   },
   {
     "plate": 235,
@@ -3757,7 +4459,10 @@
     "thumb": "thumbs/plate_235.jpg",
     "size": "1063×983",
     "band": "LW",
-    "pure_band": true
+    "pure_band": false,
+    "instrument": "NIRCam (LW)",
+    "exposure": "805s+",
+    "is_coord_only": false
   },
   {
     "plate": 236,
@@ -3773,7 +4478,10 @@
     "thumb": "thumbs/plate_236.jpg",
     "size": "1870×1891",
     "band": "Mixed",
-    "pure_band": false
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 237,
@@ -3789,7 +4497,10 @@
     "thumb": "thumbs/plate_237.jpg",
     "size": "620×1021",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 238,
@@ -3805,7 +4516,10 @@
     "thumb": "thumbs/plate_238.jpg",
     "size": "671×1050",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 239,
@@ -3821,7 +4535,10 @@
     "thumb": "thumbs/plate_239.jpg",
     "size": "627×964",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 240,
@@ -3837,7 +4554,10 @@
     "thumb": "thumbs/plate_240.jpg",
     "size": "620×856",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 241,
@@ -3853,7 +4573,10 @@
     "thumb": "thumbs/plate_241.jpg",
     "size": "620×1022",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 242,
@@ -3869,7 +4592,10 @@
     "thumb": "thumbs/plate_242.jpg",
     "size": "620×1069",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 243,
@@ -3885,7 +4611,10 @@
     "thumb": "thumbs/plate_243.jpg",
     "size": "620×1137",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 244,
@@ -3901,7 +4630,10 @@
     "thumb": "thumbs/plate_244.jpg",
     "size": "620×544",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 245,
@@ -3917,7 +4649,10 @@
     "thumb": "thumbs/plate_245.jpg",
     "size": "911×735",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 246,
@@ -3933,7 +4668,10 @@
     "thumb": "thumbs/plate_246.jpg",
     "size": "893×1132",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 247,
@@ -3949,7 +4687,10 @@
     "thumb": "thumbs/plate_247.jpg",
     "size": "892×1132",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 248,
@@ -3965,7 +4706,10 @@
     "thumb": "thumbs/plate_248.jpg",
     "size": "893×1132",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 249,
@@ -3981,7 +4725,10 @@
     "thumb": "thumbs/plate_249.jpg",
     "size": "893×1132",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 250,
@@ -3997,7 +4744,10 @@
     "thumb": "thumbs/plate_250.jpg",
     "size": "887×1131",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 251,
@@ -4013,7 +4763,10 @@
     "thumb": "thumbs/plate_251.jpg",
     "size": "815×1132",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 252,
@@ -4029,7 +4782,10 @@
     "thumb": "thumbs/plate_252.jpg",
     "size": "2062×2108",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 253,
@@ -4045,7 +4801,10 @@
     "thumb": "thumbs/plate_253.jpg",
     "size": "2067×2113",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 254,
@@ -4061,7 +4820,10 @@
     "thumb": "thumbs/plate_254.jpg",
     "size": "2063×2108",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 255,
@@ -4077,7 +4839,10 @@
     "thumb": "thumbs/plate_255.jpg",
     "size": "620×1073",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 256,
@@ -4093,7 +4858,10 @@
     "thumb": "thumbs/plate_256.jpg",
     "size": "620×1167",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 257,
@@ -4109,7 +4877,10 @@
     "thumb": "thumbs/plate_257.jpg",
     "size": "629×1124",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 258,
@@ -4125,7 +4896,10 @@
     "thumb": "thumbs/plate_258.jpg",
     "size": "620×1185",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 259,
@@ -4141,7 +4915,10 @@
     "thumb": "thumbs/plate_259.jpg",
     "size": "620×1165",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 260,
@@ -4157,7 +4934,10 @@
     "thumb": "thumbs/plate_260.jpg",
     "size": "620×1165",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 261,
@@ -4173,7 +4953,10 @@
     "thumb": "thumbs/plate_261.jpg",
     "size": "620×600",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 262,
@@ -4189,7 +4972,10 @@
     "thumb": "thumbs/plate_262.jpg",
     "size": "2076×2117",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 263,
@@ -4205,7 +4991,10 @@
     "thumb": "thumbs/plate_263.jpg",
     "size": "2157×2627",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 264,
@@ -4221,7 +5010,10 @@
     "thumb": "thumbs/plate_264.jpg",
     "size": "2159×2304",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 265,
@@ -4237,7 +5029,10 @@
     "thumb": "thumbs/plate_265.jpg",
     "size": "2805×1934",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 266,
@@ -4253,7 +5048,10 @@
     "thumb": "thumbs/plate_266.jpg",
     "size": "2067×2108",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 267,
@@ -4269,7 +5067,10 @@
     "thumb": "thumbs/plate_267.jpg",
     "size": "1915×2126",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 268,
@@ -4285,7 +5086,10 @@
     "thumb": "thumbs/plate_268.jpg",
     "size": "1831×2048",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 269,
@@ -4301,7 +5105,10 @@
     "thumb": "thumbs/plate_269.jpg",
     "size": "2054×2234",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 270,
@@ -4317,7 +5124,10 @@
     "thumb": "thumbs/plate_270.jpg",
     "size": "1870×1922",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 271,
@@ -4333,7 +5143,10 @@
     "thumb": "thumbs/plate_271.jpg",
     "size": "2104×1900",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 272,
@@ -4349,7 +5162,10 @@
     "thumb": "thumbs/plate_272.jpg",
     "size": "2112×1084",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 273,
@@ -4365,7 +5181,10 @@
     "thumb": "thumbs/plate_273.jpg",
     "size": "2096×2120",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 274,
@@ -4381,7 +5200,10 @@
     "thumb": "thumbs/plate_274.jpg",
     "size": "1803×2126",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 275,
@@ -4397,7 +5219,10 @@
     "thumb": "thumbs/plate_275.jpg",
     "size": "2096×726",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 276,
@@ -4413,7 +5238,10 @@
     "thumb": "thumbs/plate_276.jpg",
     "size": "2096×1803",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 277,
@@ -4429,7 +5257,10 @@
     "thumb": "thumbs/plate_277.jpg",
     "size": "2096×904",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 278,
@@ -4445,7 +5276,10 @@
     "thumb": "thumbs/plate_278.jpg",
     "size": "1323×1148",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 279,
@@ -4461,7 +5295,10 @@
     "thumb": "thumbs/plate_279.jpg",
     "size": "647×1070",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 280,
@@ -4477,7 +5314,10 @@
     "thumb": "thumbs/plate_280.jpg",
     "size": "780×1178",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 281,
@@ -4493,7 +5333,10 @@
     "thumb": "thumbs/plate_281.jpg",
     "size": "637×1073",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 282,
@@ -4509,7 +5352,10 @@
     "thumb": "thumbs/plate_282.jpg",
     "size": "648×1081",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 283,
@@ -4525,7 +5371,10 @@
     "thumb": "thumbs/plate_283.jpg",
     "size": "1156×1163",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 284,
@@ -4541,7 +5390,10 @@
     "thumb": "thumbs/plate_284.jpg",
     "size": "2048×2093",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 285,
@@ -4557,7 +5409,10 @@
     "thumb": "thumbs/plate_285.jpg",
     "size": "1880×2126",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 286,
@@ -4573,7 +5428,10 @@
     "thumb": "thumbs/plate_286.jpg",
     "size": "2042×2069",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 287,
@@ -4589,7 +5447,10 @@
     "thumb": "thumbs/plate_287.jpg",
     "size": "1307×1101",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 288,
@@ -4605,7 +5466,10 @@
     "thumb": "thumbs/plate_288.jpg",
     "size": "1410×1221",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 289,
@@ -4621,7 +5485,10 @@
     "thumb": "thumbs/plate_289.jpg",
     "size": "1452×1221",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 290,
@@ -4637,7 +5504,10 @@
     "thumb": "thumbs/plate_290.jpg",
     "size": "711×849",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 291,
@@ -4653,7 +5523,10 @@
     "thumb": "thumbs/plate_291.jpg",
     "size": "1638×1678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 292,
@@ -4669,7 +5542,10 @@
     "thumb": "thumbs/plate_292.jpg",
     "size": "1434×1678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 293,
@@ -4685,7 +5561,10 @@
     "thumb": "thumbs/plate_293.jpg",
     "size": "1566×1678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 294,
@@ -4701,7 +5580,10 @@
     "thumb": "thumbs/plate_294.jpg",
     "size": "1640×1678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 295,
@@ -4717,7 +5599,10 @@
     "thumb": "thumbs/plate_295.jpg",
     "size": "1268×1106",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 296,
@@ -4733,7 +5618,10 @@
     "thumb": "thumbs/plate_296.jpg",
     "size": "1524×922",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 297,
@@ -4749,7 +5637,10 @@
     "thumb": "thumbs/plate_297.jpg",
     "size": "1390×1101",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 298,
@@ -4765,7 +5656,10 @@
     "thumb": "thumbs/plate_298.jpg",
     "size": "978×1878",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 299,
@@ -4781,7 +5675,10 @@
     "thumb": "thumbs/plate_299.jpg",
     "size": "1827×1878",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 300,
@@ -4797,7 +5694,10 @@
     "thumb": "thumbs/plate_300.jpg",
     "size": "1828×1878",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 301,
@@ -4813,7 +5713,10 @@
     "thumb": "thumbs/plate_301.jpg",
     "size": "1251×1097",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 302,
@@ -4829,7 +5732,10 @@
     "thumb": "thumbs/plate_302.jpg",
     "size": "1332×1938",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 303,
@@ -4845,7 +5751,10 @@
     "thumb": "thumbs/plate_303.jpg",
     "size": "1331×1613",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 304,
@@ -4861,7 +5770,10 @@
     "thumb": "thumbs/plate_304.jpg",
     "size": "1252×1095",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 305,
@@ -4877,7 +5789,10 @@
     "thumb": "thumbs/plate_305.jpg",
     "size": "1648×1452",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 306,
@@ -4893,7 +5808,10 @@
     "thumb": "thumbs/plate_306.jpg",
     "size": "1648×689",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 307,
@@ -4909,7 +5827,10 @@
     "thumb": "thumbs/plate_307.jpg",
     "size": "1648×689",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 308,
@@ -4925,7 +5846,10 @@
     "thumb": "thumbs/plate_308.jpg",
     "size": "1648×1672",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 309,
@@ -4941,7 +5865,10 @@
     "thumb": "thumbs/plate_309.jpg",
     "size": "1287×1313",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 310,
@@ -4957,7 +5884,10 @@
     "thumb": "thumbs/plate_310.jpg",
     "size": "674×1028",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 311,
@@ -4973,7 +5903,10 @@
     "thumb": "thumbs/plate_311.jpg",
     "size": "640×1028",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 312,
@@ -4989,7 +5922,10 @@
     "thumb": "thumbs/plate_312.jpg",
     "size": "640×1028",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 313,
@@ -5005,7 +5941,10 @@
     "thumb": "thumbs/plate_313.jpg",
     "size": "624×1028",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 314,
@@ -5021,7 +5960,10 @@
     "thumb": "thumbs/plate_314.jpg",
     "size": "2036×848",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 315,
@@ -5037,7 +5979,10 @@
     "thumb": "thumbs/plate_315.jpg",
     "size": "2036×875",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 316,
@@ -5053,7 +5998,10 @@
     "thumb": "thumbs/plate_316.jpg",
     "size": "2036×850",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 317,
@@ -5069,7 +6017,10 @@
     "thumb": "thumbs/plate_317.jpg",
     "size": "2036×875",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 318,
@@ -5085,7 +6036,10 @@
     "thumb": "thumbs/plate_318.jpg",
     "size": "2036×885",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 319,
@@ -5101,7 +6055,10 @@
     "thumb": "thumbs/plate_319.jpg",
     "size": "1408×714",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 320,
@@ -5117,7 +6074,10 @@
     "thumb": "thumbs/plate_320.jpg",
     "size": "1408×1424",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 321,
@@ -5133,7 +6093,10 @@
     "thumb": "thumbs/plate_321.jpg",
     "size": "1350×1438",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 322,
@@ -5149,7 +6112,10 @@
     "thumb": "thumbs/plate_322.jpg",
     "size": "1366×1438",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 323,
@@ -5165,7 +6131,10 @@
     "thumb": "thumbs/plate_323.jpg",
     "size": "1408×1408",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 324,
@@ -5181,7 +6150,10 @@
     "thumb": "thumbs/plate_324.jpg",
     "size": "1252×1913",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 325,
@@ -5197,7 +6169,10 @@
     "thumb": "thumbs/plate_325.jpg",
     "size": "829×1088",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 326,
@@ -5213,7 +6188,10 @@
     "thumb": "thumbs/plate_326.jpg",
     "size": "832×720",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 327,
@@ -5229,7 +6207,10 @@
     "thumb": "thumbs/plate_327.jpg",
     "size": "1504×1020",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 328,
@@ -5245,7 +6226,10 @@
     "thumb": "thumbs/plate_328.jpg",
     "size": "1239×1824",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 329,
@@ -5261,7 +6245,10 @@
     "thumb": "thumbs/plate_329.jpg",
     "size": "1398×1164",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 330,
@@ -5277,7 +6264,10 @@
     "thumb": "thumbs/plate_330.jpg",
     "size": "1238×1878",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 331,
@@ -5293,7 +6283,10 @@
     "thumb": "thumbs/plate_331.jpg",
     "size": "1238×1824",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 332,
@@ -5309,7 +6302,10 @@
     "thumb": "thumbs/plate_332.jpg",
     "size": "1238×1878",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 333,
@@ -5325,7 +6321,10 @@
     "thumb": "thumbs/plate_333.jpg",
     "size": "1238×1878",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 334,
@@ -5341,7 +6340,10 @@
     "thumb": "thumbs/plate_334.jpg",
     "size": "1283×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 335,
@@ -5357,7 +6359,10 @@
     "thumb": "thumbs/plate_335.jpg",
     "size": "1232×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 336,
@@ -5373,7 +6378,10 @@
     "thumb": "thumbs/plate_336.jpg",
     "size": "1283×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 337,
@@ -5389,7 +6397,10 @@
     "thumb": "thumbs/plate_337.jpg",
     "size": "1328×1297",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 338,
@@ -5405,7 +6416,10 @@
     "thumb": "thumbs/plate_338.jpg",
     "size": "1328×731",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 339,
@@ -5421,7 +6435,10 @@
     "thumb": "thumbs/plate_339.jpg",
     "size": "1328×445",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 340,
@@ -5437,7 +6454,10 @@
     "thumb": "thumbs/plate_340.jpg",
     "size": "1283×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 341,
@@ -5453,7 +6473,10 @@
     "thumb": "thumbs/plate_341.jpg",
     "size": "2127×2159",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 342,
@@ -5469,7 +6492,10 @@
     "thumb": "thumbs/plate_342.jpg",
     "size": "2007×2065",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 343,
@@ -5485,7 +6511,10 @@
     "thumb": "thumbs/plate_343.jpg",
     "size": "1973×1835",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 344,
@@ -5501,7 +6530,10 @@
     "thumb": "thumbs/plate_344.jpg",
     "size": "1973×2105",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 345,
@@ -5517,7 +6549,10 @@
     "thumb": "thumbs/plate_345.jpg",
     "size": "2248×1992",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 346,
@@ -5533,7 +6568,10 @@
     "thumb": "thumbs/plate_346.jpg",
     "size": "1057×1163",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 347,
@@ -5549,7 +6587,10 @@
     "thumb": "thumbs/plate_347.jpg",
     "size": "1300×1205",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 348,
@@ -5565,7 +6606,10 @@
     "thumb": "thumbs/plate_348.jpg",
     "size": "961×1642",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 349,
@@ -5581,7 +6625,10 @@
     "thumb": "thumbs/plate_349.jpg",
     "size": "1451×1019",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 350,
@@ -5597,7 +6644,10 @@
     "thumb": "thumbs/plate_350.jpg",
     "size": "803×1077",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 351,
@@ -5613,7 +6663,10 @@
     "thumb": "thumbs/plate_351.jpg",
     "size": "1328×638",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 352,
@@ -5629,7 +6682,10 @@
     "thumb": "thumbs/plate_352.jpg",
     "size": "1275×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 353,
@@ -5645,7 +6701,10 @@
     "thumb": "thumbs/plate_353.jpg",
     "size": "1275×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 354,
@@ -5661,7 +6720,10 @@
     "thumb": "thumbs/plate_354.jpg",
     "size": "1306×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 355,
@@ -5677,7 +6739,10 @@
     "thumb": "thumbs/plate_355.jpg",
     "size": "1328×1332",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 356,
@@ -5693,7 +6758,10 @@
     "thumb": "thumbs/plate_356.jpg",
     "size": "1310×1358",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 357,
@@ -5709,7 +6777,10 @@
     "thumb": "thumbs/plate_357.jpg",
     "size": "1328×1330",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 358,
@@ -5725,7 +6796,10 @@
     "thumb": "thumbs/plate_358.jpg",
     "size": "1328×1346",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 359,
@@ -5741,7 +6815,10 @@
     "thumb": "thumbs/plate_359.jpg",
     "size": "1448×1475",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 360,
@@ -5757,7 +6834,10 @@
     "thumb": "thumbs/plate_360.jpg",
     "size": "1448×1458",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 361,
@@ -5773,7 +6853,10 @@
     "thumb": "thumbs/plate_361.jpg",
     "size": "1400×980",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 362,
@@ -5789,7 +6872,10 @@
     "thumb": "thumbs/plate_362.jpg",
     "size": "1448×1371",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 363,
@@ -5805,7 +6891,10 @@
     "thumb": "thumbs/plate_363.jpg",
     "size": "1448×1302",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 364,
@@ -5821,7 +6910,10 @@
     "thumb": "thumbs/plate_364.jpg",
     "size": "1448×1473",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 365,
@@ -5837,7 +6929,10 @@
     "thumb": "thumbs/plate_365.jpg",
     "size": "1398×1442",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 366,
@@ -5853,7 +6948,10 @@
     "thumb": "thumbs/plate_366.jpg",
     "size": "688×718",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 367,
@@ -5869,7 +6967,10 @@
     "thumb": "thumbs/plate_367.jpg",
     "size": "738×699",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 368,
@@ -5885,7 +6986,10 @@
     "thumb": "thumbs/plate_368.jpg",
     "size": "1740×741",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 369,
@@ -5901,7 +7005,10 @@
     "thumb": "thumbs/plate_369.jpg",
     "size": "1104×930",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 370,
@@ -5917,7 +7024,10 @@
     "thumb": "thumbs/plate_370.jpg",
     "size": "1152×1001",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 371,
@@ -5933,7 +7043,10 @@
     "thumb": "thumbs/plate_371.jpg",
     "size": "1520×1449",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 372,
@@ -5949,7 +7062,10 @@
     "thumb": "thumbs/plate_372.jpg",
     "size": "1520×1543",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 373,
@@ -5965,7 +7081,10 @@
     "thumb": "thumbs/plate_373.jpg",
     "size": "672×736",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 374,
@@ -5981,7 +7100,10 @@
     "thumb": "thumbs/plate_374.jpg",
     "size": "1301×1518",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 375,
@@ -5997,7 +7119,10 @@
     "thumb": "thumbs/plate_375.jpg",
     "size": "1648×1000",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 376,
@@ -6013,7 +7138,10 @@
     "thumb": "thumbs/plate_376.jpg",
     "size": "1647×694",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 377,
@@ -6029,7 +7157,10 @@
     "thumb": "thumbs/plate_377.jpg",
     "size": "1639×1678",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 378,
@@ -6045,7 +7176,10 @@
     "thumb": "thumbs/plate_378.jpg",
     "size": "1615×974",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 379,
@@ -6061,7 +7195,10 @@
     "thumb": "thumbs/plate_379.jpg",
     "size": "1648×962",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 380,
@@ -6077,7 +7214,10 @@
     "thumb": "thumbs/plate_380.jpg",
     "size": "1648×902",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 381,
@@ -6093,7 +7233,10 @@
     "thumb": "thumbs/plate_381.jpg",
     "size": "1648×694",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 382,
@@ -6109,7 +7252,10 @@
     "thumb": "thumbs/plate_382.jpg",
     "size": "684×1064",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 383,
@@ -6125,7 +7271,10 @@
     "thumb": "thumbs/plate_383.jpg",
     "size": "648×1062",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 384,
@@ -6141,7 +7290,10 @@
     "thumb": "thumbs/plate_384.jpg",
     "size": "1428×1427",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 385,
@@ -6157,7 +7309,10 @@
     "thumb": "thumbs/plate_385.jpg",
     "size": "1398×1478",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 386,
@@ -6173,7 +7328,10 @@
     "thumb": "thumbs/plate_386.jpg",
     "size": "1448×1146",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 387,
@@ -6189,7 +7347,10 @@
     "thumb": "thumbs/plate_387.jpg",
     "size": "1116×1056",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 388,
@@ -6205,7 +7366,10 @@
     "thumb": "thumbs/plate_388.jpg",
     "size": "966×1102",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 389,
@@ -6221,7 +7385,10 @@
     "thumb": "thumbs/plate_389.jpg",
     "size": "982×830",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 390,
@@ -6237,7 +7404,10 @@
     "thumb": "thumbs/plate_390.jpg",
     "size": "696×876",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 391,
@@ -6253,7 +7423,10 @@
     "thumb": "thumbs/plate_391.jpg",
     "size": "620×1222",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 392,
@@ -6269,7 +7442,10 @@
     "thumb": "thumbs/plate_392.jpg",
     "size": "1368×1163",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 393,
@@ -6285,7 +7461,10 @@
     "thumb": "thumbs/plate_393.jpg",
     "size": "1365×1163",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 394,
@@ -6301,7 +7480,10 @@
     "thumb": "thumbs/plate_394.jpg",
     "size": "1103×1580",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 395,
@@ -6317,7 +7499,10 @@
     "thumb": "thumbs/plate_395.jpg",
     "size": "1067×1620",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 396,
@@ -6333,7 +7518,10 @@
     "thumb": "thumbs/plate_396.jpg",
     "size": "1364×1164",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 397,
@@ -6349,7 +7537,10 @@
     "thumb": "thumbs/plate_397.jpg",
     "size": "1632×1678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 398,
@@ -6365,7 +7556,10 @@
     "thumb": "thumbs/plate_398.jpg",
     "size": "1634×1678",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 399,
@@ -6381,7 +7575,10 @@
     "thumb": "thumbs/plate_399.jpg",
     "size": "1332×1358",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 400,
@@ -6397,7 +7594,10 @@
     "thumb": "thumbs/plate_400.jpg",
     "size": "1218×1306",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 401,
@@ -6413,7 +7613,10 @@
     "thumb": "thumbs/plate_401.jpg",
     "size": "653×781",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 402,
@@ -6429,7 +7632,10 @@
     "thumb": "thumbs/plate_402.jpg",
     "size": "506×605",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 403,
@@ -6445,7 +7651,10 @@
     "thumb": "thumbs/plate_403.jpg",
     "size": "2400×2153",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 404,
@@ -6461,7 +7670,10 @@
     "thumb": "thumbs/plate_404.jpg",
     "size": "1754×1299",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 405,
@@ -6477,7 +7689,10 @@
     "thumb": "thumbs/plate_405.jpg",
     "size": "1188×725",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 406,
@@ -6493,7 +7708,10 @@
     "thumb": "thumbs/plate_406.jpg",
     "size": "2400×972",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 407,
@@ -6509,7 +7727,10 @@
     "thumb": "thumbs/plate_407.jpg",
     "size": "2400×935",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 408,
@@ -6525,7 +7746,10 @@
     "thumb": "thumbs/plate_408.jpg",
     "size": "1673×3005",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 409,
@@ -6541,7 +7765,10 @@
     "thumb": "thumbs/plate_409.jpg",
     "size": "1665×2779",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 410,
@@ -6557,7 +7784,10 @@
     "thumb": "thumbs/plate_410.jpg",
     "size": "2400×1162",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 411,
@@ -6573,7 +7803,10 @@
     "thumb": "thumbs/plate_411.jpg",
     "size": "1219×2327",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 412,
@@ -6589,7 +7822,10 @@
     "thumb": "thumbs/plate_412.jpg",
     "size": "2400×2810",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 413,
@@ -6605,7 +7841,10 @@
     "thumb": "thumbs/plate_413.jpg",
     "size": "1419×1245",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 414,
@@ -6621,7 +7860,10 @@
     "thumb": "thumbs/plate_414.jpg",
     "size": "1738×1509",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 415,
@@ -6637,7 +7879,10 @@
     "thumb": "thumbs/plate_415.jpg",
     "size": "1606×969",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 416,
@@ -6653,7 +7898,10 @@
     "thumb": "thumbs/plate_416.jpg",
     "size": "1618×931",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 417,
@@ -6669,7 +7917,10 @@
     "thumb": "thumbs/plate_417.jpg",
     "size": "1609×959",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 418,
@@ -6685,7 +7936,10 @@
     "thumb": "thumbs/plate_418.jpg",
     "size": "1618×986",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 419,
@@ -6701,7 +7955,10 @@
     "thumb": "thumbs/plate_419.jpg",
     "size": "1472×1399",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 420,
@@ -6717,7 +7974,10 @@
     "thumb": "thumbs/plate_420.jpg",
     "size": "1146×1228",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 421,
@@ -6733,7 +7993,10 @@
     "thumb": "thumbs/plate_421.jpg",
     "size": "640×1248",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 422,
@@ -6749,7 +8012,10 @@
     "thumb": "thumbs/plate_422.jpg",
     "size": "1121×1511",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 423,
@@ -6765,7 +8031,10 @@
     "thumb": "thumbs/plate_423.jpg",
     "size": "693×730",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 424,
@@ -6781,7 +8050,10 @@
     "thumb": "thumbs/plate_424.jpg",
     "size": "692×730",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 425,
@@ -6797,7 +8069,10 @@
     "thumb": "thumbs/plate_425.jpg",
     "size": "697×733",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 426,
@@ -6813,7 +8088,10 @@
     "thumb": "thumbs/plate_426.jpg",
     "size": "1399×1245",
     "band": "MIRI",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 427,
@@ -6829,7 +8107,10 @@
     "thumb": "thumbs/plate_427.jpg",
     "size": "698×734",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 428,
@@ -6845,7 +8126,10 @@
     "thumb": "thumbs/plate_428.jpg",
     "size": "1385×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 429,
@@ -6861,7 +8145,10 @@
     "thumb": "thumbs/plate_429.jpg",
     "size": "1385×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 430,
@@ -6877,7 +8164,10 @@
     "thumb": "thumbs/plate_430.jpg",
     "size": "1385×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 431,
@@ -6893,7 +8183,10 @@
     "thumb": "thumbs/plate_431.jpg",
     "size": "1385×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 432,
@@ -6909,7 +8202,10 @@
     "thumb": "thumbs/plate_432.jpg",
     "size": "1385×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 433,
@@ -6925,7 +8221,10 @@
     "thumb": "thumbs/plate_433.jpg",
     "size": "1379×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 434,
@@ -6941,7 +8240,10 @@
     "thumb": "thumbs/plate_434.jpg",
     "size": "1385×1427",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 435,
@@ -6957,7 +8259,10 @@
     "thumb": "thumbs/plate_435.jpg",
     "size": "1385×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 436,
@@ -6973,7 +8278,10 @@
     "thumb": "thumbs/plate_436.jpg",
     "size": "1385×1426",
     "band": "SW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 437,
@@ -6989,7 +8297,10 @@
     "thumb": "thumbs/plate_437.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 438,
@@ -7005,7 +8316,10 @@
     "thumb": "thumbs/plate_438.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 439,
@@ -7021,7 +8335,10 @@
     "thumb": "thumbs/plate_439.jpg",
     "size": "1349×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 440,
@@ -7037,7 +8354,10 @@
     "thumb": "thumbs/plate_440.jpg",
     "size": "1373×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 441,
@@ -7053,7 +8373,10 @@
     "thumb": "thumbs/plate_441.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 442,
@@ -7069,7 +8392,10 @@
     "thumb": "thumbs/plate_442.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 443,
@@ -7085,7 +8411,10 @@
     "thumb": "thumbs/plate_443.jpg",
     "size": "1373×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 444,
@@ -7101,7 +8430,10 @@
     "thumb": "thumbs/plate_444.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 445,
@@ -7117,7 +8449,10 @@
     "thumb": "thumbs/plate_445.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 446,
@@ -7133,7 +8468,10 @@
     "thumb": "thumbs/plate_446.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 447,
@@ -7149,7 +8487,10 @@
     "thumb": "thumbs/plate_447.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 448,
@@ -7165,7 +8506,10 @@
     "thumb": "thumbs/plate_448.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 449,
@@ -7181,7 +8525,10 @@
     "thumb": "thumbs/plate_449.jpg",
     "size": "1367×1413",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 450,
@@ -7197,7 +8544,10 @@
     "thumb": "thumbs/plate_450.jpg",
     "size": "1361×1396",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 451,
@@ -7213,7 +8563,10 @@
     "thumb": "thumbs/plate_451.jpg",
     "size": "1373×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 452,
@@ -7229,7 +8582,10 @@
     "thumb": "thumbs/plate_452.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 453,
@@ -7245,7 +8601,10 @@
     "thumb": "thumbs/plate_453.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 454,
@@ -7261,7 +8620,10 @@
     "thumb": "thumbs/plate_454.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 455,
@@ -7277,7 +8639,10 @@
     "thumb": "thumbs/plate_455.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 456,
@@ -7293,7 +8658,10 @@
     "thumb": "thumbs/plate_456.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 457,
@@ -7309,7 +8677,10 @@
     "thumb": "thumbs/plate_457.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 458,
@@ -7325,7 +8696,10 @@
     "thumb": "thumbs/plate_458.jpg",
     "size": "1373×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 459,
@@ -7341,7 +8715,10 @@
     "thumb": "thumbs/plate_459.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 460,
@@ -7357,7 +8734,10 @@
     "thumb": "thumbs/plate_460.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 461,
@@ -7373,7 +8753,10 @@
     "thumb": "thumbs/plate_461.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 462,
@@ -7389,7 +8772,10 @@
     "thumb": "thumbs/plate_462.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 463,
@@ -7405,7 +8791,10 @@
     "thumb": "thumbs/plate_463.jpg",
     "size": "1367×1408",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 464,
@@ -7421,7 +8810,10 @@
     "thumb": "thumbs/plate_464.jpg",
     "size": "1367×1414",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 465,
@@ -7437,7 +8829,10 @@
     "thumb": "thumbs/plate_465.jpg",
     "size": "1361×1396",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   },
   {
     "plate": 466,
@@ -7453,6 +8848,9 @@
     "thumb": "thumbs/plate_466.jpg",
     "size": "1367×1402",
     "band": "LW",
-    "pure_band": true
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "",
+    "is_coord_only": false
   }
 ]

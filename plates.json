@@ -5738,5 +5738,61 @@
     "img": "images/plate_410.jpg",
     "thumb": "thumbs/plate_410.jpg",
     "size": "2400\u00d71162"
+  },
+  {
+    "plate": 411,
+    "label": "Plate 411",
+    "name": "NGC 3351 (M95 \u00b7 LW)",
+    "constellation": "Leo",
+    "distance": "~32M ly",
+    "category": "Galaxies",
+    "pid": "2107",
+    "filters": "F300M / F335M / F360M",
+    "edition": "Pristine v4",
+    "img": "images/plate_411.jpg",
+    "thumb": "thumbs/plate_411.jpg",
+    "size": "1219\u00d72327"
+  },
+  {
+    "plate": 412,
+    "label": "Plate 412",
+    "name": "NGC 3351 (M95 \u00b7 SW)",
+    "constellation": "Leo",
+    "distance": "~32M ly",
+    "category": "Galaxies",
+    "pid": "4793",
+    "filters": "F150W / F187N / F212N",
+    "edition": "Pristine v4",
+    "img": "images/plate_412.jpg",
+    "thumb": "thumbs/plate_412.jpg",
+    "size": "2400\u00d72810"
+  },
+  {
+    "plate": 413,
+    "label": "Plate 413",
+    "name": "NGC 4321 (M100 \u00b7 LW)",
+    "constellation": "Coma Berenices",
+    "distance": "~55M ly",
+    "category": "Galaxies",
+    "pid": "2107",
+    "filters": "F300M / F335M / F360M",
+    "edition": "Pristine v4",
+    "img": "images/plate_413.jpg",
+    "thumb": "thumbs/plate_413.jpg",
+    "size": "1419\u00d71245"
+  },
+  {
+    "plate": 414,
+    "label": "Plate 414",
+    "name": "NGC 4303 (M61 \u00b7 LW)",
+    "constellation": "Virgo",
+    "distance": "~55M ly",
+    "category": "Galaxies",
+    "pid": "2107",
+    "filters": "F300M / F335M / F360M",
+    "edition": "Pristine v4",
+    "img": "images/plate_414.jpg",
+    "thumb": "thumbs/plate_414.jpg",
+    "size": "1738\u00d71509"
   }
 ]

@@ -5948,5 +5948,19 @@
     "img": "images/plate_425.jpg",
     "thumb": "thumbs/plate_425.jpg",
     "size": "697×733"
+  },
+  {
+    "plate": 426,
+    "label": "PLATE 426",
+    "name": "Cassiopeia A Center (MIRI)",
+    "constellation": "Cassiopeia",
+    "distance": "~11,000 ly",
+    "category": "Protostars & Supernovae",
+    "pid": "1947",
+    "filters": "F770W / F1130W / F2100W",
+    "edition": "Pristine v4",
+    "img": "images/plate_426.jpg",
+    "thumb": "thumbs/plate_426.jpg",
+    "size": "1399×1245"
   }
 ]

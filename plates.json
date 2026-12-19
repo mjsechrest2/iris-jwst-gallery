@@ -9403,5 +9403,43 @@
     "instrument": "MIRI",
     "exposure": "991s",
     "is_coord_only": false
+  },
+  {
+    "plate": 496,
+    "label": "Plate 496",
+    "name": "Abell 2744 (Pandora's Cluster · LW)",
+    "constellation": "Sculptor",
+    "distance": "~3.5 Gly",
+    "category": "Clusters & Lenses",
+    "pid": "2561",
+    "filters": "F277W / F410M / F444W",
+    "edition": "MAST L3 · Obsidian",
+    "img": "images/plate_496.jpg",
+    "thumb": "thumbs/plate_496.jpg",
+    "size": "1468×1090",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "24738s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 497,
+    "label": "Plate 497",
+    "name": "Wolf-Rayet 140 (WR 140 · MIRI)",
+    "constellation": "Cygnus",
+    "distance": "~5,600 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1349",
+    "filters": "F770W / F1500W / F2100W",
+    "edition": "MAST L3 · Obsidian",
+    "img": "images/plate_497.jpg",
+    "thumb": "thumbs/plate_497.jpg",
+    "size": "838×1211",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "1432s",
+    "is_coord_only": false
   }
 ]

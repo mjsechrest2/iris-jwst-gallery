@@ -390,13 +390,13 @@
 <header>
   <div class="brand">
     <div class="eyebrow">OURANOS · IRIS</div>
-    <h1>JWST Level-3 Mosaic Archive <span class="badge-ver"><b id="totalCount">501</b> MAST Plates</span> <span class="badge-audit">v1.2 · Audited 2026-12-19</span></h1>
+    <h1>JWST Level-3 Mosaic Archive <span class="badge-ver"><b id="totalCount">508</b> MAST Plates</span> <span class="badge-audit">v1.2 · Audited 2026-12-19</span></h1>
   </div>
   <div class="top-actions">
     <button class="btn btn-ghost" id="methodBtn" type="button">ⓘ Methodology &amp; Caveats</button>
     <select class="ctrl-select" id="sortSelect" aria-label="Sort plates">
       <option value="newest">Sort: Newest First</option>
-      <option value="oldest">Sort: Plate 001 → 501</option>
+      <option value="oldest">Sort: Plate 001 → 508</option>
       <option value="pid">Sort: STScI PID</option>
       <option value="name">Sort: Name (A–Z)</option>
     </select>
@@ -478,7 +478,7 @@
       <li><strong>Band purity taxonomy:</strong> Strictly <strong>425 plates (83.7%)</strong> list ≥3 explicit filter tokens from a single detector band (all NIRCam SW, all NIRCam LW, or all MIRI). <strong>65 legacy plates</strong> mix SW+LW filters and are tagged <code>Mixed</code>. <strong>18 legacy plates</strong> list fewer than 3 explicit filter wavelengths: 13 labeled <code>NIRCam Multi-band</code>, 2 two-filter composites (<code>Plate 010</code>, <code>Plate 015</code>), and 3 unspecified LW composites (<code>Plates 233–235</code>).</li>
       <li><strong>Filter notation &amp; intentional pairs:</strong> Semicolons (e.g., <code>F444W;F405N</code>) denote combined broadband + narrowband channels in MAST preview products, not duplicate filters. Pairs (446, 461) and (450, 465) intentionally compare broadband <code>F444W</code> vs. narrowband Brackett-α (<code>F444W;F405N</code>) on the same galaxies.</li>
       <li><strong>Known metadata &amp; pixel limits:</strong> 129 legacy entries that originally stored integration times (e.g., <code>1245s+</code>) in the distance field have been split cleanly into a dedicated <code>exposure</code> field. 136 legacy entries store equatorial coordinates (<code>RA/Dec</code>) instead of constellation names and display as <strong>Coordinates</strong>. 54 legacy mosaics still show &gt;2% white border/dither step pixels pending an edge-trimming pass.</li>
-      <li><strong>Machine-readable artifacts:</strong> <a href="plates.json" target="_blank" rel="noopener">plates.json</a> (full catalog, 501 entries) · <a href="audit_report.json" target="_blank" rel="noopener">audit_report.json</a> (v1.2 audit summary).</li>
+      <li><strong>Machine-readable artifacts:</strong> <a href="plates.json" target="_blank" rel="noopener">plates.json</a> (full catalog, 508 entries) · <a href="audit_report.json" target="_blank" rel="noopener">audit_report.json</a> (v1.2 audit summary).</li>
 </ul>
   </div>
 </div>

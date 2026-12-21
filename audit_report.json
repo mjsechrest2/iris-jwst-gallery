@@ -47,5 +47,34 @@
     "Semicolon filter notation (e.g., F444W;F405N) indicates combined broadband + narrowband channels in STScI MAST preview products, not duplicate entries.",
     "54 legacy mosaics show >2% white border/dither step pixels pending a dedicated edge-trimming pass.",
     "Pairs (446, 461) and (450, 465) are visually similar because they compare broadband F444W vs. narrowband F444W;F405N (Brackett-alpha) on the same galaxies."
-  ]
+  ],
+  "duplicate_audit": {
+    "exact_duplicate_titles": 0,
+    "confirmed_same_field_legacy_crops": [
+      {
+        "legacy_plate": "Plate 207",
+        "preferred_plate": "Plate 232",
+        "pid": "9258",
+        "gray_r": 0.911,
+        "note": "Same NGC 3521 / SN 2024aecx field; Plate 232 is higher resolution (917x936 vs 709x730)."
+      },
+      {
+        "legacy_plate": "Plate 202",
+        "preferred_plate": "Plate 359",
+        "pid": "1619",
+        "gray_r": 0.43,
+        "note": "Same Sextans A Pos 1 field; Plate 359 is higher resolution (1448x1475 vs 1360x1419)."
+      }
+    ],
+    "distinct_crops_disambiguated": [
+      [
+        "Plate 133",
+        "Plate 497"
+      ],
+      [
+        "Plate 222",
+        "Plate 525"
+      ]
+    ]
+  }
 }

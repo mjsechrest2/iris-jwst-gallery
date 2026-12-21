@@ -1807,7 +1807,7 @@
   {
     "plate": 96,
     "label": "Plate 096",
-    "name": "alf PsA",
+    "name": "Fomalhaut (α PsA · SW)",
     "constellation": "RA 344.4°, Dec -29.6°",
     "distance": "Uncataloged",
     "category": "Protostars & Supernovae",
@@ -1997,7 +1997,7 @@
   {
     "plate": 106,
     "label": "Plate 106",
-    "name": "CONTROLFIELD",
+    "name": "Westerlund 2 Control Field (LW)",
     "constellation": "RA 153.8°, Dec -57.0°",
     "distance": "Uncataloged",
     "category": "Clusters & Lenses",
@@ -2453,7 +2453,7 @@
   {
     "plate": 130,
     "label": "Plate 130",
-    "name": "NGC 6302 CENTER",
+    "name": "Butterfly Nebula Core (NGC 6302 · MIRI)",
     "constellation": "RA 258.4°, Dec -37.1°",
     "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
@@ -2510,7 +2510,7 @@
   {
     "plate": 133,
     "label": "Plate 133",
-    "name": "WR140",
+    "name": "WR 140 Outer Dust Shells (Legacy Crop · MIRI)",
     "constellation": "RA 305.1°, Dec +43.9°",
     "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
@@ -2605,7 +2605,7 @@
   {
     "plate": 138,
     "label": "Plate 138",
-    "name": "crowded l3",
+    "name": "Crowded Field l=3° (Bulge · LW)",
     "constellation": "RA 268.1°, Dec -26.4°",
     "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
@@ -2624,7 +2624,7 @@
   {
     "plate": 139,
     "label": "Plate 139",
-    "name": "crowded l20",
+    "name": "Crowded Field l=20° (Disk · LW)",
     "constellation": "RA 276.9°, Dec -11.5°",
     "distance": "Uncataloged",
     "category": "Nebulae & Star Forming",
@@ -3821,7 +3821,7 @@
   {
     "plate": 202,
     "label": "Plate 202",
-    "name": "SEXA NRC POS1",
+    "name": "Sextans A Pos 1 (Legacy Crop · LW)",
     "constellation": "RA 152.8°, Dec -4.7°",
     "distance": "Uncataloged",
     "category": "Galaxies",
@@ -3835,7 +3835,8 @@
     "pure_band": true,
     "instrument": "NIRCam (LW)",
     "exposure": "1245s+",
-    "is_coord_only": true
+    "is_coord_only": true,
+    "duplicate_of": 359
   },
   {
     "plate": 203,
@@ -3916,7 +3917,7 @@
   {
     "plate": 207,
     "label": "Plate 207",
-    "name": "NGC 3521",
+    "name": "NGC 3521 (Legacy Crop · PID 9258)",
     "constellation": "RA 166.5°, Dec -0.0°",
     "distance": "Uncataloged",
     "category": "Galaxies",
@@ -3930,7 +3931,8 @@
     "pure_band": true,
     "instrument": "NIRCam (LW)",
     "exposure": "257s+",
-    "is_coord_only": true
+    "is_coord_only": true,
+    "duplicate_of": 232
   },
   {
     "plate": 208,
@@ -4201,7 +4203,7 @@
   {
     "plate": 222,
     "label": "Plate 222",
-    "name": "NGC 5236 (M83)",
+    "name": "M83 Spiral Arm Detail (Legacy Crop · LW)",
     "constellation": "Hydra",
     "distance": "~15.2 Mly",
     "category": "Galaxies",
@@ -4391,7 +4393,7 @@
   {
     "plate": 232,
     "label": "Plate 232",
-    "name": "SN 2024aecx Dust Region",
+    "name": "NGC 3521 · SN 2024aecx Host (LW)",
     "constellation": "Canes Venatici",
     "distance": "~35 Mly",
     "category": "Protostars & Supernovae",

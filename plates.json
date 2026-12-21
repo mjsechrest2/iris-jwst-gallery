@@ -9783,5 +9783,43 @@
     "instrument": "MIRI",
     "exposure": "1199s",
     "is_coord_only": false
+  },
+  {
+    "plate": 516,
+    "label": "Plate 516",
+    "name": "Galactic Center Offset Field (MIRI)",
+    "constellation": "Sagittarius",
+    "distance": "~26.7 kly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1448",
+    "filters": "F560W / F1000W / F1280W",
+    "edition": "MAST L3 \u00b7 Obsidian",
+    "img": "images/plate_516.jpg",
+    "thumb": "thumbs/plate_516.jpg",
+    "size": "657\u00d71048",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "416s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 517,
+    "label": "Plate 517",
+    "name": "Galactic Center Offset Field (LW)",
+    "constellation": "Sagittarius",
+    "distance": "~26.7 kly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1448",
+    "filters": "F277W / F444W / F480M",
+    "edition": "MAST L3 \u00b7 Obsidian",
+    "img": "images/plate_517.jpg",
+    "thumb": "thumbs/plate_517.jpg",
+    "size": "1563\u00d71570",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "451s",
+    "is_coord_only": false
   }
 ]

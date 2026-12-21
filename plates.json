@@ -9745,5 +9745,43 @@
     "instrument": "MIRI",
     "exposure": "7167s",
     "is_coord_only": false
+  },
+  {
+    "plate": 514,
+    "label": "Plate 514",
+    "name": "Galactic Center (Sgr A* \u00b7 MIRI)",
+    "constellation": "Sagittarius",
+    "distance": "~26.7 kly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1266",
+    "filters": "F560W / F770W / F1130W",
+    "edition": "MAST L3 \u00b7 Obsidian",
+    "img": "images/plate_514.jpg",
+    "thumb": "thumbs/plate_514.jpg",
+    "size": "658\u00d71043",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "522s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 515,
+    "label": "Plate 515",
+    "name": "Centaurus A Active Core (MIRI)",
+    "constellation": "Centaurus",
+    "distance": "~12 Mly",
+    "category": "Galaxies",
+    "pid": "1269",
+    "filters": "F560W / F770W / F1130W",
+    "edition": "MAST L3 \u00b7 Obsidian",
+    "img": "images/plate_515.jpg",
+    "thumb": "thumbs/plate_515.jpg",
+    "size": "669\u00d71067",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "1199s",
+    "is_coord_only": false
   }
 ]

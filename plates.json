@@ -9878,5 +9878,43 @@
     "instrument": "NIRCam (SW)",
     "exposure": "4896s",
     "is_coord_only": false
+  },
+  {
+    "plate": 521,
+    "label": "Plate 521",
+    "name": "NGC 6357 (Lobster Nebula F39 \u00b7 MIRI)",
+    "constellation": "Scorpius",
+    "distance": "~5,500 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1759",
+    "filters": "F560W / F770W / F1000W",
+    "edition": "MAST L3 \u00b7 Obsidian",
+    "img": "images/plate_521.jpg",
+    "thumb": "thumbs/plate_521.jpg",
+    "size": "648\u00d71041",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "899s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 522,
+    "label": "Plate 522",
+    "name": "NGC 6357 (Lobster Nebula F16 \u00b7 MIRI)",
+    "constellation": "Scorpius",
+    "distance": "~5,500 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1759",
+    "filters": "F560W / F770W / F1000W",
+    "edition": "MAST L3 \u00b7 Obsidian",
+    "img": "images/plate_522.jpg",
+    "thumb": "thumbs/plate_522.jpg",
+    "size": "648\u00d71041",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "899s",
+    "is_coord_only": false
   }
 ]

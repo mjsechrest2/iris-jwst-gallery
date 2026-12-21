@@ -5816,7 +5816,7 @@
   {
     "plate": 307,
     "label": "Plate 307",
-    "name": "Whirlpool Galaxy (M51 \u00b7 LW)",
+    "name": "Whirlpool Galaxy (M51 \u00b7 LW \u00b7 F335M)",
     "constellation": "Canes Venatici",
     "distance": "~27M ly",
     "category": "Galaxies",
@@ -7222,7 +7222,7 @@
   {
     "plate": 381,
     "label": "Plate 381",
-    "name": "Whirlpool Galaxy (M51 \u00b7 SW)",
+    "name": "Whirlpool Galaxy (M51 \u00b7 SW \u00b7 F150W)",
     "constellation": "Canes Venatici",
     "distance": "~27M ly",
     "category": "Galaxies",
@@ -10034,7 +10034,7 @@
   {
     "plate": 529,
     "label": "Plate 529",
-    "name": "Whirlpool Galaxy (M51 \u00b7 LW)",
+    "name": "Whirlpool Galaxy (M51 \u00b7 LW \u00b7 F405N)",
     "constellation": "Canes Venatici",
     "distance": "~31 Mly",
     "category": "Galaxies",
@@ -10053,7 +10053,7 @@
   {
     "plate": 530,
     "label": "Plate 530",
-    "name": "Whirlpool Galaxy (M51 \u00b7 SW)",
+    "name": "Whirlpool Galaxy (M51 \u00b7 SW \u00b7 F187N)",
     "constellation": "Canes Venatici",
     "distance": "~31 Mly",
     "category": "Galaxies",
@@ -10169,7 +10169,7 @@
     "label": "Plate 536",
     "name": "SGAS J1226+2152 Lensed Galaxy (LW)",
     "constellation": "Coma Berenices",
-    "distance": "z = 2.93",
+    "distance": "z = 2.92",
     "category": "Clusters & Lenses",
     "pid": "1355",
     "filters": "F277W / F356W / F444W",
@@ -10188,7 +10188,7 @@
     "label": "Plate 537",
     "name": "SPT0418-47 Einstein Ring (LW)",
     "constellation": "Horologium",
-    "distance": "z = 4.23",
+    "distance": "z = 4.22",
     "category": "Clusters & Lenses",
     "pid": "1355",
     "filters": "F277W / F356W / F444W",

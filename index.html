@@ -824,6 +824,7 @@ const BANDS = [
   { key: "Multi-band", label: "Multi-band", cls: "band-mix" }
 ];
 
+let activeObs = "jwst";
 let activeCat = "No Clusters";
 let activeBand = "All";
 let sortBy = "newest";
@@ -1241,7 +1242,6 @@ function openPlateFromHash() {
   }
   if (foundIdx !== -1) openLightbox(items, foundIdx);
 }
-let activeObs = "jwst";
 openPlateFromHash();
 window.addEventListener("hashchange", openPlateFromHash);
 

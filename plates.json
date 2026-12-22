@@ -12635,5 +12635,24 @@
     "is_coord_only": true,
     "img": "images/plate_665.jpg",
     "thumb": "thumbs/plate_665.jpg"
+  },
+  {
+    "plate": "666",
+    "label": "Plate 666",
+    "name": "SN 2023dbc Host Field (PID 9264 · MIRI)",
+    "constellation": "Ursa Major",
+    "distance": "11h 11m 39.2s, +55° 40' 29\"",
+    "category": "Protostars & Supernovae",
+    "pid": "9264",
+    "filters": "F1500W / F1800W / F2100W",
+    "edition": "MIRI 3-Filter Composite (Inscribed Crop)",
+    "size": "522×482",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "MIRI",
+    "exposure": "1679s",
+    "is_coord_only": true,
+    "img": "images/plate_666.jpg",
+    "thumb": "thumbs/plate_666.jpg"
   }
 ]

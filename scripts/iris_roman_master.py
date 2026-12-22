@@ -18,6 +18,7 @@ import json
 import os
 import re
 import subprocess
+import tempfile
 import time
 import urllib.parse
 import warnings
@@ -99,10 +100,10 @@ def subtract_bg_2d(arr, mask, bin_sz=125):
                 med = float(np.median(keep))
                 mad = float(np.median(np.abs(keep - med))) * 1.4826
             grid[j, i] = med
-    gmed = float(np.nanmedian(grid))
+    gmed = float(np.nanmedian(grid)) if np.isfinite(grid).any() else 0.0
     grid = np.where(np.isfinite(grid), grid, gmed)
     grid = ndimage.gaussian_filter(grid, sigma=1.3)
-    bg = ndimage.zoom(grid, (H / bh, W / bw), order=3)[:H, :W]
+    bg = ndimage.zoom(grid, (H / max(bh, 1), W / max(bw, 1)), order=1)[:H, :W]
     return arr - bg
 
 
@@ -114,35 +115,48 @@ def clean_hot_and_sat_cores(ch, mask):
     sig = float(np.median(np.abs(s - np.median(s)))) * 1.4826
     # Isolated positive hot pixels
     cleaned = np.where(diff > 6.5 * max(sig, 1e-6), med3, ch)
-    # Invalid / masked pixels inside bright regions (saturated star core holes)
-    if (~mask).any():
-        dil = ndimage.maximum_filter(cleaned, size=5)
-        s_ch = cleaned[::4, ::4]
-        bg_med = float(np.median(s_ch))
-        bg_mad = float(np.median(np.abs(s_ch - bg_med))) * 1.4826
-        in_bright = (~mask) & (dil > bg_med + 12.0 * max(bg_mad, 1e-6))
-        if in_bright.any():
-            # Replace masked saturated cores with local max-smoothed halo plateau
-            fill = ndimage.percentile_filter(cleaned, percentile=85, size=5)
-            cleaned = np.where(in_bright, fill, cleaned)
+    # Heal BOTH masked and unmasked saturated star-core dropouts using valid neighbors only
+    dil = ndimage.maximum_filter(cleaned, size=9)
+    s_ch = cleaned[::4, ::4]
+    bg_med = float(np.median(s_ch))
+    bg_mad = float(np.median(np.abs(s_ch - bg_med))) * 1.4826
+    bad_hole = ((~mask) | (cleaned <= bg_med + 0.5 * max(bg_mad, 1e-6))) & (dil > bg_med + 12.0 * max(bg_mad, 1e-6))
+    if bad_hole.any():
+        valid = (~bad_hole).astype(np.float32)
+        work = cleaned.astype(np.float32, copy=True)
+        work[bad_hole] = 0.0
+        for _ in range(4):
+            num = ndimage.uniform_filter(work * valid, size=7)
+            den = ndimage.uniform_filter(valid, size=7)
+            fill_mask = bad_hole & (den > 1e-4)
+            if not fill_mask.any():
+                break
+            work[fill_mask] = num[fill_mask] / den[fill_mask]
+            valid[fill_mask] = 1.0
+            bad_hole = bad_hole & (~fill_mask)
+        cleaned = np.where(valid > 0.5, work, cleaned)
     return cleaned
 
 
 def fetch_band(key, work_dir):
-    tmp = os.path.join(work_dir, "_tmp_band.asdf")
+    fd_tmp, tmp = tempfile.mkstemp(dir=work_dir, prefix="iris_band_", suffix=".asdf")
+    os.close(fd_tmp)
     t0 = time.time()
-    subprocess.check_call(
-        ["curl", "-sS", "-L", "--http1.1", "-A", UA, "-o", tmp, S3_BASE + key]
-    )
-    with asdf.open(tmp, lazy_load=True, memmap=True) as af:
-        r = af["roman"]
-        data = np.asarray(r["data"], dtype=np.float32).copy()
-        w = np.asarray(r["weight"], dtype=np.float32).copy()
-        exp = float(r["meta"].get("coadd_info", {}).get("exposure_time", 0))
-        mask = np.isfinite(data) & (w > 0)
-        med_fill = float(np.median(data[mask])) if mask.any() else 0.0
-        data[~mask] = med_fill
-    os.remove(tmp)
+    try:
+        subprocess.check_call(
+            ["curl", "-sS", "-L", "--http1.1", "--max-time", "90", "--retry", "2", "-A", UA, "-o", tmp, S3_BASE + key]
+        )
+        with asdf.open(tmp, lazy_load=True, memmap=True) as af:
+            r = af["roman"]
+            data = np.asarray(r["data"], dtype=np.float32).copy()
+            w = np.asarray(r["weight"], dtype=np.float32).copy()
+            exp = float(r["meta"].get("coadd_info", {}).get("exposure_time", 0))
+            mask = np.isfinite(data) & (w > 0)
+            med_fill = float(np.median(data[mask])) if mask.any() else 0.0
+            data[~mask] = med_fill
+    finally:
+        if os.path.exists(tmp):
+            os.remove(tmp)
 
     bg_sub = subtract_bg_2d(data, mask, bin_sz=125)
     clean = clean_hot_and_sat_cores(bg_sub, mask)
@@ -324,13 +338,13 @@ def main():
         del arr
 
     rgb_full = master_lrgb(full_bands, palette_name=args.palette, q=10.5, hi_scale=36.0, sig_lo=0.6, sat_boost=1.24, detail_amt=0.38)
-    out_full = f"{args.out_prefix}_5band_full.jpg"
+    out_full = f"{args.out_prefix}_{len(avail)}band_full.jpg"
     Image.fromarray(rgb_full).save(out_full, quality=95)
     print(f"  SAVED FULL: {out_full} ({rgb_full.shape[1]}x{rgb_full.shape[0]})")
 
     if crop_bands:
         rgb_crop = master_lrgb(crop_bands, palette_name=args.palette, q=11.0, hi_scale=44.0, sig_lo=0.65, sat_boost=1.26, detail_amt=0.42)
-        out_crop = f"{args.out_prefix}_5band_closeup.jpg"
+        out_crop = f"{args.out_prefix}_{len(avail)}band_closeup.jpg"
         Image.fromarray(rgb_crop).save(out_crop, quality=96)
         print(f"  SAVED CLOSEUP: {out_crop} ({rgb_crop.shape[1]}x{rgb_crop.shape[0]})")
 

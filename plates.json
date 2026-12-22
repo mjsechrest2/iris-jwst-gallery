@@ -12312,5 +12312,43 @@
     "is_coord_only": false,
     "img": "images/plate_648.jpg",
     "thumb": "thumbs/plate_648.jpg"
+  },
+  {
+    "plate": "649",
+    "label": "Plate 649",
+    "name": "Saturn Ring-Plane View (PID 9219 · LW)",
+    "constellation": "Aquarius",
+    "distance": "22h 58m 27.3s, -08° 46' 51\"",
+    "category": "Solar System",
+    "pid": "9219",
+    "filters": "F335M / F430M / F444W",
+    "edition": "NIRCam LW 3-Filter Composite (Ring Crop)",
+    "size": "584×584",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam LW",
+    "exposure": "343s",
+    "is_coord_only": true,
+    "img": "images/plate_649.jpg",
+    "thumb": "thumbs/plate_649.jpg"
+  },
+  {
+    "plate": "650",
+    "label": "Plate 650",
+    "name": "GOODS-S Ultra-Deep Field (PID 5997 · LW)",
+    "constellation": "Fornax",
+    "distance": "03h 32m 20.8s, -27° 52' 01\"",
+    "category": "Galaxies",
+    "pid": "5997",
+    "filters": "F277W / F410M / F444W",
+    "edition": "NIRCam LW 3-Filter Composite (Module Crop)",
+    "size": "685×697",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam LW",
+    "exposure": "24737s",
+    "is_coord_only": true,
+    "img": "images/plate_650.jpg",
+    "thumb": "thumbs/plate_650.jpg"
   }
 ]

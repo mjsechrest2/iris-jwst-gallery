@@ -539,13 +539,127 @@
     #gridView { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   }
 
+
+  /* Observatory Switcher & Roman Space Telescope Subsection */
+  .obs-tabs {
+    display: flex; flex-wrap: wrap; gap: 10px;
+    padding: 0 24px 12px; margin-top: 2px;
+    align-items: center;
+  }
+  .obs-tab {
+    appearance: none; border: 1px solid rgba(255,255,255,0.14);
+    background: rgba(255,255,255,0.035); color: #cbd5e1;
+    border-radius: 999px; padding: 8px 16px;
+    font: 600 12.5px/1.2 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    letter-spacing: 0.02em; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 8px;
+    transition: all 0.16s ease;
+  }
+  .obs-tab:hover { border-color: rgba(255,255,255,0.32); color: #fff; }
+  .obs-tab .tab-pill {
+    font-size: 11px; padding: 2px 7px; border-radius: 999px;
+    background: rgba(255,255,255,0.08); color: #94a3b8;
+  }
+  .obs-tab.active-jwst {
+    background: rgba(56,189,248,0.14); border-color: rgba(56,189,248,0.55); color: #e0f2fe;
+  }
+  .obs-tab.active-jwst .tab-pill { background: rgba(56,189,248,0.22); color: #7dd3fc; }
+  .obs-tab.active-roman {
+    background: rgba(245,158,11,0.16); border-color: rgba(245,158,11,0.62); color: #fef3c7;
+  }
+  .obs-tab.active-roman .tab-pill { background: rgba(245,158,11,0.28); color: #fcd34d; }
+
+  #romanSection {
+    display: none; padding: 4px 24px 38px;
+    max-width: 1480px; margin: 0 auto;
+  }
+  #romanSection.active { display: block; }
+  .roman-banner {
+    border: 1px solid rgba(245,158,11,0.28);
+    background: linear-gradient(135deg, rgba(245,158,11,0.09), rgba(15,23,42,0.72));
+    border-radius: 14px; padding: 18px 20px; margin-bottom: 18px;
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px;
+  }
+  .roman-banner h2 {
+    margin: 0 0 4px; font-size: 20px; color: #fef3c7; letter-spacing: -0.01em;
+  }
+  .roman-banner p {
+    margin: 0; color: #cbd5e1; font-size: 13.5px; line-height: 1.48; max-width: 780px;
+  }
+  .roman-stats {
+    display: flex; flex-wrap: wrap; gap: 10px;
+  }
+  .roman-stat {
+    background: rgba(0,0,0,0.34); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 10px; padding: 8px 12px; min-width: 108px;
+  }
+  .roman-stat .rs-k { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #94a3b8; }
+  .roman-stat .rs-v { font-size: 14px; font-weight: 700; color: #fde68a; margin-top: 2px; }
+  .roman-grid {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
+  }
+  .roman-card {
+    background: rgba(15,23,42,0.68); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px; overflow: hidden; cursor: pointer;
+    transition: transform 0.16s ease, border-color 0.16s ease;
+    display: flex; flex-direction: column;
+  }
+  .roman-card:hover { transform: translateY(-2px); border-color: rgba(245,158,11,0.5); }
+  .roman-card .rc-img-wrap {
+    aspect-ratio: 16 / 11; background: #000; overflow: hidden; position: relative;
+  }
+  .roman-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .roman-badge {
+    position: absolute; top: 9px; left: 9px;
+    background: rgba(6,8,12,0.82); border: 1px solid rgba(245,158,11,0.5);
+    color: #fcd34d; font-size: 10.5px; font-weight: 700;
+    padding: 3px 8px; border-radius: 999px; letter-spacing: 0.04em;
+  }
+  .roman-card .rc-body { padding: 12px 14px 14px; }
+  .roman-card .rc-title { font-size: 15px; font-weight: 700; color: #f8fafc; margin-bottom: 5px; }
+  .roman-card .rc-meta { font-size: 12px; color: #94a3b8; line-height: 1.45; }
+  .roman-card .rc-note { font-size: 12.2px; color: #cbd5e1; margin-top: 7px; line-height: 1.42; }
+
+  #romanModal {
+    position: fixed; inset: 0; z-index: 1200; display: none;
+    background: rgba(2,6,14,0.94); align-items: center; justify-content: center; padding: 20px;
+  }
+  #romanModal.open { display: flex; }
+  .rm-inner {
+    max-width: 1120px; width: 100%; max-height: 92vh; overflow-y: auto;
+    background: #0b1120; border: 1px solid rgba(245,158,11,0.34);
+    border-radius: 14px; padding: 16px; position: relative;
+  }
+  .rm-close {
+    position: absolute; top: 12px; right: 12px;
+    width: 34px; height: 34px; border-radius: 999px;
+    background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2);
+    color: #fff; font-size: 20px; cursor: pointer;
+  }
+  .rm-img { width: 100%; max-height: 66vh; object-fit: contain; background: #000; border-radius: 10px; display: block; }
+  .rm-details { margin-top: 14px; color: #e2e8f0; }
+  .rm-details h3 { margin: 0 0 6px; font-size: 19px; color: #fef3c7; }
+  .rm-meta-line { font-size: 12.8px; color: #94a3b8; margin-bottom: 8px; }
+  .rm-link {
+    display: inline-block; margin-top: 8px; padding: 7px 13px; border-radius: 8px;
+    background: rgba(245,158,11,0.16); border: 1px solid rgba(245,158,11,0.5);
+    color: #fde68a; text-decoration: none; font-size: 12.5px; font-weight: 600;
+  }
+  @media (max-width: 900px) {
+    .roman-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .obs-tabs, #romanSection { padding-left: 14px; padding-right: 14px; }
+  }
+  @media (max-width: 560px) {
+    .roman-grid { grid-template-columns: 1fr; }
+  }
+
 </style>
 </head>
 <body>
 <header>
   <div class="brand">
     <div class="eyebrow">OURANOS · IRIS</div>
-    <h1>JWST Level-3 Mosaic Archive <span class="badge-ver"><b id="totalCount">682</b> MAST Plates</span> <span class="badge-audit">v1.2 · Audited 2026-12-21</span></h1>
+    <h1>JWST Level-3 Mosaic Archive <span class="badge-ver"><b id="totalCount">682</b> MAST Plates</span> <span class="badge-audit">v1.2 · Audited 2026-12-22</span></h1>
   </div>
   <div class="top-actions">
     <button class="btn btn-ghost" id="methodBtn" type="button">ⓘ Methodology &amp; Caveats</button>
@@ -560,6 +674,47 @@
     <button class="btn" id="modeToggle" type="button">◧ Carousel</button>
   </div>
 </header>
+
+<nav class="obs-tabs" aria-label="Observatory archive switcher">
+  <button class="obs-tab active-jwst" id="tabJwst" type="button">
+    JWST Archive <span class="tab-pill">682</span>
+  </button>
+  <button class="obs-tab" id="tabRoman" type="button">
+    Roman Space Telescope <span class="tab-pill">6 First Images</span>
+  </button>
+</nav>
+
+
+
+<section id="romanSection" aria-label="Nancy Grace Roman Space Telescope First Images">
+  <div class="roman-banner">
+    <div>
+      <h2>Nancy Grace Roman Space Telescope · WFI First Images</h2>
+      <p>Launched August 30, 2026 — first public Wide Field Instrument (WFI) images released December 7, 2026. Authentic 18-detector mosaic footprints sourced directly from NASA, STScI, and Caltech/IPAC (public domain).</p>
+    </div>
+    <div class="roman-stats">
+      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v">6 WFI</div></div>
+      <div class="roman-stat"><div class="rs-k">Release</div><div class="rs-v">Dec 7, 2026</div></div>
+      <div class="roman-stat"><div class="rs-k">Active FOV</div><div class="rs-v">0.281 deg²</div></div>
+      <div class="roman-stat"><div class="rs-k">Science Ops</div><div class="rs-v">Jan 2027</div></div>
+    </div>
+  </div>
+  <div class="roman-grid" id="romanGrid"></div>
+</section>
+
+<div id="romanModal" role="dialog" aria-modal="true" aria-label="Roman plate inspector">
+  <div class="rm-inner">
+    <button class="rm-close" id="rmClose" type="button" aria-label="Close">×</button>
+    <img class="rm-img" id="rmImg" alt="Roman Space Telescope image" />
+    <div class="rm-details">
+      <h3 id="rmTitle"></h3>
+      <div class="rm-meta-line" id="rmMeta"></div>
+      <p id="rmNote" style="margin:0 0 6px;font-size:13.5px;line-height:1.5;color:#cbd5e1;"></p>
+      <div id="rmCredit" style="font-size:11.5px;color:#64748b;"></div>
+      <a class="rm-link" id="rmSource" href="#" target="_blank" rel="noopener">View Official Caltech/IPAC Release ↗</a>
+    </div>
+  </div>
+</div>
 
 <section class="telemetry" aria-label="Archive statistics" id="telemetry"></section>
 
@@ -1112,6 +1267,76 @@ if (backTopBtn) {
     backTopBtn.classList.toggle("show", window.scrollY > 560 && !lb.classList.contains("open"));
   }, { passive: true });
   backTopBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+
+// --- Roman Space Telescope Subsection ---
+const ROMAN_PLATES = [{"plate":"R-01","slug":"roman_01_orion_nebula","name":"Orion Nebula (M42)","category":"Nebulae & Star Forming","instrument":"Roman WFI","fov":"1.7 \u00d7 1.8 deg (8 WFI fields)","coords":"05h 32m 35.5s, -05\u00b0 45' 31.7\"","distance":"1,500 light-years","wavelengths":"Optical\u2013NIR up to 2.1 \u00b5m","release_date":"2026-12-07","exposure":"11 hours (mosaic)","note":"Panoramic infrared view of the nearest massive star-forming region; resolves protoplanetary disks around newborn stars across 8 stitched WFI fields.","credit":"NASA, STScI, Caltech/IPAC","source_url":"https://roman.ipac.caltech.edu/image/roman20261207b","size":"1280\u00d71338","img":"images/roman/roman_01_orion_nebula.jpg","thumb":"thumbs/roman/roman_01_orion_nebula.jpg"},{"plate":"R-02","slug":"roman_02_lmc_bar","name":"Large Magellanic Cloud Bar","category":"Galaxies","instrument":"Roman WFI","fov":"1.6 \u00d7 1.0 deg","coords":"05h 20m 29.2s, -69\u00b0 27' 31.9\"","distance":"163,000 light-years","wavelengths":"Optical\u2013NIR up to 2.1 \u00b5m","release_date":"2026-12-07","exposure":"Commissioning mosaic","note":"Resolves 10 to 15 million stars across a ~4,600 light-year swath of the LMC's dense central bar, laced with faint violet nebular clouds.","credit":"NASA, STScI, Caltech/IPAC","source_url":"https://roman.ipac.caltech.edu/image/roman20261207c","size":"1280\u00d7764","img":"images/roman/roman_02_lmc_bar.jpg","thumb":"thumbs/roman/roman_02_lmc_bar.jpg"},{"plate":"R-03","slug":"roman_03_gum31_carina","name":"Gum 31 / Carina Nebula Complex (NGC 3293)","category":"Nebulae & Star Forming","instrument":"Roman WFI","fov":"1.4 \u00d7 0.9 deg (3 WFI fields)","coords":"10h 37m 29.4s, -58\u00b0 12' 19.8\"","distance":"7,500 light-years","wavelengths":"Optical\u2013NIR up to 2.1 \u00b5m","release_date":"2026-12-07","exposure":"9 hours (1.3B px mosaic)","note":"1.3-billion-pixel mini-mosaic containing roughly 2.5 million stars carved around the luminous Gum 31 cavity in the Carina Nebula Complex.","credit":"NASA, STScI, Caltech/IPAC","source_url":"https://roman.ipac.caltech.edu/image/roman20261207d","size":"1280\u00d7796","img":"images/roman/roman_03_gum31_carina.jpg","thumb":"thumbs/roman/roman_03_gum31_carina.jpg"},{"plate":"R-04","slug":"roman_04_fornax_a","name":"Fornax A & NGC 1317","category":"Galaxies","instrument":"Roman WFI","fov":"55.4 \u00d7 36.6 arcmin","coords":"03h 22m 35.4s, -37\u00b0 09' 44.8\"","distance":"65 million light-years","wavelengths":"Optical\u2013NIR up to 2.1 \u00b5m","release_date":"2026-12-07","exposure":"9 hours (604M px)","note":"First high-resolution panoramic view of lenticular merger giant NGC 1316 (Fornax A) alongside spiral NGC 1317; concentric outer shells resolve into individual stars.","credit":"NASA, STScI, Caltech/IPAC","source_url":"https://roman.ipac.caltech.edu/image/roman20261207e","size":"1280\u00d7846","img":"images/roman/roman_04_fornax_a.jpg","thumb":"thumbs/roman/roman_04_fornax_a.jpg"},{"plate":"R-05","slug":"roman_05_abell_3128","name":"Abell 3128 Galaxy Cluster","category":"Clusters & Lenses","instrument":"Roman WFI","fov":"56.2 \u00d7 38.1 arcmin","coords":"03h 30m 35.9s, -52\u00b0 35' 29.8\"","distance":"800 million light-years","wavelengths":"629 nm, 1.1 / 1.4 / 1.6 / 2.1 \u00b5m","release_date":"2026-12-07","exposure":"8 hours (deep field)","note":"Deep wide-field survey preview capturing hundreds of cluster members plus thousands of background galaxies and a more distant ~5B ly cluster.","credit":"NASA, Caltech/IPAC, STScI","source_url":"https://roman.ipac.caltech.edu/image/roman20261207f","size":"1280\u00d7867","img":"images/roman/roman_05_abell_3128.jpg","thumb":"thumbs/roman/roman_05_abell_3128.jpg"},{"plate":"R-06","slug":"roman_06_milky_way_core","name":"Milky Way Galactic Center","category":"Galaxies","instrument":"Roman WFI","fov":"3.0 \u00d7 3.3 deg (28 WFI fields)","coords":"17h 56m 03.1s, -28\u00b0 26' 59.1\"","distance":"26,000 light-years","wavelengths":"Optical\u2013NIR up to 2.1 \u00b5m","release_date":"2026-12-07","exposure":"28-field mosaic (10B px)","note":"10-billion-pixel panorama resolving roughly 300 million stars behind dark foreground dust lanes at the crowded heart of the Milky Way.","credit":"NASA, STScI, Caltech/IPAC","source_url":"https://roman.ipac.caltech.edu/image/roman20261207g","size":"1280\u00d71415","img":"images/roman/roman_06_milky_way_core.jpg","thumb":"thumbs/roman/roman_06_milky_way_core.jpg"}];
+const tabJwst = document.getElementById("tabJwst");
+const tabRoman = document.getElementById("tabRoman");
+const romanSection = document.getElementById("romanSection");
+const romanGrid = document.getElementById("romanGrid");
+const romanModal = document.getElementById("romanModal");
+const rmClose = document.getElementById("rmClose");
+
+function setObsView(which) {
+  const isRoman = (which === "roman");
+  tabJwst.classList.toggle("active-jwst", !isRoman);
+  tabRoman.classList.toggle("active-roman", isRoman);
+  romanSection.classList.toggle("active", isRoman);
+  ["telemetry", "gridView", "pager", "carouselView"].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.style.display = isRoman ? "none" : "";
+  });
+  const ctrls = document.querySelector(".controls");
+  const showBar = document.querySelector(".showing-bar");
+  if (ctrls) ctrls.style.display = isRoman ? "none" : "";
+  if (showBar) showBar.style.display = isRoman ? "none" : "";
+  if (!isRoman && typeof render === "function") render();
+}
+
+if (tabJwst && tabRoman) {
+  tabJwst.onclick = () => setObsView("jwst");
+  tabRoman.onclick = () => setObsView("roman");
+}
+
+function openRomanModal(item) {
+  document.getElementById("rmImg").src = item.img;
+  document.getElementById("rmTitle").textContent = item.plate + " · " + item.name;
+  document.getElementById("rmMeta").textContent =
+    item.instrument + " · " + item.fov + " · " + item.distance + " · " + item.coords + " · " + item.wavelengths;
+  document.getElementById("rmNote").textContent = item.note;
+  document.getElementById("rmCredit").textContent = "Credit: " + item.credit + " · Released " + item.release_date + " · " + item.size;
+  document.getElementById("rmSource").href = item.source_url;
+  romanModal.classList.add("open");
+}
+
+if (romanGrid) {
+  romanGrid.innerHTML = "";
+  ROMAN_PLATES.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "roman-card";
+    card.innerHTML =
+      '<div class="rc-img-wrap">' +
+        '<span class="roman-badge">' + item.plate + ' · ROMAN WFI</span>' +
+        '<img loading="lazy" src="' + item.thumb + '" alt="' + item.name + '" />' +
+      '</div>' +
+      '<div class="rc-body">' +
+        '<div class="rc-title">' + item.name + '</div>' +
+        '<div class="rc-meta">' + item.fov + ' · ' + item.distance + '<br>' + item.coords + '</div>' +
+        '<div class="rc-note">' + item.note + '</div>' +
+      '</div>';
+    card.onclick = () => openRomanModal(item);
+    romanGrid.appendChild(card);
+  });
+}
+
+if (rmClose && romanModal) {
+  rmClose.onclick = () => romanModal.classList.remove("open");
+  romanModal.onclick = (e) => { if (e.target === romanModal) romanModal.classList.remove("open"); };
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && romanModal.classList.contains("open")) romanModal.classList.remove("open");
+  });
 }
 
 </script>

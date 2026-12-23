@@ -660,6 +660,108 @@
 @media (max-width: 768px) { .pill, .obs-tab { min-height: 42px; } }
 @media (max-width: 640px) { .top-actions #modeToggle:last-child { grid-column: 1 / -1; } }
 .obs-tab:focus-visible, .roman-card:focus-visible, .rm-close:focus-visible, .rm-link:focus-visible, .nav-arrow:focus-visible, #lbClose:focus-visible, #lbPrev:focus-visible, #lbNext:focus-visible, #backTopBtn:focus-visible, .thumb-item:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* === 3-Portal Observatory Hero Showcase === */
+.portal-showcase {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 18px 28px 6px;
+  max-width: 1560px;
+  margin: 0 auto;
+}
+.portal-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 8.4;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  background: #070a10;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+  transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+}
+.portal-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+.portal-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(3,4,7,0.08) 0%, rgba(3,4,7,0.28) 45%, rgba(3,4,7,0.92) 100%);
+  pointer-events: none;
+}
+.portal-card:hover { transform: translateY(-3px); }
+.portal-card:hover img { transform: scale(1.045); }
+.portal-card[data-portal="jwst"].active-portal { border-color: rgba(251, 191, 36, 0.85); box-shadow: 0 10px 30px rgba(251, 191, 36, 0.16); }
+.portal-card[data-portal="roman"].active-portal { border-color: rgba(56, 189, 248, 0.85); box-shadow: 0 10px 30px rgba(56, 189, 248, 0.18); }
+.portal-card[data-portal="hubble"].active-portal { border-color: rgba(192, 132, 252, 0.85); box-shadow: 0 10px 30px rgba(192, 132, 252, 0.18); }
+.portal-overlay {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  bottom: 14px;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.portal-eyebrow {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+.portal-card[data-portal="jwst"] .portal-eyebrow { color: #fbbf24; }
+.portal-card[data-portal="roman"] .portal-eyebrow { color: #38bdf8; }
+.portal-card[data-portal="hubble"] .portal-eyebrow { color: #c084fc; }
+.portal-title {
+  font-size: 19px;
+  font-weight: 700;
+  color: #f8fafc;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+.portal-sub {
+  font-size: 11.5px;
+  color: #cbd5e1;
+  margin-top: 3px;
+}
+.portal-count {
+  flex-shrink: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(3, 4, 7, 0.72);
+  border: 1px solid rgba(248, 250, 252, 0.22);
+  color: #f8fafc;
+  backdrop-filter: blur(8px);
+}
+.obs-tab.active-hubble {
+  background: rgba(192, 132, 252, 0.16);
+  color: #e9d5ff;
+  border-color: rgba(192, 132, 252, 0.6);
+}
+#hubbleSection { display: none; padding: 14px 28px 40px; max-width: 1560px; margin: 0 auto; }
+#hubbleSection.active { display: block; }
+@media (max-width: 960px) {
+  .portal-showcase { grid-template-columns: 1fr; padding: 14px 14px 4px; gap: 12px; }
+  .portal-card { aspect-ratio: 16 / 7.5; }
+  #hubbleSection { padding-left: 14px; padding-right: 14px; }
+}
+.portal-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </style>
 </head>
 <body>
@@ -682,12 +784,52 @@
   </div>
 </header>
 
+<section class="portal-showcase" aria-label="Observatory portals">
+  <button class="portal-card active-portal" id="portalJwst" data-portal="jwst" type="button" aria-label="Open JWST Archive">
+    <img src="assets/portal_jwst.jpg?v=20261223g" alt="James Webb Space Telescope Obsidian HDR mosaic preview" />
+    <div class="portal-overlay">
+      <div>
+        <div class="portal-eyebrow">Infrared · NIRCam &amp; MIRI</div>
+        <div class="portal-title">James Webb Space Telescope</div>
+        <div class="portal-sub">89.9% pure same-band Level-3 Obsidian HDR</div>
+      </div>
+      <div class="portal-count" id="portalJwstCount">700 Plates</div>
+    </div>
+  </button>
+  <button class="portal-card" id="portalRoman" data-portal="roman" type="button" aria-label="Open Roman Space Telescope Archive">
+    <img src="assets/portal_roman.jpg?v=20261223g" alt="Nancy Grace Roman Space Telescope WFI preview" />
+    <div class="portal-overlay">
+      <div>
+        <div class="portal-eyebrow">Wide-Field · WFI 0.281 deg²</div>
+        <div class="portal-title">Roman Space Telescope</div>
+        <div class="portal-sub">Press-release mosaics &amp; 5-band HDR skycells</div>
+      </div>
+      <div class="portal-count" id="portalRomanCount">533 Plates</div>
+    </div>
+  </button>
+  <button class="portal-card" id="portalHubble" data-portal="hubble" type="button" aria-label="Open Hubble Space Telescope Archive">
+    <img src="assets/portal_hubble.jpg?v=20261223g" alt="Hubble Space Telescope WFC3 and ACS optical preview" />
+    <div class="portal-overlay">
+      <div>
+        <div class="portal-eyebrow">UV &amp; Optical · WFC3 &amp; ACS</div>
+        <div class="portal-title">Hubble Space Telescope</div>
+        <div class="portal-sub">Unseen narrowband nebulae, mergers &amp; lenses</div>
+      </div>
+      <div class="portal-count" id="portalHubbleCount">6 Plates</div>
+    </div>
+  </button>
+</section>
+
+
 <nav class="obs-tabs" aria-label="Observatory archive switcher">
   <button class="obs-tab active-jwst" id="tabJwst" type="button" aria-pressed="true">
     JWST Archive <span class="tab-pill">700</span>
   </button>
   <button class="obs-tab" id="tabRoman" type="button" aria-pressed="false">
-    Roman Space Telescope <span class="tab-pill" id="romanTabCount">105 Plates</span>
+    Roman Space Telescope <span class="tab-pill" id="romanTabCount">533 Plates</span>
+  </button>
+  <button class="obs-tab" id="tabHubble" type="button" aria-pressed="false">
+    Hubble Archive <span class="tab-pill" id="hubbleTabCount">6 Plates</span>
   </button>
 </nav>
 
@@ -707,6 +849,23 @@
     </div>
   </div>
   <div class="roman-grid" id="romanGrid"></div>
+</section>
+
+
+<section id="hubbleSection" aria-label="Hubble Space Telescope Unseen Archive">
+  <div class="roman-banner" style="border-color:rgba(192,132,252,0.32);">
+    <div>
+      <h2>Hubble Space Telescope · Unseen UV &amp; Optical Archive</h2>
+      <p>Museum-grade Obsidian HDR plates freshly calibrated from public STScI/MAST Level-3 WFC3/UVIS and ACS/WFC <code>_drc.fits</code> / <code>_drz.fits</code> data — revealing narrowband emission shells, tidal mergers, and strong-lensing arcs at wavelengths infrared telescopes cannot see.</p>
+    </div>
+    <div class="roman-stats">
+      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="hubbleStatCount">6 HST</div></div>
+      <div class="roman-stat"><div class="rs-k">Instruments</div><div class="rs-v">WFC3 · ACS</div></div>
+      <div class="roman-stat"><div class="rs-k">Spectrum</div><div class="rs-v">UV &amp; Optical</div></div>
+      <div class="roman-stat"><div class="rs-k">Source</div><div class="rs-v">STScI MAST</div></div>
+    </div>
+  </div>
+  <div class="roman-grid" id="hubbleGrid"></div>
 </section>
 
 <div id="romanModal" role="dialog" aria-modal="true" aria-label="Roman plate inspector">
@@ -800,7 +959,7 @@
       <li><strong>Band purity taxonomy:</strong> Strictly <strong>629 plates (89.9%)</strong> list ≥3 explicit filter tokens from a single detector band (all NIRCam SW, all NIRCam LW, or all MIRI). <strong>63 legacy plates</strong> mix SW+LW filters and are tagged <code>Mixed</code>. <strong>8 legacy plates</strong> list fewer than 3 explicit filter wavelengths: 4 labeled <code>NIRCam Multi-band</code> (<code>Plates 013, 017–019</code>), 1 two-filter composite (<code>Plate 015</code>), and 3 unspecified LW composites (<code>Plates 233–235</code>).</li>
       <li><strong>Filter notation &amp; intentional pairs:</strong> Semicolons (e.g., <code>F444W;F405N</code>) denote combined broadband + narrowband channels in MAST preview products, not duplicate filters. Pairs (446, 461) and (450, 465) intentionally compare broadband <code>F444W</code> vs. narrowband Brackett-α (<code>F444W;F405N</code>) on the same galaxies.</li>
       <li><strong>Known metadata &amp; pixel limits:</strong> 129 legacy entries that originally stored integration times (e.g., <code>1245s+</code>) in the distance field have been split cleanly into a dedicated <code>exposure</code> field. 168 entries carry coordinate-only location tags (<code>RA/Dec</code>) instead of constellation names and display as <strong>Coordinates</strong>. 54 legacy mosaics still show &gt;2% white border/dither step pixels pending an edge-trimming pass.</li>
-      <li><strong>Machine-readable artifacts:</strong> <a href="plates.json" target="_blank" rel="noopener noreferrer">plates.json</a> (JWST, 700 entries) · <a href="roman_plates.json" target="_blank" rel="noopener noreferrer">roman_plates.json</a> (Roman WFI, 533 entries) · <a href="audit_report.json" target="_blank" rel="noopener noreferrer">audit_report.json</a> (v1.2 audit summary).</li>
+      <li><strong>Machine-readable artifacts:</strong> <a href="plates.json" target="_blank" rel="noopener noreferrer">plates.json</a> (JWST, 700 entries) · <a href="roman_plates.json" target="_blank" rel="noopener noreferrer">roman_plates.json</a> (Roman WFI, 533 entries) · <a href="hubble_plates.json" target="_blank" rel="noopener noreferrer">hubble_plates.json</a> (Hubble, 6 entries) (Roman WFI, 533 entries) · <a href="audit_report.json" target="_blank" rel="noopener noreferrer">audit_report.json</a> (v1.2 audit summary).</li>
 </ul>
   </div>
 </div>
@@ -835,7 +994,7 @@ let visibleCount = pageSize;
 let idx = 0;
 let lbIdx = 0;
 
-const ASSET_V = "20261223f"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
+const ASSET_V = "20261223g"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
 const totalEl = document.getElementById("totalCount");
 const telemetryEl = document.getElementById("telemetry");
 const catPills = document.getElementById("catPills");
@@ -1124,7 +1283,7 @@ function updateShowing(items) {
 
 function render() {
   totalEl.textContent = PLATES.length;
-  if (typeof activeObs !== "undefined" && activeObs === "roman") return;
+  if (typeof activeObs !== "undefined" && activeObs !== "jwst") return;
   renderPills();
   const items = filtered();
   updateShowing(items);
@@ -1190,7 +1349,7 @@ window.addEventListener("keydown", (e) => {
     if (!isTyping && e.key === "ArrowRight") openLightbox(filtered(), lbIdx + 1);
     return;
   }
-  if (isTyping || activeObs === "roman") return;
+  if (isTyping || activeObs !== "jwst") return;
   if (mode === "carousel") {
     if (e.key === "ArrowLeft") stepCarousel(-1);
     if (e.key === "ArrowRight") stepCarousel(1);
@@ -1233,7 +1392,7 @@ function openPlateFromHash() {
   const hashMatch = location.hash.match(/^#plate=(\d+)$/);
   if (!hashMatch) return;
   const targetNum = Number(hashMatch[1]);
-  if (typeof setObsView === "function" && activeObs === "roman") setObsView("jwst");
+  if (typeof setObsView === "function" && activeObs !== "jwst") setObsView("jwst");
   let items = filtered();
   let foundIdx = items.findIndex(p => Number(p.plate) === targetNum);
   if (foundIdx === -1) {
@@ -1312,32 +1471,111 @@ const romanStatCount = document.getElementById("romanStatCount");
 if (romanTabCount) romanTabCount.textContent = `${ROMAN_PLATES.length} Plates`;
 if (romanStatCount) romanStatCount.textContent = `${ROMAN_PLATES.length} WFI`;
 
-function setObsView(which) {
-  activeObs = (which === "roman") ? "roman" : "jwst";
+const HUBBLE_PLATES = [{"plate":"H-001","slug":"hubble_01_ngc7027_jewel_bug","name":"NGC 7027 (Jewel Bug Nebula)","category":"Nebulae & Star Forming","instrument":"HST WFC3/UVIS","pid":"15953","constellation":"Cygnus","distance":"~3,000 ly","wavelengths":"F343N / F487N / F502N / F656N / F673N","exposure":"5,780s total (5-filter pure narrowband UV+optical)","size":"1500×1500","img":"images/hubble/hubble_01_ngc7027_jewel_bug.jpg","thumb":"thumbs/hubble/hubble_01_ngc7027_jewel_bug.jpg","note":"Rare 5-filter pure narrowband UV+optical WFC3/UVIS Level-3 DRC composite resolving intricate dark dust webs, faint concentric mass-loss rings, copper-crimson Hα/[S II] lobes, teal [O III] shell, and violet NUV core.","credit":"NASA / ESA / STScI MAST Level-3 · OURANOS IRIS","source_url":"https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2215953%22%5D%7D%5D%7D"},{"plate":"H-002","slug":"hubble_02_hen3_1475_sprinkler","name":"Hen 3-1475 (Garden Sprinkler Nebula)","category":"Nebulae & Star Forming","instrument":"HST WFC3/UVIS","pid":"11580","constellation":"Sagittarius","distance":"~18,000 ly","wavelengths":"F555W / F631N / F656N / F658N / F673N / F814W","exposure":"1,936s total (6-filter optical+narrowband)","size":"1397×1400","img":"images/hubble/hubble_02_hen3_1475_sprinkler.jpg","thumb":"thumbs/hubble/hubble_02_hen3_1475_sprinkler.jpg","note":"6-filter WFC3/UVIS Level-3 DRZ plate capturing dramatic S-shaped collimated crimson shock jets erupting out of a sapphire-white reflection hourglass.","credit":"NASA / ESA / STScI MAST Level-3 · OURANOS IRIS","source_url":"https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211580%22%5D%7D%5D%7D"},{"plate":"H-003","slug":"hubble_03_ngc2623_arp243","name":"NGC 2623 (Arp 243 Tidal Merger)","category":"Galaxies","instrument":"HST ACS/WFC","pid":"9735","constellation":"Cancer","distance":"~259 million ly","wavelengths":"F435W / F555W / F814W","exposure":"7,396s total (3-filter optical)","size":"1800×1644","img":"images/hubble/hubble_03_ngc2623_arp243.jpg","thumb":"thumbs/hubble/hubble_03_ngc2623_arp243.jpg","note":"Late-stage galaxy merger featuring twin sweeping blue star-forming tidal tails, sharp dust tendrils across a warm golden starburst nucleus, and electric sapphire young-star knots.","credit":"NASA / ESA / STScI HLA Level-3 · OURANOS IRIS","source_url":"https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%229735%22%5D%7D%5D%7D"},{"plate":"H-004","slug":"hubble_04_ngc520_arp157","name":"NGC 520 (Arp 157 Colliding Spirals)","category":"Galaxies","instrument":"HST ACS/WFC","pid":"9735","constellation":"Pisces","distance":"~100–105 million ly","wavelengths":"F435W / F555W / F814W","exposure":"4,600s total (3-filter optical)","size":"1800×1502","img":"images/hubble/hubble_04_ngc520_arp157.jpg","thumb":"thumbs/hubble/hubble_04_ngc520_arp157.jpg","note":"Colliding spiral pair with sculptural copper-amber dust lanes slicing across a glowing golden starburst core alongside a secondary sapphire-white colliding nucleus.","credit":"NASA / ESA / STScI HLA Level-3 · OURANOS IRIS","source_url":"https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%229735%22%5D%7D%5D%7D"},{"plate":"H-005","slug":"hubble_05_macs_j0358","name":"MACS J0358.8-2955 (ACO 3192)","category":"Clusters & Lenses","instrument":"HST ACS/WFC","pid":"12313","constellation":"Eridanus","distance":"z = 0.425 (~4.6 billion ly lookback)","wavelengths":"F435W / F606W / F814W","exposure":"11,240s total (3-filter optical)","size":"1800×1800","img":"images/hubble/hubble_05_macs_j0358.jpg","thumb":"thumbs/hubble/hubble_05_macs_j0358.jpg","note":"Bimodal strong-lensing galaxy cluster with champagne-gold double BCGs, crisp cobalt gravitationally lensed arc at lower right, and edge-on foreground disk galaxy at left.","credit":"NASA / ESA / STScI MAST Level-3 · OURANOS IRIS","source_url":"https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2212313%22%5D%7D%5D%7D"},{"plate":"H-006","slug":"hubble_06_macs_j0159_relics","name":"MACS J0159.8-0849 (RELICS)","category":"Clusters & Lenses","instrument":"HST ACS/WFC","pid":"14096","constellation":"Cetus","distance":"z = 0.405 (~4.4 billion ly lookback)","wavelengths":"F435W / F606W / F814W","exposure":"6,489s total (3-filter optical)","size":"1800×1800","img":"images/hubble/hubble_06_macs_j0159_relics.jpg","thumb":"thumbs/hubble/hubble_06_macs_j0159_relics.jpg","note":"RELICS strong-lensing cluster showcasing textbook concentric cobalt-sapphire tangential gravitational lensing arcs encircling a champagne-gold BCG halo.","credit":"NASA / ESA / STScI RELICS Level-3 · OURANOS IRIS","source_url":"https://archive.stsci.edu/hlsp/relics"}];
+const tabHubble = document.getElementById("tabHubble");
+const hubbleSection = document.getElementById("hubbleSection");
+const hubbleGrid = document.getElementById("hubbleGrid");
+const hubbleTabCount = document.getElementById("hubbleTabCount");
+const hubbleStatCount = document.getElementById("hubbleStatCount");
+const portalJwst = document.getElementById("portalJwst");
+const portalRoman = document.getElementById("portalRoman");
+const portalHubble = document.getElementById("portalHubble");
+if (hubbleTabCount) hubbleTabCount.textContent = `${HUBBLE_PLATES.length} Plates`;
+if (hubbleStatCount) hubbleStatCount.textContent = `${HUBBLE_PLATES.length} HST`;
+const pjc = document.getElementById("portalJwstCount");
+const prc = document.getElementById("portalRomanCount");
+const phc = document.getElementById("portalHubbleCount");
+if (pjc) pjc.textContent = `${PLATES.length} Plates`;
+if (prc) prc.textContent = `${ROMAN_PLATES.length} Plates`;
+if (phc) phc.textContent = `${HUBBLE_PLATES.length} Plates`;
+
+function setObsView(which, scrollToView = false) {
+  activeObs = (which === "roman" || which === "hubble") ? which : "jwst";
+  const isJwst = (activeObs === "jwst");
   const isRoman = (activeObs === "roman");
-  tabJwst.classList.toggle("active-jwst", !isRoman);
-  tabRoman.classList.toggle("active-roman", isRoman);
-  tabJwst.setAttribute("aria-pressed", String(!isRoman));
-  tabRoman.setAttribute("aria-pressed", String(isRoman));
-  romanSection.classList.toggle("active", isRoman);
+  const isHubble = (activeObs === "hubble");
+  if (tabJwst) { tabJwst.classList.toggle("active-jwst", isJwst); tabJwst.setAttribute("aria-pressed", String(isJwst)); }
+  if (tabRoman) { tabRoman.classList.toggle("active-roman", isRoman); tabRoman.setAttribute("aria-pressed", String(isRoman)); }
+  if (tabHubble) { tabHubble.classList.toggle("active-hubble", isHubble); tabHubble.setAttribute("aria-pressed", String(isHubble)); }
+  if (portalJwst) portalJwst.classList.toggle("active-portal", isJwst);
+  if (portalRoman) portalRoman.classList.toggle("active-portal", isRoman);
+  if (portalHubble) portalHubble.classList.toggle("active-portal", isHubble);
+  if (romanSection) romanSection.classList.toggle("active", isRoman);
+  if (hubbleSection) hubbleSection.classList.toggle("active", isHubble);
   ["telemetry", "gridView", "pager", "carouselView"].forEach(id => {
     const el = document.getElementById(id);
-    if (el) el.style.display = isRoman ? "none" : "";
+    if (el) el.style.display = isJwst ? "" : "none";
   });
   ["sortSelect", "exportCsvBtn", "resetBtn", "modeToggle"].forEach(id => {
     const el = document.getElementById(id);
-    if (el) el.style.display = isRoman ? "none" : "";
+    if (el) el.style.display = isJwst ? "" : "none";
   });
   const ctrls = document.querySelector(".controls");
   const showBar = document.querySelector(".showing-bar");
-  if (ctrls) ctrls.style.display = isRoman ? "none" : "";
-  if (showBar) showBar.style.display = isRoman ? "none" : "";
-  if (!isRoman && typeof render === "function") render();
+  if (ctrls) ctrls.style.display = isJwst ? "" : "none";
+  if (showBar) showBar.style.display = isJwst ? "" : "none";
+  if (isJwst && typeof render === "function") render();
+  if (scrollToView) {
+    const target = isRoman ? romanSection : (isHubble ? hubbleSection : document.querySelector(".controls") || document.getElementById("gridView"));
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
 }
 
-if (tabJwst && tabRoman) {
-  tabJwst.onclick = () => setObsView("jwst");
-  tabRoman.onclick = () => setObsView("roman");
+if (tabJwst) tabJwst.onclick = () => setObsView("jwst");
+if (tabRoman) tabRoman.onclick = () => setObsView("roman");
+if (tabHubble) tabHubble.onclick = () => setObsView("hubble");
+if (portalJwst) portalJwst.onclick = () => setObsView("jwst", true);
+if (portalRoman) portalRoman.onclick = () => setObsView("roman", true);
+if (portalHubble) portalHubble.onclick = () => setObsView("hubble", true);
+
+function openHubbleModal(item) {
+  lastFocusEl = document.activeElement;
+  const rmImg = document.getElementById("rmImg");
+  rmImg.style.opacity = "0.25";
+  rmImg.onload = () => { rmImg.style.opacity = "1"; };
+  rmImg.onerror = () => { rmImg.style.opacity = "1"; if (!rmImg.dataset.fb) { rmImg.dataset.fb = "1"; rmImg.src = bustUrl(item.thumb); } };
+  delete rmImg.dataset.fb;
+  rmImg.alt = item.plate + " — " + item.name;
+  rmImg.src = bustUrl(item.img);
+  document.getElementById("rmTitle").textContent = item.plate + " · " + item.name;
+  document.getElementById("rmMeta").textContent =
+    item.instrument + " · PID " + item.pid + " · " + item.constellation + " · " + item.distance + " · " + item.wavelengths;
+  document.getElementById("rmNote").textContent = item.note;
+  document.getElementById("rmCredit").textContent = "Credit: " + item.credit + " · " + item.exposure + " · " + item.size;
+  const rmSource = document.getElementById("rmSource");
+  rmSource.href = item.source_url || "#";
+  rmSource.textContent = "View STScI / MAST Program ↗";
+  document.body.style.overflow = "hidden";
+  romanModal.classList.add("open");
+  if (rmClose) rmClose.focus();
+}
+
+if (hubbleGrid) {
+  hubbleGrid.innerHTML = "";
+  HUBBLE_PLATES.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "roman-card";
+    card.tabIndex = 0;
+    card.setAttribute("role", "button");
+    card.setAttribute("aria-label", `Open ${item.plate} — ${item.name}`);
+    card.innerHTML =
+      `<div class="rc-img-wrap">` +
+        `<span class="roman-badge" style="background:rgba(192,132,252,0.18);border-color:rgba(192,132,252,0.55);color:#e9d5ff;">${esc(item.plate)} · HUBBLE</span>` +
+        `<img loading="lazy" decoding="async" src="${esc(bustUrl(item.thumb))}" alt="${esc(item.name)}" />` +
+      `</div>` +
+      `<div class="rc-body">` +
+        `<div class="rc-title">${esc(item.name)}</div>` +
+        `<div class="rc-meta">${esc(item.instrument)} · PID ${esc(item.pid)} · ${esc(item.distance)}<br>${esc(item.wavelengths)}</div>` +
+        `<div class="rc-note">${esc(item.note)}</div>` +
+      `</div>`;
+    const hImg = card.querySelector("img");
+    hImg.onerror = () => { if (!hImg.dataset.fb) { hImg.dataset.fb = "1"; hImg.src = bustUrl(item.img); } };
+    card.onclick = () => openHubbleModal(item);
+    card.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openHubbleModal(item); }
+    };
+    hubbleGrid.appendChild(card);
+  });
 }
 
 function closeRomanModal() {

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.2",
   "audit_date": "2026-12-23",
-  "total_plates": 682,
-  "unique_pids": 254,
-  "pure_same_band_pct": 87.8,
-  "lt3_explicit_filters_count": 18,
+  "total_plates": 694,
+  "unique_pids": 260,
+  "pure_same_band_pct": 89.2,
+  "lt3_explicit_filters_count": 8,
   "categories": {
-    "Clusters & Lenses": 127,
-    "Galaxies": 282,
-    "Nebulae & Star Forming": 146,
-    "Protostars & Supernovae": 95,
+    "Clusters & Lenses": 128,
+    "Galaxies": 286,
+    "Nebulae & Star Forming": 148,
+    "Protostars & Supernovae": 100,
     "Solar System": 4,
     "Star Clusters": 28
   },
@@ -17,7 +17,6 @@
     "ra_dec_coordinate_entries": 166,
     "exposure_migrated_from_distance": 129,
     "two_filter_legacy_plates": [
-      "Plate 010",
       "Plate 015"
     ],
     "unspecified_lw_composite_plates": [
@@ -31,8 +30,8 @@
   "known_caveats": [
     "Images are rendered from STScI MAST Level-3 calibrated JPEG preview mosaics (not raw uncalibrated Stage-1 FITS).",
     "Composites use arcsinh stretching, RGB channel mapping, border cropping, and tonal contrast adjustments for visual inspection rather than quantitative photometry.",
-    "65 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
-    "18 legacy plates list fewer than 3 explicit filter wavelengths: 13 labeled 'NIRCam Multi-band', 2 two-filter composites (Plate 010, Plate 015), and 3 unspecified LW composites (Plate 233, Plate 234, Plate 235).",
+    "67 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
+    "8 legacy plates list fewer than 3 explicit filter wavelengths: 4 labeled 'NIRCam Multi-band' (Plates 013, 017–019), 1 two-filter composite (Plate 015), and 3 unspecified LW composites (Plates 233–235).",
     "129 legacy entries originally stored integration time (e.g., 1245s+) in the distance field; these are now split cleanly into the dedicated 'exposure' field.",
     "136 legacy entries store equatorial RA/Dec coordinates instead of constellation names and are labeled 'Coordinates' in the UI.",
     "Semicolon filter notation (e.g., F444W;F405N) indicates combined broadband + narrowband channels in STScI MAST preview products, not duplicate entries.",
@@ -68,17 +67,17 @@
       ]
     ]
   },
-  "no_clusters": 555,
-  "pure_same_band": 599,
+  "no_clusters": 566,
+  "pure_same_band": 619,
   "bands": {
-    "LW": 336,
-    "MIRI": 195,
-    "Mixed": 65,
-    "Multi-band": 13,
-    "SW": 73
+    "LW": 346,
+    "Mixed": 67,
+    "Multi-band": 4,
+    "SW": 78,
+    "MIRI": 199
   },
   "roman_total_plates": 316,
-  "combined_observatory_plates": 1004,
+  "combined_observatory_plates": 1010,
   "is_coord_only_count": 168,
   "exposure_ns_plus_count": 132,
   "size_mismatches_fixed": 71

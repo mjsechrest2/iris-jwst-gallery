@@ -13243,5 +13243,43 @@
     "instrument": "JWST NIRCam (LW)",
     "exposure": "2,834.5s total (601.3s / 1,116.6s / 1,116.6s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 698,
+    "label": "Plate 698",
+    "name": "Ring Nebula (M57 · NGC 6720 · MIRI 10–15 µm)",
+    "constellation": "Lyra",
+    "distance": "~2,570 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1558",
+    "filters": "F1000W / F1280W / F1500W",
+    "edition": "OURANOS · IRIS MAST L3 Obsidian HDR",
+    "img": "images/plate_698.jpg",
+    "thumb": "thumbs/plate_698.jpg",
+    "size": "1800×1390",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "JWST MIRI (IMAGE)",
+    "exposure": "1,332.0s total (444.0s per filter)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 699,
+    "label": "Plate 699",
+    "name": "LDN 1527 Protostar Hourglass (MIRI 7.7–18 µm)",
+    "constellation": "Taurus",
+    "distance": "~460 ly",
+    "category": "Protostars & Supernovae",
+    "pid": "2739",
+    "filters": "F770W / F1280W / F1800W",
+    "edition": "OURANOS · IRIS MAST L3 Obsidian HDR",
+    "img": "images/plate_699.jpg",
+    "thumb": "thumbs/plate_699.jpg",
+    "size": "1800×1561",
+    "band": "MIRI",
+    "pure_band": true,
+    "instrument": "JWST MIRI (IMAGE)",
+    "exposure": "8,036.4s total (2,664s / 2,664s / 2,708.4s)",
+    "is_coord_only": false
   }
 ]

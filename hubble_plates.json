@@ -430,5 +430,41 @@
     "note": "WCS-aligned WFC3/UVIS Level-3 DRC mosaic capturing twin colliding golden nuclei, fiery crimson-rust dust veins in the overlap bridge, and electric cyan-sapphire starburst superclusters.",
     "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211577%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-025",
+    "slug": "hubble_25_ngc5866_spindle",
+    "name": "NGC 5866 (Spindle Galaxy)",
+    "category": "Galaxies",
+    "instrument": "HST ACS/WFC",
+    "pid": "10705",
+    "constellation": "Draco",
+    "distance": "~50 million ly (15 Mpc)",
+    "wavelengths": "F435W / F555W / F625W",
+    "exposure": "8,900s total (F435W: 3,900s · F555W: 2,800s · F625W: 2,200s)",
+    "size": "1800×1260",
+    "img": "images/hubble/hubble_25_ngc5866_spindle.jpg",
+    "thumb": "thumbs/hubble/hubble_25_ngc5866_spindle.jpg",
+    "note": "WCS-aligned ACS/WFC Level-3 DRC mosaic rotated to a dead-horizontal edge-on profile, showing a glowing amber-gold bulge sliced by razor-sharp rust dust filaments and sapphire outer disk tips.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2210705%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-026",
+    "slug": "hubble_26_ngc1566_spanish_dancer",
+    "name": "NGC 1566 (Spanish Dancer Galaxy)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "13364",
+    "constellation": "Dorado",
+    "distance": "~40–55 million ly (12–17 Mpc)",
+    "wavelengths": "F438W / F555W / F814W",
+    "exposure": "3,097s total (F438W: 965s · F555W: 1,143s · F814W: 989s)",
+    "size": "1528×1522",
+    "img": "images/hubble/hubble_26_ngc1566_spanish_dancer.jpg",
+    "thumb": "thumbs/hubble/hubble_26_ngc1566_spanish_dancer.jpg",
+    "note": "Borderless WFC3/UVIS Level-3 DRC view of the grand-design spiral galaxy featuring electric sapphire young-star knots along sweeping arms wrapping around a glowing golden-amber core.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2213364%22%5D%7D%5D%7D"
   }
 ]

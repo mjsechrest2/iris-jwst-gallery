@@ -31,7 +31,7 @@ from PIL import Image
 
 REPO_SLUG = "mjsechrest2/iris-jwst-gallery"
 BRANCH = "main"
-JWST_COUNT = 682
+JWST_COUNT = len(json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'plates.json'))))
 STSCI_CUTOUT_COUNT = 6  # R-01..R-06 are official STScI cutouts
 
 

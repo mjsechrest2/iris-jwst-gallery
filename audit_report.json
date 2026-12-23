@@ -77,8 +77,8 @@
     "Multi-band": 13,
     "SW": 73
   },
-  "roman_total_plates": 249,
-  "combined_observatory_plates": 931,
+  "roman_total_plates": 263,
+  "combined_observatory_plates": 945,
   "is_coord_only_count": 168,
   "exposure_ns_plus_count": 132,
   "size_mismatches_fixed": 71

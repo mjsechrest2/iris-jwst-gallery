@@ -394,5 +394,41 @@
     "note": "North-up ACS/WFC Level-3 DRC view of one of the hottest known galaxy clusters, pairing golden elliptical members with crisp cobalt background spirals on an obsidian sky.",
     "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2212253%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-023",
+    "slug": "hubble_23_ngc1300_barred_spiral",
+    "name": "NGC 1300 (Grand-Design Barred Spiral)",
+    "category": "Galaxies",
+    "instrument": "HST ACS/WFC",
+    "pid": "10342",
+    "constellation": "Eridanus",
+    "distance": "~61 million ly",
+    "wavelengths": "F435W / F555W / F814W",
+    "exposure": "5,440s total (F435W: 2,720s · F555W: 1,360s · F814W: 1,360s)",
+    "size": "1766×1800",
+    "img": "images/hubble/hubble_23_ngc1300_barred_spiral.jpg",
+    "thumb": "thumbs/hubble/hubble_23_ngc1300_barred_spiral.jpg",
+    "note": "WCS-aligned ACS/WFC Level-3 DRC mosaic resolving the glowing golden inner bar dust lanes transitioning into sweeping electric sapphire star-forming knots and amber background galaxies.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2210342%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-024",
+    "slug": "hubble_24_ngc4038_antennae",
+    "name": "NGC 4038 / NGC 4039 (Antennae Galaxies)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "11577",
+    "constellation": "Corvus",
+    "distance": "~45 million ly",
+    "wavelengths": "F555W / F625W / F814W",
+    "exposure": "3,080s total (F555W: 1,032s · F625W: 1,016s · F814W: 1,032s)",
+    "size": "1691×1800",
+    "img": "images/hubble/hubble_24_ngc4038_antennae.jpg",
+    "thumb": "thumbs/hubble/hubble_24_ngc4038_antennae.jpg",
+    "note": "WCS-aligned WFC3/UVIS Level-3 DRC mosaic capturing twin colliding golden nuclei, fiery crimson-rust dust veins in the overlap bridge, and electric cyan-sapphire starburst superclusters.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211577%22%5D%7D%5D%7D"
   }
 ]

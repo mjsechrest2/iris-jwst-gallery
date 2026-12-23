@@ -76,8 +76,8 @@
     "SW": 78,
     "MIRI": 201
   },
-  "roman_total_plates": 474,
-  "combined_observatory_plates": 1173,
+  "roman_total_plates": 492,
+  "combined_observatory_plates": 1191,
   "is_coord_only_count": 168,
   "exposure_ns_plus_count": 132,
   "size_mismatches_fixed": 71

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "audit_date": "2026-12-22",
+  "audit_date": "2026-12-23",
   "total_plates": 682,
   "unique_pids": 254,
   "pure_same_band_pct": 87.8,
@@ -77,8 +77,8 @@
     "Multi-band": 13,
     "SW": 73
   },
-  "roman_total_plates": 198,
-  "combined_observatory_plates": 880,
+  "roman_total_plates": 214,
+  "combined_observatory_plates": 896,
   "is_coord_only_count": 168,
   "exposure_ns_plus_count": 132,
   "size_mismatches_fixed": 71

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.2",
   "audit_date": "2026-12-23",
-  "total_plates": 699,
+  "total_plates": 700,
   "unique_pids": 260,
-  "pure_same_band_pct": 89.7,
+  "pure_same_band_pct": 89.9,
   "lt3_explicit_filters_count": 8,
   "categories": {
     "Clusters & Lenses": 128,
     "Galaxies": 288,
     "Nebulae & Star Forming": 149,
-    "Protostars & Supernovae": 101,
+    "Protostars & Supernovae": 102,
     "Solar System": 4,
     "Star Clusters": 29
   },
@@ -30,7 +30,7 @@
   "known_caveats": [
     "Images are rendered from STScI MAST Level-3 calibrated JPEG preview mosaics (not raw uncalibrated Stage-1 FITS).",
     "Composites use arcsinh stretching, RGB channel mapping, border cropping, and tonal contrast adjustments for visual inspection rather than quantitative photometry.",
-    "64 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
+    "63 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
     "8 legacy plates list fewer than 3 explicit filter wavelengths: 4 labeled 'NIRCam Multi-band' (Plates 013, 017–019), 1 two-filter composite (Plate 015), and 3 unspecified LW composites (Plates 233–235).",
     "129 legacy entries originally stored integration time (e.g., 1245s+) in the distance field; these are now split cleanly into the dedicated 'exposure' field.",
     "136 legacy entries store equatorial RA/Dec coordinates instead of constellation names and are labeled 'Coordinates' in the UI.",
@@ -68,16 +68,16 @@
     ]
   },
   "no_clusters": 571,
-  "pure_same_band": 627,
+  "pure_same_band": 629,
   "bands": {
     "LW": 350,
-    "Mixed": 64,
+    "Mixed": 63,
     "Multi-band": 4,
     "SW": 78,
-    "MIRI": 203
+    "MIRI": 205
   },
   "roman_total_plates": 492,
-  "combined_observatory_plates": 1191,
+  "combined_observatory_plates": 1192,
   "is_coord_only_count": 168,
   "exposure_ns_plus_count": 132,
   "size_mismatches_fixed": 71

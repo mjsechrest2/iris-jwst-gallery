@@ -1,17 +1,17 @@
 {
   "schema_version": "1.2",
   "audit_date": "2026-12-23",
-  "total_plates": 694,
+  "total_plates": 697,
   "unique_pids": 260,
-  "pure_same_band_pct": 89.2,
+  "pure_same_band_pct": 89.4,
   "lt3_explicit_filters_count": 8,
   "categories": {
     "Clusters & Lenses": 128,
-    "Galaxies": 286,
+    "Galaxies": 288,
     "Nebulae & Star Forming": 148,
     "Protostars & Supernovae": 100,
     "Solar System": 4,
-    "Star Clusters": 28
+    "Star Clusters": 29
   },
   "metadata_hygiene": {
     "ra_dec_coordinate_entries": 166,
@@ -30,7 +30,7 @@
   "known_caveats": [
     "Images are rendered from STScI MAST Level-3 calibrated JPEG preview mosaics (not raw uncalibrated Stage-1 FITS).",
     "Composites use arcsinh stretching, RGB channel mapping, border cropping, and tonal contrast adjustments for visual inspection rather than quantitative photometry.",
-    "67 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
+    "66 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
     "8 legacy plates list fewer than 3 explicit filter wavelengths: 4 labeled 'NIRCam Multi-band' (Plates 013, 017–019), 1 two-filter composite (Plate 015), and 3 unspecified LW composites (Plates 233–235).",
     "129 legacy entries originally stored integration time (e.g., 1245s+) in the distance field; these are now split cleanly into the dedicated 'exposure' field.",
     "136 legacy entries store equatorial RA/Dec coordinates instead of constellation names and are labeled 'Coordinates' in the UI.",
@@ -67,17 +67,17 @@
       ]
     ]
   },
-  "no_clusters": 566,
-  "pure_same_band": 619,
+  "no_clusters": 569,
+  "pure_same_band": 623,
   "bands": {
-    "LW": 346,
-    "Mixed": 67,
+    "LW": 350,
+    "Mixed": 66,
     "Multi-band": 4,
     "SW": 78,
     "MIRI": 199
   },
-  "roman_total_plates": 410,
-  "combined_observatory_plates": 1104,
+  "roman_total_plates": 438,
+  "combined_observatory_plates": 1135,
   "is_coord_only_count": 168,
   "exposure_ns_plus_count": 132,
   "size_mismatches_fixed": 71

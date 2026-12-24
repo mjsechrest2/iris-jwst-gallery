@@ -13752,5 +13752,43 @@
     "instrument": "NIRCAM/IMAGE",
     "exposure": "4,896 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 734,
+    "label": "PLATE 734 · MRG M0150",
+    "name": "MRG M0150 Gravitational Lens Arcs (NIRCam)",
+    "constellation": "Cetus",
+    "distance": "z~0.35–2+",
+    "category": "Galaxies",
+    "pid": "4903",
+    "filters": "F115W · F200W · F277W · F444W",
+    "edition": "WAVE 63 · SUPER-RARE",
+    "img": "images/jwst_w63_mrgm0150_hero.jpg",
+    "thumb": "images/jwst_w63_mrgm0150_hero_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam SW/LW (ECC-Aligned)",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCAM/IMAGE",
+    "exposure": "6,249 s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 735,
+    "label": "PLATE 735 · MRG P0918",
+    "name": "MRG P0918 Ring Galaxy & Lens Cluster (NIRCam)",
+    "constellation": "Sextans",
+    "distance": "z~0.5–2+",
+    "category": "Galaxies",
+    "pid": "4903",
+    "filters": "F115W · F200W · F277W · F444W",
+    "edition": "WAVE 63 · SUPER-RARE",
+    "img": "images/jwst_w63_mrgp0918_hero.jpg",
+    "thumb": "images/jwst_w63_mrgp0918_hero_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam SW/LW (ECC-Aligned)",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCAM/IMAGE",
+    "exposure": "5,605 s",
+    "is_coord_only": false
   }
 ]

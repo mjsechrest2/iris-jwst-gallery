@@ -970,5 +970,41 @@
     "note": "Obsidian-polished blank-sky ultra-deep parallel field paired with Abell 370 (100% zero-wedge, zero WFC3/IR dead-pixel holes): thousands of sapphire spirals, golden ellipticals, and interacting crimson galaxy pairs across cosmic time.",
     "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
     "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/abell370/images/hst/v1.0-epoch2/"
+  },
+  {
+    "plate": "H-055",
+    "slug": "hubble_55_m0717_parallel_deep",
+    "name": "MACS J0717 Parallel Field (Grand-Design Spiral & Deep Sky)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST ACS/WFC",
+    "pid": "13498 (HFF)",
+    "constellation": "Auriga",
+    "distance": "z ≈ 0.1–6+ (~1–12.8 Gly lookback)",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0-epoch2",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_55_m0717_parallel_deep.jpg",
+    "thumb": "thumbs/hubble/hubble_55_m0717_parallel_deep.jpg",
+    "note": "Museum-grade obsidian 140-orbit parallel field beside MACS J0717 (100% zero-wedge, zero dead-pixel holes): a luminous face-on grand-design spiral anchors the foreground beneath a razor-sharp prismatic star and thousands of receding crimson and gold galaxies.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/macs0717/images/hst/v1.0-epoch2/"
+  },
+  {
+    "plate": "H-056",
+    "slug": "hubble_56_a2744_parallel_acs",
+    "name": "Abell 2744 Parallel Field (HFF Ultra-Deep Blank Sky)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST ACS/WFC",
+    "pid": "13495 (HFF)",
+    "constellation": "Sculptor",
+    "distance": "z ≈ 0.5–6+ (~5–12.8 Gly lookback)",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_56_a2744_parallel_acs.jpg",
+    "thumb": "thumbs/hubble/hubble_56_a2744_parallel_acs.jpg",
+    "note": "Clean matched-grid 3-band ACS/WFC blank-sky parallel field paired with Pandora's Cluster (99.9% zero-wedge, zero ghosts): hundreds of golden ellipticals, sapphire spirals, and high-redshift ruby galaxies across deep obsidian space.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/abell2744/images/hst/v1.0/"
   }
 ]

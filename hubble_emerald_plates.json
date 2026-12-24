@@ -882,5 +882,22 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17580",
     "img": "hubble_emerald/img/ngc4102_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/ngc4102_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-053",
+    "name": "NGC 6302 (Butterfly Nebula) — Emerald [O III] & Crimson [N II] Wings",
+    "target": "NGC-6302",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15953",
+    "constellation": "Scorpius",
+    "distance": "≈3,800 ly",
+    "wavelengths": "F658N [N II] · F502N [O III] · F673N [S II]",
+    "exposure": "F502N [O III] 1,200 s (5,090 s matched visit ie3o05)",
+    "size": "1200×1200 px (Obsidian HDR, zero chip-gap visit)",
+    "note": "Matched-visit WFC3/UVIS narrowband view (ie3o05, 100% chip-gap-free) of the iconic Butterfly Nebula showing blazing emerald-jade [O III] bipolar inner wings framed by velvet crimson-ruby [N II] and [S II] outer shock curtains around the dark dusty torus waist.",
+    "credit": "NASA / ESA / STScI (PID 15953) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15953",
+    "img": "hubble_emerald/img/ngc6302_butterfly_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/ngc6302_butterfly_emerald_thumb.jpg"
   }
 ]

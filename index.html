@@ -574,6 +574,23 @@
     max-width: 1480px; margin: 0 auto;
   }
   #romanSection.active { display: block; }
+  .obs-tab.obs-tab-sub {
+    padding: 5px 12px; font-size: 11px; gap: 6px;
+    border-color: rgba(52,211,153,0.34); color: #a7f3d0;
+    background: rgba(16,185,129,0.06);
+  }
+  .obs-tab.obs-tab-sub:hover { border-color: rgba(52,211,153,0.65); color: #ecfdf5; }
+  .obs-tab.obs-tab-sub .tab-pill { font-size: 10px; padding: 1px 6px; background: rgba(16,185,129,0.16); color: #6ee7b7; }
+  .obs-tab.active-emerald {
+    background: rgba(16,185,129,0.20); border-color: rgba(52,211,153,0.75); color: #ecfdf5;
+    box-shadow: 0 0 12px rgba(16,185,129,0.22);
+  }
+  .obs-tab.active-emerald .tab-pill { background: rgba(52,211,153,0.30); color: #d1fae5; }
+  #emeraldSection {
+    display: none; padding: 4px 24px 38px;
+    max-width: 1480px; margin: 0 auto;
+  }
+  #emeraldSection.active { display: block; }
   .roman-banner {
     border: 1px solid rgba(245,158,11,0.28);
     background: linear-gradient(135deg, rgba(245,158,11,0.09), rgba(15,23,42,0.72));
@@ -839,6 +856,9 @@
   <button class="obs-tab" id="tabHubble" type="button" aria-pressed="false">
     Hubble Archive <span class="tab-pill" id="hubbleTabCount">48 Plates</span>
   </button>
+  <button class="obs-tab obs-tab-sub" id="tabEmerald" type="button" aria-pressed="false">
+    Hubble Emerald <span class="tab-pill" id="emeraldTabCount">4 Plates</span>
+  </button>
 </nav>
 
 
@@ -881,6 +901,22 @@
     </div>
   </div>
   <div class="roman-grid" id="hubbleGrid"></div>
+</section>
+
+<section id="emeraldSection" aria-label="Hubble Emerald [O III] Archive">
+  <div class="roman-banner" style="border-color:rgba(52,211,153,0.36);background:linear-gradient(135deg, rgba(16,185,129,0.12), rgba(15,23,42,0.76));">
+    <div>
+      <h2 style="color:#a7f3d0;">Hubble Emerald · True [O III] 500.7 nm Structures</h2>
+      <p>Rare narrowband emerald-green gas sculpted by doubly ionized oxygen ([O III]) in Hubble WFC3/UVIS and ACS/WFC Level-3 data — quasar ionization echoes (&ldquo;Voorwerpjes&rdquo;) and compact planetary nebula shells, where green is real atomic emission rather than infrared color-mapping.</p>
+    </div>
+    <div class="roman-stats">
+      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="emeraldStatCount">4 [O III]</div></div>
+      <div class="roman-stat"><div class="rs-k">Line</div><div class="rs-v">500.7 nm</div></div>
+      <div class="roman-stat"><div class="rs-k">Filters</div><div class="rs-v">F502N · FR505N</div></div>
+      <div class="roman-stat"><div class="rs-k">Source</div><div class="rs-v">STScI S3</div></div>
+    </div>
+  </div>
+  <div class="roman-grid" id="emeraldGrid"></div>
 </section>
 
 <div id="romanModal" role="dialog" aria-modal="true" aria-label="Roman plate inspector">
@@ -1009,7 +1045,7 @@ let visibleCount = pageSize;
 let idx = 0;
 let lbIdx = 0;
 
-const ASSET_V = "20261224d"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
+const ASSET_V = "20261224he1"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
 const totalEl = document.getElementById("totalCount");
 const telemetryEl = document.getElementById("telemetry");
 const catPills = document.getElementById("catPills");
@@ -1504,19 +1540,27 @@ if (pjc) pjc.textContent = `${PLATES.length} Plates`;
 if (prc) prc.textContent = `${ROMAN_PLATES.length} Plates`;
 if (phc) phc.textContent = `${HUBBLE_PLATES.length} Plates`;
 
+const tabEmerald = document.getElementById("tabEmerald");
+const emeraldSection = document.getElementById("emeraldSection");
+const emeraldGrid = document.getElementById("emeraldGrid");
+const EMERALD_PLATES = [{"plate": "HE-001", "name": "NGC 5972 — Twin-Wing Quasar Ionization Echo", "target": "NGC-5972", "instrument": "HST ACS/WFC · WFC3/UVIS", "pid": "12525", "constellation": "Serpens", "distance": "≈420 Mly", "wavelengths": "F621M · FR505N [O III] · F763M", "exposure": "FR505N [O III] 2,538 s", "size": "1200×1200 px (Obsidian HDR)", "note": "Real redshifted [O III] 500.7 nm emission: twin emerald-green gas filaments curling like luminous wings out of a dust-bisected spiral, still glowing from a quasar outburst that faded tens of thousands of years ago.", "credit": "NASA / ESA / STScI / W. Keel (PID 12525) · IRIS Emerald Master", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=12525", "img": "hubble_emerald/img/he001_ngc5972_voorwerp_1200.jpg", "thumb": "hubble_emerald/thumbs/he001_ngc5972_voorwerp_thumb.jpg"}, {"plate": "HE-002", "name": "SDSS2201+1151 — Dusty Spiral & Emerald Echo", "target": "SDSS220141.64+115124.3", "instrument": "HST WFC3/UVIS", "pid": "12525", "constellation": "Pegasus", "distance": "≈410 Mly", "wavelengths": "F621M · FQ508N [O III] · F763M", "exposure": "FQ508N [O III] 2,886 s", "size": "1200×1200 px (Obsidian HDR)", "note": "Deep quad-filter narrowband capture showing a sweeping edge-on dust lane flanked on both sides by floating emerald [O III] clouds ionized by a fading active nucleus.", "credit": "NASA / ESA / STScI / W. Keel (PID 12525) · IRIS Emerald Master", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=12525", "img": "hubble_emerald/img/he002_sdss2201_voorwerp_1200.jpg", "thumb": "hubble_emerald/thumbs/he002_sdss2201_voorwerp_thumb.jpg"}, {"plate": "HE-003", "name": "UGC 7342 — Double-Core Quasar Echo Field", "target": "UGC-7342", "instrument": "HST ACS/WFC · WFC3/UVIS", "pid": "12525", "constellation": "Coma Berenices", "distance": "≈660 Mly", "wavelengths": "F621M · FR505N [O III] · F763M", "exposure": "FR505N [O III] 2,700 s", "size": "1200×1200 px (Obsidian HDR)", "note": "Pair of close merging cores wrapped in wide-flung emerald [O III] wisps and detached ionized tidal debris extending tens of thousands of light-years into intergalactic space.", "credit": "NASA / ESA / STScI / W. Keel (PID 12525) · IRIS Emerald Master", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=12525", "img": "hubble_emerald/img/he003_ugc7342_voorwerp_1200.jpg", "thumb": "hubble_emerald/thumbs/he003_ugc7342_voorwerp_thumb.jpg"}, {"plate": "HE-004", "name": "PN G324.8-01.1 — Mint-Emerald Planetary Shell", "target": "PN-G324.8-01.1", "instrument": "HST WFC3/UVIS", "pid": "11657", "constellation": "Norma", "distance": "Galactic disk", "wavelengths": "F350LP · F502N [O III] · F814W", "exposure": "F502N [O III] 1,000 s", "size": "1200×1200 px (Obsidian HDR)", "note": "True 500.7 nm [O III] forbidden-line glow sculpting a compact, translucent mint-emerald planetary nebula shell from the ejected envelope of a dying intermediate-mass star.", "credit": "NASA / ESA / STScI / R. Sahai (PID 11657) · IRIS Emerald Master", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=11657", "img": "hubble_emerald/img/he004_png324_8_emerald_1200.jpg", "thumb": "hubble_emerald/thumbs/he004_png324_8_emerald_thumb.jpg"}];
+
 function setObsView(which, scrollToView = false) {
-  activeObs = (which === "roman" || which === "hubble") ? which : "jwst";
+  activeObs = (which === "roman" || which === "hubble" || which === "emerald") ? which : "jwst";
   const isJwst = (activeObs === "jwst");
   const isRoman = (activeObs === "roman");
   const isHubble = (activeObs === "hubble");
+  const isEmerald = (activeObs === "emerald");
   if (tabJwst) { tabJwst.classList.toggle("active-jwst", isJwst); tabJwst.setAttribute("aria-pressed", String(isJwst)); }
   if (tabRoman) { tabRoman.classList.toggle("active-roman", isRoman); tabRoman.setAttribute("aria-pressed", String(isRoman)); }
   if (tabHubble) { tabHubble.classList.toggle("active-hubble", isHubble); tabHubble.setAttribute("aria-pressed", String(isHubble)); }
+  if (tabEmerald) { tabEmerald.classList.toggle("active-emerald", isEmerald); tabEmerald.setAttribute("aria-pressed", String(isEmerald)); }
   if (portalJwst) portalJwst.classList.toggle("active-portal", isJwst);
   if (portalRoman) portalRoman.classList.toggle("active-portal", isRoman);
-  if (portalHubble) portalHubble.classList.toggle("active-portal", isHubble);
+  if (portalHubble) portalHubble.classList.toggle("active-portal", isHubble || isEmerald);
   if (romanSection) romanSection.classList.toggle("active", isRoman);
   if (hubbleSection) hubbleSection.classList.toggle("active", isHubble);
+  if (emeraldSection) emeraldSection.classList.toggle("active", isEmerald);
   ["telemetry", "gridView", "pager", "carouselView"].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.style.display = isJwst ? "" : "none";
@@ -1531,7 +1575,7 @@ function setObsView(which, scrollToView = false) {
   if (showBar) showBar.style.display = isJwst ? "" : "none";
   if (isJwst && typeof render === "function") render();
   if (scrollToView) {
-    const target = isRoman ? romanSection : (isHubble ? hubbleSection : document.querySelector(".controls") || document.getElementById("gridView"));
+    const target = isRoman ? romanSection : (isHubble ? hubbleSection : (isEmerald ? emeraldSection : document.querySelector(".controls") || document.getElementById("gridView")));
     if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 }
@@ -1539,6 +1583,7 @@ function setObsView(which, scrollToView = false) {
 if (tabJwst) tabJwst.onclick = () => setObsView("jwst");
 if (tabRoman) tabRoman.onclick = () => setObsView("roman");
 if (tabHubble) tabHubble.onclick = () => setObsView("hubble");
+if (tabEmerald) tabEmerald.onclick = () => setObsView("emerald");
 if (portalJwst) portalJwst.onclick = () => setObsView("jwst", true);
 if (portalRoman) portalRoman.onclick = () => setObsView("roman", true);
 if (portalHubble) portalHubble.onclick = () => setObsView("hubble", true);
@@ -1595,6 +1640,38 @@ if (hubbleGrid) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openHubbleModal(item); }
     };
     hubbleGrid.appendChild(card);
+  });
+}
+
+if (emeraldGrid) {
+  emeraldGrid.innerHTML = "";
+  const etc = document.getElementById("emeraldTabCount");
+  const escStat = document.getElementById("emeraldStatCount");
+  if (etc) etc.textContent = EMERALD_PLATES.length + " Plates";
+  if (escStat) escStat.textContent = EMERALD_PLATES.length + " [O III]";
+  [...EMERALD_PLATES].sort((a, b) => plateNumOf(b.plate) - plateNumOf(a.plate)).forEach(item => {
+    const card = document.createElement("article");
+    card.className = "roman-card";
+    card.tabIndex = 0;
+    card.setAttribute("role", "button");
+    card.setAttribute("aria-label", `Open ${item.plate} — ${item.name}`);
+    card.innerHTML =
+      `<div class="rc-img-wrap">` +
+        `<span class="roman-badge" style="background:rgba(16,185,129,0.20);border-color:rgba(52,211,153,0.62);color:#a7f3d0;">${esc(item.plate)} · [O III]</span>` +
+        `<img loading="lazy" decoding="async" src="${esc(bustUrl(item.thumb))}" alt="${esc(item.name)}" />` +
+      `</div>` +
+      `<div class="rc-body">` +
+        `<div class="rc-title">${esc(item.name)}</div>` +
+        `<div class="rc-meta">${esc(item.instrument)} · PID ${esc(item.pid)} · ${esc(item.distance)}<br>${esc(item.wavelengths)}</div>` +
+        `<div class="rc-note">${esc(item.note)}</div>` +
+      `</div>`;
+    const eImg = card.querySelector("img");
+    eImg.onerror = () => { if (!eImg.dataset.fb) { eImg.dataset.fb = "1"; eImg.src = bustUrl(item.img); } };
+    card.onclick = () => openHubbleModal(item);
+    card.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openHubbleModal(item); }
+    };
+    emeraldGrid.appendChild(card);
   });
 }
 

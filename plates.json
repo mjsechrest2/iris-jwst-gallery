@@ -14124,5 +14124,43 @@
     "instrument": "NIRCam",
     "exposure": "816 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 754,
+    "label": "Plate 754",
+    "name": "NGC 2090 Grand Spiral (NIRCam)",
+    "constellation": "Columba",
+    "distance": "~40–42 Mly",
+    "category": "Galaxies",
+    "pid": "3707",
+    "filters": "F150W · F300M · F335M",
+    "edition": "PHANGS-JWST Cycle 2 · Clean 3-Band ECC",
+    "img": "images/plate_754_ngc2090_nircam.jpg",
+    "thumb": "images/plate_754_ngc2090_nircam_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCam",
+    "exposure": "816 s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 755,
+    "label": "Plate 755",
+    "name": "NGC 3511 Inclined PAH Spiral (NIRCam)",
+    "constellation": "Crater",
+    "distance": "~41 Mly",
+    "category": "Galaxies",
+    "pid": "3707",
+    "filters": "F150W · F300M · F335M",
+    "edition": "PHANGS-JWST Cycle 2 · Clean 3-Band ECC",
+    "img": "images/plate_755_ngc3511_nircam.jpg",
+    "thumb": "images/plate_755_ngc3511_nircam_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCam",
+    "exposure": "816 s",
+    "is_coord_only": false
   }
 ]

@@ -13714,5 +13714,43 @@
     "instrument": "NIRCAM/IMAGE",
     "exposure": "111,319 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 732,
+    "label": "PLATE 732 · SMC N83",
+    "name": "SMC N83 Star-Forming Nebula (NIRCam)",
+    "constellation": "Tucana",
+    "distance": "~200 kly",
+    "category": "Nebulae",
+    "pid": "4567",
+    "filters": "F115W · F150W · F300M · F335M",
+    "edition": "WAVE 62 · SUPER-RARE",
+    "img": "images/jwst_w62_n83_smc_hero.jpg",
+    "thumb": "images/jwst_w62_n83_smc_hero_thumb.jpg",
+    "size": "1500×1500",
+    "band": "NIRCam SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCAM/IMAGE",
+    "exposure": "20,615 s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 733,
+    "label": "PLATE 733 · OMC3-N",
+    "name": "OMC3-N Bipolar Shock Cavity (Orion · NIRCam)",
+    "constellation": "Orion",
+    "distance": "~1,350 ly",
+    "category": "Nebulae",
+    "pid": "7433",
+    "filters": "F150W · F200W · F356W · F480M",
+    "edition": "WAVE 62 · SUPER-RARE",
+    "img": "images/jwst_w62_omc3n_hero.jpg",
+    "thumb": "images/jwst_w62_omc3n_hero_thumb.jpg",
+    "size": "1280×1280",
+    "band": "NIRCam SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCAM/IMAGE",
+    "exposure": "4,896 s",
+    "is_coord_only": false
   }
 ]

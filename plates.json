@@ -14048,5 +14048,24 @@
     "instrument": "NIRCam",
     "exposure": "816 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 750,
+    "label": "Plate 750",
+    "name": "NGC 4781 Barred Spiral (NIRCam)",
+    "constellation": "Virgo",
+    "distance": "~44 Mly",
+    "category": "Galaxies",
+    "pid": "3707",
+    "filters": "F150W · F300M · F335M",
+    "edition": "PHANGS-JWST Cycle 2 · Clean 3-Band ECC",
+    "img": "images/plate_750_ngc4781_nircam.jpg",
+    "thumb": "images/plate_750_ngc4781_nircam_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCam",
+    "exposure": "816 s",
+    "is_coord_only": false
   }
 ]

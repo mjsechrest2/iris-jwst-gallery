@@ -13455,7 +13455,8 @@
     "filters": "F200W / F444W / F444W;F470N",
     "edition": "Museum HDR · 3-Band NIRCam",
     "img": "images/jwst_w55_hh211_bipolar_modA.jpg",
-    "thumb": "images/thumbs/jwst_w55_hh211_bipolar_modA_thumb.jpg"
+    "thumb": "images/thumbs/jwst_w55_hh211_bipolar_modA_thumb.jpg",
+    "size": "1600×1600"
   },
   {
     "plate": 713,
@@ -13468,7 +13469,8 @@
     "filters": "F200W / F444W / F444W;F470N",
     "edition": "Museum HDR · 3-Band NIRCam",
     "img": "images/jwst_w55_perseus_jet_modB.jpg",
-    "thumb": "images/thumbs/jwst_w55_perseus_jet_modB_thumb.jpg"
+    "thumb": "images/thumbs/jwst_w55_perseus_jet_modB_thumb.jpg",
+    "size": "1600×1600"
   },
   {
     "plate": 714,
@@ -13494,7 +13496,8 @@
     "filters": "F115W / F277W / F444W",
     "edition": "Museum HDR · 12,626 s Deep",
     "img": "images/jwst_w55_macs0940_cluster.jpg",
-    "thumb": "images/thumbs/jwst_w55_macs0940_cluster_thumb.jpg"
+    "thumb": "images/thumbs/jwst_w55_macs0940_cluster_thumb.jpg",
+    "size": "1560×1500"
   },
   {
     "plate": 716,
@@ -13572,7 +13575,8 @@
     "filters": "F115W / F300M / F444W",
     "edition": "Museum HDR · Zero-Gap NIRCam",
     "img": "images/jwst_w58_rxcj2211_lens.jpg",
-    "thumb": "images/thumbs/jwst_w58_rxcj2211_lens_thumb.jpg"
+    "thumb": "images/thumbs/jwst_w58_rxcj2211_lens_thumb.jpg",
+    "size": "1540×1460"
   },
   {
     "plate": 723,
@@ -13585,7 +13589,8 @@
     "filters": "F200W / F356W / F444W",
     "edition": "Museum HDR · Zero-Gap NIRCam",
     "img": "images/jwst_w58_spt0202_spiral.jpg",
-    "thumb": "images/thumbs/jwst_w58_spt0202_spiral_thumb.jpg"
+    "thumb": "images/thumbs/jwst_w58_spt0202_spiral_thumb.jpg",
+    "size": "1528×1496"
   },
   {
     "plate": 724,
@@ -13625,19 +13630,6 @@
     "edition": "Museum HDR · 19,326 s Deep",
     "img": "images/jwst_w59_xlssc122_cluster.jpg",
     "thumb": "images/thumbs/jwst_w59_xlssc122_cluster_thumb.jpg"
-  },
-  {
-    "plate": 727,
-    "label": "PLATE 727 · J0313-1806",
-    "name": "J0313-1806 · z=7.64 Quasar Field",
-    "constellation": "Eridanus",
-    "distance": "~13.1 Gly",
-    "category": "Galaxies",
-    "pid": "5221",
-    "filters": "F150W / F200W / F444W",
-    "edition": "Museum HDR · 33,756 s Deep",
-    "img": "images/jwst_w59_j0313_quasar_deep.jpg",
-    "thumb": "images/thumbs/jwst_w59_j0313_quasar_deep_thumb.jpg"
   },
   {
     "plate": 728,

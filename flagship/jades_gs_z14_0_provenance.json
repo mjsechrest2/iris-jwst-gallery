@@ -1,0 +1,60 @@
+{
+  "title": "JADES-GS-z14-0 \u2014 GOODS-S Ultra-Deep Multi-Program Stack (80.2 Hours)",
+  "target": "JADES-GS-z14-0",
+  "redshift_spec": "14.1793 +/- 0.0007 (ALMA [O III] 88 um)",
+  "lookback_gyr": 13.428,
+  "age_post_big_bang_myr": "290-300",
+  "ra_j2000": "03h 32m 19.905s",
+  "dec_j2000": "-27d 51m 20.27s",
+  "total_exposure_s": 288603,
+  "total_exposure_hours": 80.2,
+  "programs": [
+    "JWST PID 1210 (JADES)",
+    "JWST PID 3215 (JADES Origins Field)"
+  ],
+  "bands": {
+    "F200W": {
+      "pid": 1210,
+      "exptime_s": 32983,
+      "core_peak_snr": 22.6,
+      "offset_arcsec": "(-0.40, +0.04) \u2014 foreground z=3.475 ID 183349"
+    },
+    "F277W": {
+      "pid": 1210,
+      "exptime_s": 41229,
+      "core_peak_snr": 40.8,
+      "offset_arcsec": "(+0.00, +0.00)"
+    },
+    "F335M": {
+      "pid": 3215,
+      "exptime_s": 82458,
+      "core_peak_snr": 26.8,
+      "offset_arcsec": "(+0.00, +0.00)"
+    },
+    "F356W": {
+      "pid": 1210,
+      "exptime_s": 32983,
+      "core_peak_snr": 31.7,
+      "offset_arcsec": "(+0.00, +0.00)"
+    },
+    "F410M": {
+      "pid": 1210,
+      "exptime_s": 49475,
+      "core_peak_snr": 20.4,
+      "offset_arcsec": "(-0.04, +0.00)"
+    },
+    "F444W": {
+      "pid": 1210,
+      "exptime_s": 49475,
+      "core_peak_snr": 25.2,
+      "offset_arcsec": "(-0.04, +0.00)"
+    }
+  },
+  "pixel_scale_arcsec": 0.045,
+  "fov_arcsec": "75.6 x 50.4",
+  "lw_valid_pct": 100.0,
+  "lw_stack_depth_gain_vs_f444w": 1.47,
+  "processing": "2D local median sky subtraction + inverse-variance weighted 5-band LW luminance stack (70.9h) + flux-calibrated neutral white balance + Lupton arcsinh color-preserving stretch. Zero AI upscaling.",
+  "master_plate": "flagship/jades_gs_z14_0_master_80h.jpg",
+  "companion_plate": "flagship/jades_gs_z14_0_companion_80h.jpg"
+}

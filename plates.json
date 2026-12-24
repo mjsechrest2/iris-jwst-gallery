@@ -13443,5 +13443,57 @@
     "edition": "Museum HDR · 4-Band [Fe II]+H₂",
     "img": "images/jwst_w54_hh1007_carina.jpg",
     "thumb": "images/thumbs/jwst_w54_hh1007_carina_thumb.jpg"
+  },
+  {
+    "plate": 712,
+    "label": "PLATE 712 · HH 211",
+    "name": "HH 211 · Bipolar H₂ Jet (PID 4531)",
+    "constellation": "Perseus",
+    "distance": "1,000 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "4531",
+    "filters": "F200W / F444W / F444W;F470N",
+    "edition": "Museum HDR · 3-Band NIRCam",
+    "img": "images/jwst_w55_hh211_bipolar_modA.jpg",
+    "thumb": "images/thumbs/jwst_w55_hh211_bipolar_modA_thumb.jpg"
+  },
+  {
+    "plate": 713,
+    "label": "PLATE 713 · PERSEUS IC 348",
+    "name": "Perseus IC 348 · Companion Outflow (PID 4531)",
+    "constellation": "Perseus",
+    "distance": "1,000 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "4531",
+    "filters": "F200W / F444W / F444W;F470N",
+    "edition": "Museum HDR · 3-Band NIRCam",
+    "img": "images/jwst_w55_perseus_jet_modB.jpg",
+    "thumb": "images/thumbs/jwst_w55_perseus_jet_modB_thumb.jpg"
+  },
+  {
+    "plate": 714,
+    "label": "PLATE 714 · ACT-CL J0437.1+0043",
+    "name": "ACT-CL J0437.1+0043 · Strong Lens Cluster",
+    "constellation": "Orion",
+    "distance": "~3.8 Gly",
+    "category": "Galaxies",
+    "pid": "6207",
+    "filters": "F090W / F277W / F444W",
+    "edition": "Museum HDR · 25,081 s Deep",
+    "img": "images/jwst_w55_act_j0437_lens.jpg",
+    "thumb": "images/thumbs/jwst_w55_act_j0437_lens_thumb.jpg"
+  },
+  {
+    "plate": 715,
+    "label": "PLATE 715 · MACS J0940.9+0744",
+    "name": "MACS J0940.9+0744 · Cluster & Spiral Field",
+    "constellation": "Leo",
+    "distance": "~3.7 Gly",
+    "category": "Galaxies",
+    "pid": "3433",
+    "filters": "F115W / F277W / F444W",
+    "edition": "Museum HDR · 12,626 s Deep",
+    "img": "images/jwst_w55_macs0940_cluster.jpg",
+    "thumb": "images/thumbs/jwst_w55_macs0940_cluster_thumb.jpg"
   }
 ]

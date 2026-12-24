@@ -466,5 +466,41 @@
     "note": "Borderless WFC3/UVIS Level-3 DRC view of the grand-design spiral galaxy featuring electric sapphire young-star knots along sweeping arms wrapping around a glowing golden-amber core.",
     "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2213364%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-027",
+    "slug": "hubble_27_rcs2_j2327_deep",
+    "name": "RCS2 J232727.6-020437 (Deep-Cut Lens)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST ACS/WFC",
+    "pid": "10846 / 15843 / 13177",
+    "constellation": "Pisces",
+    "distance": "z = 0.6986 (~6.4 billion ly lookback)",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "9,288s total (F435W: 4,208s · F606W: 1,200s · F814W: 3,880s)",
+    "size": "1500×1500",
+    "img": "images/hubble/hubble_27_rcs2_j2327_deep.jpg",
+    "thumb": "thumbs/hubble/hubble_27_rcs2_j2327_deep.jpg",
+    "note": "Archival RCS2 survey deep-cut strong-lensing cluster at z = 0.6986 (rarely seen outside lensing papers), featuring prominent intersecting giant arcs northwest of its amber BCG.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2213177%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-028",
+    "slug": "hubble_28_rx_j1347_deep",
+    "name": "RX J1347.5-1145 (Deep-Cut X-Ray Lens)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST ACS/WFC",
+    "pid": "10492 / 12104",
+    "constellation": "Virgo",
+    "distance": "z = 0.451 (~4.8 billion ly lookback)",
+    "wavelengths": "F475W / F606W / F814W",
+    "exposure": "11,567s total (F475W: 5,280s · F606W: 1,007s · F814W: 5,280s)",
+    "size": "1600×1600",
+    "img": "images/hubble/hubble_28_rx_j1347_deep.jpg",
+    "thumb": "thumbs/hubble/hubble_28_rx_j1347_deep.jpg",
+    "note": "One of the most X-ray-luminous galaxy clusters known, rendered from verified Level-3 ACS/WFC visits: twin merging champagne-gold BCGs threaded by an electric cobalt lensing arc.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2210492%22%5D%7D%5D%7D"
   }
 ]

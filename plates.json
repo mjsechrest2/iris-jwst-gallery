@@ -13378,5 +13378,70 @@
     "edition": "Museum HDR · 4-Band NIRCam",
     "img": "images/jwst_w53_ngc4449_dwarf.jpg",
     "thumb": "images/thumbs/jwst_w53_ngc4449_dwarf_thumb.jpg"
+  },
+  {
+    "plate": 707,
+    "label": "PLATE 707 · HH 1010",
+    "name": "HH 1010 · Carina Spire & Crown Pillar",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w54_hh1010_carina.jpg",
+    "thumb": "images/thumbs/jwst_w54_hh1010_carina_thumb.jpg"
+  },
+  {
+    "plate": 708,
+    "label": "PLATE 708 · HH 1008",
+    "name": "HH 1008 · Serpentine Outflow Pillar",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w54_hh1008_carina.jpg",
+    "thumb": "images/thumbs/jwst_w54_hh1008_carina_thumb.jpg"
+  },
+  {
+    "plate": 709,
+    "label": "PLATE 709 · HH 1005",
+    "name": "HH 1005 · Carina Spearhead Jet Pillar",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w54_hh1005_carina.jpg",
+    "thumb": "images/thumbs/jwst_w54_hh1005_carina_thumb.jpg"
+  },
+  {
+    "plate": 710,
+    "label": "PLATE 710 · HH 1159–1164",
+    "name": "HH 1159–1164 · Carina Jet Chain",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w54_hh1159_carina.jpg",
+    "thumb": "images/thumbs/jwst_w54_hh1159_carina_thumb.jpg"
+  },
+  {
+    "plate": 711,
+    "label": "PLATE 711 · HH 1007",
+    "name": "HH 1007 · Carina Dust Canyon & Globules",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w54_hh1007_carina.jpg",
+    "thumb": "images/thumbs/jwst_w54_hh1007_carina_thumb.jpg"
   }
 ]

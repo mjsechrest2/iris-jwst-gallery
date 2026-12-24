@@ -13638,5 +13638,24 @@
     "edition": "Museum HDR · 33,756 s Deep",
     "img": "images/jwst_w59_j0313_quasar_deep.jpg",
     "thumb": "images/thumbs/jwst_w59_j0313_quasar_deep_thumb.jpg"
+  },
+  {
+    "plate": 728,
+    "label": "PLATE 728 · NGC 6537",
+    "name": "Red Spider Nebula (NGC 6537 · NIRCam)",
+    "constellation": "Sagittarius",
+    "distance": "~3–4 kly",
+    "category": "Nebulae",
+    "pid": "4571",
+    "filters": "F150W2;F164N · F212N · F356W · F444W;F405N",
+    "edition": "WAVE 60 · SUPER-RARE",
+    "img": "images/jwst_w60_ngc6537_red_spider_hero.jpg",
+    "thumb": "images/jwst_w60_ngc6537_red_spider_hero_thumb.jpg",
+    "size": "1600×1593",
+    "band": "NIRCam SW/LW (1.5–4.4 µm)",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCAM/IMAGE",
+    "exposure": "9,277 s",
+    "is_coord_only": false
   }
 ]

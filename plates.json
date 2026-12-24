@@ -13300,5 +13300,83 @@
     "instrument": "JWST MIRI (IMAGE)",
     "exposure": "~8,169s total (2,708s / 2,708s / 2,753s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 701,
+    "label": "PLATE 701 · HH 666",
+    "name": "HH 666 · Axis of Evil Pillar & Jet",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w53_hh666_carina.jpg",
+    "thumb": "images/thumbs/jwst_w53_hh666_carina_thumb.jpg"
+  },
+  {
+    "plate": 702,
+    "label": "PLATE 702 · HH 901",
+    "name": "HH 901 · Mystic Mountain Twin Jet",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w53_hh901_mystic.jpg",
+    "thumb": "images/thumbs/jwst_w53_hh901_mystic_thumb.jpg"
+  },
+  {
+    "plate": 703,
+    "label": "PLATE 703 · HH 903",
+    "name": "HH 903 · Carina Outflow Bridge",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w53_hh903_carina.jpg",
+    "thumb": "images/thumbs/jwst_w53_hh903_carina_thumb.jpg"
+  },
+  {
+    "plate": 704,
+    "label": "PLATE 704 · HH 902",
+    "name": "HH 902 · Carina Ionization Cliff",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 4-Band [Fe II]+H₂",
+    "img": "images/jwst_w53_hh902_carina.jpg",
+    "thumb": "images/thumbs/jwst_w53_hh902_carina_thumb.jpg"
+  },
+  {
+    "plate": 705,
+    "label": "PLATE 705 · HH 1019",
+    "name": "HH 1019 · Ultra-Deep Pillar Wall",
+    "constellation": "Carina",
+    "distance": "7,500 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "5408",
+    "filters": "F150W2;F162M / F150W2;F164N / F444W / F444W;F470N",
+    "edition": "Museum HDR · 65,709 s [Fe II]+H₂",
+    "img": "images/jwst_w53_hh1019_carina.jpg",
+    "thumb": "images/thumbs/jwst_w53_hh1019_carina_thumb.jpg"
+  },
+  {
+    "plate": 706,
+    "label": "PLATE 706 · NGC 4449",
+    "name": "NGC 4449 · Starburst Dwarf Galaxy",
+    "constellation": "Canes Venatici",
+    "distance": "12.5 Mly",
+    "category": "Galaxies",
+    "pid": "3589",
+    "filters": "F070W / F150W / F250M / F480M",
+    "edition": "Museum HDR · 4-Band NIRCam",
+    "img": "images/jwst_w53_ngc4449_dwarf.jpg",
+    "thumb": "images/thumbs/jwst_w53_ngc4449_dwarf_thumb.jpg"
   }
 ]

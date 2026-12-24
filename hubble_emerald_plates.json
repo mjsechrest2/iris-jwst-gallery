@@ -593,5 +593,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=11657",
     "img": "hubble_emerald/img/pn_g026_5_03_0_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/pn_g026_5_03_0_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-036",
+    "name": "Crab Nebula (M1) — Epoch 2 (2024) · Sector P5",
+    "target": "M1-CRAB-P5",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "17500",
+    "constellation": "Taurus",
+    "distance": "≈6,500 ly",
+    "wavelengths": "F631N · F502N [O III] · F673N",
+    "exposure": "F502N [O III] 2,460 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Epoch 2 (2024) WFC3/UVIS mosaic sector P5 capturing a blazing arch of electric-emerald [O III] supernova filaments framed over deep crimson gas.",
+    "credit": "NASA / ESA / STScI (PID 17500) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17500",
+    "img": "hubble_emerald/img/crab_p5_2024_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/crab_p5_2024_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-037",
+    "name": "Crab Nebula (M1) — Epoch 2 (2024) · Sector P6",
+    "target": "M1-CRAB-P6",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "17500",
+    "constellation": "Taurus",
+    "distance": "≈6,500 ly",
+    "wavelengths": "F631N · F502N [O III] · F673N",
+    "exposure": "F502N [O III] 2,460 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Final sector completing all 6/6 tiles of the 2024 Epoch 2 Crab Nebula [O III] mosaic: sweeping emerald shock ribbons laced with magenta-rose knots.",
+    "credit": "NASA / ESA / STScI (PID 17500) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17500",
+    "img": "hubble_emerald/img/crab_p6_2024_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/crab_p6_2024_emerald_thumb.jpg"
   }
 ]

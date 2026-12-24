@@ -13549,19 +13549,6 @@
     "thumb": "images/thumbs/jwst_w57_cloud_f_gc_thumb.jpg"
   },
   {
-    "plate": 720,
-    "label": "PLATE 720 · SPT 0346-52",
-    "name": "SPT 0346-52 · z=5.66 Lensed Field",
-    "constellation": "Horologium",
-    "distance": "~12.7 Gly",
-    "category": "Galaxies",
-    "pid": "1864",
-    "filters": "F200W / F356W / F444W",
-    "edition": "Museum HDR · Zero-Gap NIRCam",
-    "img": "images/jwst_w57_spt0346_52_lens.jpg",
-    "thumb": "images/thumbs/jwst_w57_spt0346_52_lens_thumb.jpg"
-  },
-  {
     "plate": 721,
     "label": "PLATE 721 · ULAS J1342+0928",
     "name": "ULAS J1342+0928 · z=7.54 Quasar Field",
@@ -13573,5 +13560,44 @@
     "edition": "Museum HDR · 26,412 s Deep",
     "img": "images/jwst_w57_qso_j1342_deep.jpg",
     "thumb": "images/thumbs/jwst_w57_qso_j1342_deep_thumb.jpg"
+  },
+  {
+    "plate": 722,
+    "label": "PLATE 722 · RXC J2211.7-0350",
+    "name": "RXC J2211.7-0350 · Strong Lens Cluster",
+    "constellation": "Aquarius",
+    "distance": "~4.1 Gly",
+    "category": "Galaxies",
+    "pid": "10005",
+    "filters": "F115W / F300M / F444W",
+    "edition": "Museum HDR · Zero-Gap NIRCam",
+    "img": "images/jwst_w58_rxcj2211_lens.jpg",
+    "thumb": "images/thumbs/jwst_w58_rxcj2211_lens_thumb.jpg"
+  },
+  {
+    "plate": 723,
+    "label": "PLATE 723 · SPT 0202-61",
+    "name": "SPT 0202-61 · Companion Spiral Field",
+    "constellation": "Horologium",
+    "distance": "~5.0 Gly",
+    "category": "Galaxies",
+    "pid": "3743",
+    "filters": "F200W / F356W / F444W",
+    "edition": "Museum HDR · Zero-Gap NIRCam",
+    "img": "images/jwst_w58_spt0202_spiral.jpg",
+    "thumb": "images/thumbs/jwst_w58_spt0202_spiral_thumb.jpg"
+  },
+  {
+    "plate": 724,
+    "label": "PLATE 724 · ULAS J1120+0641",
+    "name": "ULAS J1120+0641 · z=7.08 Quasar Field",
+    "constellation": "Leo",
+    "distance": "~13.0 Gly",
+    "category": "Galaxies",
+    "pid": "1243",
+    "filters": "F115W / F200W / F356W",
+    "edition": "Museum HDR · 47,671 s Deep",
+    "img": "images/jwst_w58_j1120_quasar.jpg",
+    "thumb": "images/thumbs/jwst_w58_j1120_quasar_thumb.jpg"
   }
 ]

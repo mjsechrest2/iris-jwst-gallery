@@ -865,5 +865,22 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=13484",
     "img": "hubble_emerald/img/hh1_2_bowshock_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/hh1_2_bowshock_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-052",
+    "name": "NGC 4102 — Seafoam-Emerald Starburst Spiral & [O III] Arms",
+    "target": "NGC-4102",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "17580",
+    "constellation": "Ursa Major",
+    "distance": "≈55 Mly",
+    "wavelengths": "F673N [S II] · F502N [O III] · F487N Hβ",
+    "exposure": "F502N [O III] 8,876 s (21,433 s total narrowband)",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Ultra-deep 21,433-second narrowband view of the barred starburst spiral NGC 4102 resolving tightly wound dust lanes and luminous seafoam-emerald [O III] spiral arms around an active nuclear starburst.",
+    "credit": "NASA / ESA / STScI (PID 17580) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17580",
+    "img": "hubble_emerald/img/ngc4102_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/ngc4102_emerald_thumb.jpg"
   }
 ]

@@ -712,5 +712,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=13361",
     "img": "hubble_emerald/img/m101_hii_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/m101_hii_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-043",
+    "name": "Rosette Nebula (2025) — Dark Pillars & Emerald [O III]",
+    "target": "ROSETTE-NEBULA",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "17856",
+    "constellation": "Monoceros",
+    "distance": "≈5,200 ly",
+    "wavelengths": "F658N · F502N [O III] · F656N",
+    "exposure": "F502N [O III] 2,400 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Brand-new 2025 WFC3/UVIS narrowband frame (11,700 s total): towering dark molecular pillars silhouetted against glowing emerald-mint [O III] and rose-crimson Hα ridges.",
+    "credit": "NASA / ESA / STScI (PID 17856) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17856",
+    "img": "hubble_emerald/img/rosette_nebula_2025_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/rosette_nebula_2025_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-044",
+    "name": "Orion Nebula (M42 Inner) — Emerald Veils & Proplyd",
+    "target": "ORION-INNER",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12543",
+    "constellation": "Orion",
+    "distance": "≈1,344 ly",
+    "wavelengths": "F656N · F502N [O III] · F487N",
+    "exposure": "F502N [O III] 696 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Inner M42 ionized cavity draped in luminous jade-emerald [O III] curtains, featuring a tiny silhouetted protoplanetary disk (proplyd) along the upper shock edge.",
+    "credit": "NASA / ESA / STScI (PID 12543) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=12543",
+    "img": "hubble_emerald/img/orion_inner_m42_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/orion_inner_m42_emerald_thumb.jpg"
   }
 ]

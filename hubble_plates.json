@@ -1006,5 +1006,41 @@
     "note": "Clean matched-grid 3-band ACS/WFC blank-sky parallel field paired with Pandora's Cluster (99.9% zero-wedge, zero ghosts): hundreds of golden ellipticals, sapphire spirals, and high-redshift ruby galaxies across deep obsidian space.",
     "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0) · OURANOS IRIS",
     "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/abell2744/images/hst/v1.0/"
+  },
+  {
+    "plate": "H-057",
+    "slug": "hubble_57_macs0416_parallel_ir",
+    "name": "MACS J0416 Parallel Field (4-Band WFC3/IR Deep Sky)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST WFC3/IR",
+    "pid": "13496 (HFF)",
+    "constellation": "Eridanus",
+    "distance": "z ≈ 0.5–8+ (~5–13.0 Gly lookback)",
+    "wavelengths": "F105W / F125W / F140W / F160W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_57_macs0416_parallel_ir.jpg",
+    "thumb": "thumbs/hubble/hubble_57_macs0416_parallel_ir.jpg",
+    "note": "Clean 4-band near-infrared blank-sky parallel field beside the Christmas Tree Cluster (100% zero-wedge, lower-right ghost cropped): a crisp golden face-on spiral galaxy, prismatic 4-point diffraction star, and hundreds of distant amber and ruby galaxies across obsidian space.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/macs0416/images/hst/v1.0/"
+  },
+  {
+    "plate": "H-058",
+    "slug": "hubble_58_macs1149_parallel_ir",
+    "name": "MACS J1149 Parallel Field (4-Band WFC3/IR Background-Corrected)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST WFC3/IR",
+    "pid": "13504 (HFF)",
+    "constellation": "Leo",
+    "distance": "z ≈ 0.5–8+ (~5–13.0 Gly lookback)",
+    "wavelengths": "F105W / F125W / F140W / F160W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0-epoch2",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_58_macs1149_parallel_ir.jpg",
+    "thumb": "thumbs/hubble/hubble_58_macs1149_parallel_ir.jpg",
+    "note": "Background-corrected 4-band near-infrared parallel field paired with MACS J1149 (100% zero-wedge, clean obsidian borders): a luminous lavender-blue spiral/irregular galaxy, razor-sharp edge-on spiral, prismatic golden foreground star, and dense field of receding galaxies.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/macs1149/images/hst/v1.0-epoch2/"
   }
 ]

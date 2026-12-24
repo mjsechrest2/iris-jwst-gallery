@@ -627,5 +627,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17500",
     "img": "hubble_emerald/img/crab_p6_2024_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/crab_p6_2024_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-038",
+    "name": "NGC 6960 (Veil Nebula) — Braided Emerald & Magenta Shock",
+    "target": "NGC-6960-VEIL",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "14056",
+    "constellation": "Cygnus",
+    "distance": "≈2,400 ly",
+    "wavelengths": "F657N · F502N [O III] · F673N",
+    "exposure": "F502N [O III] 2,850 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Razor-sharp braided emerald [O III] and crimson-magenta Hα/[S II] supernova shock ribbons sweeping across the western Veil Nebula remnant.",
+    "credit": "NASA / ESA / STScI (PID 14056) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=14056",
+    "img": "hubble_emerald/img/ngc6960_veil_nebula_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/ngc6960_veil_nebula_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-039",
+    "name": "NGC 5189 — 8,400 s Emerald Spiral Planetary Nebula",
+    "target": "NGC-5189",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12812",
+    "constellation": "Musca",
+    "distance": "≈1,780 ly",
+    "wavelengths": "F657N · F502N [O III] · F673N",
+    "exposure": "F502N [O III] 8,400 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Flagship 8,400-second [O III] exposure capturing the intricate S-shaped emerald-and-jade shock fronts and rose-magenta outer knots of NGC 5189.",
+    "credit": "NASA / ESA / STScI (PID 12812) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=12812",
+    "img": "hubble_emerald/img/ngc5189_spiral_pn_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/ngc5189_spiral_pn_emerald_thumb.jpg"
   }
 ]

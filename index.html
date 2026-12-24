@@ -1009,7 +1009,7 @@ let visibleCount = pageSize;
 let idx = 0;
 let lbIdx = 0;
 
-const ASSET_V = "20261223z"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
+const ASSET_V = "20261224n"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
 const totalEl = document.getElementById("totalCount");
 const telemetryEl = document.getElementById("telemetry");
 const catPills = document.getElementById("catPills");
@@ -1565,9 +1565,14 @@ function openHubbleModal(item) {
   if (rmClose) rmClose.focus();
 }
 
+const plateNumOf = p => {
+  const m = String(p || "").match(/\d+/);
+  return m ? Number(m[0]) : 0;
+};
+
 if (hubbleGrid) {
   hubbleGrid.innerHTML = "";
-  HUBBLE_PLATES.forEach(item => {
+  [...HUBBLE_PLATES].sort((a, b) => plateNumOf(b.plate) - plateNumOf(a.plate)).forEach(item => {
     const card = document.createElement("article");
     card.className = "roman-card";
     card.tabIndex = 0;
@@ -1608,10 +1613,10 @@ function openRomanModal(item) {
   const rmImg = document.getElementById("rmImg");
   rmImg.style.opacity = "0.25";
   rmImg.onload = () => { rmImg.style.opacity = "1"; };
-  rmImg.onerror = () => { rmImg.style.opacity = "1"; if (!rmImg.dataset.fb) { rmImg.dataset.fb = "1"; rmImg.src = item.thumb; } };
+  rmImg.onerror = () => { rmImg.style.opacity = "1"; if (!rmImg.dataset.fb) { rmImg.dataset.fb = "1"; rmImg.src = bustUrl(item.thumb); } };
   delete rmImg.dataset.fb;
   rmImg.alt = item.plate + " — " + item.name;
-  rmImg.src = item.img;
+  rmImg.src = bustUrl(item.img);
   document.getElementById("rmTitle").textContent = item.plate + " · " + item.name;
   document.getElementById("rmMeta").textContent =
     item.instrument + " · " + item.fov + " · " + item.distance + " · " + item.coords + " · " + item.wavelengths;
@@ -1637,7 +1642,8 @@ function isRomanMuseum(item) {
 function renderRomanGrid(mode) {
   if (!romanGrid) return;
   const isMuseum = (mode !== "all");
-  const list = isMuseum ? ROMAN_PLATES.filter(isRomanMuseum) : ROMAN_PLATES;
+  const baseList = isMuseum ? ROMAN_PLATES.filter(isRomanMuseum) : ROMAN_PLATES;
+  const list = [...baseList].sort((a, b) => plateNumOf(b.plate) - plateNumOf(a.plate));
   const rfMuseum = document.getElementById("rfMuseum");
   const rfAll = document.getElementById("rfAll");
   const rfNote = document.getElementById("rfNote");
@@ -1658,7 +1664,7 @@ function renderRomanGrid(mode) {
     card.innerHTML =
       `<div class="rc-img-wrap">` +
         `<span class="roman-badge">${esc(item.plate)} · ROMAN WFI</span>` +
-        `<img loading="lazy" decoding="async" src="${esc(item.thumb)}" alt="${esc(item.name)}" />` +
+        `<img loading="lazy" decoding="async" src="${esc(bustUrl(item.thumb))}" alt="${esc(item.name)}" />` +
       `</div>` +
       `<div class="rc-body">` +
         `<div class="rc-title">${esc(item.name)}</div>` +
@@ -1666,7 +1672,7 @@ function renderRomanGrid(mode) {
         `<div class="rc-note">${esc(item.note)}</div>` +
       `</div>`;
     const rImg = card.querySelector("img");
-    rImg.onerror = () => { if (!rImg.dataset.fb) { rImg.dataset.fb = "1"; rImg.src = item.img; } };
+    rImg.onerror = () => { if (!rImg.dataset.fb) { rImg.dataset.fb = "1"; rImg.src = bustUrl(item.img); } };
     card.onclick = () => openRomanModal(item);
     card.onkeydown = (e) => {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openRomanModal(item); }

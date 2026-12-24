@@ -13495,5 +13495,44 @@
     "edition": "Museum HDR · 12,626 s Deep",
     "img": "images/jwst_w55_macs0940_cluster.jpg",
     "thumb": "images/thumbs/jwst_w55_macs0940_cluster_thumb.jpg"
+  },
+  {
+    "plate": 716,
+    "label": "PLATE 716 · ABELL 2744",
+    "name": "Abell 2744 · Pandora's Cluster (62 ks)",
+    "constellation": "Sculptor",
+    "distance": "~3.5 Gly",
+    "category": "Galaxies",
+    "pid": "3516",
+    "filters": "F070W / F090W / F356W",
+    "edition": "Museum HDR · Full Dithered Mosaic",
+    "img": "images/jwst_w56_abell2744_pandora.jpg",
+    "thumb": "images/thumbs/jwst_w56_abell2744_pandora_thumb.jpg"
+  },
+  {
+    "plate": 717,
+    "label": "PLATE 717 · NGC 6397",
+    "name": "NGC 6397 · Core Globular Cluster",
+    "constellation": "Ara",
+    "distance": "7,800 ly",
+    "category": "Star Clusters",
+    "pid": "6980",
+    "filters": "F090W / F277W / F356W",
+    "edition": "Museum HDR · Zero-Gap NIRCam",
+    "img": "images/jwst_w56_ngc6397_globular.jpg",
+    "thumb": "images/thumbs/jwst_w56_ngc6397_globular_thumb.jpg"
+  },
+  {
+    "plate": 718,
+    "label": "PLATE 718 · OMEGA CENTAURI (NGC 5139)",
+    "name": "Omega Centauri (NGC 5139) · Starfield",
+    "constellation": "Centaurus",
+    "distance": "17,000 ly",
+    "category": "Star Clusters",
+    "pid": "8322",
+    "filters": "F115W / F200W / F444W",
+    "edition": "Museum HDR · Zero-Gap NIRCam",
+    "img": "images/jwst_w56_omega_cen_5139.jpg",
+    "thumb": "images/thumbs/jwst_w56_omega_cen_5139_thumb.jpg"
   }
 ]

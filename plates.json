@@ -13599,5 +13599,44 @@
     "edition": "Museum HDR · 47,671 s Deep",
     "img": "images/jwst_w58_j1120_quasar.jpg",
     "thumb": "images/thumbs/jwst_w58_j1120_quasar_thumb.jpg"
+  },
+  {
+    "plate": 725,
+    "label": "PLATE 725 · PLEIADES (M45)",
+    "name": "Pleiades (M45) · PAH Reflection Veil",
+    "constellation": "Taurus",
+    "distance": "444 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "2143",
+    "filters": "F200W / F277W / F335M",
+    "edition": "Museum HDR · 19,326 s Zero-Gap",
+    "img": "images/jwst_w59_pleiades_pah_veil.jpg",
+    "thumb": "images/thumbs/jwst_w59_pleiades_pah_veil_thumb.jpg"
+  },
+  {
+    "plate": 726,
+    "label": "PLATE 726 · XLSSC 122",
+    "name": "XLSSC 122 · z=1.98 Proto-Cluster",
+    "constellation": "Cetus",
+    "distance": "~10.4 Gly",
+    "category": "Galaxies",
+    "pid": "3950",
+    "filters": "F090W / F277W / F356W",
+    "edition": "Museum HDR · 19,326 s Deep",
+    "img": "images/jwst_w59_xlssc122_cluster.jpg",
+    "thumb": "images/thumbs/jwst_w59_xlssc122_cluster_thumb.jpg"
+  },
+  {
+    "plate": 727,
+    "label": "PLATE 727 · J0313-1806",
+    "name": "J0313-1806 · z=7.64 Quasar Field",
+    "constellation": "Eridanus",
+    "distance": "~13.1 Gly",
+    "category": "Galaxies",
+    "pid": "5221",
+    "filters": "F150W / F200W / F444W",
+    "edition": "Museum HDR · 33,756 s Deep",
+    "img": "images/jwst_w59_j0313_quasar_deep.jpg",
+    "thumb": "images/thumbs/jwst_w59_j0313_quasar_deep_thumb.jpg"
   }
 ]

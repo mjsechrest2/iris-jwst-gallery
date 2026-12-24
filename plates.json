@@ -14219,5 +14219,24 @@
     "instrument": "NIRCam",
     "exposure": "816 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 759,
+    "label": "Plate 759",
+    "name": "IRAS 14348-1447 Twin-Nucleus ULIRG Merger (NIRCam)",
+    "constellation": "Libra",
+    "distance": "~1.1 Gly",
+    "category": "Galaxies",
+    "pid": "3368",
+    "filters": "F150W · F200W · F277W · F356W",
+    "edition": "ULIRG Merger Survey · 4-Band ECC",
+    "img": "images/plate_759_iras14348_nircam.jpg",
+    "thumb": "images/plate_759_iras14348_nircam_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCam",
+    "exposure": "2,319 s",
+    "is_coord_only": false
   }
 ]

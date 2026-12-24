@@ -916,5 +916,41 @@
     "note": "6-band optical+NIR Frontier Fields epoch-2 long shot revealing a blazing golden central elliptical framed by a sweeping giant sapphire-blue gravitationally lensed arc and high-redshift red dropouts.",
     "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
     "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/abells1063/images/hst/v1.0-epoch2/"
+  },
+  {
+    "plate": "H-052",
+    "slug": "hubble_52_macs1149_hff_deep",
+    "name": "MACS J1149.5+2223 (6-Band HFF · SN Refsdal Spiral)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST ACS/WFC + WFC3/IR",
+    "pid": "13504 (HFF)",
+    "constellation": "Leo",
+    "distance": "z = 0.543 lens · z = 1.49 SN Refsdal · z ≈ 9+ lensed (~13.1 Gly)",
+    "wavelengths": "F435W / F606W / F814W / F105W / F125W / F160W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0-epoch2",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_52_macs1149_hff_deep.jpg",
+    "thumb": "thumbs/hubble/hubble_52_macs1149_hff_deep.jpg",
+    "note": "6-band optical+NIR Frontier Fields epoch-2 long shot (99.9% zero-wedge): home to the iconic multiply-imaged face-on grand-design spiral hosting Supernova Refsdal and the lensed star Icarus (z = 1.49), framed by sapphire spikes and distant ruby galaxies.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/macs1149/images/hst/v1.0-epoch2/"
+  },
+  {
+    "plate": "H-053",
+    "slug": "hubble_53_xdf_extreme_deep",
+    "name": "Hubble eXtreme Deep Field (XDF · 7-Band · 2M sec)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST ACS/WFC + WFC3/IR",
+    "pid": "HUDF / XDF HLSP v1",
+    "constellation": "Fornax",
+    "distance": "z ≈ 0.5–11 (~5–13.2 Gly lookback)",
+    "wavelengths": "F435W / F606W / F775W / F814W / F105W / F125W / F160W",
+    "exposure": "≈2,000,000 s (23 days total exposure · XDF v1)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_53_xdf_extreme_deep.jpg",
+    "thumb": "thumbs/hubble/hubble_53_xdf_extreme_deep.jpg",
+    "note": "The single deepest optical+near-IR view of the cosmos ever compiled by Hubble (100% zero-wedge crop): thousands of face-on spirals, golden ellipticals, and ruby-crimson z ≈ 6–11 proto-galaxies whose light traveled up to 13.2 billion years.",
+    "credit": "NASA / ESA / STScI / Illingworth et al. (XDF HLSP v1) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/xdf/"
   }
 ]

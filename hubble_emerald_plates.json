@@ -899,5 +899,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15953",
     "img": "hubble_emerald/img/ngc6302_butterfly_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/ngc6302_butterfly_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-054",
+    "name": "Ou4 (Giant Squid Nebula) — South Lobe [O III] Bow Shock",
+    "target": "OU4-SOUTH-LOBE",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "14780 / 15511",
+    "constellation": "Cepheus",
+    "distance": "~2,300 ly (projected within Sh2-129)",
+    "wavelengths": "F502N [O III] (dual-epoch proper-motion stack)",
+    "exposure": "9,768 s (PID 14780: 4,991 s · PID 15511: 4,777 s)",
+    "size": "1200×1200",
+    "note": "Rare deep HST archival stack of the ultra-faint Giant Squid Nebula (Ou4), discovered in 2011 by Nicolas Outters. Reprojecting and combining both proper-motion epochs (PI: N. Grosso) reveals the luminous bioluminescent [O III] south-lobe bow shock across a full, chip-gap-free obsidian field.",
+    "credit": "NASA / ESA / STScI / N. Grosso (GO-14780, GO-15511) · Processed for OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2214780%22%5D%7D%5D%7D",
+    "img": "hubble_emerald/img/he054_ou4_south_lobe.jpg",
+    "thumb": "hubble_emerald/thumbs/he054_ou4_south_lobe.jpg"
+  },
+  {
+    "plate": "HE-055",
+    "name": "PN G079.9+06.4 — Unseen Double-Shell Emerald Planetary Nebula",
+    "target": "PN G079.9+06.4",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "11657",
+    "constellation": "Cygnus",
+    "distance": "Unmeasured (compact Galactic disk PN)",
+    "wavelengths": "F502N [O III] · F350LP · F814W",
+    "exposure": "1,514 s (F502N 1,380 s · F350LP 88 s · F814W 46 s)",
+    "size": "1200×1200",
+    "note": "Unseen archival gem from the GO-11657 compact Galactic planetary nebula snapshot survey (PI: L. Stanghellini, visit ib1b67, 2009-10-02). A concentric double-shell [O III] halo glows cleanly around its central white dwarf star with zero chip-gap defects.",
+    "credit": "NASA / ESA / STScI / L. Stanghellini (GO-11657) · Processed for OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211657%22%5D%7D%5D%7D",
+    "img": "hubble_emerald/img/he055_png079_emerald.jpg",
+    "thumb": "hubble_emerald/thumbs/he055_png079_emerald.jpg"
   }
 ]

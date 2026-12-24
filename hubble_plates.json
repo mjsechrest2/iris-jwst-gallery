@@ -952,5 +952,23 @@
     "note": "The single deepest optical+near-IR view of the cosmos ever compiled by Hubble (100% zero-wedge crop): thousands of face-on spirals, golden ellipticals, and ruby-crimson z ≈ 6–11 proto-galaxies whose light traveled up to 13.2 billion years.",
     "credit": "NASA / ESA / STScI / Illingworth et al. (XDF HLSP v1) · OURANOS IRIS",
     "source_url": "https://archive.stsci.edu/pub/hlsp/xdf/"
+  },
+  {
+    "plate": "H-054",
+    "slug": "hubble_54_a370_parallel_deep",
+    "name": "Abell 370 Parallel Field (HFF Ultra-Deep Blank Sky)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST ACS/WFC",
+    "pid": "14038 (HFF)",
+    "constellation": "Cetus",
+    "distance": "z ≈ 0.5–6+ (~5–12.8 Gly lookback)",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0-epoch2",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_54_a370_parallel_deep.jpg",
+    "thumb": "thumbs/hubble/hubble_54_a370_parallel_deep.jpg",
+    "note": "Obsidian-polished blank-sky ultra-deep parallel field paired with Abell 370 (100% zero-wedge, zero WFC3/IR dead-pixel holes): thousands of sapphire spirals, golden ellipticals, and interacting crimson galaxy pairs across cosmic time.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/abell370/images/hst/v1.0-epoch2/"
   }
 ]

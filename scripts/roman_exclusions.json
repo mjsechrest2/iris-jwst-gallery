@@ -322,5 +322,10 @@
   "149p03x31y47": "Wave 52 first-light PID 1049 COSMOS (2-band F062+F158)",
   "149p03x27y38": "Wave 52 first-light PID 1049 COSMOS (2-band F062+F158)",
   "152p03x74y38": "Wave 52 first-light PID 1049 COSMOS (2-band F062+F158)",
-  "149p03x32y36": "Wave 52 first-light PID 1049 COSMOS (2-band F062+F158)"
+  "149p03x32y36": "Wave 52 first-light PID 1049 COSMOS (2-band F062+F158)",
+  "248p76x51y41": "Wave 53 deep 7-band corridor scout (248p76 / 336m09)",
+  "248p76x48y41": "Wave 53 deep 7-band corridor scout (248p76 / 336m09)",
+  "248p76x50y42": "Wave 53 deep 7-band corridor scout (248p76 / 336m09)",
+  "336m09x31y53": "Wave 53 deep 7-band corridor scout (248p76 / 336m09)",
+  "336m09x34y54": "Wave 53 deep 7-band corridor scout (248p76 / 336m09)"
 }

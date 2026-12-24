@@ -780,5 +780,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17842",
     "img": "hubble_emerald/img/sn1987a_2026_ring_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/sn1987a_2026_ring_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-047",
+    "name": "HH 80 — Emerald & Cyan Protostellar Jet Spine",
+    "target": "HH-80",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15353",
+    "constellation": "Sagittarius",
+    "distance": "≈5,500 ly",
+    "wavelengths": "F656N · F502N [O III] · F487N",
+    "exposure": "F502N [O III] 5,590 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Ultra-deep 13,920-second narrowband WFC3/UVIS mosaic (F502N 5,590 s + F487N 5,590 s + F656N 2,740 s) resolving razor-sharp electric-emerald and sapphire-cyan [O III] shock knots along the massive HH 80 protostellar jet.",
+    "credit": "NASA / ESA / STScI (PID 15353) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15353",
+    "img": "hubble_emerald/img/hh80_emerald_jet_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/hh80_emerald_jet_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-048",
+    "name": "Cygnus Loop — Braided Shockwave & Emerald [O III]",
+    "target": "CYGLOOP-NENR1",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15893",
+    "constellation": "Cygnus",
+    "distance": "≈2,400 ly",
+    "wavelengths": "F656N · F502N [O III]",
+    "exposure": "F502N [O III] 7,414 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Deep 14,828-second combined WFC3/UVIS portrait (F502N 7,414 s + F656N 7,414 s) capturing braided coral-red Hα and luminous emerald [O III] supernova blast-wave sheets racing across the Cygnus Loop.",
+    "credit": "NASA / ESA / STScI (PID 15893) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15893",
+    "img": "hubble_emerald/img/cygloop_shock_nenr1_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/cygloop_shock_nenr1_emerald_thumb.jpg"
   }
 ]

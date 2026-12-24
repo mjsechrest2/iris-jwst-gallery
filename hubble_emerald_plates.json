@@ -746,5 +746,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=12543",
     "img": "hubble_emerald/img/orion_inner_m42_emerald_1200.jpg",
     "thumb": "hubble_emerald/thumbs/orion_inner_m42_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-045",
+    "name": "Abell 30 — Born-Again Planetary Nebula [O III]",
+    "target": "ABELL-30",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12935",
+    "constellation": "Cancer",
+    "distance": "≈5,500 ly",
+    "wavelengths": "F502N [O III]",
+    "exposure": "F502N [O III] 2,500 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "Pure atomic 500.7 nm [O III] portrait of the born-again planetary nebula Abell 30: crisp hydrogen-deficient starburst knots radiating from the central star inside a delicate outer halo.",
+    "credit": "NASA / ESA / STScI (PID 12935) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=12935",
+    "img": "hubble_emerald/img/abell30_born_again_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/abell30_born_again_emerald_thumb.jpg"
+  },
+  {
+    "plate": "HE-046",
+    "name": "SN 1987A (Feb 2026) — Equatorial Ring & [O III]",
+    "target": "SN-1987A",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "17842",
+    "constellation": "Dorado (LMC)",
+    "distance": "≈168,000 ly",
+    "wavelengths": "F657N · F502N [O III]",
+    "exposure": "F502N [O III] 2,304 s",
+    "size": "1200×1200 px (Obsidian HDR, native frame)",
+    "note": "February 2026 WFC3/UVIS monitoring epoch (4,608 s combined F502N + F657N) resolving SN 1987A's shock-excited equatorial ring and knots against a clean obsidian LMC field.",
+    "credit": "NASA / ESA / STScI (PID 17842) · IRIS Emerald Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=17842",
+    "img": "hubble_emerald/img/sn1987a_2026_ring_emerald_1200.jpg",
+    "thumb": "hubble_emerald/thumbs/sn1987a_2026_ring_emerald_thumb.jpg"
   }
 ]

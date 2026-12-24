@@ -14010,5 +14010,43 @@
     "instrument": "NIRCam",
     "exposure": "816 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 748,
+    "label": "Plate 748",
+    "name": "NGC 1546 Dusty Inclined Spiral (NIRCam)",
+    "constellation": "Dorado",
+    "distance": "~52 Mly",
+    "category": "Galaxies",
+    "pid": "3707",
+    "filters": "F150W · F300M · F335M",
+    "edition": "PHANGS-JWST Cycle 2 · Clean 3-Band ECC",
+    "img": "images/plate_748_ngc1546_nircam.jpg",
+    "thumb": "images/plate_748_ngc1546_nircam_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCam",
+    "exposure": "816 s",
+    "is_coord_only": false
+  },
+  {
+    "plate": 749,
+    "label": "Plate 749",
+    "name": "NGC 4457 Asymmetric Starburst Arc (NIRCam)",
+    "constellation": "Virgo",
+    "distance": "~71 Mly",
+    "category": "Galaxies",
+    "pid": "3707",
+    "filters": "F150W · F300M · F335M",
+    "edition": "PHANGS-JWST Cycle 2 · Clean 3-Band ECC",
+    "img": "images/plate_749_ngc4457_nircam.jpg",
+    "thumb": "images/plate_749_ngc4457_nircam_thumb.jpg",
+    "size": "1400×1400",
+    "band": "NIRCam",
+    "pure_band": "NIRCam",
+    "instrument": "NIRCam",
+    "exposure": "816 s",
+    "is_coord_only": false
   }
 ]

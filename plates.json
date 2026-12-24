@@ -13534,5 +13534,44 @@
     "edition": "Museum HDR · Zero-Gap NIRCam",
     "img": "images/jwst_w56_omega_cen_5139.jpg",
     "thumb": "images/thumbs/jwst_w56_omega_cen_5139_thumb.jpg"
+  },
+  {
+    "plate": 719,
+    "label": "PLATE 719 · GALACTIC CENTER",
+    "name": "Galactic Center · Cloud F Infrared Core",
+    "constellation": "Sagittarius",
+    "distance": "26,000 ly",
+    "category": "Nebulae & Star Formation",
+    "pid": "2092",
+    "filters": "F150W2;F162M / F360M / F480M",
+    "edition": "Museum HDR · Zero-Gap NIRCam",
+    "img": "images/jwst_w57_cloud_f_gc.jpg",
+    "thumb": "images/thumbs/jwst_w57_cloud_f_gc_thumb.jpg"
+  },
+  {
+    "plate": 720,
+    "label": "PLATE 720 · SPT 0346-52",
+    "name": "SPT 0346-52 · z=5.66 Lensed Field",
+    "constellation": "Horologium",
+    "distance": "~12.7 Gly",
+    "category": "Galaxies",
+    "pid": "1864",
+    "filters": "F200W / F356W / F444W",
+    "edition": "Museum HDR · Zero-Gap NIRCam",
+    "img": "images/jwst_w57_spt0346_52_lens.jpg",
+    "thumb": "images/thumbs/jwst_w57_spt0346_52_lens_thumb.jpg"
+  },
+  {
+    "plate": 721,
+    "label": "PLATE 721 · ULAS J1342+0928",
+    "name": "ULAS J1342+0928 · z=7.54 Quasar Field",
+    "constellation": "Boötes",
+    "distance": "~13.1 Gly",
+    "category": "Galaxies",
+    "pid": "5911",
+    "filters": "F090W / F200W / F430M",
+    "edition": "Museum HDR · 26,412 s Deep",
+    "img": "images/jwst_w57_qso_j1342_deep.jpg",
+    "thumb": "images/thumbs/jwst_w57_qso_j1342_deep_thumb.jpg"
   }
 ]

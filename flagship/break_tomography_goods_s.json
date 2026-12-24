@@ -1,0 +1,70 @@
+{
+  "method": "Chromatic Break-Tomography (5-technique pipeline: strict dropout veto + chi2 5-band LW stack + cross-PID/medium-band/visual interloper killing + blue-to-red centroid shift vector)",
+  "field": "GOODS-S (JADES PID 1210 + JOF PID 3215, 80.2 h total, 2,472 blind chi2>=6.5 detections)",
+  "verified_survivor": {
+    "id": "BT-02",
+    "ra_deg": 53.09116,
+    "dec_deg": -27.85259,
+    "j2000": "03h 32m 21.88s, -27d 51m 09.32s",
+    "f200w_neighborhood_valid_pct": 100.0,
+    "sed_ap_r3px": {
+      "F200W": {
+        "snr": -5.3,
+        "peak_sigma": 0.4,
+        "ab_mag": ">31.0"
+      },
+      "F277W": {
+        "snr": 3.0,
+        "peak_sigma": 3.1,
+        "ab_mag": 31.22
+      },
+      "F335M": {
+        "snr": 6.2,
+        "peak_sigma": 2.5,
+        "ab_mag": 30.24
+      },
+      "F356W": {
+        "snr": 10.1,
+        "peak_sigma": 7.3,
+        "ab_mag": 29.9
+      },
+      "F410M": {
+        "snr": 25.5,
+        "peak_sigma": 15.2,
+        "ab_mag": 28.54
+      },
+      "F444W": {
+        "snr": 36.1,
+        "peak_sigma": 20.3,
+        "ab_mag": 28.29
+      }
+    },
+    "classification": "Monotonic >2.9 mag extreme-red F200W-dropout (confirmed across independent PID 1210 + PID 3215). Photometric degeneracy: dusty/quiescent HST-dark galaxy or Little Red Dot (z~4-10) vs ultra-high-z Lyman-break candidate. Needs NIRSpec spectroscopy for redshift confirmation."
+  },
+  "rejected_or_flagged": [
+    {
+      "id": "BT-03",
+      "reason": "F200W diagonal chip-gap edge"
+    },
+    {
+      "id": "BT-04",
+      "reason": "F200W diagonal chip-gap edge"
+    },
+    {
+      "id": "BT-05",
+      "reason": "Single-band F410M spike (44.9 sigma vs ~13 sigma continuum) \u2014 cosmic-ray/emission-line interloper"
+    },
+    {
+      "id": "BT-06",
+      "reason": "Single-band F356W double-knot spike (33.2 sigma vs ~10-14 sigma continuum)"
+    },
+    {
+      "id": "BT-08",
+      "reason": "Single-band F410M spike (21.6 sigma vs ~7-9 sigma continuum)"
+    },
+    {
+      "id": "BT-10",
+      "reason": "Single-band F356W knot superposed on foreground extended galaxy (36.6 sigma vs ~4-10 sigma)"
+    }
+  ]
+}

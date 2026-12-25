@@ -168,5 +168,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=6117",
     "img": "hubble_amber/img/ha010_ngc3242_fliers_900.jpg",
     "thumb": "hubble_amber/thumbs/ha010_ngc3242_fliers_thumb.jpg"
+  },
+  {
+    "plate": "HA-011",
+    "name": "NGC 7027 — Molten Young Planetary Nebula in [O I]",
+    "target": "NGC7027",
+    "instrument": "HST WFPC2",
+    "pid": "11122",
+    "constellation": "Cygnus",
+    "distance": "≈3,000 ly",
+    "wavelengths": "F631N ([O I] 630.0 nm)",
+    "exposure": "400 s (UA010404M despiked PC1)",
+    "size": "≈430×415 px PC1 crop · clean sky",
+    "note": "One of the youngest, hottest, and most luminous planetary nebulae known, caught in intense neutral oxygen [O I] 630.0 nm emission tracing dense shocked gas sculpted by fast central-star winds.",
+    "credit": "NASA / ESA / STScI (GO-11122) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=11122",
+    "img": "hubble_amber/img/ha011_ngc7027_f631n_900.jpg",
+    "thumb": "hubble_amber/thumbs/ha011_ngc7027_f631n_thumb.jpg"
+  },
+  {
+    "plate": "HA-012",
+    "name": "HL Tau — Protostellar [O I] Crescent Cavity",
+    "target": "HLTAU",
+    "instrument": "HST WFPC2",
+    "pid": "5472",
+    "constellation": "Taurus",
+    "distance": "≈450 ly",
+    "wavelengths": "F631N ([O I] 630.0 nm)",
+    "exposure": "1,800 s (2×900 s min-stacked PC1)",
+    "size": "≈270×270 px tight PC1 crop · zero cosmic rays",
+    "note": "Young T Tauri protostar framed in a tight, zero-cosmic-ray [O I] 630.0 nm stack highlighting its luminous copper-amber bipolar outflow cavity and dusty crescent envelope.",
+    "credit": "NASA / ESA / STScI (GO-5472) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=5472",
+    "img": "hubble_amber/img/ha012_hltau_f631n_900.jpg",
+    "thumb": "hubble_amber/thumbs/ha012_hltau_f631n_thumb.jpg"
   }
 ]

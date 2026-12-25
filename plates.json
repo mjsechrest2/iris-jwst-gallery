@@ -14656,5 +14656,24 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "2,061 s (F212N 1,031 s · F480M 1,031 s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 782,
+    "label": "Plate 782",
+    "name": "The Brick Field (GC_85) — Infrared-Dark Cloud & Twin Amber H II Knots (Galactic Center)",
+    "constellation": "Sagittarius",
+    "distance": "~26,000 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "10678",
+    "filters": "F212N / F480M (H2 & Warm Dust)",
+    "edition": "MAST L3 · Cycle 5 Sep 2026 Zero-Gap Jewel (99.80% valid)",
+    "img": "images/plate_782.jpg",
+    "thumb": "thumbs/plate_782.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "2,061 s (F212N 1,031 s · F480M 1,031 s)",
+    "is_coord_only": false
   }
 ]

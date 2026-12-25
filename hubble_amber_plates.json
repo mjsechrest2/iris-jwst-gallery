@@ -202,5 +202,22 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=5472",
     "img": "hubble_amber/img/ha012_hltau_f631n_900.jpg",
     "thumb": "hubble_amber/thumbs/ha012_hltau_f631n_thumb.jpg"
+  },
+  {
+    "plate": "HA-013",
+    "name": "Mz 3 (Ant Nebula) — Bipolar [O I] 630.0 nm Twin Lobes",
+    "target": "MZ-3",
+    "instrument": "HST WFPC2",
+    "pid": "6856",
+    "constellation": "Norma",
+    "distance": "≈8,000 ly (est.)",
+    "wavelengths": "F631N ([O I] 630.0 nm)",
+    "exposure": "800 s (2×400 s min-stacked WF3)",
+    "size": "≈318×318 px WF3 crop · seam-trimmed, zero CRs",
+    "note": "Symbiotic-like bipolar planetary nebula captured on WFPC2 Wide Field chip 3 in pure neutral oxygen [O I] 630.0 nm, tracing both hollow copper-amber expanding lobes flanking the glowing central core.",
+    "credit": "NASA / ESA / STScI (GO-6856) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=6856",
+    "img": "hubble_amber/img/ha013_mz3_f631n_900.jpg",
+    "thumb": "hubble_amber/thumbs/ha013_mz3_f631n_thumb.jpg"
   }
 ]

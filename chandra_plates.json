@@ -47436,5 +47436,3031 @@
         "blend": "normal"
       }
     ]
+  },
+  {
+    "plate": "CH-401",
+    "id": "ch401_crab_5band",
+    "name": "Crab Nebula — 5-Band Full Spectrum (Radio + IR + Opt + UV + X-Ray TIF)",
+    "short_name": "Crab · 5-Band Master",
+    "target": "Messier 1 (Crab Nebula)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra · XMM UV · Hubble · Spitzer · VLA",
+    "obs_ids": "769–773, 1994–2001, 4607 (+48 obs)",
+    "exposure": "25 h 28 m · 5290×5290 5-band TIF",
+    "constellation": "Taurus",
+    "coords": "RA 05h 34m 32s · Dec +22° 00′ 52.0″",
+    "distance": "≈6,500 ly",
+    "scale": "5 arcmin (9.5 ly across)",
+    "wavelengths": "X-ray · UV · Optical · Infrared · Radio (5-Band!)",
+    "release_date": "2017-05-10",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "First 5-band museum plate in the entire Chandra wing! Mastered from five aligned 5290×5290 uncompressed TIF layers spanning radio waves through X-rays.",
+    "credit": "X-ray: NASA/CXC/SAO; Opt: NASA/STScI; IR: Spitzer; Radio: NSF/NRAO/VLA; UV: ESA/XMM-Newton",
+    "source_url": "https://chandra.harvard.edu/photo/2017/crab/",
+    "img": "chandra/img/ch401_crab_5band_museum.jpg",
+    "thumb": "chandra/thumbs/ch401_crab_5band_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "radio",
+        "label": "VLA Radio Halo",
+        "band": "Radio",
+        "src": "chandra/layers/ch401_crab_5band_radio.jpg",
+        "defaultOpacity": 0.78,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ef4444"
+      },
+      {
+        "id": "ir",
+        "label": "Spitzer IR Dust",
+        "band": "Infrared",
+        "src": "chandra/layers/ch401_crab_5band_ir.jpg",
+        "defaultOpacity": 0.72,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "opt",
+        "label": "Hubble Optical Web",
+        "band": "Optical",
+        "src": "chandra/layers/ch401_crab_5band_opt.jpg",
+        "defaultOpacity": 0.8,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "uv",
+        "label": "XMM Ultraviolet",
+        "band": "UV",
+        "src": "chandra/layers/ch401_crab_5band_uv.jpg",
+        "defaultOpacity": 0.76,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#60a5fa"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Pulsar Torus",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch401_crab_5band_xray.jpg",
+        "defaultOpacity": 0.96,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "radio": 0.78,
+          "ir": 0.72,
+          "opt": 0.8,
+          "uv": 0.76,
+          "xray": 0.96
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "radio": 0.1,
+          "ir": 0.1,
+          "opt": 0.1,
+          "uv": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "radio": 0.85,
+          "ir": 0.85,
+          "opt": 0.85,
+          "uv": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "radio": 0.9,
+          "ir": 0.9,
+          "opt": 0.9,
+          "uv": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Radio Only",
+        "layers": {
+          "radio": 1.0,
+          "ir": 0.0,
+          "opt": 0.0,
+          "uv": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-402",
+    "id": "ch402_cw_ngc3324",
+    "name": "Cosmic Cliffs (NGC 3324) — JWST + Chandra 14.5K (721 MB TIF)",
+    "short_name": "Cosmic Cliffs · 14.5K",
+    "target": "NGC 3324 (Carina Edge)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · JWST NIRCam",
+    "obs_ids": "13613 (Oct 8, 2012)",
+    "exposure": "19 h 08 m · 14,575×8,441 TIF",
+    "constellation": "Carina",
+    "coords": "RA 10h 36m 48.0s · Dec −58° 37′ 35.0″",
+    "distance": "≈7,600 ly",
+    "scale": "Carina Cosmic Cliffs ridge",
+    "wavelengths": "X-ray (young blazing stars) · JWST NIRCam infrared",
+    "release_date": "2022-10-04",
+    "size": "1600×927 px (Obsidian HDR Master)",
+    "note": "Largest raw TIFF master pair in the entire archive—14,575×8,441 px (721 MB raw!): Chandra's penetrating X-rays reveal dozens of fiercely flaring newborn stars buried inside JWST's towering Cosmic Cliffs.",
+    "credit": "X-ray: NASA/CXC/SAO; IR (Webb): NASA/ESA/CSA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2022/chandrawebb/",
+    "img": "chandra/img/ch402_cw_ngc3324_museum.jpg",
+    "thumb": "chandra/thumbs/ch402_cw_ngc3324_thumb.jpg",
+    "aspect": "1600 / 927",
+    "layers": [
+      {
+        "id": "ir",
+        "label": "JWST Cosmic Cliffs",
+        "band": "Infrared",
+        "src": "chandra/layers/ch402_cw_ngc3324_ir.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Young Stars",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch402_cw_ngc3324_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "ir": 0.94,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "ir": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "ir": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "ir": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Infrared Only",
+        "layers": {
+          "ir": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-403",
+    "id": "ch403_casa_gm",
+    "name": "Cassiopeia A \"Green Monster\" — JWST + Chandra 4.2K Remaster (2024 TIF)",
+    "short_name": "Cas A · Green Monster",
+    "target": "Cassiopeia A (Cas A)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · JWST MIRI",
+    "obs_ids": "9 obs (Feb–May 2004)",
+    "exposure": "277 h 58 m · 4200×3395 TIF",
+    "constellation": "Cassiopeia",
+    "coords": "RA 23h 23m 26.7s · Dec +58° 49′ 03.0″",
+    "distance": "≈11,000 ly",
+    "scale": "Supernova debris ring + Green Monster",
+    "wavelengths": "X-ray (278 h Chandra) · JWST MIRI infrared",
+    "release_date": "2024-01-08",
+    "size": "1600×1293 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 4200×3395 TIFs: uniting JWST's eerie 'Green Monster' wall of debris with 278 hours of Chandra X-rays to decode the bullet-riddled aftermath of Cas A's explosion.",
+    "credit": "X-ray: NASA/CXC/SAO; IR: NASA/ESA/CSA/STScI/Milisavljevic et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2024/casa/",
+    "img": "chandra/img/ch403_casa_gm_museum.jpg",
+    "thumb": "chandra/thumbs/ch403_casa_gm_thumb.jpg",
+    "aspect": "1600 / 1293",
+    "layers": [
+      {
+        "id": "ir",
+        "label": "JWST Green Monster",
+        "band": "Infrared",
+        "src": "chandra/layers/ch403_casa_gm_ir.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#34d399"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Blast (278h)",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch403_casa_gm_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "ir": 0.92,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "ir": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "ir": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "ir": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Infrared Only",
+        "layers": {
+          "ir": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-404",
+    "id": "ch404_elgordo",
+    "name": "\"El Gordo\" Galaxy Cluster — JWST + Chandra 4.4K Collision (2023 TIF)",
+    "short_name": "El Gordo · JWST+CXC",
+    "target": "ACT-CL J0102−4915 (El Gordo)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · JWST NIRCam",
+    "obs_ids": "3 obs (Jan 2011 – Feb 2012)",
+    "exposure": "4393×4397 uncompressed TIF",
+    "constellation": "Phoenix",
+    "coords": "RA 01h 02m 52.5s · Dec −49° 14′ 58.0″",
+    "distance": "≈9.7 Gly",
+    "scale": "Titanic colliding cluster pair",
+    "wavelengths": "X-ray (Chandra shock tail) · JWST NIRCam",
+    "release_date": "2023-08-02",
+    "size": "1599×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 4393×4397 TIFs: a titanic pair of galaxy clusters weighing 2 million billion suns caught smashing together nearly 10 billion years ago, warping distant galaxies into JWST arcs.",
+    "credit": "X-ray: NASA/CXC/Rutgers/J. Hughes et al.; IR: NASA/ESA/CSA/JWST",
+    "source_url": "https://chandra.harvard.edu/photo/2023/elgordo/",
+    "img": "chandra/img/ch404_elgordo_museum.jpg",
+    "thumb": "chandra/thumbs/ch404_elgordo_thumb.jpg",
+    "aspect": "1599 / 1600",
+    "layers": [
+      {
+        "id": "ir",
+        "label": "JWST Lensed Arcs",
+        "band": "Infrared",
+        "src": "chandra/layers/ch404_elgordo_ir.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Shock Tail",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch404_elgordo_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "ir": 0.92,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "ir": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "ir": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "ir": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Infrared Only",
+        "layers": {
+          "ir": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-405",
+    "id": "ch405_cena_ixpe",
+    "name": "Centaurus A — Chandra + IXPE Polarized Jet (3-Band 228 MB TIF)",
+    "short_name": "Cen A · IXPE 3-Band",
+    "target": "Centaurus A (NGC 5128)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · IXPE · ESO/WFI Optical",
+    "obs_ids": "2978, 3965, 7797 (+10 obs)",
+    "exposure": "225 h 41 m · 3600×3600 3-band TIF",
+    "constellation": "Centaurus",
+    "coords": "RA 13h 25m 27.6s · Dec −43° 01′ 08.8″",
+    "distance": "≈12 Mly",
+    "scale": "Dust-lane elliptical + jet",
+    "wavelengths": "X-ray (Chandra+IXPE polarized) · ESO/WFI Optical",
+    "release_date": "2023-05-02",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 3-band TIFs (228 MB raw!): Chandra maps the blazing jet erupting from Cen A's black hole while IXPE reveals the polarized X-ray magnetic glow inside.",
+    "credit": "X-ray: NASA/MSFC/IXPE, NASA/CXC/SAO; Optical: ESO/WFI",
+    "source_url": "https://chandra.harvard.edu/photo/2023/cena/",
+    "img": "chandra/img/ch405_cena_ixpe_museum.jpg",
+    "thumb": "chandra/thumbs/ch405_cena_ixpe_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "ESO/WFI Dust Lane",
+        "band": "Optical",
+        "src": "chandra/layers/ch405_cena_ixpe_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "ixpe",
+        "label": "IXPE Polarized Glow",
+        "band": "X-Ray Pol.",
+        "src": "chandra/layers/ch405_cena_ixpe_ixpe.jpg",
+        "defaultOpacity": 0.8,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#c084fc"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Jet (226h)",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch405_cena_ixpe_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "ixpe": 0.8,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "ixpe": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "ixpe": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "ixpe": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "ixpe": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-406",
+    "id": "ch406_tycho_ixpe",
+    "name": "Tycho's SNR (SN 1572) — Chandra + IXPE Magnetic Remaster (3-Band TIF)",
+    "short_name": "Tycho · IXPE 3-Band",
+    "target": "Tycho SNR (SN 1572)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · IXPE · DSS Optical",
+    "obs_ids": "115, 3837, 7539, 8551 (+14 obs)",
+    "exposure": "336 h 02 m (14 days) · 2502×1878 TIF",
+    "constellation": "Cassiopeia",
+    "coords": "RA 00h 25m 17s · Dec +64° 08′ 37″",
+    "distance": "≈8,000 ly",
+    "scale": "Expanding Type Ia remnant",
+    "wavelengths": "X-ray (Chandra+IXPE polarized) · DSS Optical",
+    "release_date": "2023-02-28",
+    "size": "1600×1201 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2502×1878 3-band TIFs uniting 14 days of Chandra data with IXPE's polarized X-ray map—unlocking how cosmic rays get accelerated in Tycho's ferocious shock front.",
+    "credit": "X-ray: NASA/ASI/MSFC/INAF (IXPE), NASA/CXC/RIKEN & GSFC (Chandra); Optical: DSS",
+    "source_url": "https://chandra.harvard.edu/photo/2023/tycho/",
+    "img": "chandra/img/ch406_tycho_ixpe_museum.jpg",
+    "thumb": "chandra/thumbs/ch406_tycho_ixpe_thumb.jpg",
+    "aspect": "1600 / 1201",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "DSS Starfield",
+        "band": "Optical",
+        "src": "chandra/layers/ch406_tycho_ixpe_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "ixpe",
+        "label": "IXPE Polarized Rim",
+        "band": "X-Ray Pol.",
+        "src": "chandra/layers/ch406_tycho_ixpe_ixpe.jpg",
+        "defaultOpacity": 0.84,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#c084fc"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra SNR (336h)",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch406_tycho_ixpe_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "ixpe": 0.84,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "ixpe": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "ixpe": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "ixpe": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "ixpe": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-407",
+    "id": "ch407_sn1006_ixpe",
+    "name": "SN 1006 — Chandra + IXPE + Spitzer 3K Remaster (3-Band TIF)",
+    "short_name": "SN 1006 · IXPE 3-Band",
+    "target": "SN 1006",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · IXPE · Spitzer IR",
+    "obs_ids": "732, 1959, 3838, 4385–4394 (+24 obs)",
+    "exposure": "248 h (10.3 days) · 3012×3000 TIF",
+    "constellation": "Lupus",
+    "coords": "RA 15h 02m 50.88s · Dec −41° 55′ 24.8″",
+    "distance": "≈7,200 ly",
+    "scale": "Brightest supernova in recorded history",
+    "wavelengths": "X-ray (Chandra+IXPE) · Spitzer Infrared",
+    "release_date": "2023-10-26",
+    "size": "1600×1594 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3012×3000 3-band TIFs: untangling the fierce magnetic field lines inside the twin polar arcs of the brightest star explosion ever recorded by humans (AD 1006).",
+    "credit": "X-ray: NASA/CXC (Chandra), NASA/MSFC/Nanjing Univ. (IXPE); IR: Spitzer",
+    "source_url": "https://chandra.harvard.edu/photo/2023/sn1006/",
+    "img": "chandra/img/ch407_sn1006_ixpe_museum.jpg",
+    "thumb": "chandra/thumbs/ch407_sn1006_ixpe_thumb.jpg",
+    "aspect": "1600 / 1594",
+    "layers": [
+      {
+        "id": "ir",
+        "label": "Spitzer IR Rim",
+        "band": "Infrared",
+        "src": "chandra/layers/ch407_sn1006_ixpe_ir.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "ixpe",
+        "label": "IXPE Polarized Arcs",
+        "band": "X-Ray Pol.",
+        "src": "chandra/layers/ch407_sn1006_ixpe_ixpe.jpg",
+        "defaultOpacity": 0.84,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#c084fc"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Shell (248h)",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch407_sn1006_ixpe_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "ir": 0.9,
+          "ixpe": 0.84,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "ir": 0.1,
+          "ixpe": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "ir": 0.85,
+          "ixpe": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "ir": 0.9,
+          "ixpe": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Infrared Only",
+        "layers": {
+          "ir": 1.0,
+          "ixpe": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-408",
+    "id": "ch408_smacs0723",
+    "name": "SMACS J0723 — Webb's First Deep Field + Chandra X-Rays (TIF)",
+    "short_name": "SMACS 0723 · JWST+CXC",
+    "target": "SMACS J0723.3−7327",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · JWST NIRCam",
+    "obs_ids": "15296 (Apr 14, 2014)",
+    "exposure": "5 h 30 m · 1959×2000 TIF",
+    "constellation": "Volans",
+    "coords": "RA 07h 23m 19.5s · Dec −73° 27′ 15.6″",
+    "distance": "≈4.6 Gly (lens cluster)",
+    "scale": "Gravitationally lensed deep field",
+    "wavelengths": "X-ray (superheated cluster halo) · JWST NIRCam",
+    "release_date": "2022-10-04",
+    "size": "1567×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed TIFs pairing JWST's historic first deep field with Chandra's diffuse sapphire X-ray portrait of the 4.6-billion-light-year cluster gas doing the gravitational lensing.",
+    "credit": "X-ray: NASA/CXC/SAO; IR (Webb): NASA/ESA/CSA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2022/chandrawebb/",
+    "img": "chandra/img/ch408_smacs0723_museum.jpg",
+    "thumb": "chandra/thumbs/ch408_smacs0723_thumb.jpg",
+    "aspect": "1567 / 1600",
+    "layers": [
+      {
+        "id": "ir",
+        "label": "JWST Lensed Arcs",
+        "band": "Infrared",
+        "src": "chandra/layers/ch408_smacs0723_ir.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Cluster Halo",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch408_smacs0723_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "ir": 0.92,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "ir": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "ir": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "ir": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Infrared Only",
+        "layers": {
+          "ir": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-409",
+    "id": "ch409_gcenter_21",
+    "name": "Galactic Center Magnetized Threads — MeerKAT + 1,555 h Chandra (344 MB TIF)",
+    "short_name": "GC Threads · 1,555h",
+    "target": "Milky Way Central Threads",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · MeerKAT Radio",
+    "obs_ids": "370 obs (1999–2019)",
+    "exposure": "1,555 h 26 m (64.8 days!) · 3600×6982 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 23.5s · Dec −29° 02′ 00.1″",
+    "distance": "≈26,000 ly",
+    "scale": "2.2° × 4.2° (1,000 × 2,000 ly)",
+    "wavelengths": "X-ray (1,555 h Chandra) · MeerKAT Radio filaments",
+    "release_date": "2021-05-27",
+    "size": "825×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from gargantuan 3600×6982 uncompressed TIFs (344 MB raw!): 370 Chandra observations woven across MeerKAT's crimson magnetized harp strings arching 1,000 light-years above the Galactic plane.",
+    "credit": "X-ray: NASA/CXC/UMass/Q.D. Wang; Radio: NRF/SARAO/MeerKAT",
+    "source_url": "https://chandra.harvard.edu/photo/2021/gcenter/",
+    "img": "chandra/img/ch409_gcenter_21_museum.jpg",
+    "thumb": "chandra/thumbs/ch409_gcenter_21_thumb.jpg",
+    "aspect": "825 / 1600",
+    "layers": [
+      {
+        "id": "radio",
+        "label": "MeerKAT Radio Threads",
+        "band": "Radio",
+        "src": "chandra/layers/ch409_gcenter_21_radio.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra 1,555h Plumes",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch409_gcenter_21_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "radio": 0.9,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "radio": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "radio": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "radio": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Radio Only",
+        "layers": {
+          "radio": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-410",
+    "id": "ch410_g017",
+    "name": "G0.17−0.41 — Twisted Magnetic Harp Filament (MeerKAT + CXC TIF)",
+    "short_name": "G0.17−0.41 · Harp",
+    "target": "G0.17−0.41",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · MeerKAT Radio",
+    "obs_ids": "21581–21628 (+archive)",
+    "exposure": "2400×2400 uncompressed TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 47m · Dec −29° 00′ (GC)",
+    "distance": "≈26,000 ly",
+    "scale": "20-ly intertwined magnetic thread",
+    "wavelengths": "X-ray (reconnection glow) · MeerKAT Radio",
+    "release_date": "2021-05-27",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2400×2400 TIFs: a blazing 20-light-year X-ray + radio thread caught undergoing violent magnetic reconnection near the heart of the Milky Way.",
+    "credit": "X-ray: NASA/CXC/UMass/Q.D. Wang; Radio: NRF/SARAO/MeerKAT",
+    "source_url": "https://chandra.harvard.edu/photo/2021/gcenter/",
+    "img": "chandra/img/ch410_g017_museum.jpg",
+    "thumb": "chandra/thumbs/ch410_g017_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "radio",
+        "label": "MeerKAT Filaments",
+        "band": "Radio",
+        "src": "chandra/layers/ch410_g017_radio.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra X-Ray Strand",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch410_g017_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "radio": 0.92,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "radio": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "radio": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "radio": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Radio Only",
+        "layers": {
+          "radio": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-411",
+    "id": "ch411_s8_jelly",
+    "name": "Jellyfish Nebula (IC 443) — Sonification 3-Band Remaster (105 MB TIF)",
+    "short_name": "Jellyfish · Sonify 3B",
+    "target": "IC 443 (Jellyfish Nebula)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · DSS Optical · Radio",
+    "obs_ids": "2024 Sonification Collection",
+    "exposure": "2400×2400 3-band TIF (105 MB)",
+    "constellation": "Gemini",
+    "coords": "RA 06h 17m · Dec +22° 34′",
+    "distance": "≈5,000 ly",
+    "scale": "Expanding SNR shell + tentacles",
+    "wavelengths": "X-ray (Chandra) · Radio · Optical (DSS)",
+    "release_date": "2024-06-25",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2400×2400 3-band TIFs (105 MB raw!) created for NASA's 2024 cosmic sonification collection—translating the Jellyfish Nebula's shock shell into ethereal sound.",
+    "credit": "X-ray: NASA/CXC; Radio: NRC/DRAO/D. Leahy; Optical: DSS",
+    "source_url": "https://chandra.harvard.edu/photo/2024/sonify8/",
+    "img": "chandra/img/ch411_s8_jelly_museum.jpg",
+    "thumb": "chandra/thumbs/ch411_s8_jelly_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "DSS Optical Shell",
+        "band": "Optical",
+        "src": "chandra/layers/ch411_s8_jelly_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "radio",
+        "label": "DRAO Radio Rim",
+        "band": "Radio",
+        "src": "chandra/layers/ch411_s8_jelly_radio.jpg",
+        "defaultOpacity": 0.78,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Core Gas",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch411_s8_jelly_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "radio": 0.78,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "radio": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "radio": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "radio": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "radio": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-412",
+    "id": "ch412_tde_24",
+    "name": "AT2019qiz — Black Hole Destroys One Star, Hunts Another (2024 TIF)",
+    "short_name": "AT2019qiz · Double Hit",
+    "target": "AT2019qiz",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Pan-STARRS / Legacy",
+    "obs_ids": "26788, 29099, 29100",
+    "exposure": "13 h 58 m · 3833×2894 TIF",
+    "constellation": "Eridanus",
+    "coords": "RA 04h 46m 37.9s · Dec −10° 13′ 34.9″",
+    "distance": "≈215 Mly",
+    "scale": "TDE disk slamming orbiting star",
+    "wavelengths": "X-ray (48-hr repeating crash!) · Opt/IR",
+    "release_date": "2024-10-09",
+    "size": "1600×1208 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3833×2894 TIFs: after shredding one star into a glowing disk, this black hole began smashing into a second nearby star every 48 hours—firing clockwork X-ray eruptions!",
+    "credit": "X-ray: NASA/CXC/Queen's Univ. Belfast/M. Nicholl et al.; Opt/IR: Pan-STARRS/SDSS",
+    "source_url": "https://chandra.harvard.edu/photo/2024/tde/",
+    "img": "chandra/img/ch412_tde_24_museum.jpg",
+    "thumb": "chandra/thumbs/ch412_tde_24_thumb.jpg",
+    "aspect": "1600 / 1208",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Optical Host Galaxy",
+        "band": "Opt / IR",
+        "src": "chandra/layers/ch412_tde_24_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra QPE Flares",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch412_tde_24_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Opt / IR Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-413",
+    "id": "ch413_bcg0106",
+    "name": "SPT-CL J0106−5943 — Star-Birth Spark in Cluster Core (3600px TIF)",
+    "short_name": "BCG 0106−5943 · TIF",
+    "target": "SPT-CL J0106−5943",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "13468 (Oct 20, 2012)",
+    "exposure": "4 h 54 m · 3600×3600 TIF",
+    "constellation": "Tucana",
+    "coords": "RA 01h 06m 27.6s · Dec −59° 43′ 17″",
+    "distance": "≈3.9 Gly",
+    "scale": "Cooling-core galaxy cluster",
+    "wavelengths": "X-ray (Chandra) · Hubble Optical filaments",
+    "release_date": "2024-01-11",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 TIFs (76 MB raw!): showing how rapidly cooling X-ray gas around a giant cluster's heart fuels explosive bursts of star formation.",
+    "credit": "X-ray: NASA/CXC/MIT/M. Calzadilla et al.; Optical: NASA/ESA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2024/bcgs/",
+    "img": "chandra/img/ch413_bcg0106_museum.jpg",
+    "thumb": "chandra/thumbs/ch413_bcg0106_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble Starburst Core",
+        "band": "Optical",
+        "src": "chandra/layers/ch413_bcg0106_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Cooling Halo",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch413_bcg0106_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-414",
+    "id": "ch414_bcg0307",
+    "name": "SPT-CL J0307−6225 — Cool-Core Cluster Star Nursery (3600px TIF)",
+    "short_name": "BCG 0307−6225 · TIF",
+    "target": "SPT-CL J0307−6225",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "12191 (Aug 7, 2010)",
+    "exposure": "6 h 52 m · 3600×3600 TIF",
+    "constellation": "Horologium",
+    "coords": "RA 03h 07m 19.2s · Dec −62° 26′ 10″",
+    "distance": "≈5.8 Gly",
+    "scale": "Cooling-core galaxy cluster",
+    "wavelengths": "X-ray (Chandra) · Hubble Optical",
+    "release_date": "2024-01-11",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 TIFs (76 MB raw!): peering billions of light-years back to watch superheated cluster gas condense into bright blue knots of newborn stars.",
+    "credit": "X-ray: NASA/CXC/MIT/M. Calzadilla et al.; Optical: NASA/ESA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2024/bcgs/",
+    "img": "chandra/img/ch414_bcg0307_museum.jpg",
+    "thumb": "chandra/thumbs/ch414_bcg0307_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble Cluster Core",
+        "band": "Optical",
+        "src": "chandra/layers/ch414_bcg0307_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Cool Gas",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch414_bcg0307_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-415",
+    "id": "ch415_bcg0310",
+    "name": "SPT-CL J0310−4647 — Distant Star-Forming BCG (3600px TIF)",
+    "short_name": "BCG 0310−4647 · TIF",
+    "target": "SPT-CL J0310−4647",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "13492 (Jan 23, 2013)",
+    "exposure": "10 h 12 m · 3600×3600 TIF",
+    "constellation": "Horologium",
+    "coords": "RA 03h 10m 32.2s · Dec −46° 47′ 06″",
+    "distance": "≈6.5 Gly",
+    "scale": "Cooling-core galaxy cluster",
+    "wavelengths": "X-ray (Chandra) · Hubble Optical",
+    "release_date": "2024-01-11",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 TIFs (76 MB raw!): another stunning sample from Chandra + Hubble's 95-cluster census pinpointing the exact tipping point that ignites star birth.",
+    "credit": "X-ray: NASA/CXC/MIT/M. Calzadilla et al.; Optical: NASA/ESA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2024/bcgs/",
+    "img": "chandra/img/ch415_bcg0310_museum.jpg",
+    "thumb": "chandra/thumbs/ch415_bcg0310_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble BCG Core",
+        "band": "Optical",
+        "src": "chandra/layers/ch415_bcg0310_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra X-Ray Core",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch415_bcg0310_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-416",
+    "id": "ch416_a2384",
+    "name": "Abell 2384 — Black Hole Jet Bending a 3-Mly Bridge (3-Band 180 MB TIF)",
+    "short_name": "Abell 2384 · Bent Bridge",
+    "target": "Abell 2384",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra · XMM-Newton · GMRT Radio · DSS",
+    "obs_ids": "4202 (Nov 18, 2002)",
+    "exposure": "8 h 04 m · 3726×2755 3-band TIF",
+    "constellation": "Capricornus",
+    "coords": "RA 21h 52m 18.9s · Dec −19° 34′ 42″",
+    "distance": "≈1.2 Gly",
+    "scale": "50 arcmin (17 Mly across)",
+    "wavelengths": "X-ray (Chandra+XMM) · GMRT Radio jet · DSS",
+    "release_date": "2020-05-11",
+    "size": "1600×1183 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3726×2755 3-band TIFs (180 MB raw!): a supermassive black hole firing a jet so ferocious it physically bends a 3-million-light-year bridge of hot gas linking two galaxy clusters!",
+    "credit": "X-ray: NASA/CXC/SAO/V. Parekh et al. & ESA/XMM-Newton; Radio: NCRA/TIFR/GMRT; Opt: DSS",
+    "source_url": "https://chandra.harvard.edu/photo/2020/a2384/",
+    "img": "chandra/img/ch416_a2384_museum.jpg",
+    "thumb": "chandra/thumbs/ch416_a2384_thumb.jpg",
+    "aspect": "1600 / 1183",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "DSS Galaxy Bridge",
+        "band": "Optical",
+        "src": "chandra/layers/ch416_a2384_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "radio",
+        "label": "GMRT Bending Jet",
+        "band": "Radio",
+        "src": "chandra/layers/ch416_a2384_radio.jpg",
+        "defaultOpacity": 0.84,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra+XMM Bridge",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch416_a2384_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "radio": 0.84,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "radio": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "radio": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "radio": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "radio": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-417",
+    "id": "ch417_ngc3079_19",
+    "name": "NGC 3079 — Cosmic Particle-Accelerator Superbubbles (2019 TIF)",
+    "short_name": "NGC 3079 · Superbubbles",
+    "target": "NGC 3079",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "2038 (+2006 & 2018 obs)",
+    "exposure": "35 h 45 m · 3281×1755 TIF",
+    "constellation": "Ursa Major",
+    "coords": "RA 10h 01m 57.8s · Dec +55° 40′ 47.2″",
+    "distance": "≈67 Mly",
+    "scale": "3.2 arcmin (62,000 ly across)",
+    "wavelengths": "X-ray (superbubbles!) · Hubble Optical",
+    "release_date": "2019-02-28",
+    "size": "1600×856 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3281×1755 TIFs: towering twin superbubbles rising thousands of light-years above NGC 3079's disk act as a giant particle accelerator energizing cosmic rays 100× beyond Earth's LHC.",
+    "credit": "X-ray: NASA/CXC/Univ. of Michigan/J-T Li et al.; Optical: NASA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2019/ngc3079/",
+    "img": "chandra/img/ch417_ngc3079_19_museum.jpg",
+    "thumb": "chandra/thumbs/ch417_ngc3079_19_thumb.jpg",
+    "aspect": "1600 / 856",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble Edge-On Disk",
+        "band": "Optical",
+        "src": "chandra/layers/ch417_ngc3079_19_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Superbubbles",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch417_ngc3079_19_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-418",
+    "id": "ch418_coma_19",
+    "name": "Coma Cluster — 417-Hour Supersonic Plasma Turbulence (2019 TIF)",
+    "short_name": "Coma · 417h Turbulence",
+    "target": "Coma Cluster (Abell 1656)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · SDSS Optical",
+    "obs_ids": "9714, 10672, 13993+ (+36 obs)",
+    "exposure": "416 h 40 m (17.4 days) · 2786×1941 TIF",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 59m 42s · Dec +27° 56′ 40.9″",
+    "distance": "≈336 Mly",
+    "scale": "25 arcmin (2.2 Mly across)",
+    "wavelengths": "X-ray (417 h Chandra) · SDSS Optical",
+    "release_date": "2019-06-18",
+    "size": "1600×1115 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2786×1941 TIFs totaling 17.4 days of Chandra exposure—revealing surprisingly smooth, weakly viscous plasma swirling between over 1,000 galaxies.",
+    "credit": "X-ray: NASA/CXC/Univ. of Chicago/I. Zhuravleva et al.; Optical: SDSS",
+    "source_url": "https://chandra.harvard.edu/photo/2019/coma/",
+    "img": "chandra/img/ch418_coma_19_museum.jpg",
+    "thumb": "chandra/thumbs/ch418_coma_19_thumb.jpg",
+    "aspect": "1600 / 1115",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "SDSS Coma Galaxies",
+        "band": "Optical",
+        "src": "chandra/layers/ch418_coma_19_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Plasma (417h)",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch418_coma_19_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-419",
+    "id": "ch419_sn1987a_17",
+    "name": "Supernova 1987A — 30th Anniversary Pearl Ring (3-Band Opt+ALMA+CXC)",
+    "short_name": "SN 1987A · 3-Band",
+    "target": "SN 1987A (LMC)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble · ALMA",
+    "obs_ids": "9142, 9143, 9806, 10130",
+    "exposure": "22 h 13 m · 1500×1200 3-band",
+    "constellation": "Dorado",
+    "coords": "RA 05h 35m 28.3s · Dec −69° 16′ 11.1″",
+    "distance": "≈168,000 ly (LMC)",
+    "scale": "20 arcsec (2 ly across)",
+    "wavelengths": "X-ray (Chandra) · ALMA Sub-mm · Hubble Optical",
+    "release_date": "2017-02-24",
+    "size": "1500×1200 px (Obsidian HDR Master)",
+    "note": "Celebrating 30 years of watching the nearest supernova in 400 years slam into its glowing equatorial pearl ring in X-rays, visible light, and ALMA millimeter dust.",
+    "credit": "X-ray: NASA/CXC/PSU/K. Frank et al.; Optical: NASA/STScI; mm: ESO/NAOJ/NRAO/ALMA",
+    "source_url": "https://chandra.harvard.edu/photo/2017/sn1987a/",
+    "img": "chandra/img/ch419_sn1987a_17_museum.jpg",
+    "thumb": "chandra/thumbs/ch419_sn1987a_17_thumb.jpg",
+    "aspect": "1500 / 1200",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble Pearl Ring",
+        "band": "Optical",
+        "src": "chandra/layers/ch419_sn1987a_17_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f472b6"
+      },
+      {
+        "id": "ir",
+        "label": "ALMA Cold Dust",
+        "band": "Sub-mm / IR",
+        "src": "chandra/layers/ch419_sn1987a_17_ir.jpg",
+        "defaultOpacity": 0.8,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Blast Ring",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch419_sn1987a_17_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "ir": 0.8,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "ir": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "ir": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "ir": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "ir": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-420",
+    "id": "ch420_macsj1149",
+    "name": "MACS J1149.5+2233 — Frontier Field Cluster (3-Band 3600px TIF)",
+    "short_name": "MACS J1149 · 3-Band",
+    "target": "MACS J1149.5+2233",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble · NRAO/VLA Radio",
+    "obs_ids": "1656, 3589, 16238–16239, 16306+",
+    "exposure": "101 h 30 m · 3600×3600 3-band TIF",
+    "constellation": "Leo",
+    "coords": "RA 11h 49m 36.3s · Dec +22° 23′ 58.1″",
+    "distance": "≈5.5 Gly",
+    "scale": "3.2 arcmin (4.7 Mly across)",
+    "wavelengths": "X-ray (101 h Chandra) · VLA Radio · Hubble Optical",
+    "release_date": "2017-10-31",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 3-band TIFs: a titanic Hubble Frontier Fields cosmic lens steeped in 101 hours of blazing Chandra X-ray gas and VLA radio relics.",
+    "credit": "X-ray: NASA/CXC; Optical: NASA/STScI; Radio: NSF/NRAO/AUI/VLA",
+    "source_url": "https://chandra.harvard.edu/photo/2017/macsj1149/",
+    "img": "chandra/img/ch420_macsj1149_museum.jpg",
+    "thumb": "chandra/thumbs/ch420_macsj1149_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble Lensed Field",
+        "band": "Optical",
+        "src": "chandra/layers/ch420_macsj1149_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "radio",
+        "label": "VLA Radio Relic",
+        "band": "Radio",
+        "src": "chandra/layers/ch420_macsj1149_radio.jpg",
+        "defaultOpacity": 0.8,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Halo (101h)",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch420_macsj1149_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "radio": 0.8,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "radio": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "radio": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "radio": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "radio": 0.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-421",
+    "id": "ch421_m31_j0045",
+    "name": "J0045+41 in Andromeda (M31) — Tight Binary Black Hole Candidate (3.6K TIF)",
+    "short_name": "M31 J0045+41 · Binary",
+    "target": "J0045+41 (Andromeda)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble / Ground Optical",
+    "obs_ids": "17010 (Oct 19, 2015)",
+    "exposure": "13 h 43 m · 3600×3600 TIF",
+    "constellation": "Andromeda",
+    "coords": "RA 00h 45m 27.3s · Dec +41° 32′ 54.3″",
+    "distance": "≈2.6 Gly (background)",
+    "scale": "1° Andromeda backdrop",
+    "wavelengths": "X-ray (Chandra beacon) · Hubble/Gendler Optical",
+    "release_date": "2017-11-30",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 TIFs (152 MB raw!): peeking straight through the starry disk of Andromeda, Chandra found a roaring distant source pulsing like two supermassive black holes orbiting just light-months apart!",
+    "credit": "X-ray: NASA/CXC/UW/T. Dorn-Wallenstein et al.; Opt: NASA/ESA/J. Dalcanton & R. Gendler",
+    "source_url": "https://chandra.harvard.edu/photo/2017/m31/",
+    "img": "chandra/img/ch421_m31_j0045_museum.jpg",
+    "thumb": "chandra/thumbs/ch421_m31_j0045_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Andromeda Starfield",
+        "band": "Optical",
+        "src": "chandra/layers/ch421_m31_j0045_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra X-Ray Field",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch421_m31_j0045_xray.jpg",
+        "defaultOpacity": 0.94,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.94
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-422",
+    "id": "ch422_snr0519",
+    "name": "SNR 0519−69.0 — Clocking a 670-Year-Old Star Explosion (2022 TIF)",
+    "short_name": "SNR 0519 · 670 yrs",
+    "target": "SNR 0519−69.0 (LMC)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "23576, 24263–24274 (+15 obs)",
+    "exposure": "110 h 33 m · 2056×1475 TIF",
+    "constellation": "Dorado",
+    "coords": "RA 05h 19m 34.3s · Dec −69° 02′ 05.9″",
+    "distance": "≈160,000 ly (LMC)",
+    "scale": "1.9 arcmin (88 ly across)",
+    "wavelengths": "X-ray (110 h Chandra) · Hubble Hα rim",
+    "release_date": "2022-09-12",
+    "size": "1600×1148 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2056×1475 TIFs: comparing Chandra & Hubble frames taken decades apart let astronomers rewind this crisp ruby-and-sapphire shock ring to pinpoint its detonation around AD 1350.",
+    "credit": "X-ray: NASA/CXC/GSFC/B.J. Williams et al.; Optical: NASA/ESA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2022/snr0519/",
+    "img": "chandra/img/ch422_snr0519_museum.jpg",
+    "thumb": "chandra/thumbs/ch422_snr0519_thumb.jpg",
+    "aspect": "1600 / 1148",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble Hα Shell",
+        "band": "Optical Hα",
+        "src": "chandra/layers/ch422_snr0519_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Debris (110h)",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch422_snr0519_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Hα Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-423",
+    "id": "ch423_cdfs_bh",
+    "name": "Chandra Deep Field-South — 46-Day Cosmic Black Hole Census (TIF)",
+    "short_name": "CDF-S · 1,111h BHs",
+    "target": "CDF-S (Fornax)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "441, 581–582, 1431 (+54 obs)",
+    "exposure": "1,111 h 06 m (46.3 days!) · 2.4K TIF",
+    "constellation": "Fornax",
+    "coords": "RA 03h 32m 28s · Dec −27° 48′ 30.0″",
+    "distance": "Up to ≈12.5 Gly",
+    "scale": "Deepest X-ray look into early cosmos",
+    "wavelengths": "X-ray (1,111 h Chandra) · Hubble Optical",
+    "release_date": "2018-02-15",
+    "size": "1600×1435 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2402×2155 TIFs uniting 46 days of Chandra exposure with Hubble—revealing a universe teeming with fast-growing supermassive black holes just after the Big Bang.",
+    "credit": "X-ray: NASA/CXC/Penn State/G. Yang et al. & ICE/M. Mezcua et al.; Optical: NASA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2018/cdfs_bh/",
+    "img": "chandra/img/ch423_cdfs_bh_museum.jpg",
+    "thumb": "chandra/thumbs/ch423_cdfs_bh_thumb.jpg",
+    "aspect": "1600 / 1435",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "Hubble Deep Field",
+        "band": "Optical",
+        "src": "chandra/layers/ch423_cdfs_bh_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra 1,111h Field",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch423_cdfs_bh_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-424",
+    "id": "ch424_dark_17",
+    "name": "Perseus Cluster — Hunting Dark Matter Axion Ripples (3600px TIF)",
+    "short_name": "Perseus · Axion Hunt",
+    "target": "Perseus Cluster (Abell 426)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · VLA Radio · Hubble Optical",
+    "obs_ids": "11713, 12025, 12036, 12044",
+    "exposure": "55 h 33 m · 3600×2689 TIF",
+    "constellation": "Perseus",
+    "coords": "RA 03h 19m 47.6s · Dec +41° 30′ 37.0″",
+    "distance": "≈240 Mly",
+    "scale": "Magnetized cluster core",
+    "wavelengths": "X-ray (Chandra axion probe) · Radio + Optical",
+    "release_date": "2017-12-07",
+    "size": "1600×1195 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×2689 TIFs (66 MB raw!): probing NGC 1275's blazing X-ray spectrum for subtle magnetic distortions predicted if dark matter consists of elusive axion-like particles.",
+    "credit": "X-ray: NASA/CXC/Oxford/J. Conlon et al.; Radio: NRAO/VLA; Opt: NASA/ESA/IoA",
+    "source_url": "https://chandra.harvard.edu/photo/2017/dark/",
+    "img": "chandra/img/ch424_dark_17_museum.jpg",
+    "thumb": "chandra/thumbs/ch424_dark_17_thumb.jpg",
+    "aspect": "1600 / 1195",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "HST + VLA Core",
+        "band": "Opt / Radio",
+        "src": "chandra/layers/ch424_dark_17_opt.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f472b6"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra X-Ray Core",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch424_dark_17_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.9,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Opt / Radio Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-425",
+    "id": "ch425_dagn_0122",
+    "name": "SDSS J0122+0100 — Seeing Double: Dual AGN Pair (3.8K TIF)",
+    "short_name": "J0122 · Dual AGN",
+    "target": "SDSS J012218+010025",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · SDSS Optical",
+    "obs_ids": "2017 Double AGN Study",
+    "exposure": "3783×3783 / 2500×2500 TIF",
+    "constellation": "Cetus",
+    "coords": "RA 01h 22m 18.1s · Dec +01° 00′ 25.8″",
+    "distance": "≈700 Mly",
+    "scale": "3 arcmin (≈1.5 Mly across)",
+    "wavelengths": "X-ray (twin feeding SMBHs) · SDSS Optical",
+    "release_date": "2017-10-03",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Milestone Plate #425! Mastered from uncompressed TIFs capturing a pair of colliding spiral galaxies whose twin central supermassive black holes blaze simultaneously in Chandra X-rays.",
+    "credit": "X-ray: NASA/CXC/Univ. of Victoria/S. Ellison et al.; Optical: SDSS",
+    "source_url": "https://chandra.harvard.edu/photo/2017/doubleagn/",
+    "img": "chandra/img/ch425_dagn_0122_museum.jpg",
+    "thumb": "chandra/thumbs/ch425_dagn_0122_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "SDSS Colliding Pair",
+        "band": "Optical",
+        "src": "chandra/layers/ch425_dagn_0122_opt.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#fde68a"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Twin AGN",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch425_dagn_0122_xray.jpg",
+        "defaultOpacity": 0.95,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#f472b6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 0.92,
+          "xray": 0.95
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "opt": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "opt": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "opt": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "Optical Only",
+        "layers": {
+          "opt": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
   }
 ]

@@ -18390,5 +18390,24 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1059_160m57x58y32_carina_ruby_beacon_sapphire_ob_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_160m57x58y32_carina_ruby_beacon_sapphire_ob_1200.jpg"
+  },
+  {
+    "plate": "R-969",
+    "slug": "roman_asdf_1059_158m61x31y75_carina_crimson_beacon_dust_1200",
+    "name": "Carina Crimson Beacon & Midnight-Blue Dust (5-Band · 158m61x31y75)",
+    "category": "Nebulae",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 158m61x31y75 crop (1200×1200 px @ 1:1 native)",
+    "coords": "Carina Nebula (RA 158.0°, Dec -61.0° ref)",
+    "distance": "~8,500 ly (Carina-Sagittarius arm)",
+    "wavelengths": "F062 / F087 / F106 / F129 / F158",
+    "release_date": "2026-12-24",
+    "exposure": "5-band L3 coadd · PID 1059 Carina HDR v4.0 · native 1200×1200",
+    "note": "Spotless (pin=0, clip=0.0000%) crimson-ruby 12-spike beacon set against faint midnight-blue Carina dust filaments and golden-white/sapphire stars (Production Line v4.0, radial normalized-convolution core heal, DoG midtone lift).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001003003_158m61x31y75_f106_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1059_158m61x31y75_carina_crimson_beacon_dust_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1059_158m61x31y75_carina_crimson_beacon_dust_1200.jpg"
   }
 ]

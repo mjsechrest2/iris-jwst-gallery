@@ -127,6 +127,17 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
   box-shadow: 0 4px 16px rgba(56,189,248,0.25);
 }}
 .cx-btn-primary:hover {{ filter: brightness(1.12); color: #fff; }}
+.cx-btn-dl {{
+  background: rgba(16, 185, 129, 0.14);
+  color: #a7f3d0;
+  border: 1px solid rgba(52, 211, 153, 0.42);
+}}
+.cx-btn-dl:hover {{
+  background: rgba(16, 185, 129, 0.24);
+  color: #ecfdf5;
+  border-color: rgba(110, 231, 183, 0.72);
+}}
+.cx-pill[disabled] {{ opacity: 0.48; cursor: not-allowed; }}
 
 .cx-canvas-wrap {{
   position: relative;
@@ -159,7 +170,9 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
   min-width: 0;
   border-radius: 6px;
   box-shadow: 0 16px 48px rgba(0,0,0,0.75);
+  cursor: zoom-in;
 }}
+.cx-canvas-wrap.swipe-mode canvas {{ cursor: ew-resize; }}
 .cx-canvas-wrap.framed canvas {{
   border: 1px solid rgba(234,198,118,0.42);
   border-radius: 2px;
@@ -300,11 +313,34 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
   display: flex; flex-direction: column; gap: 6px;
 }}
 .cx-layer-head {{
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  display: flex; align-items: center; justify-content: space-between; gap: 6px; min-width: 0;
+}}
+.cx-layer-meta-right {{
+  display: flex; align-items: center; gap: 5px; flex-shrink: 0;
+}}
+.cx-layer-dl {{
+  appearance: none;
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 24px; height: 24px; padding: 0;
+  border-radius: 6px;
+  background: rgba(15, 23, 36, 0.92);
+  border: 1px solid rgba(103, 232, 249, 0.28);
+  color: #a5f3fc;
+  font-size: 12px; font-weight: 700; line-height: 1;
+  cursor: pointer; text-decoration: none;
+  transition: all 0.14s ease;
+}}
+.cx-layer-dl:hover {{
+  background: rgba(14, 165, 233, 0.24);
+  border-color: rgba(103, 232, 249, 0.72);
+  color: #fff;
 }}
 .cx-layer-toggle {{
   display: flex; align-items: center; gap: 8px; cursor: pointer;
-  font-size: 12px; font-weight: 600; color: #e2e8f0;
+  font-size: 12px; font-weight: 600; color: #e2e8f0; min-width: 0;
+}}
+.cx-layer-toggle > span:last-child {{
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }}
 .cx-layer-dot {{ width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; box-shadow: 0 0 8px currentColor; }}
 .cx-band-tag {{
@@ -373,6 +409,151 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
   background: linear-gradient(135deg, rgba(103,232,249,0.20), rgba(167,139,250,0.22));
   border-color: #67e8f9; color: #f0f9ff;
 }}
+
+/* Gallery card high-res quick action bar */
+.cx-card-actions {{
+  display: flex; align-items: center; gap: 6px;
+  padding: 0 12px 12px; margin-top: auto;
+}}
+.cx-card-btn {{
+  appearance: none;
+  flex: 1; min-width: 0;
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  padding: 7px 9px; border-radius: 8px;
+  font-family: var(--sans); font-size: 11.5px; font-weight: 600;
+  cursor: pointer; text-decoration: none;
+  border: 1px solid rgba(148,163,184,0.24);
+  background: rgba(12, 18, 30, 0.92); color: #dbeafe;
+  transition: all 0.14s ease;
+  white-space: nowrap;
+}}
+.cx-card-btn:hover {{
+  border-color: rgba(103,232,249,0.68); color: #fff;
+  background: rgba(14,165,233,0.18);
+}}
+.cx-card-btn.dl {{
+  border-color: rgba(52,211,153,0.38); color: #a7f3d0;
+  background: rgba(16,185,129,0.10);
+}}
+.cx-card-btn.dl:hover {{
+  border-color: rgba(110,231,183,0.75); color: #ecfdf5;
+  background: rgba(16,185,129,0.22);
+}}
+.roman-card .rc-body {{ padding-bottom: 10px; }}
+.cx-heirloom-link {{
+  color: #fde68a !important; font-weight: 600;
+  border: 1px solid rgba(251,191,36,0.35);
+  background: rgba(251,191,36,0.08);
+  padding: 2px 8px; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 4px;
+  text-decoration: none !important;
+}}
+.cx-heirloom-link:hover {{ background: rgba(251,191,36,0.18); border-color: rgba(251,191,36,0.65); }}
+
+/* Non-blocking Toast Notification */
+#cxToast {{
+  position: fixed;
+  left: 50%; bottom: 22px; transform: translateX(-50%) translateY(16px);
+  z-index: 10050;
+  max-width: min(92vw, 520px);
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(8, 13, 24, 0.94);
+  border: 1px solid rgba(103, 232, 249, 0.45);
+  color: #f0f9ff;
+  font-size: 12.5px; font-weight: 600; font-family: var(--sans);
+  box-shadow: 0 12px 34px rgba(0,0,0,0.65);
+  backdrop-filter: blur(10px);
+  opacity: 0; pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  text-align: center;
+}}
+#cxToast.visible {{ opacity: 1; transform: translateX(-50%) translateY(0); }}
+#cxToast.ok {{ border-color: rgba(52, 211, 153, 0.65); color: #d1fae5; }}
+#cxToast.err {{ border-color: rgba(248, 113, 113, 0.72); color: #fee2e2; }}
+
+/* High-Resolution Darkroom Lightbox Modal */
+#cxLightbox {{
+  display: none;
+  position: fixed; inset: 0; z-index: 10000;
+  background: rgba(2, 4, 9, 0.96);
+  backdrop-filter: blur(10px);
+  flex-direction: column;
+  padding: 12px 16px 14px;
+  box-sizing: border-box;
+  overflow: hidden;
+}}
+#cxLightbox.open {{ display: flex; }}
+.cx-lb-bar {{
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 12px; padding-bottom: 10px;
+  border-bottom: 1px solid rgba(148,163,184,0.16);
+  flex-shrink: 0;
+}}
+.cx-lb-title-wrap {{
+  display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1 1 220px;
+}}
+.cx-lb-title {{
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px; font-weight: 700; color: #f8fafc;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}}
+.cx-lb-res {{
+  font-family: var(--mono); font-size: 10.5px; color: #67e8f9;
+  background: rgba(14,165,233,0.12); border: 1px solid rgba(103,232,249,0.32);
+  padding: 2px 7px; border-radius: 999px; flex-shrink: 0;
+}}
+.cx-lb-controls {{
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+}}
+.cx-lb-stage {{
+  position: relative;
+  flex: 1 1 auto; min-height: 0;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  background: radial-gradient(circle at center, rgba(15,23,42,0.35), rgba(2,4,9,0.98));
+  border-radius: 10px; margin: 10px 0;
+  border: 1px solid rgba(148,163,184,0.12);
+  touch-action: none;
+  cursor: grab;
+}}
+.cx-lb-stage.dragging {{ cursor: grabbing; }}
+.cx-lb-img {{
+  max-width: none; max-height: none;
+  transform-origin: center center;
+  user-select: none; -webkit-user-drag: none;
+  box-shadow: 0 24px 64px rgba(0,0,0,0.85);
+  border-radius: 2px;
+  will-change: transform;
+}}
+.cx-lb-nav {{
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 40px; height: 40px; border-radius: 50%;
+  border: 1px solid rgba(148,163,184,0.32);
+  background: rgba(5,9,18,0.78); color: #e2e8f0;
+  font-size: 18px; cursor: pointer; z-index: 4;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.14s ease;
+}}
+.cx-lb-nav:hover {{ border-color: #67e8f9; color: #fff; background: rgba(14,165,233,0.24); }}
+.cx-lb-prev {{ left: 12px; }}
+.cx-lb-next {{ right: 12px; }}
+.cx-lb-foot {{
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 14px; flex-shrink: 0;
+  font-size: 11.5px; color: #94a3b8;
+}}
+.cx-lb-foot a {{ color: #67e8f9; text-decoration: none; }}
+.cx-lb-foot a:hover {{ text-decoration: underline; }}
+.cx-lb-downloads {{ display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }}
+@media (max-width: 640px) {{
+  #cxLightbox {{ padding: 10px 10px 12px; }}
+  .cx-lb-title {{ font-size: 13px; }}
+  .cx-lb-nav {{ width: 34px; height: 34px; font-size: 15px; }}
+  .cx-lb-prev {{ left: 6px; }}
+  .cx-lb-next {{ right: 6px; }}
+  .cx-pill {{ padding: 5px 9px; font-size: 11.5px; }}
+}}
 {MARKER_CSS_END}
 """
 
@@ -402,8 +583,10 @@ CHANDRA_SECTION_HTML = f"""{MARKER_HTML_START}
         </div>
         <div class="cx-action-group">
           <button type="button" class="cx-pill" id="cxFrameToggle" aria-pressed="false">&#9635; Museum Mat</button>
+          <button type="button" class="cx-pill" id="cxFullViewBtn" title="Inspect plate at full native resolution with zoom &amp; pan">&#9974; View Full-Res</button>
+          <button type="button" class="cx-pill cx-btn-dl" id="cxDownloadMasterBtn" title="Download unframed full-resolution museum master JPEG">&#8681; Full-Res JPG</button>
+          <button type="button" class="cx-pill cx-btn-primary" id="cxExportBtn" title="Export your custom overlay framed as an archival PNG at native resolution">&#8681; Framed PNG</button>
           <button type="button" class="cx-pill" id="cxResetBtn">&#8634; Reset</button>
-          <button type="button" class="cx-pill cx-btn-primary" id="cxExportBtn">&#8681; Save Museum Plate PNG</button>
         </div>
       </div>
 
@@ -433,7 +616,11 @@ CHANDRA_SECTION_HTML = f"""{MARKER_HTML_START}
         <div class="cx-note" id="cxNote"></div>
         <div class="cx-credit-row">
           <span id="cxCredit"></span>
-          <a id="cxSourceLink" href="https://chandra.harvard.edu/photo/2026/winter/" target="_blank" rel="noopener noreferrer">Official NASA / CXC Release &nearr;</a>
+          <span style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+            <a id="cxHeirloomDl" class="cx-heirloom-link" href="#" style="display:none;">&#8681; Golden Heirloom JPG</a>
+            <a id="cxRawLink" href="#" target="_blank" rel="noopener noreferrer">Open Full-Res JPG &nearr;</a>
+            <a id="cxSourceLink" href="https://chandra.harvard.edu/photo/2026/winter/" target="_blank" rel="noopener noreferrer">Official NASA / CXC Release &nearr;</a>
+          </span>
         </div>
       </div>
     </div>
@@ -508,6 +695,44 @@ CHANDRA_SECTION_HTML = f"""{MARKER_HTML_START}
   </div>
   <div class="roman-grid" id="chandraGrid"></div>
 </section>
+
+<!-- High-Resolution Darkroom Lightbox & Toast -->
+<div id="cxLightbox" role="dialog" aria-modal="true" aria-label="High-resolution Chandra X-ray plate viewer" aria-hidden="true">
+  <div class="cx-lb-bar">
+    <div class="cx-lb-title-wrap">
+      <span class="cx-plate-tag" id="cxLbPlateId">CH-001</span>
+      <span class="cx-lb-title" id="cxLbTitle">Loading&hellip;</span>
+      <span class="cx-lb-res" id="cxLbRes">&mdash;</span>
+    </div>
+    <div class="cx-lb-controls">
+      <button type="button" class="cx-pill active" id="cxLbSrcMaster">Master JPG</button>
+      <button type="button" class="cx-pill" id="cxLbSrcLive" title="Preview your current custom X-Ray Studio overlay at full native resolution">Live Overlay</button>
+      <button type="button" class="cx-pill" id="cxLbZoomOut" aria-label="Zoom out">&minus;</button>
+      <button type="button" class="cx-pill" id="cxLbZoomFit">Fit</button>
+      <button type="button" class="cx-pill" id="cxLbZoom100">100%</button>
+      <button type="button" class="cx-pill" id="cxLbZoomIn" aria-label="Zoom in">+</button>
+      <span class="cx-lb-res" id="cxLbZoomPct" style="min-width:46px;text-align:center;">Fit</span>
+      <button type="button" class="cx-pill" id="cxLbClose" aria-label="Close high-resolution viewer">&times; Close</button>
+    </div>
+  </div>
+  <div class="cx-lb-stage" id="cxLbStage">
+    <button type="button" class="cx-lb-nav cx-lb-prev" id="cxLbPrev" aria-label="Previous plate">&larr;</button>
+    <img class="cx-lb-img" id="cxLbImg" alt="High-resolution Chandra X-ray observatory plate" />
+    <button type="button" class="cx-lb-nav cx-lb-next" id="cxLbNext" aria-label="Next plate">&rarr;</button>
+  </div>
+  <div class="cx-lb-foot">
+    <div style="min-width:0;flex:1 1 260px;">
+      <div id="cxLbMeta" style="color:#cbd5e1;"></div>
+      <div style="margin-top:2px;font-size:10.5px;color:#7f8ea6;">Double-click or scroll to zoom &middot; Drag to pan &middot; &larr;/&rarr; step plates &middot; Esc close &middot; <a id="cxLbRawLink" href="#" target="_blank" rel="noopener noreferrer">Open Raw Image &nearr;</a></div>
+    </div>
+    <div class="cx-lb-downloads">
+      <button type="button" class="cx-pill cx-btn-dl" id="cxLbDlMaster">&#8681; Full-Res JPG</button>
+      <button type="button" class="cx-pill" id="cxLbDlLive">&#8681; Overlay PNG</button>
+      <button type="button" class="cx-pill cx-btn-primary" id="cxLbDlFramed">&#8681; Framed Print PNG</button>
+    </div>
+  </div>
+</div>
+<div id="cxToast" role="status" aria-live="polite"></div>
 {MARKER_HTML_END}
 """
 
@@ -564,6 +789,110 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
   let activePresetName = "";
   let cachedPalKey = "";
   let renderPending = false;
+  let loadToken = 0;
+  let layersReadyForIdx = -1;
+  let toastTimer = null;
+
+  const toastEl = document.getElementById("cxToast");
+  function showToast(msg, kind = "", ms = 3200) {{
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.className = "visible" + (kind ? " " + kind : "");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => {{ toastEl.classList.remove("visible"); }}, ms);
+  }}
+
+  function safeName(s) {{
+    return String(s || "plate").replace(/[^a-zA-Z0-9._-]+/g, "_").replace(/^_+|_+$/g, "");
+  }}
+
+  function triggerBlobDownload(blob, filename) {{
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = filename;
+    a.rel = "noopener";
+    a.style.display = "none";
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => {{
+      a.remove();
+      URL.revokeObjectURL(url);
+    }}, 10000);
+  }}
+
+  async function downloadFileUrl(src, filename, btn) {{
+    const cleanSrc = src.split("?")[0];
+    const prevText = btn ? btn.innerHTML : null;
+    if (btn && btn.tagName === "BUTTON") {{
+      btn.disabled = true;
+      btn.textContent = "Saving…";
+    }}
+    showToast(`Preparing ${{filename}}…`);
+    try {{
+      // Same-origin fetch -> Blob ensures clean filename & reliable Save across Chrome/Safari/Firefox
+      const res = await fetch(bustUrl(src), {{ cache: "no-store" }});
+      if (!res.ok) throw new Error(`HTTP ${{res.status}}`);
+      const blob = await res.blob();
+      triggerBlobDownload(blob, filename);
+      const kb = Math.round(blob.size / 1024);
+      showToast(`Downloaded ${{filename}} (${{kb >= 1024 ? (kb / 1024).toFixed(1) + " MB" : kb + " KB"}})`, "ok");
+    }} catch (err) {{
+      // Graceful fallback for file:// or restricted origins
+      try {{
+        const a = document.createElement("a");
+        a.href = cleanSrc;
+        a.download = filename;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+        a.style.display = "none";
+        document.body.appendChild(a);
+        a.click();
+        setTimeout(() => a.remove(), 1000);
+        showToast(
+          location.protocol === "file:"
+            ? "Opened full-res image — serve over HTTP or right-click Save As"
+            : `Triggered direct download: ${{filename}}`,
+          "ok",
+          4200
+        );
+      }} catch (e2) {{
+        showToast(`Download failed (${{err.message || "blocked"}}) — use Open Full-Res JPG`, "err", 4800);
+      }}
+    }} finally {{
+      if (btn && btn.tagName === "BUTTON") {{
+        btn.disabled = false;
+        btn.innerHTML = prevText;
+      }}
+    }}
+  }}
+
+  function canvasToPngBlob(cvs) {{
+    return new Promise((resolve, reject) => {{
+      if (typeof cvs.toBlob === "function") {{
+        try {{
+          cvs.toBlob((blob) => {{
+            if (blob) resolve(blob);
+            else reject(new Error("Canvas toBlob returned empty output"));
+          }}, "image/png");
+          return;
+        }} catch (e) {{
+          reject(e);
+          return;
+        }}
+      }}
+      try {{
+        const dataUrl = cvs.toDataURL("image/png");
+        const parts = dataUrl.split(",");
+        const bstr = atob(parts[1]);
+        const u8 = new Uint8Array(bstr.length);
+        for (let i = 0; i < bstr.length; i++) u8[i] = bstr.charCodeAt(i);
+        resolve(new Blob([u8], {{ type: "image/png" }}));
+      }} catch (e) {{
+        reject(e);
+      }}
+    }});
+  }}
 
   const PALETTES = {{
     original: null,
@@ -774,6 +1103,7 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
     document.getElementById("cxModeSwipe").setAttribute("aria-selected", String(m === "swipe"));
     document.getElementById("cxModePulse").classList.toggle("active", m === "pulse");
     document.getElementById("cxModePulse").setAttribute("aria-selected", String(m === "pulse"));
+    wrap.classList.toggle("swipe-mode", m === "swipe");
     swipeLine.classList.toggle("visible", m === "swipe");
     badgeLeft.classList.toggle("visible", m === "swipe");
     badgeRight.classList.toggle("visible", m === "swipe");
@@ -813,9 +1143,12 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
           `<label class="cx-layer-toggle">` +
             `<input type="checkbox" ${{st.on ? "checked" : ""}} data-lid="${{esc(lm.id)}}" />` +
             `<span class="cx-layer-dot" style="background:${{esc(lm.color || "#67e8f9")}};color:${{esc(lm.color || "#67e8f9")}}"></span>` +
-            `<span>${{esc(lm.label)}}</span>` +
+            `<span title="${{esc(lm.label)}}">${{esc(lm.label)}}</span>` +
           `</label>` +
-          `<span class="cx-band-tag">${{esc(lm.band)}}</span>` +
+          `<div class="cx-layer-meta-right">` +
+            `<span class="cx-band-tag">${{esc(lm.band)}}</span>` +
+            `<button type="button" class="cx-layer-dl" title="Download full-resolution ${{esc(lm.label)}} layer JPG" aria-label="Download ${{esc(lm.label)}} layer">&#8681;</button>` +
+          `</div>` +
         `</div>` +
         `<div class="cx-slider-row">` +
           `<label style="min-width:56px;">Opacity</label>` +
@@ -825,6 +1158,11 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
       const cb = row.querySelector("input[type=checkbox]");
       const rng = row.querySelector("input[type=range]");
       const val = row.querySelector(`[data-opval="${{lm.id}}"]`);
+      const dlBtn = row.querySelector(".cx-layer-dl");
+      dlBtn.onclick = (e) => {{
+        e.stopPropagation();
+        downloadFileUrl(lm.src, `IRIS_${{safeName(plate.plate)}}_${{safeName(plate.id)}}_layer_${{safeName(lm.id)}}.jpg`, null);
+      }};
       cb.onchange = () => {{
         layerState[lm.id].on = cb.checked;
         activePresetName = ""; syncSlidersUI(); scheduleRender();
@@ -872,8 +1210,10 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
   }}
 
   async function selectPlate(idx, scrollToStudio = false) {{
+    const myToken = ++loadToken;
     activePlateIdx = (idx + CHANDRA_PLATES.length) % CHANDRA_PLATES.length;
     const plate = CHANDRA_PLATES[activePlateIdx];
+    layersReadyForIdx = -1;
     loadingEl.classList.add("visible");
 
     // Highlight active gallery card
@@ -908,6 +1248,22 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
       `<span><b>Released:</b> ${{esc(plate.release_date)}}</span>`;
     document.getElementById("cxNote").textContent = plate.note;
     document.getElementById("cxCredit").textContent = `Credit: ${{plate.credit}} · ${{plate.size}}`;
+    const rawEl = document.getElementById("cxRawLink");
+    if (rawEl) rawEl.href = plate.img;
+    const heirloomEl = document.getElementById("cxHeirloomDl");
+    if (heirloomEl) {{
+      if (plate.plate === "CH-001") {{
+        const hUrl = "chandra/img/ch001_ngc2264_hearth_museum.jpg";
+        heirloomEl.style.display = "inline-flex";
+        heirloomEl.href = hUrl;
+        heirloomEl.onclick = (e) => {{
+          e.preventDefault();
+          downloadFileUrl(hUrl, "IRIS_CH-001_ngc2264_golden_heirloom_master.jpg", null);
+        }};
+      }} else {{
+        heirloomEl.style.display = "none";
+      }}
+    }}
     const sl = document.getElementById("cxSourceLink");
     sl.href = /^https?:\\/\\//i.test(plate.source_url || "") ? plate.source_url : "#";
 
@@ -917,8 +1273,10 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
 
     try {{
       const imgs = await Promise.all(plate.layers.map((lm) => loadImage(lm.src)));
+      if (myToken !== loadToken) return;
       loadedLayers = plate.layers.map((lm, i) => ({{ meta: lm, img: imgs[i] }}));
-      // Set native canvas size capped smartly for crisp 60 FPS blending
+      layersReadyForIdx = activePlateIdx;
+      // Set preview canvas size capped smartly for crisp 60 FPS blending (exports always use native full res!)
       const ref = imgs[0];
       const maxDim = 1280;
       let cw = ref.naturalWidth, ch = ref.naturalHeight;
@@ -933,12 +1291,202 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
       if (viewMode === "pulse") startPulse();
       else renderFrame(1.0);
     }} catch (err) {{
+      if (myToken !== loadToken) return;
       console.error("Failed loading Chandra layers:", err);
+      showToast("Could not load multi-band layers — Full-Res JPG download is still available", "err", 4200);
     }} finally {{
-      loadingEl.classList.remove("visible");
+      if (myToken === loadToken) loadingEl.classList.remove("visible");
     }}
     if (scrollToStudio) {{
       document.getElementById("cxStudio").scrollIntoView({{ behavior: "smooth", block: "start" }});
+    }}
+  }}
+
+  // Full-resolution offscreen composite renderer (uses original naturalWidth × naturalHeight!)
+  function renderFullResCompositeCanvas() {{
+    if (!loadedLayers.length || layersReadyForIdx !== activePlateIdx) return null;
+    const ref = loadedLayers[0].img;
+    const w = ref.naturalWidth, h = ref.naturalHeight;
+    if (!w || !h) return null;
+
+    const fullBase = document.createElement("canvas");
+    fullBase.width = w; fullBase.height = h;
+    const fbc = fullBase.getContext("2d");
+    fbc.fillStyle = "#020306";
+    fbc.fillRect(0, 0, w, h);
+
+    let baseHasAny = false;
+    loadedLayers.forEach((entry) => {{
+      if (entry.meta.isXray) return;
+      const st = layerState[entry.meta.id];
+      if (!st || !st.on || st.opacity <= 0.005) return;
+      fbc.save();
+      fbc.globalAlpha = st.opacity;
+      fbc.globalCompositeOperation = baseHasAny ? (entry.meta.blend === "normal" ? "source-over" : entry.meta.blend) : "source-over";
+      fbc.drawImage(entry.img, 0, 0, w, h);
+      fbc.restore();
+      baseHasAny = true;
+    }});
+    if (dimAmt > 0.005) {{
+      fbc.save();
+      fbc.fillStyle = `rgba(2,4,9,${{dimAmt.toFixed(3)}})`;
+      fbc.fillRect(0, 0, w, h);
+      fbc.restore();
+    }}
+
+    const xEntry = loadedLayers.find((e) => e.meta.isXray);
+    if (xEntry) {{
+      const st = layerState[xEntry.meta.id];
+      if (st && st.on && st.opacity > 0.005) {{
+        const xCvs = document.createElement("canvas");
+        xCvs.width = w; xCvs.height = h;
+        const xc = xCvs.getContext("2d", {{ willReadFrequently: true }});
+        xc.drawImage(xEntry.img, 0, 0, w, h);
+        if (!taintBlocked && (palette !== "original" || Math.abs(stretchAmt - 1.0) >= 0.02)) {{
+          try {{
+            const imgData = xc.getImageData(0, 0, w, h);
+            const d = imgData.data;
+            const fn = PALETTES[palette];
+            const boost = stretchAmt;
+            for (let i = 0; i < d.length; i += 4) {{
+              const r = d[i], g = d[i + 1], b = d[i + 2];
+              if (r < 6 && g < 6 && b < 6) continue;
+              if (fn) {{
+                const l = Math.min(1, ((0.2126 * r + 0.7152 * g + 0.0722 * b) / 255) * boost);
+                const out = fn(l, r, g, b);
+                d[i] = out[0]; d[i + 1] = out[1]; d[i + 2] = out[2];
+              }} else {{
+                d[i] = Math.min(255, r * boost);
+                d[i + 1] = Math.min(255, g * boost);
+                d[i + 2] = Math.min(255, b * boost);
+              }}
+            }}
+            xc.putImageData(imgData, 0, 0);
+          }} catch (err) {{
+            taintBlocked = true;
+          }}
+        }}
+        const gOp = blendMode === "normal" ? "source-over" : blendMode;
+        fbc.save();
+        fbc.globalAlpha = Math.min(1, st.opacity);
+        fbc.globalCompositeOperation = gOp;
+        fbc.drawImage(xCvs, 0, 0, w, h);
+        if (glowAmt > 0.02 && typeof fbc.filter === "string") {{
+          const gw = Math.max(160, Math.round(w * 0.25));
+          const gh = Math.max(160, Math.round(h * 0.25));
+          const gCvs = document.createElement("canvas");
+          gCvs.width = gw; gCvs.height = gh;
+          const gc = gCvs.getContext("2d");
+          gc.filter = "blur(6px)";
+          gc.drawImage(xCvs, 0, 0, gw, gh);
+          gc.filter = "none";
+          fbc.globalAlpha = Math.min(0.9, st.opacity * glowAmt * 0.92);
+          fbc.globalCompositeOperation = "screen";
+          fbc.drawImage(gCvs, 0, 0, w, h);
+        }}
+        fbc.restore();
+      }}
+    }}
+    return fullBase;
+  }}
+
+  async function exportLiveCompositePng(btn) {{
+    if (!loadedLayers.length || layersReadyForIdx !== activePlateIdx) {{
+      showToast("Layers are still loading — try again in a moment", "err");
+      return;
+    }}
+    const plate = CHANDRA_PLATES[activePlateIdx];
+    const prev = btn ? btn.innerHTML : null;
+    if (btn) {{ btn.disabled = true; btn.textContent = "Rendering…"; }}
+    try {{
+      const fullCvs = renderFullResCompositeCanvas();
+      if (!fullCvs) throw new Error("Full-res layers unavailable");
+      const blob = await canvasToPngBlob(fullCvs);
+      const fname = `IRIS_${{safeName(plate.plate)}}_${{safeName(plate.id)}}_${{safeName(palette)}}_overlay.png`;
+      triggerBlobDownload(blob, fname);
+      showToast(`Downloaded ${{fname}} (${{fullCvs.width}}×${{fullCvs.height}})`, "ok");
+    }} catch (err) {{
+      showToast(
+        location.protocol === "file:"
+          ? "PNG export requires HTTP — falling back to Full-Res JPG download"
+          : `Overlay PNG failed (${{err.message}}) — falling back to Full-Res JPG`,
+        "err",
+        4500
+      );
+      downloadFileUrl(plate.img, `IRIS_${{safeName(plate.plate)}}_${{safeName(plate.id)}}_master.jpg`, null);
+    }} finally {{
+      if (btn) {{ btn.disabled = false; btn.innerHTML = prev; }}
+    }}
+  }}
+
+  async function exportFramedMuseumPng(btn) {{
+    if (!loadedLayers.length || layersReadyForIdx !== activePlateIdx) {{
+      showToast("Layers are still loading — try again in a moment", "err");
+      return;
+    }}
+    const plate = CHANDRA_PLATES[activePlateIdx];
+    const prev = btn ? btn.innerHTML : null;
+    if (btn) {{ btn.disabled = true; btn.textContent = "Rendering…"; }}
+    showToast(`Rendering full-res archival plate for ${{plate.plate}}…`);
+    try {{
+      const fullCvs = renderFullResCompositeCanvas();
+      if (!fullCvs) throw new Error("Full-res layers unavailable");
+      const iw = fullCvs.width, ih = fullCvs.height;
+      const padX = Math.round(iw * 0.08);
+      const padTop = Math.round(iw * 0.075);
+      const padBot = Math.round(Math.max(150, iw * 0.16));
+      const out = document.createElement("canvas");
+      out.width = iw + padX * 2;
+      out.height = ih + padTop + padBot;
+      const oc = out.getContext("2d");
+
+      oc.fillStyle = "#06080d";
+      oc.fillRect(0, 0, out.width, out.height);
+
+      const m = Math.round(padX * 0.36);
+      oc.strokeStyle = "rgba(234,198,118,0.28)";
+      oc.lineWidth = 1.5;
+      oc.strokeRect(m, m, out.width - m * 2, out.height - m * 2);
+
+      oc.strokeStyle = "rgba(234,198,118,0.52)";
+      oc.lineWidth = 1.5;
+      oc.strokeRect(padX - 4, padTop - 4, iw + 8, ih + 8);
+      oc.drawImage(fullCvs, padX, padTop, iw, ih);
+
+      const cx = out.width / 2;
+      const ty = padTop + ih + Math.round(padBot * 0.30);
+      oc.textAlign = "center";
+      oc.fillStyle = "#67e8f9";
+      oc.font = `600 ${{Math.max(12, Math.round(iw * 0.013))}}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+      oc.fillText(`OURANOS · IRIS ARCHIVAL PLATE  ·  ${{plate.plate}}  ·  ${{plate.constellation.toUpperCase()}}`, cx, ty);
+
+      oc.fillStyle = "#f8f4ea";
+      oc.font = `700 ${{Math.max(22, Math.round(iw * 0.028))}}px Georgia, "Times New Roman", serif`;
+      oc.fillText(plate.short_name || plate.name, cx, ty + Math.round(iw * 0.038));
+
+      oc.fillStyle = "#b7c4d6";
+      oc.font = `500 ${{Math.max(12, Math.round(iw * 0.013))}}px ui-monospace, SFMono-Regular, Menlo, monospace`;
+      oc.fillText(`${{plate.coords}}  ·  ${{plate.distance}}  ·  ${{plate.exposure}}`, cx, ty + Math.round(iw * 0.068));
+
+      oc.fillStyle = "#7c8ba1";
+      oc.font = `400 ${{Math.max(10, Math.round(iw * 0.0105))}}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
+      oc.fillText(`Palette: ${{palette.toUpperCase()}}  ·  Blend: ${{blendMode.toUpperCase()}}  ·  ${{plate.credit}}`, cx, ty + Math.round(iw * 0.095));
+
+      const blob = await canvasToPngBlob(out);
+      const fname = `IRIS_${{safeName(plate.plate)}}_${{safeName(plate.id)}}_${{safeName(palette)}}_framed.png`;
+      triggerBlobDownload(blob, fname);
+      showToast(`Downloaded ${{fname}} (${{out.width}}×${{out.height}})`, "ok");
+    }} catch (err) {{
+      showToast(
+        location.protocol === "file:"
+          ? "Framed PNG export requires HTTP — saving Full-Res JPG instead"
+          : `Framed PNG blocked (${{err.message}}) — saving Full-Res JPG instead`,
+        "err",
+        4500
+      );
+      downloadFileUrl(plate.img, `IRIS_${{safeName(plate.plate)}}_${{safeName(plate.id)}}_master.jpg`, null);
+    }} finally {{
+      if (btn) {{ btn.disabled = false; btn.innerHTML = prev; }}
     }}
   }}
 
@@ -1003,65 +1551,175 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
   wrap.addEventListener("pointercancel", () => {{ dragging = false; }});
   window.addEventListener("resize", () => {{ if (viewMode === "swipe") updateSwipeHandlePosition(); }});
 
-  // High-resolution Archival Framed Museum Plate PNG Export
-  document.getElementById("cxExportBtn").onclick = () => {{
-    if (!loadedLayers.length) return;
-    const plate = CHANDRA_PLATES[activePlateIdx];
-    renderFrame(1.0);
-    const iw = compCanvas.width, ih = compCanvas.height;
-    const padX = Math.round(iw * 0.08);
-    const padTop = Math.round(iw * 0.075);
-    const padBot = Math.round(Math.max(150, iw * 0.16));
-    const out = document.createElement("canvas");
-    out.width = iw + padX * 2;
-    out.height = ih + padTop + padBot;
-    const oc = out.getContext("2d");
-
-    // Deep obsidian museum mat
-    oc.fillStyle = "#06080d";
-    oc.fillRect(0, 0, out.width, out.height);
-
-    // Outer subtle hairline frame
-    const m = Math.round(padX * 0.36);
-    oc.strokeStyle = "rgba(234,198,118,0.28)";
-    oc.lineWidth = 1.5;
-    oc.strokeRect(m, m, out.width - m * 2, out.height - m * 2);
-
-    // Inner artwork frame
-    oc.strokeStyle = "rgba(234,198,118,0.52)";
-    oc.lineWidth = 1.5;
-    oc.strokeRect(padX - 4, padTop - 4, iw + 8, ih + 8);
-    oc.drawImage(compCanvas, padX, padTop, iw, ih);
-
-    // Typography plaque
-    const cx = out.width / 2;
-    const ty = padTop + ih + Math.round(padBot * 0.30);
-    oc.textAlign = "center";
-    oc.fillStyle = "#67e8f9";
-    oc.font = `600 ${{Math.max(12, Math.round(iw * 0.013))}}px ui-monospace, SFMono-Regular, Menlo, monospace`;
-    oc.fillText(`OURANOS · IRIS ARCHIVAL PLATE  ·  ${{plate.plate}}  ·  ${{plate.constellation.toUpperCase()}}`, cx, ty);
-
-    oc.fillStyle = "#f8f4ea";
-    oc.font = `700 ${{Math.max(22, Math.round(iw * 0.028))}}px Georgia, "Times New Roman", serif`;
-    oc.fillText(plate.short_name || plate.name, cx, ty + Math.round(iw * 0.038));
-
-    oc.fillStyle = "#b7c4d6";
-    oc.font = `500 ${{Math.max(12, Math.round(iw * 0.013))}}px ui-monospace, SFMono-Regular, Menlo, monospace`;
-    oc.fillText(`${{plate.coords}}  ·  ${{plate.distance}}  ·  ${{plate.exposure}}`, cx, ty + Math.round(iw * 0.068));
-
-    oc.fillStyle = "#7c8ba1";
-    oc.font = `400 ${{Math.max(10, Math.round(iw * 0.0105))}}px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
-    oc.fillText(`Palette: ${{palette.toUpperCase()}}  ·  Blend: ${{blendMode.toUpperCase()}}  ·  ${{plate.credit}}`, cx, ty + Math.round(iw * 0.095));
-
-    try {{
-      const a = document.createElement("a");
-      a.download = `IRIS_${{plate.plate}}_${{plate.id}}_${{palette}}.png`;
-      a.href = out.toDataURL("image/png");
-      a.click();
-    }} catch (err) {{
-      alert("Museum PNG export requires serving the gallery over HTTP (e.g. GitHub Pages or localhost).");
-    }}
+  document.getElementById("cxDownloadMasterBtn").onclick = (e) => {{
+    const p = CHANDRA_PLATES[activePlateIdx];
+    downloadFileUrl(p.img, `IRIS_${{safeName(p.plate)}}_${{safeName(p.id)}}_master.jpg`, e.currentTarget);
   }};
+  document.getElementById("cxExportBtn").onclick = (e) => exportFramedMuseumPng(e.currentTarget);
+  document.getElementById("cxFullViewBtn").onclick = () => openLightbox(activePlateIdx, layersReadyForIdx === activePlateIdx ? "live" : "master");
+  canvas.addEventListener("click", () => {{
+    if (viewMode !== "swipe") openLightbox(activePlateIdx, layersReadyForIdx === activePlateIdx ? "live" : "master");
+  }});
+
+  // === High-Resolution Darkroom Lightbox ===
+  const lb = document.getElementById("cxLightbox");
+  const lbImg = document.getElementById("cxLbImg");
+  const lbStage = document.getElementById("cxLbStage");
+  const lbPlateId = document.getElementById("cxLbPlateId");
+  const lbTitle = document.getElementById("cxLbTitle");
+  const lbRes = document.getElementById("cxLbRes");
+  const lbMeta = document.getElementById("cxLbMeta");
+  const lbRawLink = document.getElementById("cxLbRawLink");
+  const lbSrcMaster = document.getElementById("cxLbSrcMaster");
+  const lbSrcLive = document.getElementById("cxLbSrcLive");
+  const lbZoomPct = document.getElementById("cxLbZoomPct");
+  const lbDlLive = document.getElementById("cxLbDlLive");
+  const lbDlFramed = document.getElementById("cxLbDlFramed");
+
+  let lbIdx = 0;
+  let lbMode = "master"; // master | live
+  let lbLiveUrl = "";
+  let lbScale = 1;
+  let lbFitScale = 1;
+  let lbTx = 0, lbTy = 0;
+  let lbPanning = false, lbStartX = 0, lbStartY = 0;
+
+  function applyLbTransform() {{
+    lbImg.style.transform = `translate(${{lbTx}}px, ${{lbTy}}px) scale(${{lbScale}})`;
+    const isFit = Math.abs(lbScale - lbFitScale) < 0.015;
+    lbZoomPct.textContent = isFit ? "Fit" : `${{Math.round(lbScale * 100)}}%`;
+  }}
+
+  function fitLbImage() {{
+    const nw = lbImg.naturalWidth, nh = lbImg.naturalHeight;
+    if (!nw || !nh) return;
+    const rect = lbStage.getBoundingClientRect();
+    const availW = Math.max(120, rect.width - 28);
+    const availH = Math.max(120, rect.height - 28);
+    lbFitScale = Math.min(availW / nw, availH / nh, 1);
+    lbScale = lbFitScale;
+    lbTx = 0; lbTy = 0;
+    lbRes.textContent = `${{nw}} × ${{nh}} px`;
+    applyLbTransform();
+  }}
+
+  function setLbZoom(nextScale) {{
+    const nw = lbImg.naturalWidth, nh = lbImg.naturalHeight;
+    if (!nw || !nh) return;
+    lbScale = Math.max(0.15, Math.min(5, nextScale));
+    if (lbScale <= lbFitScale * 1.02) {{ lbTx = 0; lbTy = 0; }}
+    applyLbTransform();
+  }}
+
+  function revokeLbLiveUrl() {{
+    if (lbLiveUrl) {{ URL.revokeObjectURL(lbLiveUrl); lbLiveUrl = ""; }}
+  }}
+
+  async function renderLbPlate() {{
+    const plate = CHANDRA_PLATES[lbIdx];
+    const isStudioMatch = lbIdx === activePlateIdx && layersReadyForIdx === activePlateIdx && loadedLayers.length > 0;
+    if (lbMode === "live" && !isStudioMatch) lbMode = "master";
+
+    lbPlateId.textContent = plate.plate;
+    lbTitle.textContent = plate.name;
+    lbMeta.textContent = `${{plate.constellation}} · ${{plate.distance}} · ${{plate.coords}} · ${{plate.credit}}`;
+    lbRawLink.href = plate.img;
+    lbSrcMaster.classList.toggle("active", lbMode === "master");
+    lbSrcLive.classList.toggle("active", lbMode === "live");
+    lbSrcLive.disabled = !isStudioMatch;
+    lbSrcLive.title = isStudioMatch
+      ? "Preview your current custom X-Ray Studio overlay at full native resolution"
+      : "Load this plate into the Overlay Studio to preview custom live overlays";
+    lbDlLive.disabled = !isStudioMatch;
+    lbDlFramed.disabled = !isStudioMatch;
+
+    revokeLbLiveUrl();
+    if (lbMode === "live" && isStudioMatch) {{
+      try {{
+        const fullCvs = renderFullResCompositeCanvas();
+        if (fullCvs) {{
+          const blob = await canvasToPngBlob(fullCvs);
+          lbLiveUrl = URL.createObjectURL(blob);
+          lbImg.src = lbLiveUrl;
+          return;
+        }}
+      }} catch (err) {{
+        lbMode = "master";
+        lbSrcMaster.classList.add("active");
+        lbSrcLive.classList.remove("active");
+      }}
+    }}
+    lbImg.src = bustUrl(plate.img);
+  }}
+
+  function openLightbox(idx, preferredMode = "master") {{
+    lbIdx = (idx + CHANDRA_PLATES.length) % CHANDRA_PLATES.length;
+    lbMode = preferredMode;
+    lb.classList.add("open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    renderLbPlate();
+  }}
+
+  function closeLightbox() {{
+    lb.classList.remove("open");
+    lb.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    revokeLbLiveUrl();
+  }}
+
+  lbImg.onload = () => fitLbImage();
+  lbSrcMaster.onclick = () => {{ lbMode = "master"; renderLbPlate(); }};
+  lbSrcLive.onclick = () => {{ if (!lbSrcLive.disabled) {{ lbMode = "live"; renderLbPlate(); }} }};
+  document.getElementById("cxLbClose").onclick = closeLightbox;
+  document.getElementById("cxLbPrev").onclick = (e) => {{ e.stopPropagation(); lbIdx = (lbIdx - 1 + CHANDRA_PLATES.length) % CHANDRA_PLATES.length; lbMode = "master"; renderLbPlate(); }};
+  document.getElementById("cxLbNext").onclick = (e) => {{ e.stopPropagation(); lbIdx = (lbIdx + 1) % CHANDRA_PLATES.length; lbMode = "master"; renderLbPlate(); }};
+  document.getElementById("cxLbZoomFit").onclick = () => fitLbImage();
+  document.getElementById("cxLbZoom100").onclick = () => {{ lbTx = 0; lbTy = 0; setLbZoom(1); }};
+  document.getElementById("cxLbZoomIn").onclick = () => setLbZoom(lbScale * 1.35);
+  document.getElementById("cxLbZoomOut").onclick = () => setLbZoom(lbScale / 1.35);
+  document.getElementById("cxLbDlMaster").onclick = (e) => {{
+    const p = CHANDRA_PLATES[lbIdx];
+    downloadFileUrl(p.img, `IRIS_${{safeName(p.plate)}}_${{safeName(p.id)}}_master.jpg`, e.currentTarget);
+  }};
+  lbDlLive.onclick = (e) => exportLiveCompositePng(e.currentTarget);
+  lbDlFramed.onclick = (e) => exportFramedMuseumPng(e.currentTarget);
+
+  lbImg.ondblclick = (e) => {{
+    e.stopPropagation();
+    if (Math.abs(lbScale - lbFitScale) < 0.03 && lbFitScale < 0.98) {{ lbTx = 0; lbTy = 0; setLbZoom(1); }}
+    else fitLbImage();
+  }};
+  lbStage.addEventListener("wheel", (e) => {{
+    if (!lb.classList.contains("open")) return;
+    e.preventDefault();
+    const factor = e.deltaY < 0 ? 1.18 : 1 / 1.18;
+    setLbZoom(lbScale * factor);
+  }}, {{ passive: false }});
+  lbStage.addEventListener("pointerdown", (e) => {{
+    if (e.target.closest("button")) return;
+    lbPanning = true;
+    lbStartX = e.clientX - lbTx;
+    lbStartY = e.clientY - lbTy;
+    lbStage.classList.add("dragging");
+    lbStage.setPointerCapture(e.pointerId);
+  }});
+  lbStage.addEventListener("pointermove", (e) => {{
+    if (!lbPanning) return;
+    lbTx = e.clientX - lbStartX;
+    lbTy = e.clientY - lbStartY;
+    applyLbTransform();
+  }});
+  lbStage.addEventListener("pointerup", () => {{ lbPanning = false; lbStage.classList.remove("dragging"); }});
+  lbStage.addEventListener("pointercancel", () => {{ lbPanning = false; lbStage.classList.remove("dragging"); }});
+  lb.addEventListener("click", (e) => {{ if (e.target === lb) closeLightbox(); }});
+  window.addEventListener("resize", () => {{ if (lb.classList.contains("open")) fitLbImage(); }});
+  window.addEventListener("keydown", (e) => {{
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    else if (e.key === "ArrowLeft") {{ lbIdx = (lbIdx - 1 + CHANDRA_PLATES.length) % CHANDRA_PLATES.length; lbMode = "master"; renderLbPlate(); }}
+    else if (e.key === "ArrowRight") {{ lbIdx = (lbIdx + 1) % CHANDRA_PLATES.length; lbMode = "master"; renderLbPlate(); }}
+  }});
 
   // Build filter pills & gallery grid
   const cats = ["All", "Winter Festival", "JWST + Chandra", "Nebulae", "Supernovae", "Galaxies", "Clusters", "Solar System"];
@@ -1101,9 +1759,21 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
           `<div class="rc-title">${{esc(item.name)}}</div>` +
           `<div class="rc-meta">${{esc(item.instrument)}} · ${{esc(item.distance)}}<br>${{esc(item.constellation)}} · ${{esc(item.release_date)}}</div>` +
           `<div class="rc-note">${{esc(item.note)}}</div>` +
+        `</div>` +
+        `<div class="cx-card-actions">` +
+          `<button type="button" class="cx-card-btn cx-card-view" aria-label="View ${{esc(item.plate)}} full resolution">&#9974; Full-Res</button>` +
+          `<button type="button" class="cx-card-btn dl cx-card-dl" aria-label="Download ${{esc(item.plate)}} high resolution JPG">&#8681; Download</button>` +
         `</div>`;
       const imgEl = card.querySelector("img");
       imgEl.onerror = () => {{ if (!imgEl.dataset.fb) {{ imgEl.dataset.fb = "1"; imgEl.src = bustUrl(item.img); }} }};
+      card.querySelector(".cx-card-view").onclick = (e) => {{
+        e.stopPropagation();
+        openLightbox(origIdx, "master");
+      }};
+      card.querySelector(".cx-card-dl").onclick = (e) => {{
+        e.stopPropagation();
+        downloadFileUrl(item.img, `IRIS_${{safeName(item.plate)}}_${{safeName(item.id)}}_master.jpg`, e.currentTarget);
+      }};
       card.onclick = () => selectPlate(origIdx, true);
       card.onkeydown = (e) => {{
         if (e.key === "Enter" || e.key === " ") {{ e.preventDefault(); selectPlate(origIdx, true); }}
@@ -1117,6 +1787,8 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
   renderChandraGallery();
   // Lazy-load active plate when Chandra tab opens (so initial JWST load stays instantaneous!)
   let initialized = false;
+  // Make sure the section also exposes clean direct access for external tests/links
+  window.__openChandraLightbox = (idx, mode) => openLightbox(idx, mode || "master");
   window.__activateChandraStudio = () => {{
     if (!initialized) {{
       initialized = true;
@@ -1187,7 +1859,12 @@ def main():
     # 4. Inject #chandraSection right before <div id="romanModal"
     anchor_modal = '<div id="romanModal"'
     assert anchor_modal in html, "Missing #romanModal"
-    html = html.replace(anchor_modal, CHANDRA_SECTION_HTML + "\n" + anchor_modal, 1)
+    # Update static fallback count inside CHANDRA_SECTION_HTML cleanly
+    section_html = CHANDRA_SECTION_HTML.replace(
+        'id="chandraStatCount">24 CXC</div>',
+        f'id="chandraStatCount">{len(plates)} CXC</div>',
+    )
+    html = html.replace(anchor_modal, section_html + "\n" + anchor_modal, 1)
 
     # 5. Wire Chandra into setObsView(...) and tab/portal click handlers
     if 'which === "chandra"' not in html:

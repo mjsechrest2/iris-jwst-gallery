@@ -168,5 +168,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=16464",
     "img": "hubble_sapphire/img/hs010_j1418_1200.jpg",
     "thumb": "hubble_sapphire/thumbs/hs010_j1418_thumb.jpg"
+  },
+  {
+    "plate": "HS-011",
+    "name": "Cygnus Loop Q1 — Auroral [O III] 436.3 nm Shock Ribbon",
+    "target": "CYGNUS-LOOP-Q1",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15285",
+    "constellation": "Cygnus",
+    "distance": "≈2,400 ly",
+    "wavelengths": "FQ437N (auroral [O III] 436.3 nm)",
+    "exposure": "2,628 s (IDK505010)",
+    "size": "≈780×780 px quad-filter crop · 100.0% valid",
+    "note": "First confirmed auroral [O III] 436.3 nm plate in Hubble Sapphire. Uses the rare WFC3/UVIS FQ437N quad filter specifically chosen to isolate hot shock-heated oxygen while avoiding Balmer Hγ.",
+    "credit": "NASA / ESA / STScI (GO-15285, PI: J. C. Raymond) · IRIS Mastering",
+    "source_url": "https://www.stsci.edu/hst-program-info/download/hst/pdf/15285/",
+    "img": "hubble_sapphire/img/hs011_cygnus_fq437n_1200.jpg",
+    "thumb": "hubble_sapphire/thumbs/hs011_cygnus_fq437n_thumb.jpg"
+  },
+  {
+    "plate": "HS-012",
+    "name": "NGC 6210 (Turtle Nebula) — Auroral [O III] + Hβ Shell",
+    "target": "NGC-6210",
+    "instrument": "HST WFPC2",
+    "pid": "6792",
+    "constellation": "Hercules",
+    "distance": "≈6,500 ly",
+    "wavelengths": "F437N (auroral [O III] 436.3 nm) · F487N (Hβ) · F502N ([O III])",
+    "exposure": "1,120 s (F437N 800 s · F487N 160 s · F502N 160 s)",
+    "size": "≈380×380 px WFPC2 chip crop · clean center",
+    "note": "Classic WFPC2 electron-temperature mapping program revealing delicate translucent auroral [O III], Hβ, and [O III] shells around the central white dwarf of NGC 6210.",
+    "credit": "NASA / ESA / STScI (GO-6792) · IRIS Mastering",
+    "source_url": "https://ntrs.nasa.gov/citations/19990110279",
+    "img": "hubble_sapphire/img/hs012_ngc6210_f437n_1200.jpg",
+    "thumb": "hubble_sapphire/thumbs/hs012_ngc6210_f437n_thumb.jpg"
   }
 ]

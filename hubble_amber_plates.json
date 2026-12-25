@@ -1,0 +1,53 @@
+[
+  {
+    "plate": "HA-001",
+    "name": "PK 64+5.1 (Campbell's Star / HD 184738) — He I [WC9] Ring Shell",
+    "target": "PK64+5D1",
+    "instrument": "HST WFPC2",
+    "pid": "5403",
+    "constellation": "Cygnus",
+    "distance": "≈6,000 ly (est.)",
+    "wavelengths": "F588N (He I 587.6 nm)",
+    "exposure": "600 s (U27Q0204T)",
+    "size": "≈360×360 px PC1 crop · clean center",
+    "note": "Compact golden-amber planetary nebula shell encircling a hydrogen-deficient [WC9] Wolf-Rayet central star. Imaged in rare narrowband He I 587.6 nm emission revealing clumpy wind-sculpted arcs.",
+    "credit": "NASA / ESA / STScI (GO-5403, PI: W. A. Feibelman) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=5403",
+    "img": "hubble_amber/img/ha001_pk64_f588n_900.jpg",
+    "thumb": "hubble_amber/thumbs/ha001_pk64_f588n_thumb.jpg"
+  },
+  {
+    "plate": "HA-002",
+    "name": "M1-42 (Minkowski 1-42) — High-ADF Sculptural He I S-Bar Nebula",
+    "target": "M1-42",
+    "instrument": "HST WFPC2",
+    "pid": "11185",
+    "constellation": "Sagittarius",
+    "distance": "≈16,000 ly (est.)",
+    "wavelengths": "F588N (He I 587.6 nm)",
+    "exposure": "4,800 s (4×1,200 s median PC1 stack)",
+    "size": "≈420×420 px PC1 crop · zero cosmic rays",
+    "note": "Rare, unseen Galactic bulge planetary nebula famous for its extreme abundance discrepancy factor (ADF ≈ 20). Four-frame median stacking in pure He I 587.6 nm yields a razor-clean molten-amber S-bar ring.",
+    "credit": "NASA / ESA / STScI (GO-11185) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=11185",
+    "img": "hubble_amber/img/ha002_m142_f588n_900.jpg",
+    "thumb": "hubble_amber/thumbs/ha002_m142_f588n_thumb.jpg"
+  },
+  {
+    "plate": "HA-003",
+    "name": "Abell 30 (PK 208+33.1) — Born-Again Hydrogen-Poor Ejecta",
+    "target": "PK208+33D1",
+    "instrument": "HST WFPC2",
+    "pid": "5404",
+    "constellation": "Cancer",
+    "distance": "≈5,500 ly (est.)",
+    "wavelengths": "F588N (He I 587.6 nm) · F502N ([O III] 500.7 nm)",
+    "exposure": "5,600 s (4×500 s F588N + 4×900 s F502N)",
+    "size": "≈460×460 px PC1 crop · 2nd-lowest CR stack",
+    "note": "Ultra-rare 'born-again' planetary nebula whose central star experienced a late thermal pulse, blasting knots and cometary tails of hydrogen-poor, helium-rich gas outward across the ancient outer shell.",
+    "credit": "NASA / ESA / STScI (GO-5404) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=5404",
+    "img": "hubble_amber/img/ha003_abell30_dual_900.jpg",
+    "thumb": "hubble_amber/thumbs/ha003_abell30_dual_thumb.jpg"
+  }
+]

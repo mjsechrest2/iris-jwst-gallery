@@ -1,9 +1,11 @@
-"""Upgraded Chandra Museum Pipeline v2.
+"""Upgraded Chandra Museum Pipeline v2.2.
 
 Features added over v1:
 - Gentle concurrent downloader with HTTP 503 exponential backoff & disk cache
 - Automatic press-border detection & synchronized crop across aligned layer sets
-- FFT phase-correlation alignment verifier (flags shifted/mismatched FOV pairs!)
+- Ambient background pedestal subtraction for vintage tinted TIFs
+- FFT phase-correlation alignment verifier & automated FOV mismatch guard
+- Bright-core sparse-canvas detector (`suggest_core_crop`) for tiny-knot X-ray cores
 - Automatic red/cyan anaglyph + mastered 5x5 QA contact sheet generators
 - Safe dynamic index.html count-sync (never corrupts sibling observatory arrays or exposure strings)
 """
@@ -250,6 +252,57 @@ def extract_all_fast_facts(slug: str, timeout: int = 20) -> list[str]:
         return blocks
     except Exception:
         return []
+
+
+def audit_layer_pair(path_a: Path, path_b: Path, min_peak: float = 0.08, max_ar_diff: float = 0.05) -> dict:
+    """Guard against stacking mismatched-FOV or different-aspect-ratio layers by default."""
+    with Image.open(path_a) as ia, Image.open(path_b) as ib:
+        wa, ha = ia.size
+        wb, hb = ib.size
+    ar_a, ar_b = wa / max(ha, 1), wb / max(hb, 1)
+    ar_diff = abs(ar_a - ar_b) / max(ar_a, ar_b, 1e-6)
+    score = phase_align_score(path_a, path_b)
+    aligned = (ar_diff <= max_ar_diff) and (abs(score["dx"]) <= 2) and (abs(score["dy"]) <= 2) and (score["peak"] >= min_peak)
+    return {
+        "size_a": (wa, ha),
+        "size_b": (wb, hb),
+        "ar_diff": round(ar_diff, 4),
+        **score,
+        "aligned_ok": aligned,
+    }
+
+
+def suggest_core_crop(src: Path, thr: int = 40, min_fill: float = 0.30, pad_frac: float = 0.45) -> dict:
+    """Detect sparse black-canvas X-ray TIFs and suggest a centered square core crop box."""
+    with Image.open(src) as im:
+        rgb = im.convert("RGB")
+        w, h = rgb.size
+        arr = np.asarray(rgb)
+    lum = arr.max(axis=2)
+    ys, xs = np.where(lum > thr)
+    if len(xs) < 200:
+        return {"sparse": False, "size": (w, h), "fill": 1.0}
+    x0, x1 = int(np.percentile(xs, 0.5)), int(np.percentile(xs, 99.5))
+    y0, y1 = int(np.percentile(ys, 0.5)), int(np.percentile(ys, 99.5))
+    span_w, span_h = max(x1 - x0, 1), max(y1 - y0, 1)
+    fill = max(span_w / max(w, 1), span_h / max(h, 1))
+    if fill >= min_fill:
+        return {"sparse": False, "size": (w, h), "fill": round(fill, 3), "bbox": (x0, y0, x1, y1)}
+    side = int(max(span_w, span_h) * (1.0 + 2.0 * pad_frac))
+    side = max(side, 600)
+    side = min(side, min(w, h))
+    cx, cy = (x0 + x1) // 2, (y0 + y1) // 2
+    lft = max(0, min(cx - side // 2, w - side))
+    top = max(0, min(cy - side // 2, h - side))
+    return {
+        "sparse": True,
+        "size": (w, h),
+        "fill": round(fill, 3),
+        "bbox": (x0, y0, x1, y1),
+        "crop": (lft, top, lft + side, top + side),
+        "crop_size": side,
+        "scale_frac": round(side / max(w, h), 4),
+    }
 
 
 def sync_index_counts(idx_path: Path, new_ch: int) -> tuple[int, int, int, int]:

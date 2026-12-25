@@ -18409,5 +18409,24 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1059_158m61x31y75_carina_crimson_beacon_dust_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_158m61x31y75_carina_crimson_beacon_dust_1200.jpg"
+  },
+  {
+    "plate": "R-970",
+    "slug": "roman_asdf_1060_ngc1317_2skycell_mosaic_1800",
+    "name": "NGC 1317 — Full Barred Ring Spiral (2-Skycell Mosaic · 4-Band)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "2-skycell mosaic (052m38x62y36 + 052m38x62y37, 3600×3600 crop → 1800×1800 @ 2× bin)",
+    "coords": "03h 22m 44.3s, -37° 06' 13\" (Fornax)",
+    "distance": "~62 million light-years (Fornax Cluster / NGC 1316 neighbor)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-24",
+    "exposure": "4-band L3 coadd · 2-skycell feathered mosaic (cc=0.9958, ov=202 px, dy=0)",
+    "note": "Seamless 2-skycell Roman WFI mosaic capturing uncropped barred spiral NGC 1317 in full: creamy golden double-barred core, dust-laced sapphire star-forming ring, symmetric outer stellar halo, and bookended 12-spike foreground stars (SCNR green-suppressed STScI palette, masked DoG lift, clip=0.0000%).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x62y37_f146_coadd.asdf",
+    "size": "1800×1800",
+    "img": "images/roman/roman_asdf_1060_ngc1317_2skycell_mosaic_1800.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_ngc1317_2skycell_mosaic_1800.jpg"
   }
 ]

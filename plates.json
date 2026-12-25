@@ -14504,5 +14504,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "1,546 s F444W + 5,025 s F470N (6,571 s total)",
     "is_coord_only": false
+  },
+  {
+    "plate": 774,
+    "label": "Plate 774",
+    "name": "IRAS 4A — NGC 1333 Molten Gold Shock Panorama (Perseus)",
+    "constellation": "Perseus",
+    "distance": "~980 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5552",
+    "filters": "F360M / F480M",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel (Hole-Healed)",
+    "img": "images/plate_774.jpg",
+    "thumb": "thumbs/plate_774.jpg",
+    "size": "1200×590",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "644 s F360M + 644 s F480M (1,288 s total)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 775,
+    "label": "Plate 775",
+    "name": "IRAS 4A — Sapphire Fan & Rose-Gold Bow Shock (NGC 1333)",
+    "constellation": "Perseus",
+    "distance": "~980 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5552",
+    "filters": "F360M / F480M",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel (Hole-Healed)",
+    "img": "images/plate_775.jpg",
+    "thumb": "thumbs/plate_775.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "644 s F360M + 644 s F480M (1,288 s total)",
+    "is_coord_only": false
   }
 ]

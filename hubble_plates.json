@@ -1042,5 +1042,41 @@
     "note": "Background-corrected 4-band near-infrared parallel field paired with MACS J1149 (100% zero-wedge, clean obsidian borders): a luminous lavender-blue spiral/irregular galaxy, razor-sharp edge-on spiral, prismatic golden foreground star, and dense field of receding galaxies.",
     "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
     "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/macs1149/images/hst/v1.0-epoch2/"
+  },
+  {
+    "plate": "H-059",
+    "slug": "hubble_59_abell370_dragon_arc_ir",
+    "name": "Abell 370 — The Dragon Arc (4-Band WFC3/IR Core)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST WFC3/IR",
+    "pid": "14038 (HFF)",
+    "constellation": "Cetus",
+    "distance": "z = 0.375 (≈4.9 Gly cluster · arcs z > 0.7–4+)",
+    "wavelengths": "F105W / F125W / F140W / F160W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0-epoch2",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_59_abell370_dragon_arc_ir.jpg",
+    "thumb": "thumbs/hubble/hubble_59_abell370_dragon_arc_ir.jpg",
+    "note": "Background-corrected 4-band near-infrared core of Abell 370 (100% zero-wedge, clean obsidian borders): the iconic gravitationally lensed 'Dragon Arc' curves dramatically beneath the southern giant elliptical galaxy, flanked by razor-thin tangential Einstein arcs and hundreds of golden cluster members.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/abell370/images/hst/v1.0-epoch2/"
+  },
+  {
+    "plate": "H-060",
+    "slug": "hubble_60_macs0717_triple_merger_ir",
+    "name": "MACS J0717.5+3745 — Massive Triple-Merger Cluster (4-Band WFC3/IR)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST WFC3/IR",
+    "pid": "13498 (HFF)",
+    "constellation": "Auriga",
+    "distance": "z = 0.545 (≈5.4 Gly lookback)",
+    "wavelengths": "F105W / F125W / F140W / F160W",
+    "exposure": "140-orbit Hubble Frontier Fields HLSP v1.0-epoch2",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_60_macs0717_triple_merger_ir.jpg",
+    "thumb": "thumbs/hubble/hubble_60_macs0717_triple_merger_ir.jpg",
+    "note": "Milestone plate #60: the chaotic core of one of the most massive galaxy-cluster collisions known (100% zero-wedge, 99.99% footprint coverage), anchored by giant golden elliptical halos, blue spiral galaxies, and dazzling prismatic 4-point diffraction stars across deep obsidian space.",
+    "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/macs0717/images/hst/v1.0-epoch2/"
   }
 ]

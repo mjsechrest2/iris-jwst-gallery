@@ -46261,7 +46261,7 @@
     "plate": "CH-391",
     "id": "ch391_ss433_24",
     "name": "SS 433 — Precessing Microquasar Jets Inside Manatee Nebula (108 MB TIF)",
-    "short_name": "SS 433 · Microquasar",
+    "short_name": "SS 433 · Manatee 24",
     "target": "SS 433 (W50 Manatee Nebula)",
     "category": "Supernovae",
     "tags": [
@@ -46376,7 +46376,7 @@
     "plate": "CH-392",
     "id": "ch392_h1821_24",
     "name": "H1821+643 — Underachieving Monster Quasar (2400px TIF)",
-    "short_name": "H1821+643 · Quasar",
+    "short_name": "H1821+643 · Monster 24",
     "target": "H1821+643",
     "category": "Clusters",
     "tags": [
@@ -50890,7 +50890,7 @@
     "plate": "CH-429",
     "id": "ch429_a2597",
     "name": "Abell 2597 — Cosmic Black Hole Fountain (3-Band 3.6K TIF)",
-    "short_name": "Abell 2597 · Fountain",
+    "short_name": "Abell 2597 · 2015 3B",
     "target": "Abell 2597",
     "category": "Clusters",
     "tags": [
@@ -51021,7 +51021,7 @@
     "plate": "CH-430",
     "id": "ch430_a1033",
     "name": "Abell 1033 — Revived \"Radio Phoenix\" (3-Band 3.6K TIF)",
-    "short_name": "Abell 1033 · Phoenix",
+    "short_name": "Abell 1033 · 2015 3B",
     "target": "Abell 1033",
     "category": "Clusters",
     "tags": [
@@ -54629,7 +54629,7 @@
     "plate": "CH-460",
     "id": "ch460_a520",
     "name": "Abell 520 — \"Cosmic Train Wreck\" Dark Matter Core (3.3K TIF)",
-    "short_name": "Abell 520 · Train Wreck",
+    "short_name": "Abell 520 · 2007 Core",
     "target": "Abell 520",
     "category": "Clusters",
     "tags": [
@@ -62529,7 +62529,7 @@
     "plate": "CH-527",
     "id": "ch527_s1_gc",
     "name": "Galactic Center — 13K Panorama 3-Band TIF (627 h Chandra+HST+Spitzer)",
-    "short_name": "Galactic Center · 13K",
+    "short_name": "Galactic Center · 2020",
     "target": "Milky Way Galactic Center",
     "category": "Galactic Core",
     "tags": [
@@ -62806,7 +62806,7 @@
     "plate": "CH-529",
     "id": "ch529_ngc6357",
     "name": "NGC 6357 (Lobster / War & Peace Nebula) — 3-Band TIF",
-    "short_name": "NGC 6357 · Lobster",
+    "short_name": "NGC 6357 · Lobster 16",
     "target": "NGC 6357 (Lobster Nebula)",
     "category": "Nebulae",
     "tags": [
@@ -64627,7 +64627,7 @@
     "plate": "CH-544",
     "id": "ch544_ngc281",
     "name": "NGC 281 (Pacman Nebula) — Perseus Arm Star Nursery TIF",
-    "short_name": "NGC 281 · Pacman",
+    "short_name": "NGC 281 · Pacman 07",
     "target": "NGC 281 (Pacman Nebula)",
     "category": "Nebulae",
     "tags": [

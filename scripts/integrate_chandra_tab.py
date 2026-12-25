@@ -103,8 +103,8 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
 .cx-pill {{
   appearance: none;
   background: rgba(14, 20, 32, 0.9);
-  color: #b7c6db;
-  border: 1px solid rgba(148,163,184,0.22);
+  color: #e2e8f0;
+  border: 1px solid rgba(148,163,184,0.28);
   padding: 6px 12px;
   border-radius: 999px;
   font-size: 12px; font-weight: 600;
@@ -259,7 +259,8 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
 }}
 .cx-plate-tag {{
   font-family: var(--mono); font-size: 11px; color: #67e8f9;
-  letter-spacing: 0.1em; margin-right: 8px; font-weight: 700;
+  letter-spacing: 0.08em; margin-right: 8px; font-weight: 700;
+  white-space: nowrap; flex-shrink: 0;
 }}
 .cx-nav-pair {{ display: flex; gap: 6px; flex-shrink: 0; }}
 .cx-specs {{
@@ -485,10 +486,12 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
 }}
 #cxLightbox.open {{ display: flex; }}
 .cx-lb-bar {{
+  position: relative; z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 8px 12px; padding-bottom: 10px;
   border-bottom: 1px solid rgba(148,163,184,0.16);
   flex-shrink: 0;
+  background: rgba(2, 4, 9, 0.94);
 }}
 .cx-lb-title-wrap {{
   display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1 1 220px;
@@ -507,7 +510,7 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
 }}
 .cx-lb-stage {{
-  position: relative;
+  position: relative; z-index: 1;
   flex: 1 1 auto; min-height: 0;
   display: flex; align-items: center; justify-content: center;
   overflow: hidden;
@@ -539,9 +542,11 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
 .cx-lb-prev {{ left: 12px; }}
 .cx-lb-next {{ right: 12px; }}
 .cx-lb-foot {{
+  position: relative; z-index: 10;
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
   gap: 8px 14px; flex-shrink: 0;
   font-size: 11.5px; color: #94a3b8;
+  background: rgba(2, 4, 9, 0.94);
 }}
 .cx-lb-foot a {{ color: #67e8f9; text-decoration: none; }}
 .cx-lb-foot a:hover {{ text-decoration: underline; }}
@@ -711,7 +716,7 @@ CHANDRA_SECTION_HTML = f"""{MARKER_HTML_START}
       <button type="button" class="cx-pill" id="cxLbZoomFit">Fit</button>
       <button type="button" class="cx-pill" id="cxLbZoom100">100%</button>
       <button type="button" class="cx-pill" id="cxLbZoomIn" aria-label="Zoom in">+</button>
-      <span class="cx-lb-res" id="cxLbZoomPct" style="min-width:46px;text-align:center;">Fit</span>
+      <span class="cx-lb-res" id="cxLbZoomPct" style="min-width:46px;text-align:center;">100%</span>
       <button type="button" class="cx-pill" id="cxLbClose" aria-label="Close high-resolution viewer">&times; Close</button>
     </div>
   </div>
@@ -1587,7 +1592,7 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
   function applyLbTransform() {{
     lbImg.style.transform = `translate(${{lbTx}}px, ${{lbTy}}px) scale(${{lbScale}})`;
     const isFit = Math.abs(lbScale - lbFitScale) < 0.015;
-    lbZoomPct.textContent = isFit ? "Fit" : `${{Math.round(lbScale * 100)}}%`;
+    lbZoomPct.textContent = `${{Math.round(lbScale * 100)}}%`;
   }}
 
   function fitLbImage() {{
@@ -1722,7 +1727,7 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
   }});
 
   // Build filter pills & gallery grid
-  const cats = ["All", "Winter Festival", "JWST + Chandra", "Nebulae", "Supernovae", "Galaxies", "Clusters", "Solar System"];
+  const cats = ["All", "Winter Festival", "JWST + Chandra", "Nebulae", "Supernovae", "Galaxies", "Clusters", "Black Holes", "Stars", "Galactic Core", "Deep Fields", "Solar System"];
   const catBar = document.getElementById("cxCatBar");
   function renderChandraGallery() {{
     const list = activeCategory === "All"

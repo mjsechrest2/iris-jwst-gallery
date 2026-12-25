@@ -1186,5 +1186,23 @@
     "note": "Deep 4.9-hour WFPC2/PC 3-band portrait of Arp 147's iconic '10' collision pair, cropped completely free of the chevron border and FFT-aligned across visits. A pearly-gold edge-on disk galaxy stands beside an electric-blue ring galaxy bursting with newborn super-star-clusters around a dusty amber remnant core.",
     "credit": "NASA / ESA / STScI (GO-11902) · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=11902"
+  },
+  {
+    "plate": "H-067",
+    "slug": "hubble_67_arp87_dancing_spirals",
+    "name": "Arp 87 (NGC 3808A/B) — Interacting Spirals & Polar Ring (4-Band)",
+    "category": "Galaxies & Mergers",
+    "instrument": "HST WFPC2/PC",
+    "pid": "11092",
+    "constellation": "Leo",
+    "distance": "≈300 Mly",
+    "wavelengths": "F450W / F555W / F656N (Hα) / F814W",
+    "exposure": "22,800 s (F450W 9,600 · F555W 4,400 · F656N 4,400 · F814W 4,400 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_67_arp87_dancing_spirals.jpg",
+    "thumb": "thumbs/hubble/hubble_67_arp87_dancing_spirals.jpg",
+    "note": "Deep 6.3-hour 4-band WFPC2/PC portrait of Arp 87, FFT-aligned to sub-pixel precision (F555W 0,0 · F450W 0,1 · F656N -1,0). The grand face-on spiral NGC 3808A displays sparkling blue OB clusters and warm dusty arms above edge-on companion NGC 3808B wrapped in a tidal polar ring of young stars.",
+    "credit": "NASA / ESA / STScI (GO-11092) · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=11092"
   }
 ]

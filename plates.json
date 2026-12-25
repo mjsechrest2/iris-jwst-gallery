@@ -14599,5 +14599,43 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "36,849 s (F090W 13,400 s · F360M 13,400 s · F480M 10,050 s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 779,
+    "label": "Plate 779",
+    "name": "Sagittarius B2 (GC_129) — Volcanic Amber H II Bubble (Galactic Center)",
+    "constellation": "Sagittarius",
+    "distance": "~26,000 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "10678",
+    "filters": "F212N / F480M (H2 & Warm Dust)",
+    "edition": "MAST L3 · Cycle 5 Sep 2026 Zero-Gap Jewel (99.98% valid)",
+    "img": "images/plate_779.jpg",
+    "thumb": "thumbs/plate_779.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "2,061 s (F212N 1,031 s · F480M 1,031 s)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 780,
+    "label": "Plate 780",
+    "name": "Sagittarius B2 (GC_129) — Protostellar Cavities & Sapphire Foreground (Galactic Center)",
+    "constellation": "Sagittarius",
+    "distance": "~26,000 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "10678",
+    "filters": "F212N / F480M (H2 & Warm Dust)",
+    "edition": "MAST L3 · Cycle 5 Sep 2026 Zero-Gap Jewel (99.97% valid)",
+    "img": "images/plate_780.jpg",
+    "thumb": "thumbs/plate_780.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "2,061 s (F212N 1,031 s · F480M 1,031 s)",
+    "is_coord_only": false
   }
 ]

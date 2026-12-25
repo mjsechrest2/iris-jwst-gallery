@@ -933,5 +933,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211657%22%5D%7D%5D%7D",
     "img": "hubble_emerald/img/he055_png079_emerald.jpg",
     "thumb": "hubble_emerald/thumbs/he055_png079_emerald.jpg"
+  },
+  {
+    "plate": "HE-056",
+    "name": "He 2-140 (PN G327.1-01.8) — Amethyst-Rimmed Emerald Shell",
+    "target": "PN G327.1-01.8 / He 2-140",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "11657",
+    "constellation": "Norma",
+    "distance": "Unmeasured (compact Galactic disk PN)",
+    "wavelengths": "F502N [O III] · F350LP · F814W",
+    "exposure": "1,460 s (F502N 1,260 s · F350LP 140 s · F814W 60 s)",
+    "size": "1200×1200",
+    "note": "Unseen archival Henize planetary nebula (He 2-140) from the GO-11657 compact Galactic PN snapshot survey (PI: L. Stanghellini, 2009-08-28). HDR mastering resolves its delicate internal [O III] shock ribs, crisp central white dwarf, and faint violet-blue outer rim across a 100% valid obsidian field.",
+    "credit": "NASA / ESA / STScI / L. Stanghellini (GO-11657) · Processed for OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211657%22%5D%7D%5D%7D",
+    "img": "hubble_emerald/img/he056_png327_1_01_8.jpg",
+    "thumb": "hubble_emerald/thumbs/he056_png327_1_01_8.jpg"
+  },
+  {
+    "plate": "HE-057",
+    "name": "He 2-133 (PN G324.8-01.1) — Tilted Jade Torus & Mist Halo",
+    "target": "PN G324.8-01.1 / He 2-133",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "11657",
+    "constellation": "Norma",
+    "distance": "Unmeasured (compact Galactic disk PN)",
+    "wavelengths": "F502N [O III] · F350LP · F814W",
+    "exposure": "1,360 s (F502N 1,000 s · F350LP 240 s · F814W 120 s)",
+    "size": "1200×1200",
+    "note": "Unseen compact Henize planetary nebula (He 2-133) from the GO-11657 snapshot survey (PI: L. Stanghellini, 2010-03-15). HDR asinh mapping separates the luminous inner jade-emerald ring from its diaphanous outer ionization halo with zero blown core and zero chip-gap defects.",
+    "credit": "NASA / ESA / STScI / L. Stanghellini (GO-11657) · Processed for OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211657%22%5D%7D%5D%7D",
+    "img": "hubble_emerald/img/he057_png324_8_01_1.jpg",
+    "thumb": "hubble_emerald/thumbs/he057_png324_8_01_1.jpg"
   }
 ]

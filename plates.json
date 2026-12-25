@@ -14466,5 +14466,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "16,492 s program total (PID 1182)",
     "is_coord_only": false
+  },
+  {
+    "plate": 772,
+    "label": "Plate 772",
+    "name": "Treasure Chest Nebula — Sapphire & Molten Gold Cavity (Carina)",
+    "constellation": "Carina",
+    "distance": "~7,500 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5408",
+    "filters": "F444W / F470N (H2)",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel (Hole-Healed)",
+    "img": "images/plate_772.jpg",
+    "thumb": "thumbs/plate_772.jpg",
+    "size": "1200×939",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1,546 s F444W + 5,025 s F470N (6,571 s total)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 773,
+    "label": "Plate 773",
+    "name": "Treasure Chest Core — Amethyst Veil & Diffraction Beacon (Carina)",
+    "constellation": "Carina",
+    "distance": "~7,500 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5408",
+    "filters": "F444W / F470N (H2)",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel (Hole-Healed)",
+    "img": "images/plate_773.jpg",
+    "thumb": "thumbs/plate_773.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1,546 s F444W + 5,025 s F470N (6,571 s total)",
+    "is_coord_only": false
   }
 ]

@@ -967,5 +967,22 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211657%22%5D%7D%5D%7D",
     "img": "hubble_emerald/img/he057_png324_8_01_1.jpg",
     "thumb": "hubble_emerald/thumbs/he057_png324_8_01_1.jpg"
+  },
+  {
+    "plate": "HE-058",
+    "name": "PN G275.3-04.7 — Scallop-Rimmed Emerald Planetary Nebula",
+    "target": "PN G275.3-04.7",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "11657",
+    "constellation": "Vela",
+    "distance": "Unmeasured (compact Galactic disk PN)",
+    "wavelengths": "F502N [O III] · F350LP · F814W",
+    "exposure": "755 s (F502N 600 s · F350LP 123 s · F814W 32 s)",
+    "size": "1200×1200",
+    "note": "Unseen compact Galactic planetary nebula in Vela from the GO-11657 snapshot survey (PI: L. Stanghellini, 2009-10-17). Sculpted emerald outer envelope wraps bright cyan inner lobes and pinpoint central stars across a clean obsidian field with zero chip-gap defects.",
+    "credit": "NASA / ESA / STScI / L. Stanghellini (GO-11657) · Processed for OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2211657%22%5D%7D%5D%7D",
+    "img": "hubble_emerald/img/he058_png275_3_04_7.jpg",
+    "thumb": "hubble_emerald/thumbs/he058_png275_3_04_7.jpg"
   }
 ]

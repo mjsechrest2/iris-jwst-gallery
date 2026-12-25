@@ -14314,5 +14314,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
     "is_coord_only": false
+  },
+  {
+    "plate": 764,
+    "label": "Plate 764",
+    "name": "SMM1a — Molten Ruby Bow Shock (Serpens Main, MSA Pre-Image)",
+    "constellation": "Serpens",
+    "distance": "~1,400 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5552",
+    "filters": "F322W2;F323N / F444W;F470N",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel",
+    "img": "images/plate_764.jpg",
+    "thumb": "thumbs/plate_764.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 765,
+    "label": "Plate 765",
+    "name": "SMM1a — Twin-Star Diffraction & Crimson H2 Shocks (Serpens Main)",
+    "constellation": "Serpens",
+    "distance": "~1,400 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5552",
+    "filters": "F322W2;F323N / F444W;F470N",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel",
+    "img": "images/plate_765.jpg",
+    "thumb": "thumbs/plate_765.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
+    "is_coord_only": false
   }
 ]

@@ -14238,5 +14238,43 @@
     "instrument": "NIRCam",
     "exposure": "2,319 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 760,
+    "label": "Plate 760",
+    "name": "NGC 2440 — Exotic 4-Band Jewel Remaster ([Fe II] + H2 + PAH + Br-α)",
+    "constellation": "Puppis",
+    "distance": "~4,000 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "4571",
+    "filters": "F150W2;F164N / F212N / F356W / F444W;F405N",
+    "edition": "MAST L3 · 4-Band Exotic Jewel",
+    "img": "images/plate_760.jpg",
+    "thumb": "thumbs/plate_760.jpg",
+    "size": "1200×1200",
+    "band": "Mixed",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "9,276 s total across 4 narrow+wide filters",
+    "is_coord_only": false
+  },
+  {
+    "plate": 761,
+    "label": "Plate 761",
+    "name": "NGC 6537 (Red Spider Nebula) — 4-Band Exotic Jewel Remaster",
+    "constellation": "Sagittarius",
+    "distance": "~3,000–8,000 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "4571",
+    "filters": "F150W2;F164N / F212N / F356W / F444W;F405N",
+    "edition": "MAST L3 · 4-Band Exotic Jewel",
+    "img": "images/plate_761.jpg",
+    "thumb": "thumbs/plate_761.jpg",
+    "size": "1200×1200",
+    "band": "Mixed",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "9,276 s total across 4 narrow+wide filters",
+    "is_coord_only": false
   }
 ]

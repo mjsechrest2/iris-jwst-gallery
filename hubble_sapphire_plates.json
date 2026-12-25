@@ -1,0 +1,19 @@
+[
+  {
+    "plate": "HS-001",
+    "name": "I Zw 18 (Mrk 116) — Ultra-Metal-Poor He II Sapphire Core",
+    "target": "I-ZW-18",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "17129",
+    "constellation": "Ursa Major",
+    "distance": "≈59 Mly",
+    "wavelengths": "F469N (He II 468.6 nm) · F438W (B-band)",
+    "exposure": "15,318 s (F469N 7,659 s · F438W 7,659 s)",
+    "size": "≈1.5 kpc core · WCS-centered",
+    "note": "Extremely metal-poor blue compact dwarf galaxy (~1/30 solar metallicity) glowing in high-ionization He II 468.6 nm emission — a 54.4 eV threshold requiring extreme ionizing sources. Deep GO-17129 narrowband mapping with zero chip gaps (100% valid frame).",
+    "credit": "NASA / ESA / STScI (GO-17129, PI: G. Östlin) · IRIS Mastering",
+    "source_url": "https://www.stsci.edu/hst-program-info/download/hst/pdf/17129/",
+    "img": "hubble_sapphire/img/hs001_izw18_he2_1200.jpg",
+    "thumb": "hubble_sapphire/thumbs/hs001_izw18_he2_thumb.jpg"
+  }
+]

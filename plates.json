@@ -14637,5 +14637,24 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "2,061 s (F212N 1,031 s · F480M 1,031 s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 781,
+    "label": "Plate 781",
+    "name": "Arches Cluster (GC_78) — Densest Young Star Cluster in the Milky Way (Galactic Center)",
+    "constellation": "Sagittarius",
+    "distance": "~25,000 ly",
+    "category": "Galaxies & Clusters",
+    "pid": "10678",
+    "filters": "F212N / F480M (H2 & Warm Dust)",
+    "edition": "MAST L3 · Cycle 5 Sep 2026 Zero-Gap Jewel (99.18% valid)",
+    "img": "images/plate_781.jpg",
+    "thumb": "thumbs/plate_781.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "2,061 s (F212N 1,031 s · F480M 1,031 s)",
+    "is_coord_only": false
   }
 ]

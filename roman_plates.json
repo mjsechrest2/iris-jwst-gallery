@@ -18428,5 +18428,24 @@
     "size": "1800×1800",
     "img": "images/roman/roman_asdf_1060_ngc1317_2skycell_mosaic_1800.jpg",
     "thumb": "thumbs/roman/roman_asdf_1060_ngc1317_2skycell_mosaic_1800.jpg"
+  },
+  {
+    "plate": "R-971",
+    "slug": "roman_asdf_1060_ngc1316_fornax_a_2x2_mosaic_1800",
+    "name": "NGC 1316 (Fornax A) — Full Merger Halo & Dust Lanes (2×2 Mosaic · 4-Band)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "2×2 skycell mosaic (052m38x60y36/37 + x61y36/37, 7800×7800 native eq. → 1800×1800)",
+    "coords": "03h 22m 41.7s, -37° 12' 30\" (Fornax)",
+    "distance": "~62 million light-years (Fornax Cluster BCG / Fornax A)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-24",
+    "exposure": "16-file 4-band L3 coadd · 2×2 feathered mosaic (~8.1 GB raw, cc_v=0.9999)",
+    "note": "Seamless 2×2 Roman WFI mosaic capturing uncropped giant radio galaxy NGC 1316 (Fornax A): blazing golden core laced with tangled amber merger dust lanes and looping shell arcs suspended inside a silky symmetric stellar halo, zero visible seams (clip=0.0000%).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x61y37_f146_coadd.asdf",
+    "size": "1800×1800",
+    "img": "images/roman/roman_asdf_1060_ngc1316_fornax_a_2x2_mosaic_1800.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_ngc1316_fornax_a_2x2_mosaic_1800.jpg"
   }
 ]

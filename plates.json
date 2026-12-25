@@ -14295,5 +14295,24 @@
     "instrument": "NIRCam (LW)",
     "exposure": "11,596 s total across F335M / F444W / F470N",
     "is_coord_only": false
+  },
+  {
+    "plate": 763,
+    "label": "Plate 763",
+    "name": "HOPS 373 — Silk & Ember Reflection Veil (MSA Pre-Image Jewel)",
+    "constellation": "Orion",
+    "distance": "~1,400 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5552",
+    "filters": "F322W2;F323N / F444W;F470N",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel",
+    "img": "images/plate_763.jpg",
+    "thumb": "thumbs/plate_763.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
+    "is_coord_only": false
   }
 ]

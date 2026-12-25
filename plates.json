@@ -14561,5 +14561,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "1,374 s F444W;F466N",
     "is_coord_only": false
+  },
+  {
+    "plate": 777,
+    "label": "Plate 777",
+    "name": "NGC 6789 — Resolved Blue Compact Dwarf Core (Draco · Pure LW)",
+    "constellation": "Draco",
+    "distance": "~11.7 Mly",
+    "category": "Galaxies & Clusters",
+    "pid": "7232",
+    "filters": "F360M / F480M (Pure LW)",
+    "edition": "MAST L3 · Cycle 4 Zero-Gap Pure-LW Jewel (23,449 s)",
+    "img": "images/plate_777.jpg",
+    "thumb": "thumbs/plate_777.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "23,449 s (F360M 13,400 s · F480M 10,050 s)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 778,
+    "label": "Plate 778",
+    "name": "NGC 6789 Flanking Field — Ultra-Deep 3-Band Jewel Field (Draco)",
+    "constellation": "Draco",
+    "distance": "Field (~11.7 Mly foreground)",
+    "category": "Deep Fields",
+    "pid": "7232",
+    "filters": "F090W / F360M / F480M",
+    "edition": "MAST L3 · Cycle 4 Zero-Gap Module A Deep Field (36,849 s)",
+    "img": "images/plate_778.jpg",
+    "thumb": "thumbs/plate_778.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "36,849 s (F090W 13,400 s · F360M 13,400 s · F480M 10,050 s)",
+    "is_coord_only": false
   }
 ]

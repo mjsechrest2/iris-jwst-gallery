@@ -1150,5 +1150,41 @@
     "note": "Native 1200×1200 monolithic zero-gap WFC3/IR portrait of Abell 383 (lower noise border and dead-pixel blob cropped cleanly): a razor-thin crescent Einstein arc curves gracefully around the massive golden BCG halo above an interacting spiral pair.",
     "credit": "NASA / ESA / STScI CLASH Team (M. Postman · HLSP v1) · OURANOS IRIS",
     "source_url": "https://archive.stsci.edu/pub/hlsp/clash/a383/data/hst/scale_65mas/"
+  },
+  {
+    "plate": "H-065",
+    "slug": "hubble_65_m64_blackeye_4band",
+    "name": "M64 (NGC 4826) — The Black Eye Galaxy (4-Band WFC3/UVIS)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15654 / 17457",
+    "constellation": "Coma Berenices",
+    "distance": "≈17 Mly",
+    "wavelengths": "F438W / F555W / F657N (Hα) / F814W",
+    "exposure": "4,780 s (F438W 1,050 · F555W 670 · F814W 836 · F657N 2,224 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_65_m64_blackeye_4band.jpg",
+    "thumb": "thumbs/hubble/hubble_65_m64_blackeye_4band.jpg",
+    "note": "Zero-gap 4-band PHANGS-HST WFC3/UVIS portrait of M64 (The Black Eye Galaxy), FFT-aligned to sub-pixel precision (F555W 0,0 · F438W 0,0 · F657N 0,-1). Towering dark chocolate dust lanes sweep across the glowing amber core while electric-blue OB clusters and Hα knots trace the counter-rotating outer disk.",
+    "credit": "NASA / ESA / STScI (GO-15654, GO-17457) · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
+  },
+  {
+    "plate": "H-066",
+    "slug": "hubble_66_arp147_cosmic_ring",
+    "name": "Arp 147 (IC 298) — Interlocking Starburst Ring & Companion",
+    "category": "Galaxies & Mergers",
+    "instrument": "HST WFPC2/PC",
+    "pid": "11902",
+    "constellation": "Cetus",
+    "distance": "≈430 Mly",
+    "wavelengths": "F450W / F606W / F814W",
+    "exposure": "17,600 s (F450W 8,800 · F606W 4,400 · F814W 4,400 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_66_arp147_cosmic_ring.jpg",
+    "thumb": "thumbs/hubble/hubble_66_arp147_cosmic_ring.jpg",
+    "note": "Deep 4.9-hour WFPC2/PC 3-band portrait of Arp 147's iconic '10' collision pair, cropped completely free of the chevron border and FFT-aligned across visits. A pearly-gold edge-on disk galaxy stands beside an electric-blue ring galaxy bursting with newborn super-star-clusters around a dusty amber remnant core.",
+    "credit": "NASA / ESA / STScI (GO-11902) · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=11902"
   }
 ]

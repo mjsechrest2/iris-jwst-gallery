@@ -14542,5 +14542,24 @@
     "instrument": "NIRCam (LW)",
     "exposure": "644 s F360M + 644 s F480M (1,288 s total)",
     "is_coord_only": false
+  },
+  {
+    "plate": 776,
+    "label": "Plate 776",
+    "name": "Trumpler 14 — Crescent Bow Shock & Cluster Core (Carina · F466N)",
+    "constellation": "Carina",
+    "distance": "~8,900 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5791",
+    "filters": "F444W;F466N (CO / Pfβ)",
+    "edition": "MAST L3 · Cycle 3 Zero-Gap LW Jewel (Destriped & Hole-Healed)",
+    "img": "images/plate_776.jpg",
+    "thumb": "thumbs/plate_776.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "1,374 s F444W;F466N",
+    "is_coord_only": false
   }
 ]

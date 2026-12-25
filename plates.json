@@ -14390,5 +14390,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
     "is_coord_only": false
+  },
+  {
+    "plate": 768,
+    "label": "Plate 768",
+    "name": "Sgr A* & Galactic Center Mini-Spiral (Br-α / F323N Jewel Remaster)",
+    "constellation": "Sagittarius",
+    "distance": "~26,700 ly",
+    "category": "Galactic Center & Bulge",
+    "pid": "1939",
+    "filters": "F322W2;F323N / F405N;F444W",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel (Hole-Healed)",
+    "img": "images/plate_768.jpg",
+    "thumb": "thumbs/plate_768.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "12,884 s program total (PID 1939)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 769,
+    "label": "Plate 769",
+    "name": "The Snake — IRDC G11.11-0.12 Dark Filament (PID 1182, Hole-Healed)",
+    "constellation": "Sagittarius",
+    "distance": "~11,700 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1182",
+    "filters": "F356W / F444W",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel (Hole-Healed)",
+    "img": "images/plate_769.jpg",
+    "thumb": "thumbs/plate_769.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "16,492 s program total (PID 1182)",
+    "is_coord_only": false
   }
 ]

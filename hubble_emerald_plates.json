@@ -1137,5 +1137,22 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%229026%22%5D%7D%5D%7D",
     "img": "hubble_emerald/img/he067_ngc6543_catseye.jpg",
     "thumb": "hubble_emerald/thumbs/he067_ngc6543_catseye.jpg"
+  },
+  {
+    "plate": "HE-068",
+    "name": "NGC 6543 (Cat's Eye Nebula) — Emerald [O III] & Copper-Ruby [N II] Polar Shocks",
+    "target": "NGC 6543",
+    "instrument": "HST ACS/WFC",
+    "pid": "9026",
+    "constellation": "Draco",
+    "distance": "~3,300 ly",
+    "wavelengths": "F502N [O III] 500.7 nm · F658N [N II] 658.4 nm",
+    "exposure": "1,400 s (F502N 700 s · F658N 700 s, GO-9026)",
+    "size": "1200×1200",
+    "note": "Dual-band ACS/WFC narrowband remix of the Cat's Eye Nebula (GO-9026, 2002-05-04). Multi-scale HDR [O III] 500.7 nm shells glow emerald-jade around the central star while FFT-aligned [N II] 658.4 nm (dy=-1, dx=0) ignites fiery copper-amber polar shock caps and outer knots on pure velvet obsidian.",
+    "credit": "NASA / ESA / STScI (GO-9026) · Processed for OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%229026%22%5D%7D%5D%7D",
+    "img": "hubble_emerald/img/he068_catseye_dual.jpg",
+    "thumb": "hubble_emerald/thumbs/he068_catseye_dual.jpg"
   }
 ]

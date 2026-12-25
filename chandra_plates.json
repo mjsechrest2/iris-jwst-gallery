@@ -87727,5 +87727,1374 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-801",
+    "id": "ch801_ngc5128_cena16",
+    "name": "Centaurus A (NGC 5128) — 230-Hour Binary Flares (2016 · 3.6K TIF)",
+    "short_name": "Cen A · Flares 16",
+    "target": "NGC 5128 (Centaurus A)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (21-Obs 1999–2012 Stack)",
+    "obs_ids": "316, 962, 2978, 3965, 7797–7800, 8489–8490, 10722–10726, 11846–11847, 12155–12156, 13303–13304",
+    "exposure": "229 h 57 m (9d 13h 57m) · 3600×3600 TIF",
+    "constellation": "Centaurus",
+    "coords": "RA 13h 25m 52.7s · Dec −43° 05′ 46.00″",
+    "distance": "≈12 Mly",
+    "scale": "16.7 arcmin (≈58,000 ly) across",
+    "wavelengths": "Soft (Red) · Medium (Green) · Hard (Blue) X-Ray",
+    "release_date": "2016-10-19",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the clean 3600×3600 uncompressed TIF (skipping the annotated 6-frame strip!) revealing Cen A's colossal jet, dust-shadowed core, and monster X-ray binary flares (Irwin et al. Nature 2016).",
+    "credit": "NASA/CXC/UA/J. Irwin et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2016/ngc5128/",
+    "img": "chandra/img/ch801_ngc5128_cena16_museum.jpg",
+    "thumb": "chandra/thumbs/ch801_ngc5128_cena16_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "230h Cen A X-Ray",
+        "band": "3-Band 3.6K",
+        "src": "chandra/layers/ch801_ngc5128_cena16_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-802",
+    "id": "ch802_sgra_278h15",
+    "name": "Sagittarius A* — 278-Hour Deep Core (2015 · 3.6K TIF)",
+    "short_name": "Sgr A* · 278h 2015",
+    "target": "Sagittarius A* (2015)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (43-Obs 1999–2009 Stack)",
+    "obs_ids": "242, 1561, 2943, 2951–2954, 3392–3393, 3549, 3663, 3665, 4683–4684, 5360, 5950–5954, 6113, 6363, 6639–6646, 7554–7759, 9169–9174, 10556",
+    "exposure": "278 h (11d 14h) · 3600×3600 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.00″",
+    "distance": "≈26,000 ly",
+    "scale": "5 × 5 arcmin (≈38 ly)",
+    "wavelengths": "2–3.3 keV (Red) · 3.3–4.7 keV (Green) · 4.7–8 keV (Blue)",
+    "release_date": "2015-09-23",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the pure 3600×3600 crop TIF (omitting the two illustration panels!) capturing the blazing turbulent gas swirling across 38 light-years around the Milky Way's central black hole (Ponti et al. MNRAS 2015).",
+    "credit": "NASA/CXC/MPE/G. Ponti et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2015/sgra2/",
+    "img": "chandra/img/ch802_sgra_278h15_museum.jpg",
+    "thumb": "chandra/thumbs/ch802_sgra_278h15_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "278h Sgr A* Core",
+        "band": "2–8 keV",
+        "src": "chandra/layers/ch802_sgra_278h15_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-803",
+    "id": "ch803_dgtau_08",
+    "name": "DG Tau — Young Star X-Ray Protostellar Jet (2008 · 1.8K TIF)",
+    "short_name": "DG Tau · Jet 2008",
+    "target": "DG Tauri",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (4-Obs 2004–2007)",
+    "obs_ids": "4487, 6409, 7246, 7247",
+    "exposure": "25 h · 1800×1800 TIF",
+    "constellation": "Taurus",
+    "coords": "RA 04h 27m 04.70s · Dec +26° 06′ 16.30″",
+    "distance": "≈456 ly",
+    "scale": "24.5 arcsec across",
+    "wavelengths": "Chandra ACIS X-Ray Intensity (Ice Blue)",
+    "release_date": "2008-04-09",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the pure X-ray TIF (skipping the companion illustration) showing a Sun-like toddler star shooting incandescent blue X-ray jets straight out of its planet-forming disk (Güdel et al. A&A 2008).",
+    "credit": "NASA/CXC/ETH Zurich/M. Güdel et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2008/dgtau/",
+    "img": "chandra/img/ch803_dgtau_08_museum.jpg",
+    "thumb": "chandra/thumbs/ch803_dgtau_08_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 25h Jet",
+        "band": "X-Ray 1.8K",
+        "src": "chandra/layers/ch803_dgtau_08_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-804",
+    "id": "ch804_jupiter_aurora05",
+    "name": "Jupiter — 17-Hour Polar X-Ray Auroras (2005 · 2.4K TIF)",
+    "short_name": "Jupiter · Auroras 05",
+    "target": "Jupiter (2005)",
+    "category": "Solar System",
+    "tags": [
+      "Solar System"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Feb 24–26, 2003)",
+    "obs_ids": "3726, 4418",
+    "exposure": "17 h · 2400×2400 TIF",
+    "constellation": "Solar System",
+    "coords": "Moving target (≈650M km / 4.4 AU)",
+    "distance": "≈4.4 AU",
+    "scale": "≈1.3 arcmin per side",
+    "wavelengths": "Chandra ACIS X-Ray Intensity (Ice Blue)",
+    "release_date": "2005-03-02",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Pure Chandra X-ray view of Jupiter (omitting the schematic diagram!) glowing with scattered solar X-rays and blazing bright white auroral caps powered by ions from volcanic moon Io (Elsner et al. JGR 2005).",
+    "credit": "NASA/CXC/MSFC/R. Elsner et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2005/jupiter/",
+    "img": "chandra/img/ch804_jupiter_aurora05_museum.jpg",
+    "thumb": "chandra/thumbs/ch804_jupiter_aurora05_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "17h Polar Auroras",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch804_jupiter_aurora05_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-805",
+    "id": "ch805_jupiter_uv02",
+    "name": "Jupiter — 45-Minute Pulsing X-Ray Hot Spot (2002 · 2.5K TIF)",
+    "short_name": "Jupiter · X+UV 2002",
+    "target": "Jupiter (2002 HRC)",
+    "category": "Solar System",
+    "tags": [
+      "Solar System"
+    ],
+    "featured": true,
+    "instrument": "Chandra HRC · HST Optical/UV",
+    "obs_ids": "1862",
+    "exposure": "10 h (Dec 18, 2000) · 2455×2350 TIF",
+    "constellation": "Solar System",
+    "coords": "Moving target (≈650M km from Earth)",
+    "distance": "≈650M km",
+    "scale": "1.5 arcmin per side",
+    "wavelengths": "Chandra X-Ray (Purple) · HST Optical + UV Aurora",
+    "release_date": "2002-02-27",
+    "size": "1600×1532 px (Obsidian HDR Master)",
+    "note": "Landmark Nature 2002 overlay (Gladstone et al.) catching Jupiter's mysterious northern X-ray auroral hot spot pulsing every 45 minutes high above the planet's cloud bands.",
+    "credit": "NASA/CXC/SwRI/G.R. Gladstone et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0001/",
+    "img": "chandra/img/ch805_jupiter_uv02_museum.jpg",
+    "thumb": "chandra/thumbs/ch805_jupiter_uv02_thumb.jpg",
+    "aspect": "1600 / 1532",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "HST + UV + Chandra",
+        "band": "X+UV+Opt",
+        "src": "chandra/layers/ch805_jupiter_uv02_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-806",
+    "id": "ch806_sgra_164h03",
+    "name": "Sagittarius A* — Historic 164-Hour Deep Portrait (2003 · 2.4K TIF)",
+    "short_name": "Sgr A* · 164h 2003",
+    "target": "Sagittarius A* (2003)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (11-Obs 1999–2002)",
+    "obs_ids": "242, 1561, 2943, 2951–2954, 3392–3393, 3663, 3665",
+    "exposure": "164 h · 2400×2400 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.00″",
+    "distance": "≈26,000 ly",
+    "scale": "8.4 arcmin per side",
+    "wavelengths": "2–3.3 keV (Red) · 3.3–4.7 keV (Green) · 4.7–8 keV (Blue)",
+    "release_date": "2003-01-06",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Baganoff et al.'s landmark 2003 exposure—then the deepest X-ray view of our Galactic Center ever made, uncovering 2,000+ X-ray sources swarming around the starved supermassive black hole.",
+    "credit": "NASA/CXC/MIT/F.K. Baganoff et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2003/0203long/",
+    "img": "chandra/img/ch806_sgra_164h03_museum.jpg",
+    "thumb": "chandra/thumbs/ch806_sgra_164h03_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "164h Sgr A* Field",
+        "band": "2–8 keV",
+        "src": "chandra/layers/ch806_sgra_164h03_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-807",
+    "id": "ch807_sgra_lobes03",
+    "name": "Sagittarius A* — Glowing Central Lobes (2003 · 2.4K TIF)",
+    "short_name": "Sgr A* · Lobes 2003",
+    "target": "Sagittarius A* (Inner Lobes)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (11-Obs 1999–2002)",
+    "obs_ids": "242, 1561, 2943, 2951–2954, 3392–3393, 3663, 3665",
+    "exposure": "164 h · 2400×2427 TIF (border trimmed)",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.00″",
+    "distance": "≈26,000 ly",
+    "scale": "Inner Sgr A* jet & lobe region",
+    "wavelengths": "Chandra ACIS Thermal Plasma (Molten Amber)",
+    "release_date": "2003-01-06",
+    "size": "1595×1600 px (Obsidian HDR Master)",
+    "note": "Close-up fiery orange thermal view isolating the incandescent filaments and gas lobes around Sgr A* (white press border auto-trimmed by Pipeline v2.2).",
+    "credit": "NASA/CXC/MIT/F.K. Baganoff et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2003/0203long/",
+    "img": "chandra/img/ch807_sgra_lobes03_museum.jpg",
+    "thumb": "chandra/thumbs/ch807_sgra_lobes03_thumb.jpg",
+    "aspect": "1595 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Inner Amber Lobes",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch807_sgra_lobes03_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-808",
+    "id": "ch808_n132d_02",
+    "name": "N132D — 2002 Three-Energy LMC Horseshoe (2.1K TIF)",
+    "short_name": "N132D · Color 2002",
+    "target": "N132D (2002)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "1828",
+    "exposure": "20 h (Jul 20, 2000) · 2100×2100 TIF",
+    "constellation": "Dorado",
+    "coords": "RA 05h 25m 02s · Dec −69° 38′ 59″",
+    "distance": "≈160,000 ly",
+    "scale": "100 arcsec per side",
+    "wavelengths": "Soft (Red) · Medium (Green) · Hard (Blue) X-Ray",
+    "release_date": "2002-05-22",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2100×2100 TIFs of Chandra's iconic 2002 translucent neon horseshoe portrait of SNR N132D in the Large Magellanic Cloud.",
+    "credit": "NASA/SAO/CXC",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0050/",
+    "img": "chandra/img/ch808_n132d_02_museum.jpg",
+    "thumb": "chandra/thumbs/ch808_n132d_02_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 20h N132D",
+        "band": "3-Band 2.1K",
+        "src": "chandra/layers/ch808_n132d_02_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-809",
+    "id": "ch809_crab_hst02",
+    "name": "Crab Nebula — Hubble + Chandra Violet-Gold Classic (2002 · 2.4K TIF)",
+    "short_name": "Crab · HST+CXC 02",
+    "target": "Crab Nebula (M1 / NGC 1952)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · HST Optical",
+    "obs_ids": "1995–2001",
+    "exposure": "46 h (Nov 2000 – Apr 2001) · 2400×2400 TIF",
+    "constellation": "Taurus",
+    "coords": "RA 05h 34m 32s · Dec +22° 00′ 52″",
+    "distance": "≈6,500 ly",
+    "scale": "Central torus & jets (~1.6′–2′)",
+    "wavelengths": "Chandra X-Ray (Blue/White) · HST Optical (Red/Pink)",
+    "release_date": "2002-09-19",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "One of the most famous space images of the 2000s—Hester et al.'s (ApJL 2002) razor-sharp Chandra pulsar ring and jets suspended inside Hubble's blazing rose optical shroud. Fixes CXC dec typo '+22° 0.0′ 52″'.",
+    "credit": "NASA/CXC/ASU/J. Hester et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0052/",
+    "img": "chandra/img/ch809_crab_hst02_museum.jpg",
+    "thumb": "chandra/thumbs/ch809_crab_hst02_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "HST + Chandra 2002",
+        "band": "X+Optical",
+        "src": "chandra/layers/ch809_crab_hst02_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-810",
+    "id": "ch810_crab_trio02",
+    "name": "Crab Nebula — X-Ray, Optical & VLA Radio Trio (2002 · 2.4K TIF)",
+    "short_name": "Crab · Trio 2002",
+    "target": "Crab Nebula (3-Band 2002)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · HST · VLA Radio",
+    "obs_ids": "1995–2001",
+    "exposure": "46 h X-ray + HST + VLA · 2400×2400 TIF",
+    "constellation": "Taurus",
+    "coords": "RA 05h 34m 32s · Dec +22° 00′ 52″",
+    "distance": "≈6,500 ly",
+    "scale": "Full pulsar wind nebula",
+    "wavelengths": "Chandra X-Ray (Blue) · HST Optical (Green) · VLA Radio (Red)",
+    "release_date": "2002-09-19",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered separately from `0052_xray_opt.tif` (wider 3-band FOV) uniting crimson VLA radio filaments, emerald optical tendrils, and the blazing sapphire Chandra pulsar torus at center.",
+    "credit": "NASA/CXC/ASU/J. Hester et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0052/",
+    "img": "chandra/img/ch810_crab_trio02_museum.jpg",
+    "thumb": "chandra/thumbs/ch810_crab_trio02_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "X-Ray+Opt+Radio",
+        "band": "3-Obs Trio",
+        "src": "chandra/layers/ch810_crab_trio02_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#4ade80"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-811",
+    "id": "ch811_crab_movie02",
+    "name": "Crab Nebula — 7-Epoch Motion Collage (2002 · 2.8K TIF)",
+    "short_name": "Crab · 7-Epoch 02",
+    "target": "Crab Nebula (Time-Series)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (7 Observations, 2000–2001)",
+    "obs_ids": "1995–2001",
+    "exposure": "46 h across 7 epochs · 2822×2400 TIF",
+    "constellation": "Taurus",
+    "coords": "RA 05h 34m 32s · Dec +22° 00′ 52″",
+    "distance": "≈6,500 ly",
+    "scale": "7 panels 1.6′ · closeup 0.8′",
+    "wavelengths": "Chandra ACIS X-Ray Intensity (Electric Blue)",
+    "release_date": "2002-09-19",
+    "size": "1600×1361 px (Obsidian HDR Master)",
+    "note": "Historic archival 8-panel time-series montage (retained as published) catching shockwave wisps racing outward from the Crab Pulsar at half the speed of light between Nov 2000 and Apr 2001.",
+    "credit": "NASA/CXC/ASU/J. Hester et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0052/",
+    "img": "chandra/img/ch811_crab_movie02_museum.jpg",
+    "thumb": "chandra/thumbs/ch811_crab_movie02_thumb.jpg",
+    "aspect": "1600 / 1361",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "7-Epoch Motion Strip",
+        "band": "Time Series",
+        "src": "chandra/layers/ch811_crab_movie02_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-812",
+    "id": "ch812_centaurus_02",
+    "name": "Centaurus Cluster — 70,000-ly Cold Plume (2002 · 2.1K TIF)",
+    "short_name": "Centaurus · Plume 02",
+    "target": "Centaurus Cluster (2002)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "504",
+    "exposure": "9 h (May 22, 2000) · 2092×1992 TIF",
+    "constellation": "Centaurus",
+    "coords": "RA 12h 48m 48.7s · Dec −41° 18′ 44″",
+    "distance": "≈170 Mly",
+    "scale": "3 arcmin per side",
+    "wavelengths": "Temperature Map (Red/Yellow cooler → Green/Blue hotter)",
+    "release_date": "2002-01-29",
+    "size": "1600×1524 px (Obsidian HDR Master)",
+    "note": "Early classic Sanders & Fabian (2002) temperature map tracing a billion-solar-mass golden plume of 10-million-degree gas twisting through hotter emerald-and-blue cluster plasma.",
+    "credit": "NASA/IoA/J. Sanders & A. Fabian",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0146/",
+    "img": "chandra/img/ch812_centaurus_02_museum.jpg",
+    "thumb": "chandra/thumbs/ch812_centaurus_02_thumb.jpg",
+    "aspect": "1600 / 1524",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Temp-Coded Plume",
+        "band": "ACIS 9h",
+        "src": "chandra/layers/ch812_centaurus_02_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#22d3ee"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-813",
+    "id": "ch813_centaurus_amber02",
+    "name": "Centaurus Cluster — Molten Thermal Swirl (2002 · 1.8K TIF)",
+    "short_name": "Centaurus · Amber 02",
+    "target": "Centaurus Cluster (Amber)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "504",
+    "exposure": "9 h (May 22, 2000) · 1800×1800 TIF",
+    "constellation": "Centaurus",
+    "coords": "RA 12h 48m 48.7s · Dec −41° 18′ 44″",
+    "distance": "≈170 Mly",
+    "scale": "3 arcmin per side",
+    "wavelengths": "Chandra ACIS X-Ray Intensity (Amber/Gold)",
+    "release_date": "2002-01-29",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Single-band glowing amber rendering cleanly isolating the sweeping curved 70,000-light-year cooling plume around the Centaurus Cluster's central galaxy.",
+    "credit": "NASA/IoA/J. Sanders & A. Fabian",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0146/",
+    "img": "chandra/img/ch813_centaurus_amber02_museum.jpg",
+    "thumb": "chandra/thumbs/ch813_centaurus_amber02_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Amber Intensity Map",
+        "band": "ACIS 9h",
+        "src": "chandra/layers/ch813_centaurus_amber02_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-814",
+    "id": "ch814_ss433_02",
+    "name": "SS 433 — Precessing Microquasar Lobes + VLA (2002 · 2.1K TIF)",
+    "short_name": "SS 433 · Lobes 2002",
+    "target": "SS 433",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · VLA Radio",
+    "obs_ids": "2556",
+    "exposure": "3 h (Dec 10, 2001) · 2100×2234 TIF",
+    "constellation": "Aquila",
+    "coords": "RA 19h 11m 49.5s · Dec +04° 58′ 58″",
+    "distance": "≈16,000 ly",
+    "scale": "Inset: 6.5 arcsec across",
+    "wavelengths": "VLA Radio Shell (Violet) · Chandra X-Ray Lobes (Emerald/Gold)",
+    "release_date": "2002-12-11",
+    "size": "1504×1600 px (Obsidian HDR Master)",
+    "note": "Migliari et al. (2002) framing the giant violet radio shell W50 with a bottom pullout zooming straight onto SS 433's twin 50-million-degree 'owl-eye' X-ray lobes 5 trillion km apart.",
+    "credit": "NASA/CXC/U. Amsterdam/S. Migliari et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2002/0214/",
+    "img": "chandra/img/ch814_ss433_02_museum.jpg",
+    "thumb": "chandra/thumbs/ch814_ss433_02_thumb.jpg",
+    "aspect": "1504 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "VLA W50 + CXC Inset",
+        "band": "X+Radio",
+        "src": "chandra/layers/ch814_ss433_02_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#4ade80"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-815",
+    "id": "ch815_arp220_02",
+    "name": "Arp 220 — Superwind Hourglass Merger (2002 · 1.5K TIF)",
+    "short_name": "Arp 220 · 2002",
+    "target": "Arp 220",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "869",
+    "exposure": "16 h (Jun 24, 2000) · 1500×1500 TIF",
+    "constellation": "Serpens",
+    "coords": "RA 11h 34m 57.1s · Dec +23° 30′ 12.00″",
+    "distance": "≈250 Mly (z = 0.018)",
+    "scale": "2 arcmin per side",
+    "wavelengths": "Chandra ACIS X-Ray Intensity (Crimson/Gold)",
+    "release_date": "2002-04-19",
+    "size": "1500×1500 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 1500×1500 TIFs of McDowell (2002) revealing twin glowing superwind lobes expanding 75,000 light-years out of colliding ultraluminous starburst galaxy Arp 220.",
+    "credit": "NASA/SAO/CXC/J. McDowell",
+    "source_url": "https://chandra.harvard.edu/photo/2002/1181/",
+    "img": "chandra/img/ch815_arp220_02_museum.jpg",
+    "thumb": "chandra/thumbs/ch815_arp220_02_thumb.jpg",
+    "aspect": "1500 / 1500",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 16h Arp 220",
+        "band": "ACIS 1.5K",
+        "src": "chandra/layers/ch815_arp220_02_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-816",
+    "id": "ch816_47tuc_01",
+    "name": "47 Tucanae — 2001 Deep Binary Core Pullout (2.4K TIF)",
+    "short_name": "47 Tuc · 2001 Core",
+    "target": "47 Tucanae (2001)",
+    "category": "Stars",
+    "tags": [
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · Ground-Based Optical",
+    "obs_ids": "98, 953, 954, 955, 956",
+    "exposure": "21 h (Mar 16–17, 2000) · 2400×2077 TIF",
+    "constellation": "Tucana",
+    "coords": "RA 00h 24m 42.0s · Dec −72° 00′ 00″",
+    "distance": "≈14,800 ly",
+    "scale": "2 arcmin X-ray pullout",
+    "wavelengths": "Ground Optical + Chandra 3-Band X-Ray Pullout",
+    "release_date": "2001-05-17",
+    "size": "1600×1385 px (Obsidian HDR Master)",
+    "note": "Classic 2001 Grindlay et al. release pulling Chandra's sparkling core of millisecond pulsars and accreting white dwarfs straight out of a dense optical globular starfield (retains published pullout frame).",
+    "credit": "NASA/CfA/J. Grindlay et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/0004/",
+    "img": "chandra/img/ch816_47tuc_01_museum.jpg",
+    "thumb": "chandra/thumbs/ch816_47tuc_01_thumb.jpg",
+    "aspect": "1600 / 1385",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "Opt + CXC Pullout",
+        "band": "X+Optical",
+        "src": "chandra/layers/ch816_47tuc_01_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-817",
+    "id": "ch817_3c58_01",
+    "name": "3C 58 (SN 1181) — Pulsar Wind Nebula (2001 · HRC 2.2K TIF)",
+    "short_name": "3C 58 · 2001 HRC",
+    "target": "3C 58 (SN 1181)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra HRC",
+    "obs_ids": "129",
+    "exposure": "8 h (Nov 30, 1999) · 2232×1770 TIF",
+    "constellation": "Cassiopeia",
+    "coords": "RA 02h 05m 37.00s · Dec +64° 49′ 48.00″",
+    "distance": "≈10,000 ly",
+    "scale": "15 arcmin across (retains 2′ bar)",
+    "wavelengths": "Chandra HRC Adaptively Smoothed X-Ray (Violet/Blue)",
+    "release_date": "2001-09-06",
+    "size": "1600×1269 px (Obsidian HDR Master)",
+    "note": "Historic Murray et al. (2001) discovery portrait of the diamond-shaped nebula from SN 1181 AD glowing around a pulsar spinning 15 times per second (retains tiny 2-arcmin scale bar).",
+    "credit": "NASA/CXC/SAO/S. Murray et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/0022/",
+    "img": "chandra/img/ch817_3c58_01_museum.jpg",
+    "thumb": "chandra/thumbs/ch817_3c58_01_thumb.jpg",
+    "aspect": "1600 / 1269",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "HRC 8h Adaptive",
+        "band": "HRC 2.2K",
+        "src": "chandra/layers/ch817_3c58_01_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-818",
+    "id": "ch818_ngc6543_comp01",
+    "name": "Cat's Eye Nebula (NGC 6543) — Hubble + Chandra (2001 · 2.1K TIF)",
+    "short_name": "Cat's Eye · X+HST 01",
+    "target": "NGC 6543 (Cat's Eye Nebula)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · HST Optical",
+    "obs_ids": "630",
+    "exposure": "13 h (May 10–11, 2000) · 2100×2100 TIF",
+    "constellation": "Draco",
+    "coords": "RA 17h 58m 33.30s · Dec +66° 37′ 59.20″",
+    "distance": "≈3,000 ly",
+    "scale": "30 arcsec across",
+    "wavelengths": "Chandra X-Ray (Blue/Purple) · HST Optical (Red/Green)",
+    "release_date": "2001-01-08",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "One of Chandra's all-time icons—Chu et al. (2001) revealing a blazing million-degree sapphire X-ray bubble glowing inside the crimson-and-emerald corkscrew optical rings of the Cat's Eye Nebula. Fixes CXC dec typo \"+66'°\".",
+    "credit": "X-ray: NASA/UIUC/Y. Chu et al.; Optical: NASA/HST",
+    "source_url": "https://chandra.harvard.edu/photo/2001/1220/",
+    "img": "chandra/img/ch818_ngc6543_comp01_museum.jpg",
+    "thumb": "chandra/thumbs/ch818_ngc6543_comp01_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "HST + Chandra Cat's Eye",
+        "band": "X+Optical",
+        "src": "chandra/layers/ch818_ngc6543_comp01_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-819",
+    "id": "ch819_ngc6543_xray01",
+    "name": "Cat's Eye Nebula (NGC 6543) — Pure 13h X-Ray Core (2001 · 2.1K TIF)",
+    "short_name": "Cat's Eye · X-Ray 01",
+    "target": "NGC 6543 (Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "630",
+    "exposure": "13 h (May 10–11, 2000) · 2100×2100 TIF",
+    "constellation": "Draco",
+    "coords": "RA 17h 58m 33.30s · Dec +66° 37′ 59.20″",
+    "distance": "≈3,000 ly",
+    "scale": "30 arcsec across",
+    "wavelengths": "Chandra ACIS X-Ray Intensity (Amber/Orange)",
+    "release_date": "2001-01-08",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered separately from `1220_xray_opt.tif` (FFT audit flagged 44 px vertical offset) to isolate the glowing molten-amber wind bubble around the dying central star.",
+    "credit": "NASA/UIUC/Y. Chu et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/1220/",
+    "img": "chandra/img/ch819_ngc6543_xray01_museum.jpg",
+    "thumb": "chandra/thumbs/ch819_ngc6543_xray01_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Pure 13h X-Ray Bubble",
+        "band": "ACIS 2.1K",
+        "src": "chandra/layers/ch819_ngc6543_xray01_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-820",
+    "id": "ch820_g112_01",
+    "name": "G11.2−0.3 (SN 386 AD) — Historic Pulsar Wheel (2001 · 2.4K TIF)",
+    "short_name": "G11.2−0.3 · 2001",
+    "target": "SNR G11.2−0.3",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "780, 781, 2322",
+    "exposure": "8 h (Aug & Oct 2000) · 2388×2304 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 18h 11m 33.00s · Dec −19° 26′ 00.00″",
+    "distance": "≈16,000 ly",
+    "scale": "5.8 × 5.4 arcmin across",
+    "wavelengths": "0.6–1.65 keV (Red) · 1.65–2.25 keV (Green) · 2.25–7.5 keV (Blue)",
+    "release_date": "2001-01-10",
+    "size": "1600×1544 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2388×2304 TIFs of Kaspi et al. (2001)—pinpointing the glowing sapphire pulsar right at the hub of a circular supernova shell linked to the guest star recorded in 386 AD.",
+    "credit": "NASA/McGill/V. Kaspi et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/1227/",
+    "img": "chandra/img/ch820_g112_01_museum.jpg",
+    "thumb": "chandra/thumbs/ch820_g112_01_thumb.jpg",
+    "aspect": "1600 / 1544",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 8h SN 386",
+        "band": "0.6–7.5 keV",
+        "src": "chandra/layers/ch820_g112_01_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-821",
+    "id": "ch821_cdfs_1ms_01",
+    "name": "Chandra Deep Field-South — Historic 1-Ms Exposure (2001 TIF)",
+    "short_name": "CDF-S · 1 Ms 2001",
+    "target": "Chandra Deep Field-South (1 Ms)",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (11-Obs 1999–2000)",
+    "obs_ids": "441, 582, 1431_0, 1431_1, 1672, 2239, 2312–2313, 2405–2406, 2409",
+    "exposure": "259 h (≈1 Ms) · 1050×1062 TIF",
+    "constellation": "Fornax",
+    "coords": "RA 03h 32m 28s · Dec −27° 48′ 30.00″",
+    "distance": "≈9–11 Gly",
+    "scale": "16 arcmin across",
+    "wavelengths": "Soft (Red) · Medium (Yellow/Green) · Hard (Blue) X-Ray",
+    "release_date": "2001-03-13",
+    "size": "1050×1062 px (Obsidian HDR Master)",
+    "note": "Giacconi et al.'s historic first 1-million-second X-ray deep field—resolving the cosmic X-ray background into hundreds of distant accreting supermassive black holes 9–11 billion light-years away.",
+    "credit": "NASA/JHU/AUI/R. Giacconi et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/cdfs/",
+    "img": "chandra/img/ch821_cdfs_1ms_01_museum.jpg",
+    "thumb": "chandra/thumbs/ch821_cdfs_1ms_01_thumb.jpg",
+    "aspect": "1050 / 1062",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "1-Ms Deep Field",
+        "band": "ACIS 1 Ms",
+        "src": "chandra/layers/ch821_cdfs_1ms_01_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#facc15"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-822",
+    "id": "ch822_orion_2000",
+    "name": "Orion Nebula (M42) — First 1,000-Star ACIS Portrait (2000 · 2.4K TIF)",
+    "short_name": "Orion · 2000 ACIS",
+    "target": "Orion Nebula (2000)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-I",
+    "obs_ids": "18, 1522",
+    "exposure": "13 h (Oct 12, 1999) · 2400×2411 TIF",
+    "constellation": "Orion",
+    "coords": "RA 05h 35m 14.29s · Dec −05° 23′ 37.91″",
+    "distance": "≈1,500 ly",
+    "scale": "17 arcmin across",
+    "wavelengths": "Chandra ACIS-I X-Ray Intensity (Amber/Gold)",
+    "release_date": "2000-01-14",
+    "size": "1593×1600 px (Obsidian HDR Master)",
+    "note": "Historic January 2000 release capturing ~1,000 newborn X-ray stars blazing across the Trapezium diamond footprint (retains authentic ACIS chip gaps & bright-star readout streaks).",
+    "credit": "NASA/PSU (G. Garmire et al. AJ 2000)",
+    "source_url": "https://chandra.harvard.edu/photo/2000/0054/",
+    "img": "chandra/img/ch822_orion_2000_museum.jpg",
+    "thumb": "chandra/thumbs/ch822_orion_2000_thumb.jpg",
+    "aspect": "1593 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "13h ACIS-I Diamond",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch822_orion_2000_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-823",
+    "id": "ch823_m82_2000",
+    "name": "M82 Cigar Galaxy — First 1999 Starburst Portrait (2000 · 2.3K TIF)",
+    "short_name": "M82 · 1999/2000",
+    "target": "Messier 82 (2000)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "361, 1302",
+    "exposure": "13 h (Sep 20, 1999) · 2250×2250 TIF",
+    "constellation": "Ursa Major",
+    "coords": "RA 09h 55m 50.70s · Dec +69° 40′ 37″",
+    "distance": "≈12 Mly",
+    "scale": "5 arcmin across",
+    "wavelengths": "Chandra ACIS Intensity + Hot-Pink Black-Hole Dots",
+    "release_date": "2000-01-14",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Chandra's very first deep portrait of M82's glowing amber starburst superwind, studded with bright magenta X-ray binaries hosting candidate black holes.",
+    "credit": "NASA/CXC/SAO/PSU/CMU",
+    "source_url": "https://chandra.harvard.edu/photo/2000/0094/",
+    "img": "chandra/img/ch823_m82_2000_museum.jpg",
+    "thumb": "chandra/thumbs/ch823_m82_2000_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "13h First M82 View",
+        "band": "ACIS 2.3K",
+        "src": "chandra/layers/ch823_m82_2000_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-824",
+    "id": "ch824_hydraa_1999",
+    "name": "Hydra A — 1999 First-Light Cluster (ObsID 575 · 2.3K TIF)",
+    "short_name": "Hydra A · 1999",
+    "target": "Hydra A (1999 First Light)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Oct 30, 1999)",
+    "obs_ids": "575",
+    "exposure": "7 h · 2250×2250 TIF",
+    "constellation": "Hydra",
+    "coords": "RA 09h 18m 06s · Dec −12° 05′ 45″",
+    "distance": "≈840 Mly (z = 0.054)",
+    "scale": "2.7 arcmin across",
+    "wavelengths": "Chandra ACIS X-Ray Intensity (Magenta/Violet)",
+    "release_date": "1999-12-09",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Historic December 1999 portrait of the 40-million-degree gas cloud enveloping Hydra A, revealing the twin dark cavities punched out by its central black hole's radio jets (ambient blue pedestal cleaned).",
+    "credit": "NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/1999/0087/",
+    "img": "chandra/img/ch824_hydraa_1999_museum.jpg",
+    "thumb": "chandra/thumbs/ch824_hydraa_1999_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "1999 Hydra A Core",
+        "band": "ACIS 7h",
+        "src": "chandra/layers/ch824_hydraa_1999_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#e879f9"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-825",
+    "id": "ch825_casa_1999",
+    "name": "Cassiopeia A — Iconic 1999 First-Light Portrait (ObsID 214 · #825 Finale!)",
+    "short_name": "Cas A · 1999 #825",
+    "target": "Cassiopeia A (1999 First Light)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Aug 19, 1999)",
+    "obs_ids": "214",
+    "exposure": "2 h · 2250×2250 TIF",
+    "constellation": "Cassiopeia",
+    "coords": "RA 23h 23m 26.7s · Dec +58° 49′ 03.00″",
+    "distance": "≈11,000 ly",
+    "scale": "8.5 arcmin across",
+    "wavelengths": "Low Energy (Red) · Medium (Green) · High Energy (Blue)",
+    "release_date": "1999-12-21",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "825th-Plate Finale! John Hughes's iconic December 1999 Chandra portrait from just 2 hours of data (ObsID 214)—unveiling Cassiopeia A's iron/silicon/sulfur shock shell and, for the very first time, the tiny central neutron star left by the explosion.",
+    "credit": "NASA/CXC/SAO/Rutgers/J. Hughes",
+    "source_url": "https://chandra.harvard.edu/photo/1999/casajph/",
+    "img": "chandra/img/ch825_casa_1999_museum.jpg",
+    "thumb": "chandra/thumbs/ch825_casa_1999_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "1999 ObsID 214 Cas A",
+        "band": "ACIS 2h",
+        "src": "chandra/layers/ch825_casa_1999_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
   }
 ]

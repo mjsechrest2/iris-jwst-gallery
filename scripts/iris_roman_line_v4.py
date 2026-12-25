@@ -82,6 +82,25 @@ PALETTES = {
         "sat": 1.35,
         "dog_amt": 0.15,
     },
+    "jewel_6band": {
+        "bands": ["F062", "F087", "F106", "F129", "F158", "F184"],
+        "weights": {
+            "F062": (0.00, 0.14, 1.00),
+            "F087": (0.04, 0.36, 0.80),
+            "F106": (0.14, 0.48, 0.48),
+            "F129": (0.50, 0.44, 0.14),
+            "F158": (0.82, 0.32, 0.03),
+            "F184": (1.00, 0.16, 0.00),
+        },
+        "scnr": True,
+        "nebula": False,
+        "gain": 0.40,
+        "lo_pct": 28.0,
+        "hi_pct": 99.985,
+        "gamma": 0.85,
+        "sat": 1.44,
+        "dog_amt": 0.18,
+    },
     "ipac_5band": {
         "bands": ["F062", "F106", "F146", "F158", "F213"],
         "weights": {
@@ -290,10 +309,9 @@ def heal_cores_radial(arr, valid, sigma):
     med7 = ndimage.median_filter(arr, size=7)
     bad = (~valid) | ((arr - med3) > max(18.0 * sigma, 1.0)) | ((arr < -5.0 * sigma) & (med3 > 3.0 * sigma))
 
-    # Multi-scale core pinhole detector (catches 1-5 px saturated black/blue star centers)
+    # Fast multi-scale core pinhole detector (catches 1-5 px saturated black/blue star centers)
     mx7 = ndimage.maximum_filter(arr, size=7)
-    p85 = ndimage.percentile_filter(arr, 85, size=7)
-    core_dip = (mx7 > max(18.0 * sigma, 0.45)) & (arr < 0.45 * np.maximum(med7, p85)) & (p85 > max(8.0 * sigma, 0.2))
+    core_dip = (mx7 > max(18.0 * sigma, 0.45)) & (arr < 0.45 * np.maximum(med7, 0.55 * mx7)) & (med7 > max(8.0 * sigma, 0.2))
     bad = bad | core_dip
 
     out = arr.copy()

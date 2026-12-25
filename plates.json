@@ -14675,5 +14675,24 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "2,061 s (F212N 1,031 s · F480M 1,031 s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 783,
+    "label": "Plate 783",
+    "name": "SagDIG — Core Starfield",
+    "constellation": "Sagittarius",
+    "distance": "~3.4 Mly",
+    "category": "Galaxies & Clusters",
+    "pid": "5255",
+    "filters": "F250M · F480M",
+    "edition": "Pure LW",
+    "img": "images/plate_783.jpg",
+    "thumb": "thumbs/plate_783.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "40,198 s",
+    "is_coord_only": false
   }
 ]

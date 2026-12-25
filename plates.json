@@ -14276,5 +14276,24 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "9,276 s total across 4 narrow+wide filters",
     "is_coord_only": false
+  },
+  {
+    "plate": 762,
+    "label": "Plate 762",
+    "name": "HH 46/47 — Molten Ruby & Sapphire Protostellar Jet (LW Exotic Jewel)",
+    "constellation": "Vela",
+    "distance": "~1,470 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "4441",
+    "filters": "F335M / F444W / F444W;F470N",
+    "edition": "MAST L3 · 3-Band LW Exotic Jewel",
+    "img": "images/plate_762.jpg",
+    "thumb": "thumbs/plate_762.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": false,
+    "instrument": "NIRCam (LW)",
+    "exposure": "11,596 s total across F335M / F444W / F470N",
+    "is_coord_only": false
   }
 ]

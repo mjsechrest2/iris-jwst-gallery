@@ -20499,5 +20499,24 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1061_054m53x59y37_abell3128_pearl_ring_lenticular_twin_stars_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x59y37_abell3128_pearl_ring_lenticular_twin_stars_1200.jpg"
+  },
+  {
+    "plate": "R-1080",
+    "slug": "roman_asdf_1047_082m68x64y37_lmc_cobalt_nebula_ob_jewel_box",
+    "name": "LMC Cobalt Nebula & OB Jewel Box (PID 1047)",
+    "category": "Nebulae & Star Forming",
+    "instrument": "Roman WFI",
+    "fov": "1400×1400 native px (082m68x64y37)",
+    "coords": "Dorado (RA 82.50°, Dec -68.28°)",
+    "distance": "~163,000 light-years",
+    "wavelengths": "F062 · F129 · F213 (0.62–2.13 µm)",
+    "release_date": "2026-12-25",
+    "exposure": "Level-3 WFI Coadd (PID 1047)",
+    "note": "Zero-edge close-up of an electric cobalt-blue ionized nebula region inside the Large Magellanic Cloud (082m68x64y37, F062/F129/F213), blazing with ruby, amber, and diamond-white OB stars on an obsidian sky floor.",
+    "credit": "NASA, STScI, Caltech/IPAC",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1047/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1047_082m68x64y37_lmc_cobalt_nebula_ob_jewel_box.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1047_082m68x64y37_lmc_cobalt_nebula_ob_jewel_box.jpg"
   }
 ]

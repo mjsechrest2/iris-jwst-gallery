@@ -14694,5 +14694,24 @@
     "instrument": "NIRCam (LW)",
     "exposure": "40,198 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 784,
+    "label": "Plate 784",
+    "name": "Sgr B1 / G0.5 Cloud — GC_117",
+    "constellation": "Sagittarius",
+    "distance": "~26,000 ly",
+    "category": "Nebulae & Dust",
+    "pid": "10678",
+    "filters": "F212N · F480M",
+    "edition": "Galactic Center 2026",
+    "img": "images/plate_784.jpg",
+    "thumb": "thumbs/plate_784.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "2,061 s",
+    "is_coord_only": false
   }
 ]

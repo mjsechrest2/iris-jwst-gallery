@@ -214,6 +214,44 @@ def build_gallery_sheet(plates: Sequence[dict], repo_dir: Path, out_path: Path, 
     canvas.save(out_path, quality=90)
 
 
+def clean_bg_pedestal(src: Path, dst: Path, pct: float = 30.0, min_rgb: float = 18.0) -> tuple[bool, list[float]]:
+    """Subtract ambient color pedestal from vintage TIFs when background median exceeds min_rgb."""
+    with Image.open(src) as im:
+        arr = np.asarray(im.convert("RGB"), dtype=np.float32)
+    med = np.percentile(arr, pct, axis=(0, 1))
+    if float(med.max()) < min_rgb:
+        return False, [round(float(x), 1) for x in med]
+    cleaned = np.clip((arr - med) * (255.0 / np.maximum(255.0 - med, 1.0)), 0, 255).astype(np.uint8)
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    if dst.exists():
+        dst.unlink()
+    Image.fromarray(cleaned).save(dst)
+    return True, [round(float(x), 1) for x in med]
+
+
+def extract_all_fast_facts(slug: str, timeout: int = 20) -> list[str]:
+    """Return every 'Fast Facts' block from a single or multi-object Chandra release page."""
+    url = f"https://chandra.harvard.edu/photo/{slug}/"
+    try:
+        r = requests.get(url, headers=HDR, timeout=timeout)
+        if r.status_code != 200:
+            return []
+        clean = re.sub(r"<script.*?</script>|<style.*?</style>|<!--.*?-->", " ", r.text, flags=re.S | re.I)
+        text = re.sub(r"<[^>]+>", "\n", clean)
+        lines = [re.sub(r"\s+", " ", ln).strip() for ln in text.splitlines() if ln.strip() and ln.strip() != "&nbsp;"]
+        joined = "\n".join(lines)
+        blocks = []
+        idx = joined.find("Fast Facts")
+        while idx >= 0:
+            nxt = joined.find("Fast Facts", idx + 20)
+            end = min(nxt, idx + 1400) if nxt >= 0 else idx + 1400
+            blocks.append(joined[idx:end].replace("\n", " | "))
+            idx = nxt
+        return blocks
+    except Exception:
+        return []
+
+
 def sync_index_counts(idx_path: Path, new_ch: int) -> tuple[int, int, int, int]:
     """Safely sync Chandra count and global live total across index.html without touching sibling arrays."""
     html = idx_path.read_text(encoding="utf-8")

@@ -14428,5 +14428,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "16,492 s program total (PID 1182)",
     "is_coord_only": false
+  },
+  {
+    "plate": 770,
+    "label": "Plate 770",
+    "name": "G28.333+0.063 — Copper-Rose Cloud & Sapphire Beacon (Cycle 4 IRDC)",
+    "constellation": "Aquila",
+    "distance": "~15,600 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "8587",
+    "filters": "F360M / F480M",
+    "edition": "MAST L3 · Cycle 4 Zero-Gap LW Jewel (Hole-Healed)",
+    "img": "images/plate_770.jpg",
+    "thumb": "thumbs/plate_770.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "6,184 s program total (PID 8587)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 771,
+    "label": "Plate 771",
+    "name": "The Snake Field-1 — Embedded Ruby Protostar Core (IRDC G11.11-0.12)",
+    "constellation": "Sagittarius",
+    "distance": "~11,700 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "1182",
+    "filters": "F356W / F444W",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel (Hole-Healed)",
+    "img": "images/plate_771.jpg",
+    "thumb": "thumbs/plate_771.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "16,492 s program total (PID 1182)",
+    "is_coord_only": false
   }
 ]

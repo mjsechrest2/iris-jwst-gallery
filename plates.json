@@ -14352,5 +14352,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
     "is_coord_only": false
+  },
+  {
+    "plate": 766,
+    "label": "Plate 766",
+    "name": "HOPS 108 — Sapphire Veil & Amethyst Twin Pillars (Orion, MSA Pre-Image)",
+    "constellation": "Orion",
+    "distance": "~1,400 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5552",
+    "filters": "F322W2;F323N / F444W;F470N",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel",
+    "img": "images/plate_766.jpg",
+    "thumb": "thumbs/plate_766.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 767,
+    "label": "Plate 767",
+    "name": "HOPS 108 — Frosted Amethyst Pillars Close-Up (Orion, MSA Pre-Image)",
+    "constellation": "Orion",
+    "distance": "~1,400 ly",
+    "category": "Nebulae & Star Forming",
+    "pid": "5552",
+    "filters": "F322W2;F323N / F444W;F470N",
+    "edition": "MAST L3 · Zero-Gap LW Exotic Jewel",
+    "img": "images/plate_767.jpg",
+    "thumb": "thumbs/plate_767.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "10,050 s total (1,675 s F323N + 8,375 s F470N)",
+    "is_coord_only": false
   }
 ]

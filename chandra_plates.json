@@ -83396,5 +83396,1444 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-726",
+    "id": "ch726_sn87a_cxc21",
+    "name": "SN 1987A — Ring Shockwave Remaster (2021 · 95.5 h Chandra TIF)",
+    "short_name": "SN 1987A · 2021 CXC",
+    "target": "Supernova 1987A",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (7-Obs 2012–2014 Stack)",
+    "obs_ids": "13735, 14417, 14697 (incl. 7 pointings)",
+    "exposure": "95 h 30 m (3d 23h 30m) · 2333×1467 TIF",
+    "constellation": "Dorado",
+    "coords": "RA 05h 35m 28.30s · Dec −69° 16′ 11.10″",
+    "distance": "≈168,000 ly",
+    "scale": "4.2 arcsec (≈3.5 ly across)",
+    "wavelengths": "Chandra ACIS Soft–Medium X-Ray Ring",
+    "release_date": "2021-02-23",
+    "size": "1600×1006 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2333×1467 TIFs of Greco et al. (2021) showing SN 1987A's incandescent amber ring of shocked circumstellar gas.",
+    "credit": "X-ray: NASA/CXC/Univ. di Palermo/E. Greco",
+    "source_url": "https://chandra.harvard.edu/photo/2021/pwn1987a/",
+    "img": "chandra/img/ch726_sn87a_cxc21_museum.jpg",
+    "thumb": "chandra/thumbs/ch726_sn87a_cxc21_thumb.jpg",
+    "aspect": "1600 / 1006",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 95.5h Ring",
+        "band": "X-Ray",
+        "src": "chandra/layers/ch726_sn87a_cxc21_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-727",
+    "id": "ch727_sn87a_nustar21",
+    "name": "SN 1987A — Hidden Pulsar Wind Nebula (2021 · NuSTAR High-Energy TIF)",
+    "short_name": "SN 1987A · NuSTAR",
+    "target": "SN 1987A (NuSTAR PWN)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "NuSTAR Hard X-Ray (Chandra companion release)",
+    "obs_ids": "Companion NuSTAR high-energy map (Greco et al. 2021)",
+    "exposure": "High-energy hard X-ray map · 3379×2783 TIF",
+    "constellation": "Dorado",
+    "coords": "RA 05h 35m 28.30s · Dec −69° 16′ 11.10″",
+    "distance": "≈168,000 ly",
+    "scale": "Compact PWN halo",
+    "wavelengths": "NuSTAR Hard X-Ray (Blue)",
+    "release_date": "2021-02-23",
+    "size": "1600×1318 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3379×2783 NuSTAR hard X-ray TIFs accompanying Chandra's 2021 study—pinpointing the blazing central pulsar wind nebula long hidden inside SN 1987A's dense debris cloud.",
+    "credit": "NASA/JPL-Caltech/Univ. di Palermo/E. Greco",
+    "source_url": "https://chandra.harvard.edu/photo/2021/pwn1987a/",
+    "img": "chandra/img/ch727_sn87a_nustar21_museum.jpg",
+    "thumb": "chandra/thumbs/ch727_sn87a_nustar21_thumb.jpg",
+    "aspect": "1600 / 1318",
+    "layers": [
+      {
+        "id": "nu",
+        "label": "NuSTAR Hard X-Ray",
+        "band": "Hard X-Ray",
+        "src": "chandra/layers/ch727_sn87a_nustar21_nu.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "nu": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-728",
+    "id": "ch728_gc_chimney20",
+    "name": "Galactic Center — 3D Plasma Visualization (2020 · 4.5K TIF)",
+    "short_name": "GC · 2020 3D Viz",
+    "target": "Galactic Center (3D Model)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS Data · 3D Hydrodynamic Model",
+    "obs_ids": "Multi-year Galactic Center model (Russell et al. 2017)",
+    "exposure": "Data-driven 3D visualization · 4500×2531 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 23s · Dec −29° 01′ 17″",
+    "distance": "≈26,000 ly",
+    "scale": "Inner light-years around Sgr A*",
+    "wavelengths": "Modeled X-Ray Plasma (Magenta/Amber/Blue)",
+    "release_date": "2020-06-02",
+    "size": "1600×900 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 4500×2531 TIFs — note this is a scientific **3D hydrodynamic visualization** built directly from Chandra ACIS observations and massive Wolf-Rayet star wind catalogs (Russell et al. 2017).",
+    "credit": "NASA/CXC/Pontifical Catholic Univ. of Chile/C. Russell et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2020/gcenter/",
+    "img": "chandra/img/ch728_gc_chimney20_museum.jpg",
+    "thumb": "chandra/thumbs/ch728_gc_chimney20_thumb.jpg",
+    "aspect": "1600 / 900",
+    "layers": [
+      {
+        "id": "viz",
+        "label": "3D Hydro Visualization",
+        "band": "Chandra Viz",
+        "src": "chandra/layers/ch728_gc_chimney20_viz.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#e879f9"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "viz": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-729",
+    "id": "ch729_m87_eht19",
+    "name": "M87* — First Event Horizon Telescope Shadow (2019 · 5.7K TIF)",
+    "short_name": "M87* · EHT 2019",
+    "target": "Messier 87* (Event Horizon)",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Event Horizon Telescope (Chandra April 2019 Campaign)",
+    "obs_ids": "20034, 20035 (simultaneous Chandra Apr 2017 campaign)",
+    "exposure": "7 h 17 m Chandra coordinated · 5665×3300 TIF (53.5 MB)",
+    "constellation": "Virgo",
+    "coords": "RA 12h 30m 49s · Dec +12° 23′ 28″",
+    "distance": "≈55–60 Mly",
+    "scale": "Micro-arcsecond shadow (Chandra companion)",
+    "wavelengths": "1.3 mm VLBI Horizon Ring (Amber)",
+    "release_date": "2019-04-10",
+    "size": "1600×932 px (Obsidian HDR Master)",
+    "note": "Mastered from the iconic 5665×3300 uncompressed TIF released alongside Chandra's April 2017 simultaneous campaign—the first direct image of a supermassive black hole's glowing shadow.",
+    "credit": "EHT Collaboration; Chandra Companion: NASA/CXC/Villanova/J. Neilsen",
+    "source_url": "https://chandra.harvard.edu/photo/2019/black_hole/",
+    "img": "chandra/img/ch729_m87_eht19_museum.jpg",
+    "thumb": "chandra/thumbs/ch729_m87_eht19_thumb.jpg",
+    "aspect": "1600 / 932",
+    "layers": [
+      {
+        "id": "eht",
+        "label": "EHT 1.3 mm Ring",
+        "band": "EHT VLBI",
+        "src": "chandra/layers/ch729_m87_eht19_eht.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "eht": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-730",
+    "id": "ch730_m87_jet19",
+    "name": "M87 — Simultaneous EHT-Campaign X-Ray Jet (2019 · 2.9K TIF)",
+    "short_name": "M87 · EHT Jet 19",
+    "target": "Messier 87 (Apr 2017 Jet)",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Apr 11 & 14, 2017)",
+    "obs_ids": "20034, 20035",
+    "exposure": "7 h 17 m · 2905×2163 TIF",
+    "constellation": "Virgo",
+    "coords": "RA 12h 30m 49s · Dec +12° 23′ 28″",
+    "distance": "≈60 Mly",
+    "scale": "11 arcmin (≈190,000 ly across)",
+    "wavelengths": "Chandra ACIS Broadband X-Ray (Amber)",
+    "release_date": "2019-04-10",
+    "size": "1600×1191 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2905×2163 TIFs captured at the exact same days the Event Horizon Telescope imaged M87*'s shadow—showing the blazing 100,000-light-year relativistic jet and surrounding Virgo plasma.",
+    "credit": "X-ray: NASA/CXC/Villanova Univ./J. Neilsen",
+    "source_url": "https://chandra.harvard.edu/photo/2019/black_hole/",
+    "img": "chandra/img/ch730_m87_jet19_museum.jpg",
+    "thumb": "chandra/thumbs/ch730_m87_jet19_thumb.jpg",
+    "aspect": "1600 / 1191",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra Apr 2017 Jet",
+        "band": "X-Ray 7.3h",
+        "src": "chandra/layers/ch730_m87_jet19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-731",
+    "id": "ch731_pso167_19",
+    "name": "PSO J167−13 — Cloaked Cosmic-Dawn Quasar (z=6.5 · ALMA + CXC TIF)",
+    "short_name": "PSO J167 · z=6.5",
+    "target": "QSO PSO J167−13",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Deep Fields"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (16.5 h) · ALMA Radio",
+    "obs_ids": "20397",
+    "exposure": "16 h 33 m (Feb 20, 2018) · 1333×1337 2-band TIF",
+    "constellation": "Crater",
+    "coords": "RA 11h 10m 33.98s · Dec −13° 29′ 45.6″",
+    "distance": "≈12.9 Gly (z = 6.515)",
+    "scale": "5 arcsec (≈91,000 ly across)",
+    "wavelengths": "ALMA Sub-mm Dust (Red) · Chandra X-Ray Glow (Blue)",
+    "release_date": "2019-08-08",
+    "size": "1333×1337 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 1333×1337 pairing of the earliest known heavily cloaked quasar—shining just 850 million years after the Big Bang behind a thick shroud of ALMA-detected dust. Corrects CXC credit typo 'Ponticifca' -> 'Pontifical'.",
+    "credit": "X-ray: NASA/CXO/Pontifical Catholic Univ. of Chile/F. Vito; Radio: ALMA (ESO/NAOJ/NRAO)",
+    "source_url": "https://chandra.harvard.edu/photo/2019/cloaked/",
+    "img": "chandra/img/ch731_pso167_19_museum.jpg",
+    "thumb": "chandra/thumbs/ch731_pso167_19_thumb.jpg",
+    "aspect": "1333 / 1337",
+    "layers": [
+      {
+        "id": "rad",
+        "label": "ALMA Sub-mm Host",
+        "band": "ALMA Radio",
+        "src": "chandra/layers/ch731_pso167_19_rad.jpg",
+        "defaultOpacity": 0.9,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ef4444"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra X-Ray Core",
+        "band": "X-Ray 16.5h",
+        "src": "chandra/layers/ch731_pso167_19_xray.jpg",
+        "defaultOpacity": 0.85,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "rad": 0.9,
+          "xray": 0.85
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "rad": 0.1,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "rad": 0.85,
+          "xray": 1.0
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "rad": 0.9,
+          "xray": 1.0
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "ALMA Radio Only",
+        "layers": {
+          "rad": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-732",
+    "id": "ch732_gc_viz19",
+    "name": "Galactic Center — 3D Stellar-Wind Panorama (2019 · 5.4K TIF)",
+    "short_name": "GC · 2019 3D Viz",
+    "target": "Galactic Center (3D Wind Panorama)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS Data · 3D Hydrodynamic Model",
+    "obs_ids": "Multi-year Galactic Center model (Russell et al. 2017)",
+    "exposure": "Data-driven 3D panorama · 5400×2700 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.00″",
+    "distance": "≈26,000 ly",
+    "scale": "360° inner parsec panorama",
+    "wavelengths": "Modeled X-Ray Shocked Winds (Electric Blue/Violet)",
+    "release_date": "2019-03-21",
+    "size": "1600×800 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 5400×2700 TIFs — clearly noted as a **3D scientific visualization** generated from Chandra observations mapping colliding winds from ~25 massive stars orbiting Sgr A*.",
+    "credit": "NASA/CXC/Pontifical Catholic Univ. of Chile/C. Russell et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/gcenter/",
+    "img": "chandra/img/ch732_gc_viz19_museum.jpg",
+    "thumb": "chandra/thumbs/ch732_gc_viz19_thumb.jpg",
+    "aspect": "1600 / 800",
+    "layers": [
+      {
+        "id": "viz",
+        "label": "3D Wind Panorama",
+        "band": "Chandra Viz",
+        "src": "chandra/layers/ch732_gc_viz19_viz.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#60a5fa"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "viz": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-733",
+    "id": "ch733_a2597_18",
+    "name": "Abell 2597 — Black-Hole Cosmic Fountain (2018 · 174 h 2.4K TIF)",
+    "short_name": "Abell 2597 · 174h",
+    "target": "Abell 2597",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (14-Obs 2000–2017) · ALMA · VLT",
+    "obs_ids": "922, 6934, 7329, 19596–19598, 20626–20629, 20805–20806, 20811, 20817",
+    "exposure": "173 h 52 m (7d 5h 52m) · 2400×2406 TIF",
+    "constellation": "Aquarius",
+    "coords": "Coordinates unlisted on 2018/a2597 page",
+    "distance": "≈1.1 Gly (z = 0.0821)",
+    "scale": "15 arcmin (core ≈75,000 ly)",
+    "wavelengths": "Chandra Hot Plasma (Purple) · ALMA Cold Gas · VLT Stars",
+    "release_date": "2018-12-13",
+    "size": "1596×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2400×2406 TIFs of Tremblay et al. (2018) catching Abell 2597's central black hole pumping gas out in twin jets, cooling it, and raining it right back down in a colossal cosmic fountain.",
+    "credit": "X-ray: NASA/CXC/SAO/G. Tremblay et al.; Radio: ALMA; Optical: ESO/VLT",
+    "source_url": "https://chandra.harvard.edu/photo/2018/a2597/",
+    "img": "chandra/img/ch733_a2597_18_museum.jpg",
+    "thumb": "chandra/thumbs/ch733_a2597_18_thumb.jpg",
+    "aspect": "1596 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "Chandra+ALMA+VLT",
+        "band": "X+Rad+Opt",
+        "src": "chandra/layers/ch733_a2597_18_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-734",
+    "id": "ch734_gc360_18",
+    "name": "Galactic Center — 8.6K 360° VR Panorama (2018 · 107 MB TIF)",
+    "short_name": "GC · 8.6K 360° VR",
+    "target": "Galactic Center (360° VR Model)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS Data · 360° VR Visualization",
+    "obs_ids": "Multi-year Galactic Center model (Russell et al. 2017)",
+    "exposure": "Data-driven 3D VR panorama · 8640×4320 TIF (106.8 MB!)",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.00″",
+    "distance": "≈26,000 ly",
+    "scale": "Full 360° × 180° VR vault",
+    "wavelengths": "Modeled X-Ray Plasma (Crimson/Gold)",
+    "release_date": "2018-01-10",
+    "size": "1600×800 px (Obsidian HDR Master)",
+    "note": "Mastered from a gigantic 8640×4320 uncompressed TIF (106.8 MB) — clearly disclosed as Chandra's landmark **360° VR hydrodynamic visualization** placing the viewer inside the superheated gas swirling around Sgr A*.",
+    "credit": "NASA/CXC/Pontifical Catholic Univ. of Chile/C. Russell et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2018/gcenter360/",
+    "img": "chandra/img/ch734_gc360_18_museum.jpg",
+    "thumb": "chandra/thumbs/ch734_gc360_18_thumb.jpg",
+    "aspect": "1600 / 800",
+    "layers": [
+      {
+        "id": "viz",
+        "label": "8.6K 360° VR Vault",
+        "band": "Chandra VR",
+        "src": "chandra/layers/ch734_gc360_18_viz.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ef4444"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "viz": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-735",
+    "id": "ch735_alphacen_18",
+    "name": "Alpha Centauri A & B — Nearest Twin Suns in X-Rays (2018 HRC TIF)",
+    "short_name": "Alpha Cen · HRC 18",
+    "target": "Alpha Centauri A & B",
+    "category": "Stars",
+    "tags": [
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra HRC",
+    "obs_ids": "16681",
+    "exposure": "2 h 45 m (May 2, 2017) · 1200×1185 TIF",
+    "constellation": "Centaurus",
+    "coords": "RA 14h 39m 37s · Dec −60° 50′ 02″",
+    "distance": "≈4.2 ly (1.3 pc)",
+    "scale": "2 arcmin (≈2.3 billion km)",
+    "wavelengths": "Chandra HRC Soft X-Ray Coronae (Blue)",
+    "release_date": "2018-06-06",
+    "size": "1200×1185 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 1200×1185 HRC TIFs resolving our closest Sun-like binary neighbors—showing Alpha Cen B blazing much brighter than Sun-twin A in coronal X-rays.",
+    "credit": "X-ray: NASA/CXC/Univ. of Colorado/T. Ayres",
+    "source_url": "https://chandra.harvard.edu/photo/2018/alphacen/",
+    "img": "chandra/img/ch735_alphacen_18_museum.jpg",
+    "thumb": "chandra/thumbs/ch735_alphacen_18_thumb.jpg",
+    "aspect": "1200 / 1185",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra HRC Binary",
+        "band": "HRC 2.75h",
+        "src": "chandra/layers/ch735_alphacen_18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#60a5fa"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-736",
+    "id": "ch736_j2150_18",
+    "name": "3XMM J215022.4−055108 — Wandering IMBH Host (2018 · 85 MB TIF)",
+    "short_name": "J2150 · IMBH 2018",
+    "target": "3XMM J215022.4−055108",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · HST Optical",
+    "obs_ids": "17862",
+    "exposure": "21 h 25 m (Sep 14, 2016) · 3600×4117 TIF (84.8 MB)",
+    "constellation": "Aquarius",
+    "coords": "RA 21h 50m 22.5s · Dec −05° 51′ 08.2″",
+    "distance": "≈740 Mly",
+    "scale": "36 arcsec (≈129,000 ly across)",
+    "wavelengths": "HST Optical Host · Chandra X-Ray Outburst",
+    "release_date": "2018-06-18",
+    "size": "1399×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from an uncompressed 3600×4117 TIF (84.8 MB) locating a rare ~50,000-solar-mass intermediate-mass black hole caught devouring a star inside a dense star cluster on the outskirts of a distant lenticular galaxy.",
+    "credit": "X-ray: NASA/CXC/UNH/D. Lin et al.; Optical: NASA/ESA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2018/j2150/",
+    "img": "chandra/img/ch736_j2150_18_museum.jpg",
+    "thumb": "chandra/thumbs/ch736_j2150_18_thumb.jpg",
+    "aspect": "1399 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "HST + Chandra IMBH",
+        "band": "X+Optical",
+        "src": "chandra/layers/ch736_j2150_18_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-737",
+    "id": "ch737_grb150101b_18",
+    "name": "GRB 150101B — Kilonova Cousin Host Galaxy (2018 · 74 MB 3.6K TIF)",
+    "short_name": "GRB 150101B · 3.6K",
+    "target": "GRB 150101B",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Supernovae",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "HST Optical/IR · Chandra ACIS (20.7 h release)",
+    "obs_ids": "17586, 17594",
+    "exposure": "20 h 39 m (Jan–Feb 2015) · 3600×3600 TIF (74.2 MB)",
+    "constellation": "Virgo",
+    "coords": "RA 12h 32m 04.96s · Dec −10° 56′ 00.7″",
+    "distance": "≈1.7 Gly (z = 0.1341)",
+    "scale": "Full host field",
+    "wavelengths": "HST Optical & Infrared Host Galaxy",
+    "release_date": "2018-10-16",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from an uncompressed 3600×3600 HST optical/IR TIF (74.2 MB) from Troja et al.'s (2018) Chandra discovery identifying GRB 150101B as a distant twin of the legendary GW170817 neutron-star merger.",
+    "credit": "X-ray: NASA/CXC/GSFC/UMD/E. Troja et al.; Opt/IR: NASA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2018/kilonova/",
+    "img": "chandra/img/ch737_grb150101b_18_museum.jpg",
+    "thumb": "chandra/thumbs/ch737_grb150101b_18_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "opt",
+        "label": "HST Optical/IR Host",
+        "band": "HST Opt/IR",
+        "src": "chandra/layers/ch737_grb150101b_18_opt.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "opt": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-738",
+    "id": "ch738_g19_16",
+    "name": "G1.9+0.3 — Youngest Milky Way Supernova (2016 · 362 h 3.6K TIF)",
+    "short_name": "G1.9+0.3 · 362h 3.6K",
+    "target": "G1.9+0.3",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (15-Obs 2007–2011 Stack)",
+    "obs_ids": "6708, 8521, 10111–10112, 10928, 10930, 12689–12695, 13407, 13509",
+    "exposure": "362 h (15d 2h) · 3600×3600 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 48m 45s · Dec −27° 10′ 00″",
+    "distance": "≈27,700 ly",
+    "scale": "4.1 arcmin (≈30 ly across)",
+    "wavelengths": "Chandra ACIS Broadband Expanding Shell",
+    "release_date": "2016-03-30",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from an uncompressed 3600×3600 TIF stacking 15.1 days of Chandra observations of G1.9+0.3—the youngest known supernova in the Milky Way (~110 years old), still expanding outward at ~14,000 km/s!",
+    "credit": "X-ray: NASA/CXC/CfA/S. Chakraborti et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2016/g19/",
+    "img": "chandra/img/ch738_g19_16_museum.jpg",
+    "thumb": "chandra/thumbs/ch738_g19_16_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 362h Shell",
+        "band": "X-Ray 3.6K",
+        "src": "chandra/layers/ch738_g19_16_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-739",
+    "id": "ch739_sgra_14",
+    "name": "Sagittarius A* — 278-Hour Deep Core Portrait (2014 · 3.6K TIF)",
+    "short_name": "Sgr A* · 2014 3.6K",
+    "target": "Sagittarius A* (2014)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (43-Obs 1999–2009 Stack)",
+    "obs_ids": "242, 1561, 2943–2954, 3392–3665, 4683–4684, 5360, 5950–6646+ (43 obs)",
+    "exposure": "278 h (11d 14h) · 3600×3600 TIF",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.00″",
+    "distance": "≈26,000 ly",
+    "scale": "12 arcmin (≈91 ly across)",
+    "wavelengths": "3-Energy Deep Galactic Center X-Ray",
+    "release_date": "2014-11-13",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 TIFs of Bai et al. (2014) spanning 91 light-years around the Milky Way's central black hole in blazing crimson, gold, and sapphire.",
+    "credit": "NASA/CXC/Univ. of Wisconsin/Y. Bai et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2014/sgra/",
+    "img": "chandra/img/ch739_sgra_14_museum.jpg",
+    "thumb": "chandra/thumbs/ch739_sgra_14_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 278h Core",
+        "band": "3-Band 3.6K",
+        "src": "chandra/layers/ch739_sgra_14_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-740",
+    "id": "ch740_perseus_14",
+    "name": "Perseus Cluster — 417-Hour Turbulence Map (2014 · 3.6K TIF)",
+    "short_name": "Perseus · 2014 Turb",
+    "target": "Perseus Cluster (Turbulence 2014)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (25-Obs 1999–2009 Stack)",
+    "obs_ids": "502–503, 1513, 3209, 3404, 4289, 4946–4953, 6139, 6145–6146, 11713–11716, 12025, 12033, 12036–12037",
+    "exposure": "416 h 32 m (17d 8h 32m) · 3600×3600 TIF",
+    "constellation": "Perseus",
+    "coords": "RA 03h 19m 47.60s · Dec +41° 30′ 37.00″",
+    "distance": "≈250 Mly",
+    "scale": "20 arcmin (≈1.5 Mly across)",
+    "wavelengths": "Filtered Density-Fluctuation X-Ray Map (Amethyst)",
+    "release_date": "2014-10-27",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 TIFs of Zhuravleva et al. (Nature 2014), measuring how gentle sound-wave turbulence balances radiative cooling across 1.5 million light-years of Perseus Cluster gas.",
+    "credit": "NASA/CXC/Stanford/I. Zhuravleva et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2014/perseusvirgo/",
+    "img": "chandra/img/ch740_perseus_14_museum.jpg",
+    "thumb": "chandra/thumbs/ch740_perseus_14_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Perseus 417h Turb",
+        "band": "X-Ray 3.6K",
+        "src": "chandra/layers/ch740_perseus_14_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-741",
+    "id": "ch741_virgo_14",
+    "name": "Virgo Cluster (M87) — 159-Hour Turbulence Map (2014 · 3.6K TIF)",
+    "short_name": "Virgo · 2014 Turb",
+    "target": "Virgo Cluster (M87 Turbulence)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (9-Obs 2002–2005 Stack)",
+    "obs_ids": "2707, 3717, 5826–5828, 6186, 7210–7212",
+    "exposure": "159 h (6d 15h) · 3600×3600 TIF",
+    "constellation": "Virgo",
+    "coords": "RA 12h 30m 49.40s · Dec +12° 23′ 28.00″",
+    "distance": "≈55 Mly",
+    "scale": "22 arcmin (≈320,000 ly across)",
+    "wavelengths": "Filtered Density-Fluctuation X-Ray Map (Amethyst)",
+    "release_date": "2014-10-27",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3600 TIFs of Zhuravleva et al. (Nature 2014) unveiling M87's sinuous rising gas arms and turbulent eddies painted in ghostly amethyst.",
+    "credit": "NASA/CXC/Stanford/I. Zhuravleva et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2014/perseusvirgo/",
+    "img": "chandra/img/ch741_virgo_14_museum.jpg",
+    "thumb": "chandra/thumbs/ch741_virgo_14_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Virgo 159h Turb",
+        "band": "X-Ray 3.6K",
+        "src": "chandra/layers/ch741_virgo_14_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-742",
+    "id": "ch742_vela_jet13",
+    "name": "Vela Pulsar — Twisting Relativistic Jet (2013 · 89 h 3.6K TIF)",
+    "short_name": "Vela · 89h Jet 2013",
+    "target": "Vela Pulsar",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (8-Obs 2010 Stack)",
+    "obs_ids": "10135–10139, 12073–12075",
+    "exposure": "89 h (3d 17h, Jun–Sep 2010) · 3600×2890 TIF",
+    "constellation": "Vela",
+    "coords": "RA 08h 35m 20.60s · Dec −45° 10′ 35.00″",
+    "distance": "≈1,000 ly",
+    "scale": "4.8 × 3.6 arcmin (≈1.4 × 1.0 ly)",
+    "wavelengths": "Chandra ACIS Soft–Hard X-Ray (Electric Blue)",
+    "release_date": "2013-01-07",
+    "size": "1600×1284 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×2890 TIFs of Durant et al. (2013) unveiling the iconic double-arcing X-ray torus and corkscrewing relativistic jet whipped out by the spinning Vela Pulsar at ~70% the speed of light.",
+    "credit": "NASA/CXC/Univ. of Toronto/M. Durant et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2013/vela/",
+    "img": "chandra/img/ch742_vela_jet13_museum.jpg",
+    "thumb": "chandra/thumbs/ch742_vela_jet13_thumb.jpg",
+    "aspect": "1600 / 1284",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 89h Pulsar",
+        "band": "X-Ray 3.6K",
+        "src": "chandra/layers/ch742_vela_jet13_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-743",
+    "id": "ch743_vela_wide13",
+    "name": "Vela Pulsar Wind Nebula — Wide-Field Tail (2013 · 89 h 3.6K TIF)",
+    "short_name": "Vela · Wide PWN 13",
+    "target": "Vela Pulsar Wind Nebula (Wide)",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (8-Obs 2010 Stack)",
+    "obs_ids": "10135–10139, 12073–12075",
+    "exposure": "89 h (3d 17h) · 3600×3191 TIF",
+    "constellation": "Vela",
+    "coords": "RA 08h 35m 20.60s · Dec −45° 10′ 35.00″",
+    "distance": "≈1,000 ly",
+    "scale": "Wide PWN bow-shock envelope",
+    "wavelengths": "Chandra ACIS Broadband X-Ray (Deep Blue)",
+    "release_date": "2013-01-07",
+    "size": "1600×1418 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3600×3191 TIFs stepping back to frame Vela Pulsar's sweeping ghostly cobalt wind nebula pushing into the surrounding supernova remnant.",
+    "credit": "NASA/CXC/Univ. of Toronto/M. Durant et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2013/vela/",
+    "img": "chandra/img/ch743_vela_wide13_museum.jpg",
+    "thumb": "chandra/thumbs/ch743_vela_wide13_thumb.jpg",
+    "aspect": "1600 / 1418",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Vela Wide PWN",
+        "band": "X-Ray 3.6K",
+        "src": "chandra/layers/ch743_vela_wide13_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-744",
+    "id": "ch744_rcw86_rim09",
+    "name": "RCW 86 (SN 185) — Razor-Sharp Shock Rim (2009 · CXC+ESO TIF)",
+    "short_name": "RCW 86 · Rim 2009",
+    "target": "RCW 86 (Shock Rim)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · ESO VLT Optical",
+    "obs_ids": "1993",
+    "exposure": "26 h (Jan 1, 2002) · 1672×947 TIF",
+    "constellation": "Circinus",
+    "coords": "RA 14h 45m 02.30s · Dec −62° 20′ 32.00″",
+    "distance": "≈8,200 ly",
+    "scale": "6 arcmin shock-wave rim",
+    "wavelengths": "Chandra X-Ray (Blue) · ESO Hα Optical (Red)",
+    "release_date": "2009-06-26",
+    "size": "1600×906 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 1672×947 TIFs highlighting the incandescent sapphire-and-ruby collision front of SN 185 where cosmic rays are accelerated to near-light speed.",
+    "credit": "Optical: ESO/E. Helder; X-ray: NASA/CXC/Univ. of Utrecht/J. Vink et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2009/rcw86/",
+    "img": "chandra/img/ch744_rcw86_rim09_museum.jpg",
+    "thumb": "chandra/thumbs/ch744_rcw86_rim09_thumb.jpg",
+    "aspect": "1600 / 906",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "Chandra + ESO Rim",
+        "band": "X+Hα",
+        "src": "chandra/layers/ch744_rcw86_rim09_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-745",
+    "id": "ch745_tycho_09",
+    "name": "Tycho's Supernova Remnant (SN 1572) — Multi-Band Bubble (2009 TIF)",
+    "short_name": "Tycho · 2009 Multi",
+    "target": "Tycho's SNR (SN 1572)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · Spitzer IR · Calar Alto Optical",
+    "obs_ids": "3837",
+    "exposure": "41 h (Apr 29, 2003) · 2067×2046 TIF",
+    "constellation": "Cassiopeia",
+    "coords": "RA 00h 25m 17s · Dec +64° 08′ 37″",
+    "distance": "≈8,000–13,000 ly",
+    "scale": "15.5 arcmin across",
+    "wavelengths": "Chandra X-Ray (Yellow/Green/Blue) · Spitzer IR (Red) · Optical",
+    "release_date": "2009-02-18",
+    "size": "1600×1584 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 2067×2046 TIFs of the historic SN 1572 bubble uniting glowing emerald-gold Chandra ejecta, razor-thin blue shock electrons, and heated crimson Spitzer dust.",
+    "credit": "X-ray: NASA/CXC/SAO; IR: NASA/JPL-Caltech; Optical: MPIA/Calar Alto/O. Krause et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2009/tycho/",
+    "img": "chandra/img/ch745_tycho_09_museum.jpg",
+    "thumb": "chandra/thumbs/ch745_tycho_09_thumb.jpg",
+    "aspect": "1600 / 1584",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "CXC+Spitzer+Optical",
+        "band": "X+IR+Opt",
+        "src": "chandra/layers/ch745_tycho_09_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-746",
+    "id": "ch746_crab_08",
+    "name": "Crab Nebula — Electric-Blue Pulsar Wind (2008 · 3.3K TIF)",
+    "short_name": "Crab · 2008 3.3K",
+    "target": "Crab Nebula (M1)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (2-Obs Stack)",
+    "obs_ids": "1997, 4607",
+    "exposure": "12 h (2001 & 2004) · 3300×3300 TIF",
+    "constellation": "Taurus",
+    "coords": "RA 05h 34m 32s · Dec +22° 00′ 52.00″",
+    "distance": "≈6,500 ly",
+    "scale": "5 arcmin across",
+    "wavelengths": "Chandra ACIS Broadband X-Ray (Electric Blue)",
+    "release_date": "2008-11-05",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3300×3300 TIFs of Seward et al. (ApJ 2006/2008) sculpting the Crab Nebula's glowing tilted ring, twin jets, and crackling magnetic wisps. Corrects CXC typo '0.0′' -> '00′'.",
+    "credit": "NASA/CXC/SAO/F. Seward et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2008/crab/",
+    "img": "chandra/img/ch746_crab_08_museum.jpg",
+    "thumb": "chandra/thumbs/ch746_crab_08_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 12h Crab",
+        "band": "X-Ray 3.3K",
+        "src": "chandra/layers/ch746_crab_08_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-747",
+    "id": "ch747_m101_08",
+    "name": "M101 Pinwheel Galaxy — 274-Hour Deep X-Ray Spiral (2008 · 4.2K TIF)",
+    "short_name": "M101 · 274h 4.2K",
+    "target": "Messier 101 (NGC 5457)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (26-Obs 2000–2005 Stack)",
+    "obs_ids": "934, 2065, 4731–4737, 5296–5297, 5300, 5309, 5322–5323, 5337–5340, 6114–6115, 6118, 6152, 6169–6170, 6175",
+    "exposure": "274 h (11d 10h) · 4200×4200 TIF",
+    "constellation": "Ursa Major",
+    "coords": "RA 14h 03m 10.50s · Dec +54° 21′ 34.80″",
+    "distance": "≈21 Mly",
+    "scale": "16.8 arcmin across",
+    "wavelengths": "3-Energy Broadband Chandra X-Ray Spiral",
+    "release_date": "2008-11-24",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 4200×4200 TIFs stacking 26 Chandra pointings (11.4 days!) of M101—lighting up the Pinwheel's sweeping spiral arms with neon pink hot gas and sapphire X-ray binaries.",
+    "credit": "NASA/CXC/JHU/K. Kuntz et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2008/m101/",
+    "img": "chandra/img/ch747_m101_08_museum.jpg",
+    "thumb": "chandra/thumbs/ch747_m101_08_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 274h M101",
+        "band": "3-Band 4.2K",
+        "src": "chandra/layers/ch747_m101_08_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-748",
+    "id": "ch748_n132d_08",
+    "name": "N132D — Neon Horseshoe LMC Remnant (2008 · 3K 35 MB TIF)",
+    "short_name": "N132D · 2008 3K",
+    "target": "N132D (SNR 0525−69.6)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (3-Obs 2006 Stack)",
+    "obs_ids": "5532, 7259, 7266",
+    "exposure": "25 h (Jan 9–15, 2006) · 3000×3000 TIF (34.9 MB)",
+    "constellation": "Dorado",
+    "coords": "RA 05h 25m 02s · Dec −69° 38′ 59″",
+    "distance": "≈160,000 ly",
+    "scale": "2.9 arcmin across",
+    "wavelengths": "0.3–0.5 keV (Red) · 0.5–0.75 keV (Green) · 0.75–7 keV (Blue)",
+    "release_date": "2008-03-12",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from an uncompressed 3000×3000 TIF (34.9 MB) unveiling N132D's surreal electric-blue, chartreuse, and ruby oxygen-rich horseshoe bursting inside the Large Magellanic Cloud.",
+    "credit": "NASA/CXC/NCSU/K. J. Borkowski et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2008/n132d/",
+    "img": "chandra/img/ch748_n132d_08_museum.jpg",
+    "thumb": "chandra/thumbs/ch748_n132d_08_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 25h N132D",
+        "band": "3-Band 3K",
+        "src": "chandra/layers/ch748_n132d_08_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-749",
+    "id": "ch749_rcw103_07",
+    "name": "RCW 103 — Opal Shell & Slow-Spin Magnetar (2007 · 3K TIF)",
+    "short_name": "RCW 103 · 2007 3K",
+    "target": "RCW 103 (1E 161348−5055)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (2-Obs Stack)",
+    "obs_ids": "970, 2759",
+    "exposure": "18 h 53 m (2000 & 2002) · 3000×2954 TIF",
+    "constellation": "Norma",
+    "coords": "RA 16h 17m 36.30s · Dec −51° 02′ 24.40″",
+    "distance": "≈10,700 ly",
+    "scale": "11.9 arcmin across",
+    "wavelengths": "0.3–0.7 keV (Red) · 0.7–1.69 keV (Green) · 1.69–3 keV (Blue)",
+    "release_date": "2007-07-10",
+    "size": "1600×1575 px (Obsidian HDR Master)",
+    "note": "Mastered from uncompressed 3000×2954 TIFs isolating the blazing blue central point source 1E 161348−5055—one of the slowest-spinning neutron stars ever found (one rotation every 6.7 hours!)—centered inside an iridescent shell.",
+    "credit": "NASA/CXC/Penn State/G. Garmire et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/rcw103/",
+    "img": "chandra/img/ch749_rcw103_07_museum.jpg",
+    "thumb": "chandra/thumbs/ch749_rcw103_07_thumb.jpg",
+    "aspect": "1600 / 1575",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 19h RCW 103",
+        "band": "3-Band 3K",
+        "src": "chandra/layers/ch749_rcw103_07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#4ade80"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-750",
+    "id": "ch750_eso137_a3627",
+    "name": "ESO 137−001 (Abell 3627) — 260,000-ly Stripped Tail (750th Plate Finale!)",
+    "short_name": "ESO 137 · #750 Finale",
+    "target": "ESO 137−001 (Norma Cluster)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · SOAR Hα/Optical",
+    "obs_ids": "4956",
+    "exposure": "4 h (Jun 14, 2004) · 2400×2180 TIF",
+    "constellation": "Norma",
+    "coords": "RA 16h 12m 39.43s · Dec −60° 47′ 02.71″",
+    "distance": "≈230 Mly",
+    "scale": "2.8 arcmin across",
+    "wavelengths": "Chandra X-Ray Tail (Blue/Purple) · SOAR Hα (Red) · Optical",
+    "release_date": "2007-09-20",
+    "size": "1600×1453 px (Obsidian HDR Master)",
+    "note": "750th-Plate Three-Quarter-Millennium Finale! Mastered from uncompressed 2400×2180 TIFs of Sun et al. (2007) capturing spiral galaxy ESO 137−001 plunging headfirst into the Norma Cluster (Abell 3627), leaving a blazing 260,000-light-year purple X-ray wake stripped behind it.",
+    "credit": "X-ray: NASA/CXC/MSU/M. Sun et al.; Hα/Optical: SOAR/MSU/NOAO/UNC",
+    "source_url": "https://chandra.harvard.edu/photo/2007/a3627/",
+    "img": "chandra/img/ch750_eso137_a3627_museum.jpg",
+    "thumb": "chandra/thumbs/ch750_eso137_a3627_thumb.jpg",
+    "aspect": "1600 / 1453",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "Chandra + SOAR Tail",
+        "band": "X+Hα+Opt",
+        "src": "chandra/layers/ch750_eso137_a3627_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
   }
 ]

@@ -1078,5 +1078,41 @@
     "note": "Milestone plate #60: the chaotic core of one of the most massive galaxy-cluster collisions known (100% zero-wedge, 99.99% footprint coverage), anchored by giant golden elliptical halos, blue spiral galaxies, and dazzling prismatic 4-point diffraction stars across deep obsidian space.",
     "credit": "NASA / ESA / STScI HFF Team (HLSP v1.0-epoch2) · OURANOS IRIS",
     "source_url": "https://archive.stsci.edu/pub/hlsp/frontier/macs0717/images/hst/v1.0-epoch2/"
+  },
+  {
+    "plate": "H-061",
+    "slug": "hubble_61_macs1206_giant_arc_ir",
+    "name": "MACS J1206.2-0847 — Giant Tangential Lensing Arc (CLASH WFC3/IR)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST WFC3/IR",
+    "pid": "12069 (CLASH)",
+    "constellation": "Virgo",
+    "distance": "z = 0.440 (≈4.7 Gly lookback · giant arc z = 1.03)",
+    "wavelengths": "F105W / F125W / F160W",
+    "exposure": "CLASH 65 mas HLSP v1 (monolithic zero-gap WFC3/IR)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_61_macs1206_giant_arc_ir.jpg",
+    "thumb": "thumbs/hubble/hubble_61_macs1206_giant_arc_ir.jpg",
+    "note": "First CLASH cluster plate in Hubble Archive (ACS chip-gap draft rejected; rebuilt purely from monolithic zero-gap WFC3/IR): a razor-sharp giant vertical gravitationally lensed arc sweeps past the central giant elliptical galaxy, surrounded by spiral cluster members and faint Einstein arclets.",
+    "credit": "NASA / ESA / STScI CLASH Team (M. Postman · HLSP v1) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/clash/macs1206/data/hst/scale_65mas/"
+  },
+  {
+    "plate": "H-062",
+    "slug": "hubble_62_macs0647_clash_ir",
+    "name": "MACS J0647.7+7015 — MACS0647-JD Lens Core (CLASH WFC3/IR)",
+    "category": "Clusters & Lenses",
+    "instrument": "HST WFC3/IR",
+    "pid": "12101 (CLASH)",
+    "constellation": "Camelopardalis",
+    "distance": "z = 0.591 (≈5.7 Gly lookback · lenses MACS0647-JD z ≈ 10.6)",
+    "wavelengths": "F105W / F125W / F160W",
+    "exposure": "CLASH 65 mas HLSP v1 (monolithic zero-gap WFC3/IR)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_62_macs0647_clash_ir.jpg",
+    "thumb": "thumbs/hubble/hubble_62_macs0647_clash_ir.jpg",
+    "note": "Native 1200×1200 monolithic zero-gap WFC3/IR core of the massive lensing cluster hosting triply imaged galaxy MACS0647-JD (ACS chip-gap draft rejected): a glowing merging BCG core flanked by two crisp rainbow-prismatic foreground stars and a face-on spiral galaxy.",
+    "credit": "NASA / ESA / STScI CLASH Team (M. Postman · HLSP v1) · OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/clash/macs0647/data/hst/scale_65mas/"
   }
 ]

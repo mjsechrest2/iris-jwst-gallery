@@ -1,0 +1,53 @@
+[
+  {
+    "plate": "HV-001",
+    "name": "Cygnus Loop — Electric [O II] Shock Lightning",
+    "target": "CYGNUS-LOOP-WFC3",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15285",
+    "constellation": "Cygnus",
+    "distance": "≈2,400 ly",
+    "wavelengths": "F373N ([O II] 372.6/372.9 nm)",
+    "exposure": "2,660 s (IDK501020 drizzled DRC)",
+    "size": "≈3,200×3,200 px off-edge crop · 100.0% valid",
+    "note": "Ultra-rare ultraviolet narrowband [O II] capture across the Cygnus Loop supernova remnant — one of only three deep WFC3/UVIS F373N targets in the entire Hubble archive — glowing like electric violet plasma lightning.",
+    "credit": "NASA / ESA / STScI (GO-15285) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15285",
+    "img": "hubble_violet/img/hv001_cygnus_f373n_900.jpg",
+    "thumb": "hubble_violet/thumbs/hv001_cygnus_f373n_thumb.jpg"
+  },
+  {
+    "plate": "HV-002",
+    "name": "1E 0102.2−7219 — Amethyst Supernova Crown",
+    "target": "1E-0102.2-7219",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "13378",
+    "constellation": "Tucana (SMC)",
+    "distance": "≈200,000 ly",
+    "wavelengths": "F373N ([O II] 372.6/372.9 nm)",
+    "exposure": "2,268 s (ICBQ01050 drizzled DRC)",
+    "size": "≈1,400×1,400 px centered crop · 100.0% valid",
+    "note": "Oxygen-rich supernova remnant in the Small Magellanic Cloud isolated at 372.7 nm [O II], revealing a shattered amethyst crown of fast-moving stellar debris suspended on obsidian space.",
+    "credit": "NASA / ESA / STScI (GO-13378) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=13378",
+    "img": "hubble_violet/img/hv002_e0102_f373n_900.jpg",
+    "thumb": "hubble_violet/thumbs/hv002_e0102_f373n_thumb.jpg"
+  },
+  {
+    "plate": "HV-003",
+    "name": "Haro 11 — Lyman-Continuum UV Starburst Knot",
+    "target": "HARO-11",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "13702",
+    "constellation": "Sculptor",
+    "distance": "≈275 Mly",
+    "wavelengths": "FQ378N (near-UV 378 nm)",
+    "exposure": "8,416 s (ICLM02010 drizzled DRC)",
+    "size": "800×800 px centered crop · 100.0% valid",
+    "note": "Deep 2.34-hour quad-filter near-UV isolation of Haro 11, one of the rarest local Lyman-continuum-leaking starburst galaxies, rendered in luminous royal violet against pure obsidian.",
+    "credit": "NASA / ESA / STScI (GO-13702) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=13702",
+    "img": "hubble_violet/img/hv003_haro11_fq378n_900.jpg",
+    "thumb": "hubble_violet/thumbs/hv003_haro11_fq378n_thumb.jpg"
+  }
+]

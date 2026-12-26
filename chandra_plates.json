@@ -106614,5 +106614,155 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1211",
+    "id": "ch1211_ngc6744_eso",
+    "name": "NGC 6744 — Milky Way Twin Spiral (ESO 2.2m WFI · CXC/XMM Target)",
+    "short_name": "NGC 6744 · MW Twin",
+    "target": "NGC 6744 (Milky Way Analogue Intermediate Spiral)",
+    "location": "NGC 6744",
+    "location_key": "ngc-6744",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "MPG/ESO 2.2m WFI (Chandra/XMM Target)",
+    "obs_ids": "eso1118a",
+    "exposure": "1,280×1,077 La Silla WFI Master",
+    "constellation": "Pavo",
+    "coords": "RA 19h 09m 46.0s · Dec −63° 51′ 27″",
+    "distance": "≈24–30 Mly (≈7.2–9.2 Mpc)",
+    "scale": "Sweeping spiral arms laced with H II star factories",
+    "wavelengths": "ESO WFI Optical/Hα (Chandra/XMM ULX & SN 2005at study target)",
+    "release_date": "2011-06-01",
+    "size": "1280×1077",
+    "note": "Jewel-box MPG/ESO 2.2m portrait of NGC 6744 — one of the closest Milky Way analogues in the sky — showing luminous ruby star-forming arms that host young X-ray binaries and ultraluminous sources studied with Chandra and XMM-Newton.",
+    "credit": "ESO",
+    "source_url": "https://www.eso.org/public/images/eso1118a/",
+    "img": "chandra/img/ch1211_ngc6744_eso.jpg",
+    "thumb": "chandra/thumbs/ch1211_ngc6744_eso_thumb.jpg",
+    "aspect": 1.1885,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ESO WFI · CXC Target",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1211_ngc6744_eso.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1212",
+    "id": "ch1212_ngc55_eso",
+    "name": "NGC 55 — String of Pearls ULX Host (ESO 2.2m WFI · XMM/CXC Target)",
+    "short_name": "NGC 55 · ULX Host",
+    "target": "NGC 55 / NGC 55 ULX-1 (Sculptor Group Barred Irregular)",
+    "location": "NGC 55 (String of Pearls)",
+    "location_key": "ngc-55",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "MPG/ESO 2.2m WFI (XMM-Newton & Chandra Target)",
+    "obs_ids": "eso0914a",
+    "exposure": "1,280×1,167 La Silla WFI Master",
+    "constellation": "Sculptor",
+    "coords": "RA 00h 14m 54.0s · Dec −39° 11′ 48″",
+    "distance": "≈6.5–7.5 Mly (≈2.0 Mpc)",
+    "scale": "Edge-on Sculptor Group galaxy hosting ULX-1",
+    "wavelengths": "ESO WFI Optical/Hα (XMM-Newton & Chandra soft X-ray ULX wind target)",
+    "release_date": "2009-04-08",
+    "size": "1280×1167",
+    "note": "Obsidian HDR portrait of NGC 55 in the Sculptor Group from ESO's La Silla 2.2-metre telescope — an edge-on irregular galaxy studded with ruby star-forming knots and famous for powering NGC 55 ULX-1, a benchmark soft X-ray wind source monitored by XMM-Newton and Chandra.",
+    "credit": "ESO",
+    "source_url": "https://www.eso.org/public/images/eso0914a/",
+    "img": "chandra/img/ch1212_ngc55_eso.jpg",
+    "thumb": "chandra/thumbs/ch1212_ngc55_eso_thumb.jpg",
+    "aspect": 1.0968,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ESO WFI · ULX Host",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1212_ngc55_eso.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1213",
+    "id": "ch1213_ngc474_shells_eso",
+    "name": "NGC 474 — Ripples & Concentric Merger Shells (ESO · CXC/XMM Target)",
+    "short_name": "NGC 474 · Merger Shells",
+    "target": "NGC 474 / NGC 470 (Shell Elliptical Merger Pair)",
+    "location": "NGC 474 (Arp 227)",
+    "location_key": "ngc-474-arp-227",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "ESO Cosmic Gems (Chandra/XMM Target)",
+    "obs_ids": "potw2001a",
+    "exposure": "1,280×1,293 Deep-Shell Master",
+    "constellation": "Pisces",
+    "coords": "RA 01h 20m 07.0s · Dec +03° 24′ 56″",
+    "distance": "≈90–100 Mly (≈28–31 Mpc)",
+    "scale": "Concentric post-merger stellar shells beside NGC 470",
+    "wavelengths": "ESO Deep Optical/RGB (Chandra & XMM-Newton post-merger hot-gas target)",
+    "release_date": "2020-01-06",
+    "size": "1280×1293",
+    "note": "Haunting deep-exposure ESO portrait of NGC 474 (Arp 227) and companion spiral NGC 470 in Pisces — sculpted into ethereal concentric shells of stars by ancient galactic collisions that also leave hot X-ray-emitting gas studied with Chandra and XMM-Newton.",
+    "credit": "ESO/Cosmic Gems",
+    "source_url": "https://www.eso.org/public/images/potw2001a/",
+    "img": "chandra/img/ch1213_ngc474_shells_eso.jpg",
+    "thumb": "chandra/thumbs/ch1213_ngc474_shells_eso_thumb.jpg",
+    "aspect": 0.9899,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ESO · Merger Shells",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1213_ngc474_shells_eso.jpg",
+        "color": "#cbd5e1",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

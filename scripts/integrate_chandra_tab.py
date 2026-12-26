@@ -559,6 +559,95 @@ CHANDRA_CSS = f"""{MARKER_CSS_START}
   .cx-lb-next {{ right: 6px; }}
   .cx-pill {{ padding: 5px 9px; font-size: 11.5px; }}
 }}
+/* Location Grouping, Search & Multi-Edition Switcher */
+.cx-filter-top {{
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px; width: 100%; margin-bottom: 10px;
+}}
+.cx-view-toggle {{
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px; border-radius: 999px;
+  background: rgba(9, 14, 24, 0.92);
+  border: 1px solid rgba(103, 232, 249, 0.28);
+}}
+.cx-view-btn {{
+  appearance: none; border: 0; background: transparent;
+  color: #94a3b8; font-size: 11.5px; font-weight: 700;
+  padding: 5px 12px; border-radius: 999px; cursor: pointer;
+  font-family: var(--sans); transition: all 0.16s ease; white-space: nowrap;
+}}
+.cx-view-btn:hover {{ color: #e2e8f0; }}
+.cx-view-btn.active {{
+  background: linear-gradient(135deg, rgba(103,232,249,0.22), rgba(167,139,250,0.24));
+  color: #f0f9ff;
+  box-shadow: 0 0 12px rgba(103,232,249,0.18);
+}}
+.cx-search {{
+  flex: 1 1 240px; max-width: 360px; min-width: 180px;
+  background: rgba(6, 10, 18, 0.94);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+  padding: 7px 14px; font-size: 12.5px;
+  font-family: var(--sans); outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}}
+.cx-search::placeholder {{ color: #64748b; }}
+.cx-search:focus {{
+  border-color: rgba(103, 232, 249, 0.65);
+  box-shadow: 0 0 0 2px rgba(103, 232, 249, 0.14);
+}}
+.cx-loc-badge {{
+  position: absolute; top: 10px; right: 10px; z-index: 3;
+  font-family: var(--mono); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase;
+  color: #fef3c7;
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(251, 191, 36, 0.58);
+  padding: 3px 8px; border-radius: 999px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+}}
+.cx-editions-bar {{
+  display: none; flex-direction: column; gap: 7px;
+  margin-top: 10px; padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(14, 165, 233, 0.06);
+  border: 1px solid rgba(103, 232, 249, 0.28);
+}}
+.cx-editions-bar.visible {{ display: flex; }}
+.cx-ed-head {{
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+  text-transform: uppercase; color: #67e8f9;
+}}
+.cx-ed-strip {{
+  display: flex; flex-wrap: wrap; gap: 6px;
+  max-height: 112px; overflow-y: auto;
+  padding: 2px 2px 4px 0;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(103, 232, 249, 0.35) rgba(10, 16, 28, 0.45);
+}}
+.cx-ed-strip::-webkit-scrollbar {{ width: 6px; height: 6px; }}
+.cx-ed-strip::-webkit-scrollbar-track {{ background: rgba(10, 16, 28, 0.45); border-radius: 999px; }}
+.cx-ed-strip::-webkit-scrollbar-thumb {{ background: rgba(103, 232, 249, 0.35); border-radius: 999px; }}
+.cx-ed-strip::-webkit-scrollbar-thumb:hover {{ background: rgba(103, 232, 249, 0.58); }}
+.cx-ed-chip {{
+  appearance: none; flex-shrink: 0;
+  background: rgba(10, 16, 28, 0.92);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 999px; padding: 4px 10px;
+  font-size: 11px; font-weight: 600;
+  cursor: pointer; font-family: var(--sans);
+  transition: all 0.14s ease; white-space: nowrap;
+}}
+.cx-ed-chip:hover {{ color: #fff; border-color: rgba(103, 232, 249, 0.55); }}
+.cx-ed-chip.active {{
+  background: linear-gradient(135deg, rgba(103,232,249,0.22), rgba(167,139,250,0.25));
+  color: #f0f9ff; border-color: rgba(103,232,249,0.82);
+  box-shadow: 0 0 12px rgba(103,232,249,0.18);
+}}
 {MARKER_CSS_END}
 """
 
@@ -619,6 +708,13 @@ CHANDRA_SECTION_HTML = f"""{MARKER_HTML_START}
         </div>
         <div class="cx-specs" id="cxSpecs"></div>
         <div class="cx-note" id="cxNote"></div>
+        <div class="cx-editions-bar" id="cxEditionsBar" aria-label="Other editions of this location">
+          <div class="cx-ed-head">
+            <span id="cxEdTitle">Location Editions</span>
+            <span id="cxEdCount" style="color:#fde68a;font-family:var(--mono);"></span>
+          </div>
+          <div class="cx-ed-strip" id="cxEdStrip"></div>
+        </div>
         <div class="cx-credit-row">
           <span id="cxCredit"></span>
           <span style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
@@ -695,8 +791,15 @@ CHANDRA_SECTION_HTML = f"""{MARKER_HTML_START}
 
   <!-- Filterable Museum Gallery -->
   <div class="chandra-cat-bar" role="region" aria-label="Chandra plate category filter">
+    <div class="cx-filter-top">
+      <div class="cx-view-toggle" role="group" aria-label="Gallery grouping mode">
+        <button type="button" class="cx-view-btn active" id="cxViewGrouped">Grouped by Location</button>
+        <button type="button" class="cx-view-btn" id="cxViewAll">All Plates</button>
+      </div>
+      <input type="search" class="cx-search" id="cxSearch" placeholder="Search object, constellation, ObsID, or CH-#…" aria-label="Search Chandra locations and plates" />
+    </div>
     <div class="roman-filter-btns" id="cxCatBar"></div>
-    <div class="roman-filter-note" id="cxGalleryNote">Click any plate to load its aligned multi-band layers directly into the X-Ray Overlay Studio above.</div>
+    <div class="roman-filter-note" id="cxGalleryNote">Click any location to open its aligned multi-band layers and switch between all editions inside the X-Ray Overlay Studio above.</div>
   </div>
   <div class="roman-grid" id="chandraGrid"></div>
 </section>
@@ -790,9 +893,39 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
   let pulseRaf = null;
   let pulseStart = performance.now();
   let activeCategory = "All";
+  let viewGrouping = "grouped"; // grouped (1 card per location) | all (every edition)
+  let searchQuery = "";
   let taintBlocked = false;
   let activePresetName = "";
   let cachedPalKey = "";
+
+  // Group plates by canonical `location_key` (zero duplicates spread across grid!)
+  const locMap = new Map();
+  CHANDRA_PLATES.forEach((p, idx) => {{
+    const key = p.location_key || (p.location || p.target || p.id || String(idx)).toLowerCase().replace(/[^a-z0-9]+/g, "-");
+    const label = p.location || p.target || p.short_name || p.name;
+    if (!locMap.has(key)) locMap.set(key, {{ key, label, items: [], indices: [], cats: new Set(), coverIdx: idx }});
+    const g = locMap.get(key);
+    g.items.push(p);
+    g.indices.push(idx);
+    if (p.category) g.cats.add(p.category);
+    (p.tags || []).forEach((t) => g.cats.add(t));
+  }});
+  function pickCoverIdx(g) {{
+    let best = g.indices[0], bestScore = -1;
+    g.indices.forEach((idx) => {{
+      const p = CHANDRA_PLATES[idx];
+      const sc = (p.featured ? 1000 : 0) + ((p.layers || []).length * 100) + (p.release_date ? Number(String(p.release_date).slice(0,4)) || 0 : 0);
+      if (sc > bestScore) {{ bestScore = sc; best = idx; }}
+    }});
+    return best;
+  }}
+  const LOCATION_GROUPS = Array.from(locMap.values()).map((g) => {{
+    g.coverIdx = pickCoverIdx(g);
+    g.cover = CHANDRA_PLATES[g.coverIdx];
+    g.searchBlob = g.items.map((p) => `${{p.plate}} ${{p.name}} ${{p.short_name||""}} ${{p.target||""}} ${{p.location||""}} ${{p.constellation||""}} ${{p.obs_ids||""}} ${{p.category||""}} ${{p.note||""}}`).join(" ").toLowerCase();
+    return g;
+  }});
   let renderPending = false;
   let loadToken = 0;
   let layersReadyForIdx = -1;
@@ -1221,10 +1354,47 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
     layersReadyForIdx = -1;
     loadingEl.classList.add("visible");
 
-    // Highlight active gallery card
+    // Highlight active gallery card (supports both grouped location cards & flat plate cards)
+    const activeLocKey = plate.location_key || "";
     document.querySelectorAll("#chandraGrid .roman-card").forEach((c) => {{
-      c.classList.toggle("cx-active", c.dataset.plate === plate.plate);
+      const match = viewGrouping === "grouped"
+        ? (c.dataset.locKey && c.dataset.locKey === activeLocKey)
+        : (c.dataset.plate === plate.plate);
+      c.classList.toggle("cx-active", Boolean(match));
     }});
+
+    // Render Location Editions Switcher when this location has >1 plate
+    const edBar = document.getElementById("cxEditionsBar");
+    const edTitle = document.getElementById("cxEdTitle");
+    const edCount = document.getElementById("cxEdCount");
+    const edStrip = document.getElementById("cxEdStrip");
+    const grp = locMap.get(activeLocKey);
+    if (edBar && grp && grp.indices.length > 1) {{
+      edBar.classList.add("visible");
+      edTitle.textContent = grp.label;
+      const ordered = grp.indices.slice().reverse();
+      const pos = ordered.indexOf(activePlateIdx);
+      edCount.textContent = `Edition ${{pos + 1}} of ${{ordered.length}}`;
+      edStrip.innerHTML = "";
+      ordered.forEach((gIdx) => {{
+        const ep = CHANDRA_PLATES[gIdx];
+        const chip = document.createElement("button");
+        chip.type = "button";
+        const isOn = gIdx === activePlateIdx;
+        chip.className = "cx-ed-chip" + (isOn ? " active" : "");
+        chip.setAttribute("aria-pressed", isOn ? "true" : "false");
+        chip.textContent = `${{ep.plate}} · ${{ep.short_name || ep.name}}`;
+        chip.title = ep.name;
+        chip.onclick = () => selectPlate(gIdx, false);
+        edStrip.appendChild(chip);
+      }});
+      const actChip = edStrip.querySelector(".cx-ed-chip.active");
+      if (actChip && typeof actChip.scrollIntoView === "function") {{
+        actChip.scrollIntoView({{ block: "nearest", inline: "nearest" }});
+      }}
+    }} else if (edBar) {{
+      edBar.classList.remove("visible");
+    }}
 
     // Reset state to plate defaults
     layerState = {{}};
@@ -1726,18 +1896,36 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
     else if (e.key === "ArrowRight") {{ lbIdx = (lbIdx + 1) % CHANDRA_PLATES.length; lbMode = "master"; renderLbPlate(); }}
   }});
 
-  // Build filter pills & gallery grid
+  // Build filter pills, view toggle, search & gallery grid (DEFAULT: 1 card per unique location!)
   const cats = ["All", "Winter Festival", "JWST + Chandra", "Nebulae", "Supernovae", "Galaxies", "Clusters", "Black Holes", "Stars", "Galactic Core", "Deep Fields", "Solar System"];
   const catBar = document.getElementById("cxCatBar");
+  const btnGrouped = document.getElementById("cxViewGrouped");
+  const btnAll = document.getElementById("cxViewAll");
+  const searchInput = document.getElementById("cxSearch");
+  if (btnGrouped) {{ btnGrouped.textContent = `By Location (${{LOCATION_GROUPS.length}})`; btnGrouped.setAttribute("aria-pressed", "true"); }}
+  if (btnAll) {{ btnAll.textContent = `All Editions (${{CHANDRA_PLATES.length}})`; btnAll.setAttribute("aria-pressed", "false"); }}
+  if (btnGrouped) btnGrouped.onclick = () => {{ viewGrouping = "grouped"; btnGrouped.classList.add("active"); btnGrouped.setAttribute("aria-pressed", "true"); if (btnAll) {{ btnAll.classList.remove("active"); btnAll.setAttribute("aria-pressed", "false"); }} renderChandraGallery(); }};
+  if (btnAll) btnAll.onclick = () => {{ viewGrouping = "all"; btnAll.classList.add("active"); btnAll.setAttribute("aria-pressed", "true"); if (btnGrouped) {{ btnGrouped.classList.remove("active"); btnGrouped.setAttribute("aria-pressed", "false"); }} renderChandraGallery(); }};
+  if (searchInput) searchInput.addEventListener("input", () => {{ searchQuery = searchInput.value.trim().toLowerCase(); renderChandraGallery(); }});
+
   function renderChandraGallery() {{
-    const list = activeCategory === "All"
-      ? CHANDRA_PLATES
-      : CHANDRA_PLATES.filter((p) => p.category === activeCategory || (p.tags || []).includes(activeCategory));
+    const q = searchQuery;
+    const isGrouped = viewGrouping === "grouped";
+    const pool = isGrouped ? LOCATION_GROUPS : CHANDRA_PLATES;
+    const matchCat = (entry, cat) => {{
+      if (cat === "All") return true;
+      return isGrouped ? entry.cats.has(cat) : (entry.category === cat || (entry.tags || []).includes(cat));
+    }};
+    const matchQ = (entry) => {{
+      if (!q) return true;
+      if (isGrouped) return entry.searchBlob.includes(q);
+      return (`${{entry.plate}} ${{entry.name}} ${{entry.short_name||""}} ${{entry.target||""}} ${{entry.location||""}} ${{entry.constellation||""}} ${{entry.obs_ids||""}} ${{entry.note||""}}`).toLowerCase().includes(q);
+    }};
+    const list = pool.filter((e) => matchCat(e, activeCategory) && matchQ(e));
+
     catBar.innerHTML = "";
     cats.forEach((cat) => {{
-      const cnt = cat === "All"
-        ? CHANDRA_PLATES.length
-        : CHANDRA_PLATES.filter((p) => p.category === cat || (p.tags || []).includes(cat)).length;
+      const cnt = pool.filter((e) => matchCat(e, cat) && matchQ(e)).length;
       const b = document.createElement("button");
       b.type = "button";
       b.className = "cx-cat-btn" + (cat === activeCategory ? " active" : "");
@@ -1747,22 +1935,38 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
     }});
 
     chandraGrid.innerHTML = "";
-    list.forEach((item) => {{
-      const origIdx = CHANDRA_PLATES.indexOf(item);
+    list.forEach((entry) => {{
+      const item = isGrouped ? entry.cover : entry;
+      const origIdx = isGrouped ? entry.coverIdx : CHANDRA_PLATES.indexOf(entry);
+      const edCnt = isGrouped ? entry.indices.length : 1;
+      const isAct = isGrouped
+        ? (CHANDRA_PLATES[activePlateIdx] && CHANDRA_PLATES[activePlateIdx].location_key === entry.key)
+        : (origIdx === activePlateIdx);
+      const displayTitle = isGrouped ? entry.label : item.name;
       const card = document.createElement("article");
-      card.className = "roman-card" + (origIdx === activePlateIdx ? " cx-active" : "");
+      card.className = "roman-card" + (isAct ? " cx-active" : "");
       card.dataset.plate = item.plate;
+      if (isGrouped) card.dataset.locKey = entry.key;
       card.tabIndex = 0;
       card.setAttribute("role", "button");
-      card.setAttribute("aria-label", `Load ${{item.plate}} — ${{item.name}} in X-Ray Overlay Studio`);
+      card.setAttribute("aria-label", isGrouped
+        ? `Open ${{entry.label}} (${{edCnt}} ${{edCnt === 1 ? "edition" : "editions"}}) in X-Ray Overlay Studio`
+        : `Load ${{item.plate}} — ${{item.name}} in X-Ray Overlay Studio`);
+      const locBadge = (isGrouped && edCnt > 1)
+        ? `<span class="cx-loc-badge">${{edCnt}} Editions</span>`
+        : "";
+      const metaSub = (isGrouped && edCnt > 1)
+        ? `${{esc(item.constellation)}} · ${{esc(item.distance)}}<br>Cover: ${{esc(item.plate)}} · ${{edCnt}} stacked plates inside`
+        : `${{esc(item.instrument)}} · ${{esc(item.distance)}}<br>${{esc(item.constellation)}} · ${{esc(item.release_date)}}`;
       card.innerHTML =
         `<div class="rc-img-wrap">` +
           `<span class="chandra-badge">${{esc(item.plate)}} · ${{item.layers.length}} LAYERS</span>` +
-          `<img loading="lazy" decoding="async" src="${{esc(bustUrl(item.thumb))}}" alt="${{esc(item.name)}}" />` +
+          locBadge +
+          `<img loading="lazy" decoding="async" src="${{esc(bustUrl(item.thumb))}}" alt="${{esc(displayTitle)}}" />` +
         `</div>` +
         `<div class="rc-body">` +
-          `<div class="rc-title">${{esc(item.name)}}</div>` +
-          `<div class="rc-meta">${{esc(item.instrument)}} · ${{esc(item.distance)}}<br>${{esc(item.constellation)}} · ${{esc(item.release_date)}}</div>` +
+          `<div class="rc-title">${{esc(displayTitle)}}</div>` +
+          `<div class="rc-meta">${{metaSub}}</div>` +
           `<div class="rc-note">${{esc(item.note)}}</div>` +
         `</div>` +
         `<div class="cx-card-actions">` +
@@ -1785,8 +1989,9 @@ if (csc) csc.textContent = `${{CHANDRA_PLATES.length}} CXC`;
       }};
       chandraGrid.appendChild(card);
     }});
-    document.getElementById("cxGalleryNote").textContent =
-      `Showing ${{list.length}} of ${{CHANDRA_PLATES.length}} multi-band Chandra plates — click any plate to load its aligned layers into the Overlay Studio.`;
+    document.getElementById("cxGalleryNote").textContent = isGrouped
+      ? `Showing ${{list.length}} unique locations (${{CHANDRA_PLATES.length}} total archival plates) — click any location to switch between all its epochs & bands inside the Studio.`
+      : `Showing ${{list.length}} of ${{CHANDRA_PLATES.length}} individual Chandra editions.`;
   }}
 
   renderChandraGallery();

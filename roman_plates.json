@@ -21259,5 +21259,24 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1060_052m38x60y35_fornax_ring_edgeon_duo_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1060_052m38x60y35_fornax_ring_edgeon_duo_1200.jpg"
+  },
+  {
+    "slug": "roman_asdf_1023_205p50x35y44_hl_205p50_golden_galaxy_quintet_amber_star_1200",
+    "name": "Compact Golden Galaxy Quintet & Amber Beacon (5-Band)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 205p50x35y44 crop (1200×1200 px @ 1:1 native)",
+    "coords": "High-Latitude Field 205p50 (RA ~205°, Dec +50° ref)",
+    "distance": "High-latitude extragalactic field (Ursa Major / Canes Venatici)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-25",
+    "exposure": "5-band L3 coadd · PID 1023 v4.0 · ipac_5band · pin=0, clip=0.0000%",
+    "note": "Tight high-latitude group of five warm-gold elliptical and lenticular galaxies in the upper frame balanced by a crisp amber 12-spike foreground star below (ipac_5band, pin=0, clip=0.0000%, native 1200×1200).",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1023/L3/r01023_p_v01001001007001_205p50x35y44_f146_coadd.asdf",
+    "plate": "R-1120",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1023_205p50x35y44_hl_205p50_golden_galaxy_quintet_amber_star_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1023_205p50x35y44_hl_205p50_golden_galaxy_quintet_amber_star_1200.jpg"
   }
 ]

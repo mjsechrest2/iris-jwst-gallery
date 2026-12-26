@@ -1672,5 +1672,23 @@
     "note": "Unseen Cycle 32 WFC3/UVIS 4-band composite of the Virgo ram-pressure-sculpted starburst spiral NGC 4351 (observed 2026-04-09). Blazing hot-magenta and ruby continuum-subtracted Hα knots ignite across the central starburst bar inside sapphire OB-association arcs and a copper-bronze outer disk; 100.00% valid 2600×2600 crop with zero chip gaps.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 18103)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_18103_17_wfc3_uvis_f555w_ifoq17_drc.fits"
+  },
+  {
+    "plate": "H-094",
+    "slug": "hubble_94_ngc4490",
+    "name": "NGC 4490 (Cocoon Galaxy — Resolved Starburst Core)",
+    "category": "Interacting Starburst Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Canes Venatici",
+    "distance": "~25 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,061 s total (953 / 1,131 / 977 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_94_ngc4490.jpg?v=20261226ha94",
+    "thumb": "thumbs/hubble/hubble_94_ngc4490.jpg?v=20261226ha94",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the warped starburst core of NGC 4490 (the Cocoon Galaxy, observed 2013-10-30). Opalescent lilac-and-ivory star fields are torn open by terracotta-crimson dust canyons, glowing emerald H II starburst knots, and cascades of resolved sapphire supergiants; 99.999% valid 3000×3000 crop with zero chip gaps.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_42_wfc3_uvis_f555w_icdm42_drc.fits"
   }
 ]

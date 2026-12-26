@@ -1708,5 +1708,23 @@
     "note": "Ultra-deep 10.7 ks WFC3/UVIS near-UV, optical, and Hα portrait of the luminous infrared merger NGC 1614 (Arp 186) in Eridanus (observed 2015-12-12). A ghostly emerald tidal shroud wraps a molten-scarlet and amber Hα starburst cyclone beside an electric-sapphire UV crescent, launching an upper-right tidal plume studded with ruby-and-violet super-star-clusters; 100.00% valid 2000×2000 crop.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14066)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_02_wfc3_uvis_f336w_icx102_drc.fits"
+  },
+  {
+    "plate": "H-096",
+    "slug": "hubble_96_arp299",
+    "name": "Arp 299 (NGC 3690 / IC 694 — Colliding LIRG Pair)",
+    "category": "UV+Hα Starburst Merger",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-14066 / GO-15649",
+    "constellation": "Ursa Major",
+    "distance": "~134 Mly",
+    "wavelengths": "F275W (NUV) · F555W (V) · F665N (Hα)",
+    "exposure": "5,159 s total (2,640 / 720 / 1,799 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_96_arp299.jpg?v=20261226ha96",
+    "thumb": "thumbs/hubble/hubble_96_arp299.jpg?v=20261226ha96",
+    "note": "Cross-PID WFC3/UVIS WCS composite pairing GO-15649 F275W (2019-11-02) with GO-14066 F555W/F665N (2016-06-12) across the colliding luminous infrared merger Arp 299 (NGC 3690 / IC 694). A molten-scarlet and amber Hα shock ridge tears between electric-sapphire UV starburst knots inside an emerald-jade tidal shroud, framed with its dwarf companion galaxy; 100.00% valid 2200×2200 crop with 10,844 isolated sky CR specks cleaned.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14066, 15649)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_03_wfc3_uvis_f555w_icx103_drc.fits"
   }
 ]

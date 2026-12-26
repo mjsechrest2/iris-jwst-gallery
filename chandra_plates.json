@@ -111029,5 +111029,205 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1180",
+    "id": "ch1180_ngc2403_xmm_om",
+    "name": "NGC 2403 — Starburst Spiral in UV/Optical (ESA XMM-Newton OM)",
+    "short_name": "NGC 2403 · XMM-OM",
+    "target": "NGC 2403 / Caldwell 7 (M81 Group Spiral)",
+    "location": "NGC 2403 (Caldwell 7)",
+    "location_key": "ngc-2403",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton Optical Monitor (OM)",
+    "obs_ids": "ESA XMM Science Gallery (NGC2403_OM)",
+    "exposure": "2,000×2,050 Multi-Band UV/Optical",
+    "constellation": "Camelopardalis",
+    "coords": "RA 07h 36m 51.3s · Dec +65° 36′ 10″",
+    "distance": "≈9.7–10 Mly (3.0 Mpc)",
+    "scale": "Outlying M81 Group spiral hosting ULXs",
+    "wavelengths": "ESA XMM-Newton Optical Monitor (UV / Blue / Visual)",
+    "release_date": "2003-01-01",
+    "size": "1951×1968",
+    "note": "Mastered from ESA XMM-Newton's high-resolution Optical Monitor portrait of spiral galaxy NGC 2403 (with outer credit margin trimmed), revealing glowing lavender-blue knots of massive young stars surrounding ultraluminous X-ray binaries monitored alongside XMM-Newton's EPIC cameras.",
+    "credit": "ESA/XMM-Newton (OM Science Gallery)",
+    "source_url": "https://xmm-tools.cosmos.esa.int/external/xmm_science/gallery/images/NGC2403_OM.jpg",
+    "img": "chandra/img/ch1180_ngc2403_xmm_om.jpg",
+    "thumb": "chandra/thumbs/ch1180_ngc2403_xmm_om_thumb.jpg",
+    "aspect": 0.9914,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM-Newton OM",
+        "band": "XMM OM",
+        "src": "chandra/img/ch1180_ngc2403_xmm_om.jpg",
+        "color": "#818cf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1181",
+    "id": "ch1181_fermi_allsky_1yr",
+    "name": "Fermi-LAT All-Sky — One-Year Gamma-Ray Universe (>100 MeV)",
+    "short_name": "Fermi-LAT · 1-Yr Sky",
+    "target": "Full Celestial Sphere (Galactic Coordinates)",
+    "location": "Fermi-LAT Gamma-Ray All-Sky",
+    "location_key": "fermi-lat-all-sky",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "NASA Fermi Large Area Telescope (LAT)",
+    "obs_ids": "NASA SVS 10508 (Fermi_1_year_revised)",
+    "exposure": "1-Year Cumulative All-Sky Scan (4.3K)",
+    "constellation": "All-Sky (Galactic Projection)",
+    "coords": "Full Sky (l = 0°–360°, b = ±90°)",
+    "distance": "Local Milky Way to z > 3 blazars",
+    "scale": "4π sr highest-energy electromagnetic sky",
+    "wavelengths": "NASA Fermi-LAT Gamma-Ray (>100 MeV · Gold/Crimson/Sapphire)",
+    "release_date": "2009-09-01",
+    "size": "2400×1432",
+    "note": "Mastered from NASA's 4,300×2,566 Fermi-LAT one-year revised all-sky map (with corner watermark cleanly masked to obsidian), showcasing the blazing molten-gold Galactic plane, bright pulsars like Vela and Crab, and hundreds of distant blazars shining across a sapphire sky.",
+    "credit": "NASA/DOE/Fermi LAT Collaboration (SVS 10508)",
+    "source_url": "https://svs.gsfc.nasa.gov/10508/",
+    "img": "chandra/img/ch1181_fermi_allsky_1yr.jpg",
+    "thumb": "chandra/thumbs/ch1181_fermi_allsky_1yr_thumb.jpg",
+    "aspect": 1.676,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Fermi-LAT 1 Yr",
+        "band": "Fermi LAT",
+        "src": "chandra/img/ch1181_fermi_allsky_1yr.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1182",
+    "id": "ch1182_egret_allsky",
+    "name": "CGRO/EGRET — Founding 1990s Gamma-Ray All-Sky (>100 MeV)",
+    "short_name": "CGRO/EGRET · All-Sky",
+    "target": "Full Celestial Sphere (CGRO 1991–2000)",
+    "location": "CGRO/EGRET Gamma-Ray All-Sky",
+    "location_key": "cgro-egret-all-sky",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Exotic"
+    ],
+    "featured": false,
+    "instrument": "NASA CGRO / EGRET",
+    "obs_ids": "HEASARC CGRO Archive (EGRET_All_Sky)",
+    "exposure": "Multi-Year All-Sky Survey (>100 MeV)",
+    "constellation": "All-Sky (Galactic Projection)",
+    "coords": "Full Sky (l = 0°–360°, b = ±90°)",
+    "distance": "Local Milky Way to distant quasars",
+    "scale": "4π sr founding-era gamma-ray sky",
+    "wavelengths": "CGRO/EGRET Gamma-Ray (>100 MeV · Gold/Crimson/Cobalt)",
+    "release_date": "1999-01-01",
+    "size": "960×564",
+    "note": "Mastered from NASA's historic Compton Gamma Ray Observatory EGRET archive, preserving the first razor-sharp all-sky portrait above 100 MeV that unveiled the luminous Galactic ridge and blazing extragalactic blazars a decade before Fermi.",
+    "credit": "NASA/GSFC/HEASARC (CGRO/EGRET)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/cgro/egret/",
+    "img": "chandra/img/ch1182_egret_allsky.jpg",
+    "thumb": "chandra/thumbs/ch1182_egret_allsky_thumb.jpg",
+    "aspect": 1.7021,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "EGRET >100 MeV",
+        "band": "EGRET",
+        "src": "chandra/img/ch1182_egret_allsky.jpg",
+        "color": "#ef4444",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1183",
+    "id": "ch1183_comptel_al26",
+    "name": "CGRO/COMPTEL — Radioactive Aluminum-26 All-Sky Map (1.8 MeV)",
+    "short_name": "COMPTEL · 26Al 1.8 MeV",
+    "target": "Full Celestial Sphere (1.8 MeV 26Al Nucleosynthesis)",
+    "location": "CGRO/COMPTEL 26Al Sky (1.8 MeV)",
+    "location_key": "cgro-comptel-al26",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Supernova Remnants"
+    ],
+    "featured": true,
+    "instrument": "NASA CGRO / COMPTEL (5-Year Map)",
+    "obs_ids": "HEASARC CGRO Archive (COMPTEL_AL26)",
+    "exposure": "5-Year 1.8 MeV Line-Emission Survey",
+    "constellation": "All-Sky (Galactic Projection)",
+    "coords": "Full Sky (l = 0°–360°, b = ±90°)",
+    "distance": "Milky Way disk (supernova & WR ejecta)",
+    "scale": "4π sr map of active stellar nucleosynthesis",
+    "wavelengths": "CGRO/COMPTEL 1.8 MeV Radioactive 26Al Line",
+    "release_date": "1997-05-22",
+    "size": "960×446",
+    "note": "Mastered from NASA's landmark 5-year CGRO/COMPTEL map (with white outer margin shifted cleanly onto obsidian), tracing glowing emerald-and-gold gamma-ray light emitted by radioactive aluminum-26 freshly forged by massive stars and supernovae across the Milky Way.",
+    "credit": "U. Oberlack et al. / MPE / NASA HEASARC (CGRO/COMPTEL)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/cgro/comptel/",
+    "img": "chandra/img/ch1183_comptel_al26.jpg",
+    "thumb": "chandra/thumbs/ch1183_comptel_al26_thumb.jpg",
+    "aspect": 2.1525,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "COMPTEL 1.8 MeV",
+        "band": "COMPTEL",
+        "src": "chandra/img/ch1183_comptel_al26.jpg",
+        "color": "#10b981",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

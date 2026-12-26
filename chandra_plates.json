@@ -106796,5 +106796,754 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1095",
+    "id": "ch1095_ngc5189_xmm",
+    "name": "NGC 5189 — S-Shaped Planetary Nebula (ESA XMM-Newton + HST)",
+    "short_name": "NGC 5189 · XMM + HST",
+    "target": "NGC 5189 (Planetary Nebula)",
+    "location": "NGC 5189 (Spiral Planetary Nebula)",
+    "location_key": "ngc-5189",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + HST + WISE",
+    "obs_ids": "HEAPOW Archive (Toalá, Montez Jr & Karovska)",
+    "exposure": "Multi-Band Composite (897×636)",
+    "constellation": "Musca",
+    "coords": "RA 13h 33m 33s · Dec −65° 58′ 27″",
+    "distance": "≈1,800–3,000 ly",
+    "scale": "Complex bipolar S-shaped planetary shell",
+    "wavelengths": "XMM-Newton X-Ray (Sapphire) + HST Optical & WISE IR (Gold/Emerald)",
+    "release_date": "2020-11-02",
+    "size": "897×636",
+    "note": "Mastered from NASA HEASARC's multi-observatory showcase combining ESA XMM-Newton million-degree sapphire plasma with Hubble and WISE emerald-and-gold knots weaving through the dramatic S-shaped planetary nebula NGC 5189.",
+    "credit": "J.A. Toalá, R. Montez Jr, M. Karovska & ESA",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/stars/ngc5189_xmm.html",
+    "img": "chandra/img/ch1095_ngc5189_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1095_ngc5189_xmm_thumb.jpg",
+    "aspect": 1.4104,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM+HST+WISE",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1095_ngc5189_xmm.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1096",
+    "id": "ch1096_ngc2359_thor_xmm",
+    "name": "Thor's Helmet (NGC 2359) — Wolf-Rayet Bubble (ESA XMM-Newton)",
+    "short_name": "Thor's Helmet · XMM",
+    "target": "NGC 2359 (Wolf-Rayet Bubble Nebula)",
+    "location": "NGC 2359 (Thor's Helmet)",
+    "location_key": "ngc-2359-thors-helmet",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + Optical",
+    "obs_ids": "HEAPOW Archive (thor_xmm)",
+    "exposure": "Multi-Band Composite (796×660)",
+    "constellation": "Canis Major",
+    "coords": "RA 07h 18m 30s · Dec −13° 13′ 36″",
+    "distance": "≈12,000–15,000 ly",
+    "scale": "30-ly wind-blown WR bubble",
+    "wavelengths": "ESA XMM-Newton X-Ray (Sapphire) + Optical (Gold/Emerald)",
+    "release_date": "2015-04-20",
+    "size": "796×660",
+    "note": "Mastered from NASA HEASARC's XMM-Newton composite showing blazing sapphire million-degree gas trapped inside the golden-emerald winged bubble sculpted by the massive Wolf-Rayet star WR 7 in NGC 2359.",
+    "credit": "X-ray: ESA/XMM-Newton; Optical: CTIO/NOAO",
+    "source_url": "https://heasarc.gsfc.nasa.gov/Images/objects/heapow/nebulae/thor_xmm.jpg",
+    "img": "chandra/img/ch1096_ngc2359_thor_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1096_ngc2359_thor_xmm_thumb.jpg",
+    "aspect": 1.2061,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + Optical",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1096_ngc2359_thor_xmm.jpg",
+        "color": "#60a5fa",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1097",
+    "id": "ch1097_ngc3199_xmm",
+    "name": "NGC 3199 — Wolf-Rayet Bow-Shock Bubble (ESA XMM-Newton)",
+    "short_name": "NGC 3199 · XMM Bubble",
+    "target": "NGC 3199 (Wolf-Rayet Emission Nebula)",
+    "location": "NGC 3199 (Banana Nebula)",
+    "location_key": "ngc-3199",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + Optical",
+    "obs_ids": "HEAPOW Archive (ngc3199_xmm)",
+    "exposure": "Multi-Band Composite (795×624)",
+    "constellation": "Carina",
+    "coords": "RA 10h 16m 33s · Dec −57° 56′ 02″",
+    "distance": "≈12,000 ly",
+    "scale": "75-ly asymmetric WR bow-shock",
+    "wavelengths": "ESA XMM-Newton X-Ray (Sapphire/Violet) + Optical (Gold/Emerald)",
+    "release_date": "2018-09-10",
+    "size": "795×624",
+    "note": "Mastered from NASA HEASARC's XMM-Newton showcase revealing an intricate electric-violet and sapphire sea of shock-heated stellar wind smashing into the luminous emerald-gold arc of NGC 3199 around Wolf-Rayet star WR 18.",
+    "credit": "X-ray: ESA/XMM-Newton; Optical: DSS/CTIO",
+    "source_url": "https://heasarc.gsfc.nasa.gov/Images/objects/heapow/nebulae/ngc3199_xmm.jpg",
+    "img": "chandra/img/ch1097_ngc3199_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1097_ngc3199_xmm_thumb.jpg",
+    "aspect": 1.274,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + Optical",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1097_ngc3199_xmm.jpg",
+        "color": "#818cf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1098",
+    "id": "ch1098_abell78_xmm",
+    "name": "Abell 78 — Reborn Planetary Nebula (ESA XMM-Newton + Optical)",
+    "short_name": "Abell 78 · Reborn XMM",
+    "target": "Abell 78 (Born-Again Planetary Nebula)",
+    "location": "Abell 78 (PN G081.2−14.9)",
+    "location_key": "abell-78",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + Optical",
+    "obs_ids": "HEAPOW Archive (Toalá et al.)",
+    "exposure": "Multi-Band Composite (700×686)",
+    "constellation": "Cygnus",
+    "coords": "RA 21h 35m 30s · Dec +31° 41′ 38″",
+    "distance": "≈5,000–5,300 ly",
+    "scale": "Rare born-again helium shell",
+    "wavelengths": "ESA XMM-Newton X-Ray (Sapphire) + Optical (Emerald/Gold)",
+    "release_date": "2015-03-09",
+    "size": "700×686",
+    "note": "Mastered from NASA HEASARC's XMM-Newton portrait of Abell 78, a rare 'born-again' planetary nebula where a late helium-shell flash reignited a dying white dwarf, filling an emerald-gold halo with blazing sapphire X-ray plasma.",
+    "credit": "ESA/XMM-Newton/J.A. Toalá et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/stars/abell78_xmm.html",
+    "img": "chandra/img/ch1098_abell78_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1098_abell78_xmm_thumb.jpg",
+    "aspect": 1.0204,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Reborn Shell",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1098_abell78_xmm.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1099",
+    "id": "ch1099_cloverleaf_orc_xmm",
+    "name": "Cloverleaf Odd Radio Circle — X-Ray Gas & Radio Rings (XMM-Newton + ASKAP)",
+    "short_name": "Cloverleaf · ORC XMM",
+    "target": "Cloverleaf ORC (Odd Radio Circle)",
+    "location": "Cloverleaf Odd Radio Circle (ORC)",
+    "location_key": "cloverleaf-orc",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton + ASKAP + DES Legacy",
+    "obs_ids": "HEAPOW Archive (Bulbul, Zhang, Kluge & Koribalski)",
+    "exposure": "Multi-Band Composite (700×702)",
+    "constellation": "Virgo (Equatorial)",
+    "coords": "RA 11h 37m 27s · Dec −00° 50′ 48″",
+    "distance": "z = 0.046 (≈630 Mly)",
+    "scale": "230 × 160 kpc X-ray gas halo",
+    "wavelengths": "XMM-Newton X-Ray (Blue) + ASKAP Radio (Red) + DES Optical (White/Gold)",
+    "release_date": "2024-09-02",
+    "size": "700×702",
+    "note": "Mastered from NASA HEASARC's showcase pairing ESA XMM-Newton hot intragroup X-ray gas with ASKAP radio circles and DES Legacy optical galaxies inside the enigmatic Cloverleaf Odd Radio Circle (Zhang, Bulbul, Kluge & Koribalski 2024).",
+    "credit": "X. Zhang & M. Kluge (MPE), B. Koribalski (CSIRO)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/clover_xmm.html",
+    "img": "chandra/img/ch1099_cloverleaf_orc_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1099_cloverleaf_orc_xmm_thumb.jpg",
+    "aspect": 0.9972,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM+ASKAP+DES",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1099_cloverleaf_orc_xmm.jpg",
+        "color": "#a855f7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1100",
+    "id": "ch1100_snr_hoinga_erosita",
+    "name": "SNR Hoinga — Giant High-Latitude Remnant (SRG/eROSITA + Radio)",
+    "short_name": "Hoinga · eROSITA SNR",
+    "target": "SNR Hoinga (G249.5+24.5)",
+    "location": "SNR Hoinga (G249.5+24.5)",
+    "location_key": "snr-hoinga",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "SRG/eROSITA (MPE) + CHIPASS/SPASS Radio",
+    "obs_ids": "eRASS1 Discovery (Becker et al. 2021)",
+    "exposure": "Multi-Band Composite (650×653)",
+    "constellation": "Hydra",
+    "coords": "RA 09h 34m 00s · Dec −17° 00′ (Galactic l=249.8°, b=+24.9°)",
+    "distance": "≈9,100 ly (uncertain)",
+    "scale": "4.4° diameter (9× full Moon)",
+    "wavelengths": "eROSITA X-Ray (Magenta) + CHIPASS/SPASS Radio (Cyan)",
+    "release_date": "2021-03-22",
+    "size": "650×653",
+    "note": "Discovered during SRG/eROSITA's first all-sky survey far above the Galactic plane, SNR Hoinga is the largest supernova remnant ever uncovered by eROSITA, glowing in neon magenta X-rays rimmed by cyan radio shells.",
+    "credit": "eROSITA/MPE (X-ray), CHIPASS/SPASS/N. Hurley-Walker, ICRAR-Curtin (Radio)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/nebulae/hoinga_erosita.html",
+    "img": "chandra/img/ch1100_snr_hoinga_erosita.jpg",
+    "thumb": "chandra/thumbs/ch1100_snr_hoinga_erosita_thumb.jpg",
+    "aspect": 0.9954,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "eROSITA+Radio",
+        "band": "eROSITA",
+        "src": "chandra/img/ch1100_snr_hoinga_erosita.jpg",
+        "color": "#ec4899",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1101",
+    "id": "ch1101_fermi_erosita_bubbles",
+    "name": "Fermi & eROSITA Bubbles — Gamma-Ray + X-Ray Galactic Outflow",
+    "short_name": "Fermi+eROSITA · Bubbles",
+    "target": "Milky Way Fermi & eROSITA Bubbles",
+    "location": "Fermi & eROSITA Galactic Bubbles",
+    "location_key": "fermi-erosita-bubbles",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "NASA Fermi LAT + SRG/eROSITA (MPE)",
+    "obs_ids": "Predehl et al. 2020 (Nature 588, 227–231)",
+    "exposure": "All-Sky Overlay (1,198×600)",
+    "constellation": "Sagittarius / All-Sky",
+    "coords": "Galactic l = 0° · b = 0° (Full-Sky Aitoff)",
+    "distance": "≈25,000 ly to center",
+    "scale": "50,000-ly twin halo bubbles",
+    "wavelengths": "NASA Fermi Gamma-Ray (Crimson) + SRG/eROSITA X-Ray (Turquoise)",
+    "release_date": "2020-12-09",
+    "size": "1198×600",
+    "note": "Mastered onto an obsidian void backdrop from Predehl et al. (2020), revealing NASA Fermi's crimson 25,000-light-year gamma-ray lobes nested symmetrically inside eROSITA's turquoise X-ray shock shells erupting from the Milky Way core.",
+    "credit": "Peter Predehl / Nature, vol. 588, pp. 227–231 (MPE/Fermi)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/fermibubbles_erosita.html",
+    "img": "chandra/img/ch1101_fermi_erosita_bubbles.jpg",
+    "thumb": "chandra/thumbs/ch1101_fermi_erosita_bubbles_thumb.jpg",
+    "aspect": 1.9967,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Fermi+eROSITA",
+        "band": "γ + X-Ray",
+        "src": "chandra/img/ch1101_fermi_erosita_bubbles.jpg",
+        "color": "#14b8a6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1102",
+    "id": "ch1102_grb221009a_swift",
+    "name": "GRB 221009A — Concentric Gold Light-Echo Rings (NASA Swift XRT)",
+    "short_name": "GRB 221009A · BOAT Rings",
+    "target": "GRB 221009A (Brightest Gamma-Ray Burst Ever)",
+    "location": "GRB 221009A (The BOAT)",
+    "location_key": "grb-221009a",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA Neil Gehrels Swift XRT",
+    "obs_ids": "Swift XRT ToO (Oct 2022 · A. Beardmore)",
+    "exposure": "800×797 XRT Echo Map",
+    "constellation": "Sagitta",
+    "coords": "RA 19h 13m 03.5s · Dec +19° 46′ 25″",
+    "distance": "≈2.4 Bly (z ≈ 0.151)",
+    "scale": "Expanding Galactic dust-echo rings",
+    "wavelengths": "NASA Swift XRT Soft X-Ray (Molten Gold/Crimson)",
+    "release_date": "2022-10-14",
+    "size": "800×797",
+    "note": "Captured by NASA's Swift X-Ray Telescope shortly after the Brightest Of All Time gamma-ray burst ('The BOAT') swept past Earth on October 9, 2022, painting stunning concentric molten-gold X-ray rings across Milky Way dust layers.",
+    "credit": "NASA/Swift/A. Beardmore (University of Leicester)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/grb221009a_swift.html",
+    "img": "chandra/img/ch1102_grb221009a_swift.jpg",
+    "thumb": "chandra/thumbs/ch1102_grb221009a_swift_thumb.jpg",
+    "aspect": 1.0038,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Swift XRT Rings",
+        "band": "Swift XRT",
+        "src": "chandra/img/ch1102_grb221009a_swift.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1103",
+    "id": "ch1103_cl2015_swift",
+    "name": "CL 2015 — Under-Pressured Galaxy Cluster (NASA Swift + GMRT)",
+    "short_name": "CL 2015 · Swift Cluster",
+    "target": "CL 2015 (Galaxy Cluster)",
+    "location": "CL 2015 (Galaxy Cluster)",
+    "location_key": "cl-2015",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "NASA Swift XRT + NCRA/GMRT + SDSS",
+    "obs_ids": "HEAPOW Archive (Andreon et al.)",
+    "exposure": "Multi-Band Composite (650×650)",
+    "constellation": "Virgo",
+    "coords": "RA 13h 57m 51s · Dec −09° 59′ 10″",
+    "distance": "z ≈ 0.055 (≈750 Mly)",
+    "scale": "Low-concentration galaxy cluster halo",
+    "wavelengths": "NASA Swift X-Ray (Sapphire) + GMRT Radio (Magenta) + Optical",
+    "release_date": "2021-02-01",
+    "size": "650×650",
+    "note": "Mastered from NASA HEASARC's Swift+GMRT showcase of CL 2015, an unusually diffuse galaxy cluster whose blazing sapphire X-ray halo harbors a striking magenta radio relic cutting diagonally across its core.",
+    "credit": "NASA/Swift, NCRA/GMRT, SDSS, Bob Franke, Stefano Andreo",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/cl2015_swift.html",
+    "img": "chandra/img/ch1103_cl2015_swift.jpg",
+    "thumb": "chandra/thumbs/ch1103_cl2015_swift_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Swift+GMRT",
+        "band": "Swift XRT",
+        "src": "chandra/img/ch1103_cl2015_swift.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1104",
+    "id": "ch1104_einstein_probe_mw",
+    "name": "Milky Way Center — First Lobster-Eye X-Ray Mosaic (Einstein Probe)",
+    "short_name": "Einstein Probe · MW",
+    "target": "Galactic Center Wide-Field Mosaic (EP WXT)",
+    "location": "Einstein Probe WXT Galactic Plane",
+    "location_key": "einstein-probe-wxt-mw",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "Einstein Probe Wide-field X-ray Telescope (CAS/ESA/MPE)",
+    "obs_ids": "HEAPOW Archive (2024 First Light)",
+    "exposure": "1,100×605 Wide-Field Mosaic",
+    "constellation": "Sagittarius / Scorpius",
+    "coords": "Galactic l = 0° · b = 0° (Wide Field)",
+    "distance": "≈26,000 ly to center",
+    "scale": "Multi-tile lobster-eye sky mosaic",
+    "wavelengths": "Einstein Probe WXT Soft X-Ray (Amber/Violet) + DSS/ESO Optical",
+    "release_date": "2024-04-29",
+    "size": "1100×605",
+    "note": "Mastered from the historic first wide-field lobster-eye X-ray mosaic captured by the CAS/ESA/MPE Einstein Probe mission, lighting up the Milky Way's central bulge with scores of flaring X-ray binaries and supernova remnants.",
+    "credit": "EPSC, NAO/CAS; DSS; ESO",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/milkyway_EP.html",
+    "img": "chandra/img/ch1104_einstein_probe_mw.jpg",
+    "thumb": "chandra/thumbs/ch1104_einstein_probe_mw_thumb.jpg",
+    "aspect": 1.8182,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "WXT Lobster-Eye",
+        "band": "EP WXT",
+        "src": "chandra/img/ch1104_einstein_probe_mw.jpg",
+        "color": "#a855f7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1105",
+    "id": "ch1105_nicer_nightslews",
+    "name": "NICER All-Sky Nighttime Slews — 22-Month X-Ray Web (NASA NICER)",
+    "short_name": "NICER · X-Ray Sky Web",
+    "target": "Entire X-Ray Sky (NICER Slew Trails)",
+    "location": "NICER 22-Month X-Ray Sky",
+    "location_key": "nicer-all-sky-slews",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "NASA NICER (ISS)",
+    "obs_ids": "22-Month Nighttime Slew Campaign",
+    "exposure": "985×493 All-Sky Trail Map",
+    "constellation": "All-Sky",
+    "coords": "Full-Sky Projection (Galactic Coordinates)",
+    "distance": "All-Sky X-Ray Targets",
+    "scale": "360° × 180° sweeping arcs",
+    "wavelengths": "NASA NICER Soft X-Ray (Amber/Gold Intensity)",
+    "release_date": "2024-01-22",
+    "size": "985×493",
+    "note": "Twenty-two months of ISS nighttime X-ray arcs recorded by NASA's NICER as it swung between neutron stars, black holes, and pulsars weave an unforgettable molten-gold web across the dark sky, pinning every bright X-ray beacon as a glowing node.",
+    "credit": "NASA/NICER",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/technology/nicer_nightslews.html",
+    "img": "chandra/img/ch1105_nicer_nightslews.jpg",
+    "thumb": "chandra/thumbs/ch1105_nicer_nightslews_thumb.jpg",
+    "aspect": 1.998,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "NICER Slew Web",
+        "band": "NICER 0.2–12 keV",
+        "src": "chandra/img/ch1105_nicer_nightslews.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1106",
+    "id": "ch1106_the_sun_sdo",
+    "name": "The Sun — 3-Color Million-Degree Corona (NASA SDO AIA)",
+    "short_name": "The Sun · SDO Corona",
+    "target": "Sol (Active Solar Corona)",
+    "location": "The Sun (Sol)",
+    "location_key": "the-sun-sol",
+    "category": "Solar System",
+    "tags": [
+      "Solar System",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "NASA Solar Dynamics Observatory (AIA)",
+    "obs_ids": "July 24, 2023 (HEAPOW Showcase)",
+    "exposure": "1,024×1,024 3-Color EUV/Soft-X",
+    "constellation": "Solar System",
+    "coords": "1.00 AU from Earth",
+    "distance": "8.3 light-minutes (1 AU)",
+    "scale": "1.39 million km solar disk",
+    "wavelengths": "NASA SDO AIA 3-Color EUV / Soft-X-Ray Transition (Emerald/Sapphire)",
+    "release_date": "2023-07-31",
+    "size": "1024×1024",
+    "note": "Mastered from NASA HEASARC's July 2023 SDO showcase blending extreme-ultraviolet and million-degree coronal emission bands into an iridescent emerald-and-sapphire portrait of our star ramping toward solar maximum.",
+    "credit": "Solar Dynamics Observatory; NASA",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/solar_system/coronacolor_sdo.html",
+    "img": "chandra/img/ch1106_the_sun_sdo.jpg",
+    "thumb": "chandra/thumbs/ch1106_the_sun_sdo_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "SDO 3-Color Corona",
+        "band": "SDO AIA",
+        "src": "chandra/img/ch1106_the_sun_sdo.jpg",
+        "color": "#10b981",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1107",
+    "id": "ch1107_ngc5084_cross_jets",
+    "name": "NGC 5084 — Sideways Black-Hole X-Ray Cross (Chandra + HST)",
+    "short_name": "NGC 5084 · X-Ray Cross",
+    "target": "NGC 5084 (Seyfert 2 Lenticular Galaxy)",
+    "location": "NGC 5084",
+    "location_key": "ngc-5084",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS + HST + Optical",
+    "obs_ids": "Borlaff et al. 2024 (ApJ · HEAPOW)",
+    "exposure": "Clean Cropped Left Panel",
+    "constellation": "Virgo",
+    "coords": "RA 13h 20m 16.8s · Dec −21° 49′ 38″",
+    "distance": "≈82 Mly (25.1 Mpc)",
+    "scale": "Cross-shaped perpendicular X-ray plumes",
+    "wavelengths": "Chandra ACIS 0.3–2.0 keV (Magenta) + Optical/IR LRGB",
+    "release_date": "2024-12-18",
+    "size": "451×456",
+    "note": "Cropped cleanly to the label-free left frame of Borlaff et al. (2024), catching glowing magenta X-ray plumes bursting out perpendicular to the dusty disk of lenticular galaxy NGC 5084 from a tipped supermassive black hole.",
+    "credit": "X-ray: NASA/CXC/Borlaff et al. 2024 (ApJ); Optical: HST/LRGB",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/active_galaxies/ngc5084_chandra.html",
+    "img": "chandra/img/ch1107_ngc5084_cross_jets.jpg",
+    "thumb": "chandra/thumbs/ch1107_ngc5084_cross_jets_thumb.jpg",
+    "aspect": 0.989,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "X-Ray Cross Plumes",
+        "band": "ACIS + Opt",
+        "src": "chandra/img/ch1107_ngc5084_cross_jets.jpg",
+        "color": "#ec4899",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1108",
+    "id": "ch1108_at2024wpp_lfbot",
+    "name": "AT 2024wpp — Luminous Fast Blue Optical Transient (Chandra + Legacy)",
+    "short_name": "AT 2024wpp · LFBOT",
+    "target": "AT 2024wpp (LFBOT Explosion)",
+    "location": "AT 2024wpp (LFBOT)",
+    "location_key": "at-2024wpp-lfbot",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS + Legacy Surveys (DECaLS/BASS/MzLS)",
+    "obs_ids": "HEAPOW 2026 (Nayana A. J. et al.)",
+    "exposure": "Multi-Band Composite (800×718)",
+    "constellation": "Cetus",
+    "coords": "RA 02h 42m 05.49s · Dec −16° 57′ 23.46″",
+    "distance": "≈1.1 Bly (z ≈ 0.0865)",
+    "scale": "Host galaxy + sapphire X-ray flash",
+    "wavelengths": "Chandra ACIS X-Ray (Sapphire) + Legacy Optical (Rose/Gold)",
+    "release_date": "2026-01-05",
+    "size": "800×718",
+    "note": "Mastered from NASA HEASARC's 2026 New Year showcase capturing the luminous sapphire X-ray flash of AT 2024wpp — one of the brightest Luminous Fast Blue Optical Transients ever recorded — glowing beside its rose-gold host galaxy.",
+    "credit": "X-ray: NASA/CXC/UC Berkeley/Nayana A. J. et al.; Optical: Legacy Surveys/DECaLS/BASS/MzLS; Processing: NASA/CXC/SAO/P. Edmonds & N. Wolk",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/lfbot_chandra.html",
+    "img": "chandra/img/ch1108_at2024wpp_lfbot.jpg",
+    "thumb": "chandra/thumbs/ch1108_at2024wpp_lfbot_thumb.jpg",
+    "aspect": 1.1142,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra+Legacy",
+        "band": "ACIS 2026",
+        "src": "chandra/img/ch1108_at2024wpp_lfbot.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1109",
+    "id": "ch1109_grb230906a_2026",
+    "name": "GRB 230906A — Neutron-Star Merger at 4.7 Bly (Chandra + JWST · Mar 2026)",
+    "short_name": "GRB 230906A · 2026",
+    "target": "GRB 230906A (Short GRB / Neutron-Star Merger)",
+    "location": "GRB 230906A",
+    "location_key": "grb-230906a",
+    "category": "JWST + Chandra",
+    "tags": [
+      "JWST + Chandra",
+      "Supernovae",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (ObsID 26630) + JWST NIRCam",
+    "obs_ids": "26630 (Sep 11, 2023 · Dichiara et al. 2025 ApJL)",
+    "exposure": "18 h 30 m · 2,400×1,463 TIF",
+    "constellation": "Pictor",
+    "coords": "RA 05h 19m 01.8s · Dec −47° 53′ 34.9″",
+    "distance": "≈4.7 Bly (z ≈ 0.453)",
+    "scale": "≈5″ (95,000 ly across)",
+    "wavelengths": "Chandra ACIS X-Ray (Cobalt Inset) + JWST IR (Rose/Gold)",
+    "release_date": "2026-03-10",
+    "size": "1600×975",
+    "note": "Mastered from the brand-new March 10, 2026 Chandra + JWST wide TIF (nsmerger_xray_infrared_wide.tif). Eighteen and a half hours of Chandra ACIS pinpoints the glowing cobalt X-ray afterglow of neutron-star merger GRB 230906A inside a JWST-resolved galaxy pair 4.7 billion light-years away.",
+    "credit": "X-ray: NASA/CXC/Penn State Univ./S. Dichiara; IR: NASA/ESA/STScI; Processing: NASA/CXC/SAO/P. Edmonds",
+    "source_url": "https://chandra.harvard.edu/photo/2026/nsmerger/",
+    "img": "chandra/img/ch1109_grb230906a_2026.jpg",
+    "thumb": "chandra/thumbs/ch1109_grb230906a_2026_thumb.jpg",
+    "aspect": 1.641,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + JWST",
+        "band": "ACIS 18.5h",
+        "src": "chandra/img/ch1109_grb230906a_2026.jpg",
+        "color": "#3b82f6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

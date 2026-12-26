@@ -1330,5 +1330,41 @@
     "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS portrait of M95 in Leo (100% valid, FFT 0,0 aligned). Dark sweeping dust lanes trace the golden galactic bar into a blazing diamond-bright circumnuclear ring of young star clusters.",
     "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
+  },
+  {
+    "plate": "H-075",
+    "slug": "hubble_75_ngc2392_eskimo",
+    "name": "NGC 2392 (Eskimo Nebula)",
+    "category": "Planetary Nebula",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-11599",
+    "constellation": "Gemini",
+    "distance": "~4,200 ly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "67.8 s total (44.0 / 5.9 / 17.9 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_75_ngc2392_eskimo.jpg?v=20261225ha76",
+    "thumb": "thumbs/hubble/hubble_75_ngc2392_eskimo.jpg?v=20261225ha76",
+    "note": "Double-shelled planetary nebula in Gemini captured 2010-04-05 by WFC3/UVIS. A blistering central white dwarf with sharp diffraction spikes illuminates nested jade-and-bronze shock bubbles enclosing a crimson background point source inside the dark inner cavity.",
+    "credit": "NASA / ESA / STScI · Processed from MAST WFC3/UVIS DRZ (PID 11599)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11599_15_wfc3_uvis_f555w_ib5715_drz.fits"
+  },
+  {
+    "plate": "H-076",
+    "slug": "hubble_76_ngc4535",
+    "name": "NGC 4535 (Lost Galaxy)",
+    "category": "Grand-Design Barred Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Virgo",
+    "distance": "~50 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,535 s total (1,050 / 670 / 815 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_76_ngc4535.jpg?v=20261225ha76",
+    "thumb": "thumbs/hubble/hubble_76_ngc4535.jpg?v=20261225ha76",
+    "note": "PHANGS-HST portrait of the Virgo barred spiral NGC 4535 (observed 2019-12-07). Rust-amber dust lanes spiral directly into a pearl-gold nucleus while sapphire OB star clusters stud the sweeping arms across a spotless 100.0% valid WFC3/UVIS crop.",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_28_wfc3_uvis_f555w_idxr28_drc.fits"
   }
 ]

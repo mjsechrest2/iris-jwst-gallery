@@ -102334,5 +102334,1372 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-1051",
+    "id": "ch1051_g292_142h07",
+    "name": "G292.0+1.8 — Pure 142h Jewel-Box Remnant (2007 · 3K TIF)",
+    "short_name": "G292 · 142h Pure X",
+    "target": "G292.0+1.8 (2007 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (6-Obs 142h Stack)",
+    "obs_ids": "6677–6680, 8221, 8447",
+    "exposure": "142 h · 3000×3000 TIF (7.2 MB)",
+    "constellation": "Centaurus",
+    "coords": "RA 11h 24m 36.00s · Dec −59° 16′ 00.00″",
+    "distance": "≈20,000 ly",
+    "scale": "Oxygen-rich core-collapse shell",
+    "wavelengths": "Chandra ACIS 142h Pure X-Ray (Emerald/Gold/Sapphire/Rose)",
+    "release_date": "2007-10-23",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Tight-cropped from the 3000×3000 pure X-ray TIF showcasing 142 hours of jewel-toned oxygen, neon, magnesium, and silicon ejecta blazing inside G292.0+1.8 (Park et al. 2007).",
+    "credit": "X-ray: NASA/CXC/Penn State/S. Park et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/g292/",
+    "img": "chandra/img/ch1051_g292_142h07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1051_g292_142h07_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "142h Jewel Shell",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch1051_g292_142h07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#10b981"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1052",
+    "id": "ch1052_m51_ember07",
+    "name": "M51 & NGC 5195 — Pure Ember-Gold & Emerald (2007 · 2.8K TIF)",
+    "short_name": "M51 · Ember 2007",
+    "target": "M51 & NGC 5195 (2007 Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 354, 1622)",
+    "obs_ids": "354, 1622 (Jun 2000–2001)",
+    "exposure": "12 h · 1978×2850 TIF (3.7 MB)",
+    "constellation": "Canes Venatici",
+    "coords": "RA 13h 29m 52.3s · Dec +47° 11′ 54″",
+    "distance": "≈28 Mly",
+    "scale": "Interacting spiral pair",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Ember/Gold/Emerald)",
+    "release_date": "2007-11-14",
+    "size": "1110×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 1978×2850 pure X-ray TIF revealing glowing ember-red hot gas, golden nuclei, and emerald X-ray binaries across M51 and companion NGC 5195.",
+    "credit": "X-ray: NASA/CXC",
+    "source_url": "https://chandra.harvard.edu/photo/2007/m51/",
+    "img": "chandra/img/ch1052_m51_ember07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1052_m51_ember07_thumb.jpg",
+    "aspect": "1110 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "12h Ember Pair",
+        "band": "ACIS 2.8K",
+        "src": "chandra/layers/ch1052_m51_ember07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1053",
+    "id": "ch1053_m16_jewel07",
+    "name": "Eagle Nebula (M16) — Pure 22h Jewel Starfield (2007 · 2.4K TIF)",
+    "short_name": "M16 · Jewel 2007",
+    "target": "M16 Eagle Nebula (2007 Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 978)",
+    "obs_ids": "978 (Jul 2001)",
+    "exposure": "22 h · 2400×2361 TIF (1.1 MB)",
+    "constellation": "Serpens",
+    "coords": "RA 18h 18m 51.79s · Dec −13° 49′ 54.93″",
+    "distance": "≈7,000 ly",
+    "scale": "Pillars of Creation young stars",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amber/Emerald/Sapphire Stars)",
+    "release_date": "2007-02-15",
+    "size": "1600×1574 px (Obsidian HDR Master)",
+    "note": "Mastered from the 2400×2361 pure X-ray TIF piercing straight through the dusty Pillars of Creation to map blazing young protostars inside M16 (Linsky et al. 2007).",
+    "credit": "X-ray: NASA/CXC/U. Colorado/Linsky et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/m16/",
+    "img": "chandra/img/ch1053_m16_jewel07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1053_m16_jewel07_thumb.jpg",
+    "aspect": "1600 / 1574",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "22h Jewel Swarm",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1053_m16_jewel07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1054",
+    "id": "ch1054_etacar_127h07",
+    "name": "Eta Carinae — Pure 127h Amber & Sapphire Shell (2007 · 3K TIF)",
+    "short_name": "Eta Car · 127h Pure X",
+    "target": "Eta Carinae (2007 Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (5-Obs 127h Stack)",
+    "obs_ids": "3745–3749 (Oct 2002 – Sep 2003)",
+    "exposure": "127 h (5d 7h) · 2999×2340 TIF (35.2 MB)",
+    "constellation": "Carina",
+    "coords": "RA 10h 45m 04s · Dec −59° 41′ 03″",
+    "distance": "≈7,500 ly",
+    "scale": "1,000-AU colliding-wind ring",
+    "wavelengths": "Chandra ACIS 127h Pure X-Ray (Amber Ring/Sapphire Core)",
+    "release_date": "2007-06-20",
+    "size": "1600×1248 px (Obsidian HDR Master)",
+    "note": "Mastered from the 35.2 MB 2999×2340 pure X-ray TIF showing the molten-amber outer blast horseshoe glowing around the blazing sapphire colliding-wind binary Eta Carinae (Corcoran et al. 2007).",
+    "credit": "X-ray: NASA/CXC/GSFC/M. Corcoran et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/etacar/",
+    "img": "chandra/img/ch1054_etacar_127h07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1054_etacar_127h07_thumb.jpg",
+    "aspect": "1600 / 1248",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "127h Amber Ring",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch1054_etacar_127h07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1055",
+    "id": "ch1055_ngc4258_arms07",
+    "name": "M106 (NGC 4258) — Pure Cobalt Anomalous Arms (2007 · 2.4K TIF)",
+    "short_name": "NGC 4258 · Pure X 07",
+    "target": "NGC 4258 / M106 (2007 Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 350, 1618, 2340)",
+    "obs_ids": "350, 1618, 2340",
+    "exposure": "4 h · 2400×2001 TIF (28.9 MB)",
+    "constellation": "Canes Venatici",
+    "coords": "RA 12h 18m 57.5s · Dec +47° 18′ 14″",
+    "distance": "≈23.5 Mly",
+    "scale": "Shock-heated anomalous spiral",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Cobalt/Sapphire)",
+    "release_date": "2007-02-28",
+    "size": "1600×1334 px (Obsidian HDR Master)",
+    "note": "Mastered from the 28.9 MB 2400×2001 pure X-ray TIF showcasing the twisting electric-cobalt anomalous spiral arms lit up by jets erupting from M106's central black hole (Wilson et al. 2007).",
+    "credit": "X-ray: NASA/CXC/UMd/A. Wilson et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/ngc4258/",
+    "img": "chandra/img/ch1055_ngc4258_arms07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1055_ngc4258_arms07_thumb.jpg",
+    "aspect": "1600 / 1334",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Cobalt Arms X",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1055_ngc4258_arms07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1056",
+    "id": "ch1056_orion_233h_jewel07",
+    "name": "Orion Nebula — Pure 233h COUP Jewel Box (2007 · 3K TIF)",
+    "short_name": "Orion · 233h Jewel",
+    "target": "Orion Nebula (2007 Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (6-Obs 233h COUP Stack)",
+    "obs_ids": "3498, 3744, 4373–4374, 4395–4396",
+    "exposure": "233 h · 3000×2996 TIF (13.0 MB)",
+    "constellation": "Orion",
+    "coords": "RA 05h 35m 14.29s · Dec −05° 23′ 37.91″",
+    "distance": "≈1,500 ly",
+    "scale": "Trapezium & 1,000+ protostars",
+    "wavelengths": "Chandra ACIS 233h Pure X-Ray (Amber/Sapphire/White)",
+    "release_date": "2007-10-03",
+    "size": "1600×1598 px (Obsidian HDR Master)",
+    "note": "Mastered from the 13.0 MB 3000×2996 pure X-ray TIF revealing more than a thousand glittering amber, rose, and sapphire infant stars flaring across the heart of the Orion Nebula (Feigelson & Getman et al. 2007).",
+    "credit": "X-ray: NASA/CXC/Penn State/E. Feigelson & K. Getman et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/orion/",
+    "img": "chandra/img/ch1056_orion_233h_jewel07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1056_orion_233h_jewel07_thumb.jpg",
+    "aspect": "1600 / 1598",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "233h COUP Stars",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch1056_orion_233h_jewel07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1057",
+    "id": "ch1057_3c321_violet07",
+    "name": "3C 321 ('Death Star') — Pure Violet Jet Strike (2007 · 3K TIF)",
+    "short_name": "3C 321 · Pure X 07",
+    "target": "3C 321 (Pure X-Ray)",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2007 Discovery)",
+    "obs_ids": "2007 Discovery",
+    "exposure": "First galaxy-blasting BH jet · 3000×2191 TIF (12.5 MB)",
+    "constellation": "Serpens",
+    "coords": "RA 15h 16m 40s · Dec +24° 04′ 05″",
+    "distance": "≈1.4 Gly",
+    "scale": "Black-hole jet striking neighbor",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Royal Violet)",
+    "release_date": "2007-12-17",
+    "size": "1600×1169 px (Obsidian HDR Master)",
+    "note": "Mastered from the 12.5 MB 3000×2191 pure X-ray TIF capturing the blazing violet hotspot where a powerful jet from 3C 321's black hole slams straight into a companion galaxy (Evans et al. 2007).",
+    "credit": "X-ray: NASA/CXC/CfA/D. Evans et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/3c321/",
+    "img": "chandra/img/ch1057_3c321_violet07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1057_3c321_violet07_thumb.jpg",
+    "aspect": "1600 / 1169",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Death Star Jet X",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch1057_3c321_violet07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#d946ef"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1058",
+    "id": "ch1058_3c438_glacial07",
+    "name": "3C 438 — Pure Glacial-Blue Cluster Shock (2007 · 3K TIF)",
+    "short_name": "3C 438 · Pure X 07",
+    "target": "3C 438 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2007 Release)",
+    "obs_ids": "2007 Release",
+    "exposure": "Highest-energy cluster shock · 3000×3000 TIF (48.6 MB)",
+    "constellation": "Cygnus",
+    "coords": "RA 21h 55m 52s · Dec +38° 00′ 28″",
+    "distance": "≈3.0 Gly",
+    "scale": "Giant supersonic collision shock",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Glacial Blue)",
+    "release_date": "2007-08-29",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 48.6 MB 3000×3000 pure X-ray TIF capturing one of the most energetic cluster-collision shockwaves ever detected in X-rays (Kraft et al. 2007).",
+    "credit": "X-ray: NASA/CXC/CfA/R. Kraft et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/3c438/",
+    "img": "chandra/img/ch1058_3c438_glacial07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1058_3c438_glacial07_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3K Shock Halo",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch1058_3c438_glacial07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1059",
+    "id": "ch1059_3c442a_sapphire07",
+    "name": "3C 442A — Pure 28h Sapphire Merger Core (2007 · 2.4K TIF)",
+    "short_name": "3C 442A · Pure X 07",
+    "target": "3C 442A (Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 5635, 6353, 6359, 6392)",
+    "obs_ids": "5635, 6353, 6359, 6392",
+    "exposure": "28 h · 2400×1897 TIF (17.2 MB)",
+    "constellation": "Pegasus",
+    "coords": "RA 22h 14m 47.00s · Dec +13° 46′ 16.00″",
+    "distance": "≈390 Mly",
+    "scale": "Gas bridge fueling radio jets",
+    "wavelengths": "Chandra ACIS 28h Pure X-Ray (Sapphire)",
+    "release_date": "2007-03-29",
+    "size": "1600×1265 px (Obsidian HDR Master)",
+    "note": "Mastered from the 17.2 MB 2400×1897 pure X-ray TIF showing the bright sapphire gas ridge crushed between merging galaxies in 3C 442A (Worrall et al. 2007).",
+    "credit": "X-ray: NASA/CXC/Bristol/D. Worrall et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/3c442a/",
+    "img": "chandra/img/ch1059_3c442a_sapphire07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1059_3c442a_sapphire07_thumb.jpg",
+    "aspect": "1600 / 1265",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "28h Sapphire Core",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1059_3c442a_sapphire07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1060",
+    "id": "ch1060_deml238_emerald07",
+    "name": "DEM L238 (LMC) — Pure Emerald & Ruby Type Ia (2007 · 2.1K TIF)",
+    "short_name": "DEM L238 · Pure X",
+    "target": "DEM L238 (Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 3908)",
+    "obs_ids": "3908 (Oct 25, 2003)",
+    "exposure": "14 h · 2100×2100 TIF (6.3 MB)",
+    "constellation": "Dorado",
+    "coords": "RA 05h 34m 08.8s · Dec −70° 34′ 28.0″",
+    "distance": "≈160,000 ly (LMC)",
+    "scale": "LMC Type Ia remnant",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Emerald Shell/Ruby Core)",
+    "release_date": "2007-10-16",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Tight-cropped from the 2100×2100 pure X-ray TIF contrasting the glowing emerald outer shock shell against a blazing ruby iron-rich core inside DEM L238 (Borkowski et al. 2007).",
+    "credit": "X-ray: NASA/CXC/NCSU/K. Borkowski et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/deml238/",
+    "img": "chandra/img/ch1060_deml238_emerald07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1060_deml238_emerald07_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "14h Ruby & Emerald",
+        "band": "ACIS 2.1K",
+        "src": "chandra/layers/ch1060_deml238_emerald07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#10b981"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1061",
+    "id": "ch1061_m31_57h_sapphire07",
+    "name": "Andromeda (M31) — Pure 57h Sapphire Core (2007 · 2.4K TIF)",
+    "short_name": "M31 · 57h Sapphire",
+    "target": "M31 Andromeda (2007 Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (11-Obs 57h Stack)",
+    "obs_ids": "4719–4723, 5925–5928, 6177, 6202",
+    "exposure": "57 h (Jul 2004 – Feb 2005) · 2400×1858 TIF (19.3 MB)",
+    "constellation": "Andromeda",
+    "coords": "RA 00h 42m 44s · Dec +41° 16′ 09″",
+    "distance": "≈2.9 Mly",
+    "scale": "Central bulge binary swarm",
+    "wavelengths": "Chandra ACIS 57h Pure X-Ray (Sapphire/Cobalt)",
+    "release_date": "2007-05-22",
+    "size": "1600×1239 px (Obsidian HDR Master)",
+    "note": "Mastered from the 19.3 MB 2400×1858 pure X-ray TIF showing 57 hours of glowing sapphire hot gas and sparkling X-ray binaries around Andromeda's nucleus (Pietsch et al. 2007).",
+    "credit": "X-ray: NASA/CXC/MPE/W. Pietsch et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/m31/",
+    "img": "chandra/img/ch1061_m31_57h_sapphire07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1061_m31_57h_sapphire07_thumb.jpg",
+    "aspect": "1600 / 1239",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "57h Sapphire Core",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1061_m31_57h_sapphire07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1062",
+    "id": "ch1062_n19_opal07",
+    "name": "SMC N19 — Pure 21h Opal & Rose Superbubble (2007 · 3K TIF)",
+    "short_name": "N19 · Opal 2007",
+    "target": "SMC N19 (Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (ObsID 3904)",
+    "obs_ids": "3904",
+    "exposure": "21 h (Jan 29, 2003) · 3000×1914 TIF (33.9 MB)",
+    "constellation": "Tucana",
+    "coords": "RA 00h 47m 17.00s · Dec −73° 08′ 22.00″",
+    "distance": "≈196,000 ly",
+    "scale": "Small Magellanic Cloud cavern",
+    "wavelengths": "Chandra ACIS 21h Pure X-Ray (Emerald/Sapphire/Rose)",
+    "release_date": "2007-08-30",
+    "size": "1600×1021 px (Obsidian HDR Master)",
+    "note": "Mastered from the 33.9 MB 3000×1914 pure X-ray TIF showcasing the luminous emerald, sapphire, and rose multi-supernova gas clouds glowing across SMC N19 (Williams et al. 2007).",
+    "credit": "X-ray: NASA/CXC/UIUC/R. Williams et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/n19/",
+    "img": "chandra/img/ch1062_n19_opal07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1062_n19_opal07_thumb.jpg",
+    "aspect": "1600 / 1021",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "21h Opal Clouds",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch1062_n19_opal07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#22d3ee"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1063",
+    "id": "ch1063_coronet_44h07",
+    "name": "Coronet Cluster — Pure 44h Amethyst Protostars (2007 · 3.3K TIF)",
+    "short_name": "Coronet · 44h Pure X",
+    "target": "Coronet Cluster (Pure X-Ray)",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (8-Obs 44h Stack)",
+    "obs_ids": "19, 3499, 4475, 5402–5406",
+    "exposure": "44 h · 3300×3300 TIF (4.2 MB)",
+    "constellation": "Corona Australis",
+    "coords": "RA 19h 01m 45.00s · Dec −36° 58′ 09.00″",
+    "distance": "≈424 ly",
+    "scale": "Closest young star nursery",
+    "wavelengths": "Chandra ACIS 44h Pure X-Ray (Amethyst/Ruby)",
+    "release_date": "2007-09-13",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 3300×3300 pure X-ray TIF piercing dense dust clouds in Corona Australis to capture flaring ruby-and-amethyst infant stars just 424 light-years away (Forbrich et al. 2007).",
+    "credit": "X-ray: NASA/CXC/CfA/J. Forbrich et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2007/coronet/",
+    "img": "chandra/img/ch1063_coronet_44h07_museum.jpg",
+    "thumb": "chandra/thumbs/ch1063_coronet_44h07_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "44h Amethyst Stars",
+        "band": "ACIS 3.3K",
+        "src": "chandra/layers/ch1063_coronet_44h07_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1064",
+    "id": "ch1064_casa_tempmap06",
+    "name": "Cassiopeia A — 278h Molten-Fire Temperature Map (2006 · 1.9K TIF)",
+    "short_name": "Cas A · Temp Map 06",
+    "target": "Cassiopeia A (Temperature Map)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (9-Obs 278h Stack)",
+    "obs_ids": "4634–4639, 5196, 5319–5320",
+    "exposure": "278 h (11d 14h) · 1892×1842 TIF (9.6 MB)",
+    "constellation": "Cassiopeia",
+    "coords": "RA 23h 23m 26.7s · Dec +58° 49′ 03.00″",
+    "distance": "≈11,000 ly",
+    "scale": "Full X-ray plasma temperature map",
+    "wavelengths": "Chandra ACIS 278h False-Color Temperature (Molten Amber/Gold)",
+    "release_date": "2006-11-15",
+    "size": "1600×1558 px (Obsidian HDR Master)",
+    "note": "Mastered from the dramatic 1892×1842 pure X-ray temperature map TIF tracing blazing molten-amber shock fronts accelerating cosmic-ray electrons around Cassiopeia A (Stage et al. 2006).",
+    "credit": "X-ray: NASA/CXC/MIT/UMass Amherst/M. D. Stage et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/casa/",
+    "img": "chandra/img/ch1064_casa_tempmap06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1064_casa_tempmap06_thumb.jpg",
+    "aspect": "1600 / 1558",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "278h Temp Map",
+        "band": "ACIS 1.9K",
+        "src": "chandra/layers/ch1064_casa_tempmap06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1065",
+    "id": "ch1065_cartwheel_violet06",
+    "name": "Cartwheel Galaxy — Pure Neon-Violet ULX Ring (2006 TIF)",
+    "short_name": "Cartwheel · Pure X 06",
+    "target": "Cartwheel Galaxy (Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (ObsID 2019)",
+    "obs_ids": "2019 (May 2001)",
+    "exposure": "21 h · 746×746 TIF (0.3 MB)",
+    "constellation": "Sculptor",
+    "coords": "RA 00h 37m 41.10s · Dec −33° 42′ 58.80″",
+    "distance": "≈400 Mly",
+    "scale": "Ring of ultraluminous black holes",
+    "wavelengths": "Chandra ACIS 21h Pure X-Ray (Neon Violet)",
+    "release_date": "2006-01-11",
+    "size": "746×746 px (Obsidian HDR Master)",
+    "note": "Mastered from the 21-hour pure X-ray TIF isolating the startling necklace of neon-violet ultraluminous black holes blazing around the outer collision ring of the Cartwheel Galaxy (Wolter & Trinchieri et al. 2006).",
+    "credit": "X-ray: NASA/CXC/A. Wolter & G. Trinchieri et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/cartwheel/",
+    "img": "chandra/img/ch1065_cartwheel_violet06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1065_cartwheel_violet06_thumb.jpg",
+    "aspect": "746 / 746",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "21h ULX Ring",
+        "band": "ACIS 746px",
+        "src": "chandra/layers/ch1065_cartwheel_violet06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1066",
+    "id": "ch1066_ms0735_sapphire06",
+    "name": "MS 0735.6+7421 — Pure Sapphire Mega Cavities (2006 · 2.4K TIF)",
+    "short_name": "MS 0735 · Pure X 06",
+    "target": "MS 0735.6+7421 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2006 Release)",
+    "obs_ids": "2006 Release",
+    "exposure": "Giant twin cavity eruption · 2400×2400 TIF (3.2 MB)",
+    "constellation": "Camelopardalis",
+    "coords": "RA 07h 41m 45s · Dec +74° 14′ 40″",
+    "distance": "≈2.6 Gly",
+    "scale": "600,000-ly carved voids",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Sapphire/Ice)",
+    "release_date": "2006-11-28",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 2400×2400 pure X-ray TIF showing twin colossal dark voids blown out of MS 0735.6+7421's sapphire intracluster gas by a record-breaking supermassive black-hole eruption (McNamara et al. 2006).",
+    "credit": "X-ray: NASA/CXC/Ohio U./B. McNamara et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/ms0735/",
+    "img": "chandra/img/ch1066_ms0735_sapphire06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1066_ms0735_sapphire06_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Sapphire Voids X",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1066_ms0735_sapphire06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1067",
+    "id": "ch1067_n49_glacial06",
+    "name": "N49 (LMC) — Pure 12h Glacial-Blue Remnant (2006 · 2.4K TIF)",
+    "short_name": "N49 · Glacial 06",
+    "target": "N49 (2006 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 1041, 2515)",
+    "obs_ids": "1041, 2515",
+    "exposure": "12 h (Sep 1 & 15, 2001) · 2400×2271 TIF (2.4 MB)",
+    "constellation": "Dorado",
+    "coords": "RA 05h 25m 25.00s · Dec −65° 59′ 22.00″",
+    "distance": "≈160,000 ly",
+    "scale": "Magnetar SGR 0526−66 host",
+    "wavelengths": "Chandra ACIS 12h Pure X-Ray (Glacial Blue/Ice)",
+    "release_date": "2006-11-29",
+    "size": "1600×1514 px (Obsidian HDR Master)",
+    "note": "Mastered from the crisp 2400×2271 pure X-ray TIF revealing delicate glacial-blue filamentary lace and the bright magnetar SGR 0526−66 embedded inside N49 (Kulkarni et al. 2006).",
+    "credit": "X-ray: NASA/CXC/Caltech/S. Kulkarni et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/n49/",
+    "img": "chandra/img/ch1067_n49_glacial06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1067_n49_glacial06_thumb.jpg",
+    "aspect": "1600 / 1514",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "12h Glacial Lace",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1067_n49_glacial06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1068",
+    "id": "ch1068_puppisa_copper06",
+    "name": "Puppis A — Pure 10h Copper & Sapphire Shock (2006 · 2.4K TIF)",
+    "short_name": "Puppis A · Copper 06",
+    "target": "Puppis A (2006 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 5564)",
+    "obs_ids": "5564 (Sep 4, 2005)",
+    "exposure": "10 h · 2400×2400 TIF (3.7 MB)",
+    "constellation": "Puppis",
+    "coords": "RA 08h 23m 08.16s · Dec −42° 41′ 41.40″",
+    "distance": "≈7,000 ly",
+    "scale": "Dense cloud collision rim",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Copper/Sapphire)",
+    "release_date": "2006-02-15",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 2400×2400 pure X-ray TIF zooming onto the textured copper-and-sapphire shock front where Puppis A's blast wave slams into a dense molecular cloud (Hwang et al. 2006).",
+    "credit": "Chandra: NASA/CXC/GSFC/U. Hwang et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/puppisa/",
+    "img": "chandra/img/ch1068_puppisa_copper06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1068_puppisa_copper06_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "10h Shock Wall",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1068_puppisa_copper06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1069",
+    "id": "ch1069_rcw86_strip06",
+    "name": "RCW 86 (SN 185) — Pure 20h Emerald & Amber Arc (2006 · 1.8K TIF)",
+    "short_name": "RCW 86 · Strip 06",
+    "target": "RCW 86 (2006 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 4611)",
+    "obs_ids": "4611",
+    "exposure": "20 h (Jun 15, 2004) · 1800×1800 TIF (8.9 MB)",
+    "constellation": "Circinus",
+    "coords": "RA 14h 45m 02.30s · Dec −62° 20′ 32.00″",
+    "distance": "≈8,200 ly",
+    "scale": "High-resolution rim section",
+    "wavelengths": "Chandra ACIS 20h Pure X-Ray (Emerald/Amber)",
+    "release_date": "2006-09-18",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 8.9 MB 1800×1800 pure X-ray TIF slicing directly across the luminous emerald-and-amber shock rim of SN 185 remnant RCW 86 (Vink et al. 2006).",
+    "credit": "Chandra: NASA/CXC/U. Utrecht/J. Vink et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/rcw86/",
+    "img": "chandra/img/ch1069_rcw86_strip06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1069_rcw86_strip06_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "20h Rim Section",
+        "band": "ACIS 1.8K",
+        "src": "chandra/layers/ch1069_rcw86_strip06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#10b981"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1070",
+    "id": "ch1070_w3_nursery06",
+    "name": "W3 Star Nursery — Pure 22h Rose-Gold & Sapphire (2006 · 2.4K TIF)",
+    "short_name": "W3 · 22h Nursery",
+    "target": "W3 Star-Forming Region (Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (ObsID 446, 611, 5890)",
+    "obs_ids": "446, 611, 5890",
+    "exposure": "22 h (2000–2005) · 2392×2192 TIF (35.4 MB)",
+    "constellation": "Cassiopeia",
+    "coords": "RA 02h 25m 40.60s · Dec +62° 05′ 52.40″",
+    "distance": "≈6,000 ly",
+    "scale": "Massive star-forming cluster",
+    "wavelengths": "Chandra ACIS 22h Pure X-Ray (Rose Gold/Sapphire)",
+    "release_date": "2006-12-18",
+    "size": "1600×1466 px (Obsidian HDR Master)",
+    "note": "Mastered from the 35.4 MB 2392×2192 pure X-ray TIF revealing hundreds of blazing sapphire and rose-gold newborn stars bursting inside giant molecular cloud W3 (Townsley et al. 2006).",
+    "credit": "X-ray: NASA/CXC/Penn State/L. Townsley et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/w3/",
+    "img": "chandra/img/ch1070_w3_nursery06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1070_w3_nursery06_thumb.jpg",
+    "aspect": "1600 / 1466",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "22h Star Cluster",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1070_w3_nursery06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f472b6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1071",
+    "id": "ch1071_a400_sapphire06",
+    "name": "Abell 400 — Pure Sapphire Binary Black-Hole Core (2006 · 2.4K TIF)",
+    "short_name": "A400 · Pure X 06",
+    "target": "Abell 400 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2006 Release)",
+    "obs_ids": "2006 Release",
+    "exposure": "Binary SMBH cluster core · 2400×2400 TIF (19.3 MB)",
+    "constellation": "Cetus",
+    "coords": "RA 02h 57m 41s · Dec +06° 01′ 36″",
+    "distance": "≈300 Mly",
+    "scale": "Merging twin black-hole nuclei",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Sapphire/White)",
+    "release_date": "2006-04-06",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 19.3 MB 2400×2400 pure X-ray TIF isolating the twin blazing nuclei at the heart of Abell 400 where two supermassive black holes swirl inside a single sapphire gas halo (Hudson et al. 2006).",
+    "credit": "X-ray: NASA/CXC/CfA/D. Hudson et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/a400/",
+    "img": "chandra/img/ch1071_a400_sapphire06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1071_a400_sapphire06_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Twin Nuclei X",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1071_a400_sapphire06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1072",
+    "id": "ch1072_mz3_ant_cyan06",
+    "name": "Ant Nebula (Mz 3) — Pure Electric-Cyan Bipolar Jets (2006 TIF)",
+    "short_name": "Mz 3 · Ant Pure X",
+    "target": "Ant Nebula Mz 3 (Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2006 PNe Showcase)",
+    "obs_ids": "PNe Showcase (2006)",
+    "exposure": "Shocked bipolar jet PNe · 1200×800 TIF (0.4 MB)",
+    "constellation": "Norma",
+    "coords": "RA 16h 17m 13s · Dec −51° 59′ 11″",
+    "distance": "≈8,000 ly",
+    "scale": "Bipolar planetary nebula jets",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Electric Cyan/Sapphire)",
+    "release_date": "2006-11-16",
+    "size": "1200×800 px (Obsidian HDR Master)",
+    "note": "Mastered from the 1200×800 pure X-ray TIF isolating the blazing electric-cyan twin jets erupting from the dying white-dwarf binary at the heart of the Ant Nebula (Kastner et al. 2006).",
+    "credit": "X-ray: NASA/CXC/RIT/J. Kastner et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2006/pne/",
+    "img": "chandra/img/ch1072_mz3_ant_cyan06_museum.jpg",
+    "thumb": "chandra/thumbs/ch1072_mz3_ant_cyan06_thumb.jpg",
+    "aspect": "1200 / 800",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Bipolar Jets X",
+        "band": "ACIS 1.2K",
+        "src": "chandra/layers/ch1072_mz3_ant_cyan06_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#22d3ee"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1073",
+    "id": "ch1073_47tuc_amber05",
+    "name": "47 Tucanae — Pure 47h Amber & Gold Cluster Core (2005 · 2.4K TIF)",
+    "short_name": "47 Tuc · Amber 47h",
+    "target": "47 Tucanae (2005 Pure X-Ray)",
+    "category": "Stars",
+    "tags": [
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (13-Obs 47h Stack)",
+    "obs_ids": "078, 953–956, 2735–2738, 3384–3387",
+    "exposure": "47 h (2000–2002) · 2379×2379 TIF (1.0 MB)",
+    "constellation": "Tucana",
+    "coords": "RA 00h 24m 42.0s · Dec −72° 00′ 00″",
+    "distance": "≈16,000 ly",
+    "scale": "Dense globular X-ray binary core",
+    "wavelengths": "Chandra ACIS 47h Pure X-Ray (Amber/Gold/White)",
+    "release_date": "2005-07-19",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 2379×2379 pure X-ray TIF revealing hundreds of blazing amber and gold neutron stars and white dwarfs crowded inside ancient globular cluster 47 Tucanae (Grindlay & Heinke 2005).",
+    "credit": "X-ray: NASA/CXC/CfA/J. Grindlay & C. Heinke",
+    "source_url": "https://chandra.harvard.edu/photo/2005/47tuc/",
+    "img": "chandra/img/ch1073_47tuc_amber05_museum.jpg",
+    "thumb": "chandra/thumbs/ch1073_47tuc_amber05_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "47h Binary Swarm",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1073_47tuc_amber05_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1074",
+    "id": "ch1074_g21_emerald_150h05",
+    "name": "G21.5−0.9 — Pure 150h Glacial-Emerald Nebula (2005 · 2.4K TIF)",
+    "short_name": "G21.5 · Emerald 150h",
+    "target": "G21.5−0.9 (2005 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (150h Calibration Stack)",
+    "obs_ids": "158–165, 1230–1233, 1433–1443, 1716–1840, 2872–2873, 3474–3700, 4353, 5165–5166",
+    "exposure": "150 h · 2400×2400 TIF (3.4 MB)",
+    "constellation": "Scutum",
+    "coords": "RA 18h 33m 33.50s · Dec −10° 34′ 06.70″",
+    "distance": "≈20,000 ly",
+    "scale": "Pulsar wind nebula halo",
+    "wavelengths": "Chandra ACIS 150h Pure X-Ray (Glacial Emerald/Pearl)",
+    "release_date": "2005-04-19",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the classic 150-hour 2400×2400 pure X-ray TIF showing the glowing glacial-emerald halo wrapping G21.5−0.9's bright pulsar wind core (Matheson & Safi-Harb 2005).",
+    "credit": "NASA/CXC/U. Manitoba/H. Matheson & S. Safi-Harb",
+    "source_url": "https://chandra.harvard.edu/photo/2005/g21/",
+    "img": "chandra/img/ch1074_g21_emerald_150h05_museum.jpg",
+    "thumb": "chandra/thumbs/ch1074_g21_emerald_150h05_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "150h Emerald Halo",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch1074_g21_emerald_150h05_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#10b981"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1075",
+    "id": "ch1075_casa_emerald_1075",
+    "name": "Cassiopeia A — 2005 Emerald & Sapphire 278h Master (#1075 Finale!)",
+    "short_name": "Cas A · 2005 #1075",
+    "target": "Cassiopeia A (2005 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (9-Obs 278h Stack)",
+    "obs_ids": "9 obs (Feb–May 2004)",
+    "exposure": "11 d 14 h · 2557×1945 TIF (14.0 MB)",
+    "constellation": "Cassiopeia",
+    "coords": "RA 23h 23m 26.7s · Dec +58° 49′ 03.0″",
+    "distance": "≈11,000 ly",
+    "scale": "Full 10-ly supernova shell & jets",
+    "wavelengths": "Chandra ACIS 278h Pure X-Ray (Emerald/Sapphire)",
+    "release_date": "2005-06-13",
+    "size": "1800×1369 px (Obsidian HDR Master)",
+    "note": "1,075th-Plate Finale! Mastered at 1800 px wide from the iconic 14.0 MB 2557×1945 pure X-ray TIF that revealed Cassiopeia A's razor-sharp emerald and sapphire blast filaments and twin silicon jets in velvety obsidian.",
+    "credit": "X-ray: NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/2005/casa/",
+    "img": "chandra/img/ch1075_casa_emerald_1075_museum.jpg",
+    "thumb": "chandra/thumbs/ch1075_casa_emerald_1075_thumb.jpg",
+    "aspect": "1800 / 1369",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "278h Emerald #1075",
+        "band": "ACIS 2.6K",
+        "src": "chandra/layers/ch1075_casa_emerald_1075_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#10b981"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
   }
 ]

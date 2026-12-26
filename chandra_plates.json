@@ -108738,5 +108738,503 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1134",
+    "id": "ch1134_hess_j1804_suzaku",
+    "name": "HESS J1804−216 — Mystery TeV Sources (ISAS/JAXA Suzaku XIS)",
+    "short_name": "HESS J1804 · Suzaku",
+    "target": "HESS J1804−216 (Suzaku J1804−2142/2140)",
+    "location": "HESS J1804−216 (W30 Region)",
+    "location_key": "hess-j1804-216",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "ISAS/JAXA Suzaku XIS",
+    "obs_ids": "HEAPOW 2007 (A. Bamba et al.)",
+    "exposure": "750×630 Suzaku XIS Mosaic",
+    "constellation": "Sagittarius",
+    "coords": "RA 18h 04m 31s · Dec −21° 42′ 00″",
+    "distance": "≈10,400–19,500 ly (3.2–6 kpc)",
+    "scale": "Unidentified TeV gamma-ray field",
+    "wavelengths": "ISAS/JAXA Suzaku XIS Hard/Soft X-Ray (Molten Amber/Gold)",
+    "release_date": "2007-07-09",
+    "size": "750×630",
+    "note": "Mastered from NASA HEASARC's ISAS/JAXA Suzaku XIS deep observation revealing twin nonthermal molten-amber X-ray knots embedded inside the enigmatic TeV gamma-ray region HESS J1804−216 in Sagittarius (Bamba et al. 2007).",
+    "credit": "Bamba et al. / ISAS/JAXA / Suzaku GOF",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/nebulae/suzaku_hess.html",
+    "img": "chandra/img/ch1134_hess_j1804_suzaku.jpg",
+    "thumb": "chandra/thumbs/ch1134_hess_j1804_suzaku_thumb.jpg",
+    "aspect": 1.1905,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Suzaku XIS",
+        "band": "Suzaku",
+        "src": "chandra/img/ch1134_hess_j1804_suzaku.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1135",
+    "id": "ch1135_3c223_xmm",
+    "name": "3C 223 — Inverse-Compton Radio Lobes (ESA XMM-Newton + VLA)",
+    "short_name": "3C 223 · XMM + VLA",
+    "target": "3C 223 (FR II Radio Galaxy)",
+    "location": "3C 223",
+    "location_key": "3c-223",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + VLA",
+    "obs_ids": "HEAPOW 2004 (Croston et al. / Leahy & Perley)",
+    "exposure": "Clean Cropped Map (371×624)",
+    "constellation": "Leo Minor",
+    "coords": "RA 09h 39m 52.8s · Dec +35° 53′ 59″",
+    "distance": "≈1.79 Bly (z ≈ 0.137)",
+    "scale": "Twin giant inverse-Compton radio lobes",
+    "wavelengths": "ESA XMM-Newton X-Ray (Crimson/Gold/Sapphire) + VLA Contours",
+    "release_date": "2004-04-26",
+    "size": "371×624",
+    "note": "Trimmed cleanly to remove axes, this XMM-Newton + VLA map illuminates giant relativistic radio lobes blasting outward from active galaxy 3C 223, where Cosmic Microwave Background photons are boosted into glowing X-rays.",
+    "credit": "XMM: J. H. Croston (Univ. Bristol) et al. & ESA; VLA: Leahy & Perley (1991)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/active_galaxies/3c223xmm.html",
+    "img": "chandra/img/ch1135_3c223_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1135_3c223_xmm_thumb.jpg",
+    "aspect": 0.5946,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + VLA",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1135_3c223_xmm.jpg",
+        "color": "#22d3ee",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1136",
+    "id": "ch1136_v598pup_xmm",
+    "name": "V598 Puppis — Serendipitous Slew-Survey Nova (ESA XMM-Newton)",
+    "short_name": "V598 Pup · Slew Nova",
+    "target": "V598 Puppis (Classical Nova)",
+    "location": "V598 Puppis (Nova 2007)",
+    "location_key": "v598-puppis",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC + SuperCOSMOS",
+    "obs_ids": "HEAPOW 2008 (A. Read et al.)",
+    "exposure": "850×459 Slew Composite",
+    "constellation": "Puppis",
+    "coords": "RA 07h 05m 42.5s · Dec −38° 14′ 39.4″",
+    "distance": "≈6,000 ly (1.9 kpc)",
+    "scale": "X-ray bright supersoft nova outburst",
+    "wavelengths": "ESA XMM-Newton EPIC Contours (Sapphire) + SuperCOSMOS Optical",
+    "release_date": "2008-02-04",
+    "size": "850×459",
+    "note": "Caught completely by chance as ESA XMM-Newton swung between scheduled targets, this blazing sapphire eruption marked the discovery of the bright classical nova V598 Puppis before anyone spotted it in visible light.",
+    "credit": "ESA/XMM-Newton/EPIC (adapted from A. Read et al.); Background: SuperCOSMOS",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/v598pup_xmm.html",
+    "img": "chandra/img/ch1136_v598pup_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1136_v598pup_xmm_thumb.jpg",
+    "aspect": 1.8519,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM Slew Nova",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1136_v598pup_xmm.jpg",
+        "color": "#60a5fa",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1137",
+    "id": "ch1137_sgr1627_41_xmm",
+    "name": "SGR 1627−41 — Soft Gamma-Ray Repeater Magnetar (ESA XMM-Newton)",
+    "short_name": "SGR 1627 · Magnetar",
+    "target": "SGR 1627−41 (Magnetar)",
+    "location": "SGR 1627−41 (Magnetar)",
+    "location_key": "sgr-1627-41",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW 2009 (P. Esposito et al. 2008)",
+    "exposure": "Clean Cropped Map (700×518)",
+    "constellation": "Ara",
+    "coords": "RA 16h 35m 52.0s · Dec −47° 35′ 12″",
+    "distance": "≈36,000 ly (11 kpc)",
+    "scale": "Magnetar re-awakening in crimson/cobalt",
+    "wavelengths": "ESA XMM-Newton EPIC Soft/Hard X-Ray (Crimson/Cobalt)",
+    "release_date": "2009-07-06",
+    "size": "700×518",
+    "note": "Trimmed cleanly to remove the top label, this ESA XMM-Newton portrait captures the ultra-magnetized neutron star SGR 1627−41 glowing fiercely in Ara after waking from a ten-year dormant slumber.",
+    "credit": "P. Esposito et al. (2008) & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/compact_objects/sgr1627-41_xmm.html",
+    "img": "chandra/img/ch1137_sgr1627_41_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1137_sgr1627_41_xmm_thumb.jpg",
+    "aspect": 1.3514,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM Magnetar",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1137_sgr1627_41_xmm.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1138",
+    "id": "ch1138_comet_lulin_swift",
+    "name": "Comet Lulin — Magenta X-Ray & Sapphire UV Coma (NASA Swift)",
+    "short_name": "Comet Lulin · Swift",
+    "target": "Comet Lulin (C/2007 N3)",
+    "location": "Comet Lulin (C/2007 N3)",
+    "location_key": "comet-lulin",
+    "category": "Solar System",
+    "tags": [
+      "Solar System"
+    ],
+    "featured": true,
+    "instrument": "NASA Neil Gehrels Swift (XRT + UVOT)",
+    "obs_ids": "HEAPOW 2009 (Bodewits et al.)",
+    "exposure": "800×721 Multi-Band Composite",
+    "constellation": "Virgo (at closest pass, Feb 2009)",
+    "coords": "Dynamic Orbit (0.41 AU pass, Feb 24, 2009)",
+    "distance": "0.41 AU (61 million km at pass)",
+    "scale": "400,000-km glowing coma & OH cloud",
+    "wavelengths": "NASA Swift XRT X-Ray (Magenta) + UVOT Hydroxyl UV (Sapphire)",
+    "release_date": "2009-02-23",
+    "size": "800×721",
+    "note": "Mastered from NASA Swift's simultaneous X-ray and ultraviolet capture of retrograde comet Lulin (C/2007 N3), revealing a glowing magenta X-ray charge-exchange halo nestled inside a vast sapphire ultraviolet water-vapor cloud.",
+    "credit": "NASA/Swift/Univ. of Leicester/Bodewits et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/solar_system/cometlulin_swift.html",
+    "img": "chandra/img/ch1138_comet_lulin_swift.jpg",
+    "thumb": "chandra/thumbs/ch1138_comet_lulin_swift_thumb.jpg",
+    "aspect": 1.1096,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Swift XRT+UVOT",
+        "band": "Swift",
+        "src": "chandra/img/ch1138_comet_lulin_swift.jpg",
+        "color": "#ec4899",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1139",
+    "id": "ch1139_grb080913_swift",
+    "name": "GRB 080913 — Stellar Death at 12.8 Billion Light-Years (NASA Swift)",
+    "short_name": "GRB 080913 · z=6.7",
+    "target": "GRB 080913 (High-Redshift Gamma-Ray Burst)",
+    "location": "GRB 080913 (z = 6.7)",
+    "location_key": "grb-080913",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "NASA Neil Gehrels Swift XRT",
+    "obs_ids": "HEAPOW 2008 (S. Immler)",
+    "exposure": "700×701 XRT Afterglow",
+    "constellation": "Eridanus",
+    "coords": "RA 04h 22m 54.7s · Dec −25° 07′ 46.2″",
+    "distance": "≈12.8 Bly (z = 6.7)",
+    "scale": "Former record-holder distant explosion",
+    "wavelengths": "NASA Swift XRT Soft X-Ray (Amber/Crimson)",
+    "release_date": "2008-09-15",
+    "size": "700×701",
+    "note": "Mastered from NASA Swift's historic XRT detection of GRB 080913 — the blazing amber death cry of a massive star collapsing just 825 million years after the Big Bang, smashing the cosmic distance record for stellar explosions.",
+    "credit": "NASA/Swift/Stefan Immler",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/grb080913_swift.html",
+    "img": "chandra/img/ch1139_grb080913_swift.jpg",
+    "thumb": "chandra/thumbs/ch1139_grb080913_swift_thumb.jpg",
+    "aspect": 0.9986,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "z=6.7 Afterglow",
+        "band": "Swift XRT",
+        "src": "chandra/img/ch1139_grb080913_swift.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1140",
+    "id": "ch1140_grb090423_swift",
+    "name": "GRB 090423 — Cosmic Dawn Burst at 13.0 Bly (NASA Swift)",
+    "short_name": "GRB 090423 · z=8.2",
+    "target": "GRB 090423 (z = 8.2 Gamma-Ray Burst)",
+    "location": "GRB 090423 (z = 8.2)",
+    "location_key": "grb-090423",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "NASA Neil Gehrels Swift XRT",
+    "obs_ids": "HEAPOW 2009 (S. Immler)",
+    "exposure": "650×650 XRT Afterglow",
+    "constellation": "Leo",
+    "coords": "RA 09h 55m 33.1s · Dec +18° 08′ 58.9″",
+    "distance": "≈13.0 Bly (z ≈ 8.2)",
+    "scale": "600 million years post-Big Bang",
+    "wavelengths": "NASA Swift XRT Soft X-Ray (Amber/Gold)",
+    "release_date": "2009-05-04",
+    "size": "650×650",
+    "note": "Mastered from NASA Swift's landmark 2009 capture of GRB 090423 — a furious amber X-ray afterglow marking the explosion of an ancient star just 600 million years after the Big Bang, making it one of the most distant objects ever seen in X-rays.",
+    "credit": "NASA/Swift/Stefan Immler",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/grb090423_swift.html",
+    "img": "chandra/img/ch1140_grb090423_swift.jpg",
+    "thumb": "chandra/thumbs/ch1140_grb090423_swift_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "z=8.2 Afterglow",
+        "band": "Swift XRT",
+        "src": "chandra/img/ch1140_grb090423_swift.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1141",
+    "id": "ch1141_grb100621a_swift",
+    "name": "GRB 100621A — The 2010 Solstice Burst (NASA Swift XRT)",
+    "short_name": "GRB 100621A · Solstice",
+    "target": "GRB 100621A (Record X-Ray Flux GRB)",
+    "location": "GRB 100621A (Solstice Burst)",
+    "location_key": "grb-100621a",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "NASA Neil Gehrels Swift XRT",
+    "obs_ids": "HEAPOW 2010 (S. Immler)",
+    "exposure": "700×698 XRT Afterglow",
+    "constellation": "Indus",
+    "coords": "RA 21h 01m 13.1s · Dec −51° 06′ 22.5″",
+    "distance": "≈5.0 Bly (z ≈ 0.542)",
+    "scale": "Briefly blinded Swift's photon counter",
+    "wavelengths": "NASA Swift XRT Soft X-Ray (Fiery Amber/Gold)",
+    "release_date": "2010-07-19",
+    "size": "700×698",
+    "note": "Mastered from NASA Swift's fiery portrait of the 2010 Solstice Burst (GRB 100621A) — an extraordinary X-ray flash five billion light-years away so intensely luminous it momentarily saturated Swift's X-ray detectors.",
+    "credit": "NASA/Swift/Stefan Immler",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/grb100621A_swift.html",
+    "img": "chandra/img/ch1141_grb100621a_swift.jpg",
+    "thumb": "chandra/thumbs/ch1141_grb100621a_swift_thumb.jpg",
+    "aspect": 1.0029,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Solstice Burst",
+        "band": "Swift XRT",
+        "src": "chandra/img/ch1141_grb100621a_swift.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1142",
+    "id": "ch1142_rosat_south_ecliptic_pole",
+    "name": "South Ecliptic Pole — Deepest ROSAT All-Sky Hub (ROSAT PSPC)",
+    "short_name": "ROSAT · South Pole Hub",
+    "target": "South Ecliptic Pole (RASS Deep Exposure)",
+    "location": "ROSAT South Ecliptic Pole",
+    "location_key": "rosat-south-ecliptic-pole",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "DLR/NASA/UK ROSAT PSPC",
+    "obs_ids": "ROSAT All-Sky Survey Deep Hub (1990–1991)",
+    "exposure": "638×661 PSPC (0.5–1.5 keV)",
+    "constellation": "Dorado",
+    "coords": "RA 06h 00m 00s · Dec −66° 33′ 39″ (SEP)",
+    "distance": "Local to z > 1",
+    "scale": "Overlapping 2°-wide scan spokes",
+    "wavelengths": "ROSAT PSPC 0.5–1.5 keV (Amber/Gold Intensity)",
+    "release_date": "2001-07-30",
+    "size": "638×661",
+    "note": "Mastered from MPE's classic ROSAT PSPC deep hub centered at the South Ecliptic Pole, where six months of great-circle sky scans intersected to carve a luminous golden starburst wheel packed with distant active galaxies.",
+    "credit": "Max-Planck-Institut für extraterrestrische Physik (MPE) / ROSAT",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/rosat_sep.html",
+    "img": "chandra/img/ch1142_rosat_south_ecliptic_pole.jpg",
+    "thumb": "chandra/thumbs/ch1142_rosat_south_ecliptic_pole_thumb.jpg",
+    "aspect": 0.9652,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT Deep Hub",
+        "band": "ROSAT 0.5–1.5 keV",
+        "src": "chandra/img/ch1142_rosat_south_ecliptic_pole.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1143",
+    "id": "ch1143_txs2116_077",
+    "name": "TXS 2116−077 — Colliding Galaxies Igniting a Jet (IR + X-Ray)",
+    "short_name": "TXS 2116 · Jet Merger",
+    "target": "TXS 2116−077 (Gamma-Ray Active Galaxy Merger)",
+    "location": "TXS 2116−077",
+    "location_key": "txs-2116-077",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra/Swift X-Ray Contours + Subaru IR",
+    "obs_ids": "HEAPOW 2020 (Paliya et al. 2020 ApJ 892, 133)",
+    "exposure": "938×600 Multi-Band Composite",
+    "constellation": "Aquarius",
+    "coords": "RA 21h 18m 53.0s · Dec −07° 32′ 28″",
+    "distance": "≈4.3 Bly (z ≈ 0.26)",
+    "scale": "Interacting galaxy pair launching a relativistic jet",
+    "wavelengths": "IR Host Merger (Gold/Crimson) + High-Energy X-Ray Contours (Cobalt)",
+    "release_date": "2020-04-20",
+    "size": "938×600",
+    "note": "Mastered from NASA HEASARC's vivid Paliya et al. (2020) showcase catching two colliding galaxies in Aquarius (TXS 2116−077) in the rare act of igniting a brand-new relativistic gamma-ray and X-ray black-hole jet.",
+    "credit": "V. Paliya et al. (2020, ApJ 892, 133)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/active_galaxies/TXS_2116-077.html",
+    "img": "chandra/img/ch1143_txs2116_077.jpg",
+    "thumb": "chandra/thumbs/ch1143_txs2116_077_thumb.jpg",
+    "aspect": 1.5633,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "IR + X-Ray Contours",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1143_txs2116_077.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

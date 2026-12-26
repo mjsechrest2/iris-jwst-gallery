@@ -14732,5 +14732,24 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "2,061 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 786,
+    "label": "Plate 786",
+    "name": "50 km/s Molecular Cloud — GC_63",
+    "constellation": "Sagittarius",
+    "distance": "~26,000 ly",
+    "category": "Nebulae & Dust",
+    "pid": "10678",
+    "filters": "F212N · F480M",
+    "edition": "Galactic Center 2026",
+    "img": "images/plate_786.jpg",
+    "thumb": "thumbs/plate_786.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "2,061 s",
+    "is_coord_only": false
   }
 ]

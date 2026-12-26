@@ -1798,5 +1798,41 @@
     "note": "Milestone 100th Hubble Archive plate: deep LEGUS WFC3/UVIS 3-band portrait of the tidally warped edge-on galaxy NGC 4656 (observed 2013-11-07). Millions of resolved stars blaze along the bent stellar bar alongside an eerie emerald-green ionized H II complex billowing off the western flank against obsidian sky; clean trimmed crop with zero wedges or chip gaps.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_52_wfc3_uvis_f555w_icdm52_drc.fits"
+  },
+  {
+    "plate": "H-101",
+    "slug": "hubble_101_ngc3368",
+    "name": "NGC 3368 (M96 — Asymmetric Dust Spiral)",
+    "category": "Intermediate Spiral Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Leo",
+    "distance": "~31 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,070 s total (956 / 1,134 / 980 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_101_ngc3368.jpg?v=20261226ha102",
+    "thumb": "thumbs/hubble/hubble_101_ngc3368.jpg?v=20261226ha102",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of Messier 96 (NGC 3368) in Leo (observed 2014-04-05). A dramatic asymmetrical torrent of dark copper dust lanes spirals directly into a luminous pearl-gold nucleus while sapphire-blue young star clusters trace the outer tidal ring; 100.000% valid 3400×3400 crop with zero chip gaps or border wedges.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_07_wfc3_uvis_f555w_icdm07_drc.fits"
+  },
+  {
+    "plate": "H-102",
+    "slug": "hubble_102_eso486g021",
+    "name": "ESO 486-G021 (Resolved Dwarf Starburst)",
+    "category": "Resolved Dwarf Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Lepus",
+    "distance": "~30 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,070 s total (956 / 1,134 / 980 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_102_eso486g021.jpg?v=20261226ha102",
+    "thumb": "thumbs/hubble/hubble_102_eso486g021.jpg?v=20261226ha102",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the rare isolated dwarf irregular galaxy ESO 486-G021 in Lepus (observed 2013-09-07). Tens of thousands of individually resolved stars blaze across a soft golden-silver spheroid flanked by sparkling cyan OB associations and emerald H II knots against deep midnight sky; clean trimmed crop with zero wedges or chip gaps.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_06_wfc3_uvis_f555w_icdm06_drc.fits"
   }
 ]

@@ -106114,5 +106114,255 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1201",
+    "id": "ch1201_ngc1132_clean_cxc",
+    "name": "NGC 1132 — Giant Fossil Elliptical Halo (Chandra ACIS + HST)",
+    "short_name": "NGC 1132 · Fossil Halo",
+    "target": "NGC 1132 (Giant Fossil Galaxy Group)",
+    "location": "NGC 1132",
+    "location_key": "ngc-1132",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "NASA Chandra ACIS + NASA/ESA HST",
+    "obs_ids": "ObsIDs 801, 3576 (15 hours, 1999–2004)",
+    "exposure": "15 hr (54 ks)",
+    "constellation": "Eridanus",
+    "coords": "RA 02h 52m 51.9s · Dec −01° 16′ 28″",
+    "distance": "≈300 Mly",
+    "scale": "3.26 arcmin across fossil group halo",
+    "wavelengths": "Chandra X-Ray (Amethyst Blue) + Hubble Optical (Red, Green, White)",
+    "release_date": "2008-02-05",
+    "size": "2048×1976",
+    "note": "Clean 2,048-pixel unannotated Chandra ACIS and Hubble composite of NGC 1132 — a giant isolated elliptical galaxy bathed in a sweeping amethyst halo of hot X-ray gas, the fossil remnant of an entire galaxy group that merged long ago.",
+    "credit": "X-ray: NASA/CXC/Penn State/G. Garmire; Optical: NASA/ESA/STScI/M. West",
+    "source_url": "https://chandra.harvard.edu/photo/2008/ngc1132/",
+    "img": "chandra/img/ch1201_ngc1132_clean_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1201_ngc1132_clean_cxc_thumb.jpg",
+    "aspect": 1.0364,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + HST",
+        "band": "Chandra",
+        "src": "chandra/img/ch1201_ngc1132_clean_cxc.jpg",
+        "color": "#a855f7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1202",
+    "id": "ch1202_grb230906a_clean_cxc",
+    "name": "GRB 230906A — Neutron Star Merger Close-Up (Chandra + IR · 2026)",
+    "short_name": "GRB 230906A · Merger",
+    "target": "GRB 230906A (Binary Neutron Star Merger)",
+    "location": "GRB 230906A",
+    "location_key": "grb-230906a",
+    "category": "Exotic",
+    "tags": [
+      "Exotic",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "NASA Chandra ACIS + Infrared",
+    "obs_ids": "ObsID 26630 (18h 30m, Sep 11, 2023)",
+    "exposure": "18 hr 30 min (66.6 ks)",
+    "constellation": "Pictor",
+    "coords": "RA 05h 19m 01.8s · Dec −47° 52′ 43″",
+    "distance": "≈4.7 Bly (z ≈ 0.453)",
+    "scale": "≈5 arcsec (95,000 ly) field",
+    "wavelengths": "Chandra X-Ray (Sapphire Blue) + Infrared (Warm Rose)",
+    "release_date": "2026-03-10",
+    "size": "864×864",
+    "note": "Clean box-free close-up from NASA Chandra's March 2026 release for GRB 230906A, capturing the glowing sapphire X-ray core forged by a colliding binary neutron star merger 4.7 billion light-years away in Pictor.",
+    "credit": "X-ray: NASA/CXC/Univ. of Bologna/F. Ubertosi",
+    "source_url": "https://chandra.harvard.edu/photo/2026/nsmerger/",
+    "img": "chandra/img/ch1202_grb230906a_clean_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1202_grb230906a_clean_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + IR",
+        "band": "Chandra",
+        "src": "chandra/img/ch1202_grb230906a_clean_cxc.jpg",
+        "color": "#3b82f6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1203",
+    "id": "ch1203_mrk421_blazar_cxc",
+    "name": "Markarian 421 (Mrk 421) — TeV Blazar Beacon (Chandra HRC-LETG)",
+    "short_name": "Mrk 421 · TeV Blazar",
+    "target": "Markarian 421 / Mrk 421 (BL Lacertae Blazar)",
+    "location": "Markarian 421 (Mrk 421)",
+    "location_key": "markarian-421-mrk-421",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Exotic"
+    ],
+    "featured": false,
+    "instrument": "NASA Chandra HRC-LETG",
+    "obs_ids": "ObsIDs 1715, 4148, 4149 (61 hours, 2000–2003)",
+    "exposure": "61 hr total (220 ks)",
+    "constellation": "Ursa Major",
+    "coords": "RA 11h 04m 27.3s · Dec +38° 12′ 32″",
+    "distance": "≈400 Mly (z = 0.030)",
+    "scale": "Relativistic jet aimed nearly down the line of sight",
+    "wavelengths": "Chandra X-Ray Intensity (Sapphire Blue)",
+    "release_date": "2005-02-02",
+    "size": "576×576",
+    "note": "Real Chandra HRC-LETG X-ray image of Markarian 421, one of the brightest and closest blazars in the sky — used by Chandra across 61 hours of observations as a cosmic backlight to reveal tenuous missing baryonic gas threads spanning the intergalactic web.",
+    "credit": "NASA/SAO/CXC/F. Nicastro et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2005/mkn421/",
+    "img": "chandra/img/ch1203_mrk421_blazar_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1203_mrk421_blazar_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra HRC",
+        "band": "Chandra",
+        "src": "chandra/img/ch1203_mrk421_blazar_cxc.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1204",
+    "id": "ch1204_ngc4639_seyfert",
+    "name": "NGC 4639 — Barred Seyfert 1.8 Spiral & SMBH (HST · X-Ray AGN Target)",
+    "short_name": "NGC 4639 · Seyfert 1.8",
+    "target": "NGC 4639 (Barred Spiral Seyfert 1.8 Galaxy)",
+    "location": "NGC 4639",
+    "location_key": "ngc-4639",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA/ESA Hubble (Chandra/XMM AGN Target)",
+    "obs_ids": "GSFC_20171208_Archive_e000539",
+    "exposure": "1,280×1,340 Optical/NIR Master",
+    "constellation": "Virgo",
+    "coords": "RA 12h 42m 52.4s · Dec +13° 15′ 27″",
+    "distance": "≈70–75 Mly (≈22 Mpc)",
+    "scale": "Virgo Cluster barred spiral with active core",
+    "wavelengths": "Hubble Optical/NIR Portrait (low-luminosity X-ray AGN target)",
+    "release_date": "2017-12-08",
+    "size": "1280×1340",
+    "note": "Spotless borderless Hubble portrait of NGC 4639 in the Virgo Cluster — an elegant barred spiral hiding a hungry, actively accreting supermassive black hole (Seyfert 1.8 nucleus) studied in X-rays with Chandra and XMM-Newton.",
+    "credit": "ESA/Hubble & NASA",
+    "source_url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000539",
+    "img": "chandra/img/ch1204_ngc4639_seyfert.jpg",
+    "thumb": "chandra/thumbs/ch1204_ngc4639_seyfert_thumb.jpg",
+    "aspect": 0.9552,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "HST · AGN Target",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1204_ngc4639_seyfert.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1205",
+    "id": "ch1205_ngc5793_seyfert",
+    "name": "NGC 5793 — Seyfert 2 Megamaser Active Galaxy (HST · X-Ray Target)",
+    "short_name": "NGC 5793 · Seyfert 2",
+    "target": "NGC 5793 (Seyfert 2 Spiral & Water Megamaser)",
+    "location": "NGC 5793",
+    "location_key": "ngc-5793",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA/ESA Hubble (X-Ray AGN Target)",
+    "obs_ids": "GSFC_20171208_Archive_e001172",
+    "exposure": "1,280×643 Optical/NIR Master",
+    "constellation": "Libra",
+    "coords": "RA 14h 59m 24.8s · Dec −16° 41′ 37″",
+    "distance": "≈150 Mly (≈46 Mpc)",
+    "scale": "Obscured dust lane bisecting blazing Seyfert core",
+    "wavelengths": "Hubble Optical/NIR Portrait (obscured X-ray Seyfert 2 target)",
+    "release_date": "2017-12-08",
+    "size": "1280×643",
+    "note": "Cinematic Hubble portrait of NGC 5793, a Seyfert 2 active spiral carved by a sweeping dark dust lane that hides a luminous, gas-fed supermassive black hole driving intense nuclear X-ray and water megamaser emission.",
+    "credit": "ESA/Hubble & NASA",
+    "source_url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001172",
+    "img": "chandra/img/ch1205_ngc5793_seyfert.jpg",
+    "thumb": "chandra/thumbs/ch1205_ngc5793_seyfert_thumb.jpg",
+    "aspect": 1.9907,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "HST · Seyfert 2",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1205_ngc5793_seyfert.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

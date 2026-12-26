@@ -106764,5 +106764,207 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1214",
+    "id": "ch1214_sdss_j1126_cxo",
+    "name": "SDSS J1126+2944 — Star-Deprived Black Hole Merger (Chandra + Hubble)",
+    "short_name": "J1126+2944 · Merger",
+    "target": "SDSS J1126+2944 (Post-Merger Dual SMBH System)",
+    "location": "SDSS J1126+2944",
+    "location_key": "sdss-j1126-2944",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS + Hubble Space Telescope",
+    "obs_ids": "2016 Release (Comerford et al.)",
+    "exposure": "3,600×3,600 Native CXC Master",
+    "constellation": "Leo",
+    "coords": "RA 11h 26m 00s · Dec +29° 44′ 00″",
+    "distance": "≈1 billion ly (z ≈ 0.08)",
+    "scale": "Two colliding galaxies hosting a pair of supermassive black holes",
+    "wavelengths": "Chandra X-ray (Pink/Magenta) + Hubble Optical (Blue/White)",
+    "release_date": "2016-01-06",
+    "size": "2048×2048",
+    "note": "Real Chandra X-ray Observatory and Hubble Space Telescope composite of SDSS J1126+2944, a galactic merger in Leo whose dual nuclei reveal an unusually star-deprived supermassive black hole possibly stripped of its surrounding stellar sphere during the collision.",
+    "credit": "X-ray: NASA/CXC/Univ of Colorado/J. Comerford et al.; Optical: NASA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2016/j1126/",
+    "img": "chandra/img/ch1214_sdss_j1126_cxo.jpg",
+    "thumb": "chandra/thumbs/ch1214_sdss_j1126_cxo_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + Hubble",
+        "band": "X-ray + Opt",
+        "src": "chandra/img/ch1214_sdss_j1126_cxo.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1215",
+    "id": "ch1215_xte_j1118_letg_cxo",
+    "name": "XTE J1118+480 — Halo Black Hole Diffraction Cross (Chandra LETG/ACIS)",
+    "short_name": "XTE J1118+480 · LETG",
+    "target": "XTE J1118+480 / KV Ursae Majoris (Low-Mass Black Hole X-Ray Binary)",
+    "location": "XTE J1118+480 (KV UMa)",
+    "location_key": "xte-j1118-480",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-S / LETG",
+    "obs_ids": "1701 (Apr 18, 2000)",
+    "exposure": "27 ks LETG/ACIS-S Grating Master",
+    "constellation": "Ursa Major",
+    "coords": "RA 11h 18m 10.8s · Dec +48° 02′ 12.3″",
+    "distance": "≈5,000 ly (≈1.5 kpc)",
+    "scale": "Low-energy transmission grating spectrum cross of an active microquasar",
+    "wavelengths": "Chandra X-ray LETG Dispersed Spectrum (0.2–8.0 keV)",
+    "release_date": "2001-05-07",
+    "size": "2048×1604",
+    "note": "Iconic lossless Chandra ACIS-S/LETG observation of the Galactic halo black hole binary XTE J1118+480 (KV Ursae Majoris). Passing its intense outburst X-rays through Chandra's Low Energy Transmission Grating fans the point source into a vivid emerald-violet diffraction cross that pinpointed the inner edge of the accretion disk.",
+    "credit": "NASA/CXC/MIT/J. McClintock et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/xtej1118/",
+    "img": "chandra/img/ch1215_xte_j1118_letg_cxo.jpg",
+    "thumb": "chandra/thumbs/ch1215_xte_j1118_letg_cxo_thumb.jpg",
+    "aspect": 1.2768,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra LETG X-Ray",
+        "band": "X-ray Grating",
+        "src": "chandra/img/ch1215_xte_j1118_letg_cxo.jpg",
+        "color": "#a855f7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1216",
+    "id": "ch1216_psr_b0355_cxo",
+    "name": "PSR B0355+54 — Pulsar Wind Mushroom Tail (Chandra + Spitzer)",
+    "short_name": "PSR B0355+54 · PWN",
+    "target": "PSR B0355+54 / PSR J0358+5413 (Pulsar Wind Nebula)",
+    "location": "PSR B0355+54",
+    "location_key": "psr-b0355-54",
+    "category": "Pulsars",
+    "tags": [
+      "Pulsars",
+      "Exotic",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS + Spitzer IRAC",
+    "obs_ids": "2017 Release (Klingler et al.)",
+    "exposure": "395 ks Deep Chandra ACIS",
+    "constellation": "Camelopardalis",
+    "coords": "RA 03h 58m 53.7s · Dec +54° 13′ 13.7″",
+    "distance": "≈3,400–3,600 ly (≈1.04–1.1 kpc)",
+    "scale": "Comet-like X-ray pulsar wind nebula with ~2 pc trailing tail",
+    "wavelengths": "Chandra X-ray (Blue/Purple/Pink) + Spitzer Infrared (White)",
+    "release_date": "2017-01-18",
+    "size": "1540×1035",
+    "note": "Deep 395-kilosecond Chandra X-ray and Spitzer infrared composite of PSR B0355+54 in Camelopardalis — a middle-aged supersonic pulsar carving a glowing mushroom-shaped wind nebula and a long twisted plasma tail as it plows through the interstellar medium. Border labels were cleanly trimmed outside the nebula glow.",
+    "credit": "X-ray: NASA/CXC/GWU/N. Klingler et al.; Infrared: NASA/JPL-Caltech",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PSR_B0355%2B54_by_Chandra_and_Spitzer.jpg",
+    "img": "chandra/img/ch1216_psr_b0355_cxo.jpg",
+    "thumb": "chandra/thumbs/ch1216_psr_b0355_cxo_thumb.jpg",
+    "aspect": 1.4879,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + Spitzer",
+        "band": "X-ray + IR",
+        "src": "chandra/img/ch1216_psr_b0355_cxo.jpg",
+        "color": "#c084fc",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1217",
+    "id": "ch1217_w40_cluster_cxo",
+    "name": "W40 — Hidden Young Stellar Cluster (Chandra ACIS-I)",
+    "short_name": "W40 · Young Cluster",
+    "target": "W40 / Westerhout 40 (H II Region Young Stellar Cluster)",
+    "location": "W40 (Sh2-64)",
+    "location_key": "w40-sh2-64",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-I",
+    "obs_ids": "7420",
+    "exposure": "Chandra ACIS-I (0.5–8.0 keV)",
+    "constellation": "Serpens",
+    "coords": "RA 18h 31m 22.5s · Dec −02° 04′ 21.7″",
+    "distance": "≈1,400–1,950 ly (430–600 pc)",
+    "scale": "Dense core of X-ray-bright protostars piercing molecular dust",
+    "wavelengths": "Chandra X-ray ACIS-I (0.5–8.0 keV, sapphire false-color)",
+    "release_date": "2015-02-15",
+    "size": "569×573",
+    "note": "Real Chandra ACIS-I observation (0.5–8.0 keV) peering straight through the obscuring dust of the W40 (Sh2-64) star-forming complex in Serpens to expose a jewel-like cluster of young X-ray-flaring pre-main-sequence stars.",
+    "credit": "NASA/CXC/Chandra Data Archive",
+    "source_url": "https://commons.wikimedia.org/wiki/File:A_Chandra_image_of_the_W40_star-forming_region.jpg",
+    "img": "chandra/img/ch1217_w40_cluster_cxo.jpg",
+    "thumb": "chandra/thumbs/ch1217_w40_cluster_cxo_thumb.jpg",
+    "aspect": 0.993,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS X-Ray",
+        "band": "0.5–8.0 keV",
+        "src": "chandra/img/ch1217_w40_cluster_cxo.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

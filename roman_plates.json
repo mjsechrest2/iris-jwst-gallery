@@ -22458,7 +22458,7 @@
     "plate": "R-1182"
   },
   {
-    "slug": "roman_asdf_1089_056m46x55y28_inclined_golden_ivory_s0_1200",
+    "slug": "r-1183-pid1089-056m46x54y30_c2",
     "name": "Horologium Golden Barred Spiral",
     "category": "Barred Spiral",
     "instrument": "Roman WFI",
@@ -22471,13 +22471,13 @@
     "note": "Warm golden inclined barred spiral galaxy centered in an obsidian 5-band Roman WFI deep field (PID 1089, 056m46x54y30).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v05037001002001_056m46x54y30_f158_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
-    "size": "1200\u00d71200",
+    "size": "22.0 KB",
     "img": "images/roman/roman_0001_056m46x54y30_c2.jpg",
     "thumb": "thumbs/roman/roman_0001_056m46x54y30_c2_thumb.jpg",
-    "plate": "R-1182"
+    "plate": "R-1183"
   },
   {
-    "slug": "roman_asdf_1089_056m46x55y28_inclined_golden_ivory_s0_1200",
+    "slug": "r-1184-pid1089-056m46x55y27_c1",
     "name": "Horologium Golden Grand-Design Spiral",
     "category": "Grand-Design Spiral",
     "instrument": "Roman WFI",
@@ -22490,13 +22490,13 @@
     "note": "Luminous golden-ivory grand-design spiral with crisp resolved arms amid background galaxies (PID 1089, 056m46x55y27).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v05037001002001_056m46x55y27_f158_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
-    "size": "1200\u00d71200",
+    "size": "31.0 KB",
     "img": "images/roman/roman_0002_056m46x55y27_c1.jpg",
     "thumb": "thumbs/roman/roman_0002_056m46x55y27_c1_thumb.jpg",
-    "plate": "R-1182"
+    "plate": "R-1184"
   },
   {
-    "slug": "roman_asdf_1089_056m46x55y28_inclined_golden_ivory_s0_1200",
+    "slug": "r-1185-pid1089-056m46x55y27_c2",
     "name": "Horologium Elliptical & Companion Pair",
     "category": "Interacting Pair",
     "instrument": "Roman WFI",
@@ -22509,13 +22509,13 @@
     "note": "Bright golden elliptical galaxy paired with an asymmetric companion just west in a clean deep field (PID 1089, 056m46x55y27).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v05037001002001_056m46x55y27_f158_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
-    "size": "1200\u00d71200",
+    "size": "30.1 KB",
     "img": "images/roman/roman_0003_056m46x55y27_c2.jpg",
     "thumb": "thumbs/roman/roman_0003_056m46x55y27_c2_thumb.jpg",
-    "plate": "R-1182"
+    "plate": "R-1185"
   },
   {
-    "slug": "roman_asdf_1089_056m46x55y28_inclined_golden_ivory_s0_1200",
+    "slug": "r-1186-pid1089-056m46x55y27_c3",
     "name": "Horologium Compact Spiral Trio",
     "category": "Galaxy Group",
     "instrument": "Roman WFI",
@@ -22528,13 +22528,13 @@
     "note": "Tightly grouped trio of resolved spirals \u2014 golden face-on, silver-blue edge-on, and faint southern companion (PID 1089, 056m46x55y27).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v05037001002001_056m46x55y27_f158_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
-    "size": "1200\u00d71200",
+    "size": "27.8 KB",
     "img": "images/roman/roman_0004_056m46x55y27_c3.jpg",
     "thumb": "thumbs/roman/roman_0004_056m46x55y27_c3_thumb.jpg",
-    "plate": "R-1182"
+    "plate": "R-1186"
   },
   {
-    "slug": "roman_asdf_1089_056m46x55y28_inclined_golden_ivory_s0_1200",
+    "slug": "r-1187-pid1089-056m46x55y31_c1",
     "name": "Horologium Golden-Ivory Inclined Spiral",
     "category": "Spiral Galaxy",
     "instrument": "Roman WFI",
@@ -22547,13 +22547,13 @@
     "note": "Large luminous inclined spiral galaxy with smooth ivory-gold disk and faint outer halo in deep field (PID 1089, 056m46x55y31).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v05037001002001_056m46x55y31_f158_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
-    "size": "1200\u00d71200",
+    "size": "27.0 KB",
     "img": "images/roman/roman_0005_056m46x55y31_c1.jpg",
     "thumb": "thumbs/roman/roman_0005_056m46x55y31_c1_thumb.jpg",
-    "plate": "R-1182"
+    "plate": "R-1187"
   },
   {
-    "slug": "roman_asdf_1089_056m46x55y28_inclined_golden_ivory_s0_1200",
+    "slug": "r-1188-pid1089-056m46x55y31_c2",
     "name": "Horologium Merging Pair & Field Group",
     "category": "Interacting Group",
     "instrument": "Roman WFI",
@@ -22566,9 +22566,9 @@
     "note": "Close golden merging galaxy pair surrounded by a compact field of amber-gold background galaxies (PID 1089, 056m46x55y31).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v05037001002001_056m46x55y31_f158_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
-    "size": "1200\u00d71200",
+    "size": "23.6 KB",
     "img": "images/roman/roman_0006_056m46x55y31_c2.jpg",
     "thumb": "thumbs/roman/roman_0006_056m46x55y31_c2_thumb.jpg",
-    "plate": "R-1182"
+    "plate": "R-1188"
   }
 ]

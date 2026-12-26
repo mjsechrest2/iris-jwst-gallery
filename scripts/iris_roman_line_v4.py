@@ -382,11 +382,24 @@ def master_rgb_v4(bands, sigmas, prof_name):
     cg = np.clip(cm + sat * (cg - cm), 0.0, 2.4)
     cb = np.clip(cm + sat * (cb - cm), 0.0, 2.4)
 
+    # v4.1 Star-core chroma-safe highlight desaturation (eliminates hollow blue/red/magenta pinhole cores)
+    t_core = np.clip((Ln - 0.68) / 0.28, 0.0, 1.0)
+    w_white = t_core * t_core * (3.0 - 2.0 * t_core)
+    raw_mx = np.maximum.reduce([cr, cg, cb])
+    raw_mn = np.minimum.reduce([cr, cg, cb])
+    imbal = np.clip((raw_mx - raw_mn) / np.maximum(raw_mx, 1e-6), 0.0, 1.0)
+    ring_fix = np.clip((Ln - 0.52) / 0.28, 0.0, 1.0) * np.clip((imbal - 0.55) / 0.35, 0.0, 1.0)
+    w_desat = np.maximum(w_white, 0.88 * ndimage.gaussian_filter(ring_fix, sigma=1.2))
+    w_desat = np.clip(w_desat, 0.0, 0.96)
+    cr = cr * (1.0 - w_desat) + 1.0 * w_desat
+    cg = cg * (1.0 - w_desat) + 1.0 * w_desat
+    cb = cb * (1.0 - w_desat) + 1.0 * w_desat
+
     orr, og, ob = Ln * cr, Ln * cg, Ln * cb
     mx = np.maximum.reduce([orr, og, ob])
-    over = mx > 1.0
+    over = mx > 0.985
     if np.any(over):
-        sc = 1.0 / np.maximum(mx, 1e-6)
+        sc = 0.985 / np.maximum(mx, 1e-6)
         orr = np.where(over, orr * sc, orr)
         og = np.where(over, og * sc, og)
         ob = np.where(over, ob * sc, ob)

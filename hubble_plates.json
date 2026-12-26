@@ -1834,5 +1834,41 @@
     "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the rare isolated dwarf irregular galaxy ESO 486-G021 in Lepus (observed 2013-09-07). Tens of thousands of individually resolved stars blaze across a soft golden-silver spheroid flanked by sparkling cyan OB associations and emerald H II knots against deep midnight sky; clean trimmed crop with zero wedges or chip gaps.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_06_wfc3_uvis_f555w_icdm06_drc.fits"
+  },
+  {
+    "plate": "H-103",
+    "slug": "hubble_103_ngc1433",
+    "name": "NGC 1433 (Double-Ringed Barred Spiral)",
+    "category": "Barred Ring Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Horologium",
+    "distance": "~46 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,088 s total (962 / 1,140 / 986 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_103_ngc1433.jpg?v=20261226ha104",
+    "thumb": "thumbs/hubble/hubble_103_ngc1433.jpg?v=20261226ha104",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the double-ringed barred spiral galaxy NGC 1433 in Horologium (observed 2013-09-10). A tightly wound sapphire-and-ivory nuclear starburst ring blazes inside dark bronze spiral dust filaments sweeping outward into obsidian sky; 99.962% valid 2600×2600 crop (lightly trimmed) with zero chip gaps or streaks.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_10_wfc3_uvis_f555w_icdm10_drc.fits"
+  },
+  {
+    "plate": "H-104",
+    "slug": "hubble_104_ngc3344",
+    "name": "NGC 3344 (Lesser Whirlpool Grand-Design Spiral)",
+    "category": "Grand-Design Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Leo Minor",
+    "distance": "~20 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,070 s total (956 / 1,134 / 980 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_104_ngc3344.jpg?v=20261226ha104",
+    "thumb": "thumbs/hubble/hubble_104_ngc3344.jpg?v=20261226ha104",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the face-on grand-design spiral NGC 3344 in Leo Minor (observed 2014-03-02). Concentric sapphire-blue arms speckled with young star clusters and carved bronze dust lanes swirl cleanly around a radiant pearl-gold core against velvet black sky; 99.785% valid 2800×2800 crop with zero wedges or chip gaps.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_22_wfc3_uvis_f555w_icdm22_drc.fits"
   }
 ]

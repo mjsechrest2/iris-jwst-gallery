@@ -108143,5 +108143,600 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1122",
+    "id": "ch1122_rosat_all_sky_rass",
+    "name": "ROSAT All-Sky X-Ray Survey — Classic 1990s Full-Sky Map",
+    "short_name": "ROSAT · All-Sky RASS",
+    "target": "Entire X-Ray Sky (ROSAT RASS)",
+    "location": "ROSAT All-Sky Survey (RASS)",
+    "location_key": "rosat-all-sky-rass",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Galactic Core"
+    ],
+    "featured": true,
+    "instrument": "DLR/NASA/UK ROSAT PSPC",
+    "obs_ids": "ROSAT All-Sky Survey (1990–1991)",
+    "exposure": "Full-Sky Aitoff (720×360)",
+    "constellation": "All-Sky (Galactic Coordinates)",
+    "coords": "Galactic l = 0° · b = 0° (Full-Sky Projection)",
+    "distance": "Local to z > 1",
+    "scale": "360° × 180° classic X-ray sky",
+    "wavelengths": "ROSAT PSPC 0.1–2.4 keV (Red Soft · Green Med · Blue Hard)",
+    "release_date": "2000-09-04",
+    "size": "720×360",
+    "note": "Mastered from the historic 1990–1991 ROSAT All-Sky Survey that preceded eROSITA by thirty years, painting the Milky Way's hot bubbles, Cygnus superbubble, and Vela remnant across the entire celestial sphere in glowing crimson, emerald, and sapphire.",
+    "credit": "MPE/ROSAT/S. Snowden et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/Images/objects/heapow/large_scale_structure/rass.jpg",
+    "img": "chandra/img/ch1122_rosat_all_sky_rass.jpg",
+    "thumb": "chandra/thumbs/ch1122_rosat_all_sky_rass_thumb.jpg",
+    "aspect": 2.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT RASS",
+        "band": "ROSAT 0.1–2.4 keV",
+        "src": "chandra/img/ch1122_rosat_all_sky_rass.jpg",
+        "color": "#10b981",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1123",
+    "id": "ch1123_ngc2516_rosat",
+    "name": "NGC 2516 — Southern Beehive Open Cluster (ROSAT PSPC)",
+    "short_name": "NGC 2516 · ROSAT",
+    "target": "NGC 2516 (Young Open Star Cluster)",
+    "location": "NGC 2516 (Southern Beehive)",
+    "location_key": "ngc-2516",
+    "category": "Stars",
+    "tags": [
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "ROSAT PSPC + Optical",
+    "obs_ids": "HEAPOW 1999 (T. Preibisch)",
+    "exposure": "Side-by-Side Pair (728×354)",
+    "constellation": "Carina",
+    "coords": "RA 07h 58m 04s · Dec −60° 45′ 12″",
+    "distance": "≈1,300–1,330 ly",
+    "scale": "X-ray (left) · Optical (right)",
+    "wavelengths": "ROSAT PSPC True-Color X-Ray + Optical Starfield",
+    "release_date": "1999-12-13",
+    "size": "728×354",
+    "note": "Mastered from NASA HEASARC's classic 1999 pairing comparing a true-color ROSAT PSPC X-ray portrait (left) with optical light (right) of the sparkling young Southern Beehive open star cluster NGC 2516.",
+    "credit": "Thomas Preibisch / MPE / ROSAT",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/stars/ngc2516_pspc.html",
+    "img": "chandra/img/ch1123_ngc2516_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1123_ngc2516_rosat_thumb.jpg",
+    "aspect": 2.0565,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT + Opt",
+        "band": "ROSAT PSPC",
+        "src": "chandra/img/ch1123_ngc2516_rosat.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1124",
+    "id": "ch1124_hyakutake_rosat",
+    "name": "Comet Hyakutake — First X-Ray Comet Ever Detected (ROSAT HRI · 1996)",
+    "short_name": "Hyakutake · 1st X Comet",
+    "target": "Comet Hyakutake (C/1996 B2)",
+    "location": "Comet Hyakutake (C/1996 B2)",
+    "location_key": "comet-hyakutake",
+    "category": "Solar System",
+    "tags": [
+      "Solar System"
+    ],
+    "featured": true,
+    "instrument": "ROSAT HRI",
+    "obs_ids": "March 27, 1996 (Historic Discovery)",
+    "exposure": "ROSAT HRI (634×633)",
+    "constellation": "Ursa Major (at discovery)",
+    "coords": "Dynamic Orbit (0.10 AU close pass, Mar 1996)",
+    "distance": "0.10 AU (15 million km at pass)",
+    "scale": "Crescent solar-wind charge-exchange bow",
+    "wavelengths": "ROSAT HRI Soft X-Ray (Amber/Gold)",
+    "release_date": "2000-07-03",
+    "size": "634×633",
+    "note": "One of the biggest surprises in Solar System history: ROSAT's March 27, 1996 portrait of Comet Hyakutake revealed the very first X-ray glowing crescent ever detected around an icy comet, lit up by solar-wind charge exchange.",
+    "credit": "C. Lisse, M. Mumma (GSFC); K. Dennerl, J. Schmitt, J. Englhauser (MPE)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/solar_system/hyakutake_xray.html",
+    "img": "chandra/img/ch1124_hyakutake_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1124_hyakutake_rosat_thumb.jpg",
+    "aspect": 1.0016,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT HRI",
+        "band": "ROSAT 1996",
+        "src": "chandra/img/ch1124_hyakutake_rosat.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1125",
+    "id": "ch1125_sh2_308_xmm",
+    "name": "Sh2-308 (Dolphin Nebula) — Wolf-Rayet Bubble (ESA XMM-Newton + Optical)",
+    "short_name": "Sh2-308 · Dolphin XMM",
+    "target": "Sh2-308 / Sharpless 308 (WR 6 Bubble)",
+    "location": "Sh2-308 (Dolphin Nebula)",
+    "location_key": "sh2-308-dolphin",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + Optical",
+    "obs_ids": "HEAPOW 2004 (Y.-H. Chu & R. A. Gruendl)",
+    "exposure": "Side-by-Side Pair (750×408)",
+    "constellation": "Canis Major",
+    "coords": "RA 06h 54m 13s · Dec −23° 55′ 42″",
+    "distance": "≈4,530 ly (1.39 kpc)",
+    "scale": "60-ly Wolf-Rayet wind bubble",
+    "wavelengths": "ESA XMM-Newton X-Ray (Amber, Left) + Optical (Sapphire/Emerald, Right)",
+    "release_date": "2004-09-20",
+    "size": "750×408",
+    "note": "Mastered from NASA HEASARC's XMM-Newton pairing showcasing blazing amber million-degree plasma filling the vast sapphire-and-emerald shell of Sh2-308 (the Dolphin Nebula), inflated by the fierce wind of Wolf-Rayet star WR 6.",
+    "credit": "Y.-H. Chu, R. A. Gruendl & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/nebulae/s308_xmm.html",
+    "img": "chandra/img/ch1125_sh2_308_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1125_sh2_308_xmm_thumb.jpg",
+    "aspect": 1.8382,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + Optical",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1125_sh2_308_xmm.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1126",
+    "id": "ch1126_hcg16_xmm",
+    "name": "HCG 16 — Interacting Compact Group (ESA XMM-Newton First Light)",
+    "short_name": "HCG 16 · XMM First",
+    "target": "Hickson Compact Group 16 (NGC 833–839)",
+    "location": "HCG 16 (Hickson Compact Group 16)",
+    "location_key": "hcg-16",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC-pn",
+    "obs_ids": "Jan 30, 2000 (First-Light Showcase)",
+    "exposure": "Clean Cropped Mosaic (0.5–10 keV)",
+    "constellation": "Cetus",
+    "coords": "RA 02h 09m 33s · Dec −10° 09′ 14″",
+    "distance": "≈110–170 Mly",
+    "scale": "Tight quartet of starburst/AGN spirals",
+    "wavelengths": "ESA XMM-Newton EPIC-pn 0.5–10.0 keV True-Color",
+    "release_date": "2000-03-06",
+    "size": "479×370",
+    "note": "Trimmed cleanly from ESA XMM-Newton's historic January 2000 first-light showcase, capturing blazing golden-magenta cores across the densely packed interacting galaxies of Hickson Compact Group 16 in Cetus.",
+    "credit": "ESA/XMM-Newton/EPIC-pn Team",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/hcg16_xmm.html",
+    "img": "chandra/img/ch1126_hcg16_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1126_hcg16_xmm_thumb.jpg",
+    "aspect": 1.2946,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM First-Light",
+        "band": "EPIC-pn",
+        "src": "chandra/img/ch1126_hcg16_xmm.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1127",
+    "id": "ch1127_3c66b_xmm",
+    "name": "3C 66B — Radio-Jet X-Ray Cavities (ESA XMM-Newton + Radio)",
+    "short_name": "3C 66B · XMM Jet",
+    "target": "3C 66B (FRI Radio Galaxy)",
+    "location": "3C 66B",
+    "location_key": "3c-66b",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + Radio Contours",
+    "obs_ids": "HEAPOW 2004 (Croston et al.)",
+    "exposure": "Clean Cropped Map (0.5–5 keV)",
+    "constellation": "Andromeda",
+    "coords": "RA 02h 23m 11.4s · Dec +42° 59′ 31″",
+    "distance": "≈241 Mly (z ≈ 0.021)",
+    "scale": "Relativistic jets heating cluster gas",
+    "wavelengths": "ESA XMM-Newton X-Ray (Molten Amber/Crimson) + Hardcastle Radio Contours",
+    "release_date": "2004-10-25",
+    "size": "628×527",
+    "note": "Trimmed cleanly to remove axes, this XMM-Newton observation overlays radio contours onto molten-amber hot gas surrounding giant elliptical 3C 66B, showing twin black-hole jets physically blasting and heating the surrounding intergalactic plasma.",
+    "credit": "X-ray: J. H. Croston (Univ. Bristol) & ESA/XMM-Newton; Radio: Hardcastle et al. (1996)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/active_galaxies/3C66b_xmm.html",
+    "img": "chandra/img/ch1127_3c66b_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1127_3c66b_xmm_thumb.jpg",
+    "aspect": 1.1917,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + Radio",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1127_3c66b_xmm.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1128",
+    "id": "ch1128_abell1644_xmm",
+    "name": "Abell 1644 — Sloshing Cluster Gas & Thermal Map (ESA XMM-Newton)",
+    "short_name": "Abell 1644 · Sloshing",
+    "target": "Abell 1644 (Bimodal Galaxy Cluster)",
+    "location": "Abell 1644",
+    "location_key": "abell-1644",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW 2004 (T. Reiprich)",
+    "exposure": "Side-by-Side Temp & Flux (828×340)",
+    "constellation": "Hydra / Centaurus",
+    "coords": "RA 12h 57m · Dec −17° 24′",
+    "distance": "≈415 Mly (z ≈ 0.0471)",
+    "scale": "Thermal strip (left) · X-ray spiral (right)",
+    "wavelengths": "ESA XMM-Newton Temperature (Left) & Crimson Brightness (Right)",
+    "release_date": "2004-06-14",
+    "size": "828×340",
+    "note": "Mastered from NASA HEASARC's twin XMM-Newton visualization of bimodal cluster Abell 1644, pairing a vivid cold-front temperature map (left) with a glowing crimson brightness portrait of sloshing intracluster gas (right).",
+    "credit": "T. Reiprich (Univ. Virginia & Bonn Univ.) & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/a1644_xmm.html",
+    "img": "chandra/img/ch1128_abell1644_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1128_abell1644_xmm_thumb.jpg",
+    "aspect": 2.4353,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Temp + Flux",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1128_abell1644_xmm.jpg",
+        "color": "#ef4444",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1129",
+    "id": "ch1129_integral_511kev",
+    "name": "Milky Way Antimatter Cloud — 511 keV Annihilation (ESA INTEGRAL)",
+    "short_name": "INTEGRAL · 511 keV",
+    "target": "Galactic Bulge Electron-Positron Glow",
+    "location": "Milky Way 511 keV Antimatter Cloud",
+    "location_key": "integral-511kev-cloud",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA INTEGRAL SPI",
+    "obs_ids": "HEAPOW 2004 (Knödlseder & SPI Team)",
+    "exposure": "Full-Sky Aitoff (750×531)",
+    "constellation": "Sagittarius / All-Sky",
+    "coords": "Galactic l = 0° · b = 0° (Full-Sky)",
+    "distance": "≈26,000 ly to center",
+    "scale": "Symmetric 511 keV antimatter glow",
+    "wavelengths": "ESA INTEGRAL SPI 511 keV Gamma/Hard-X Annihilation Line",
+    "release_date": "2004-04-05",
+    "size": "750×531",
+    "note": "Mastered from ESA INTEGRAL's landmark SPI map capturing the eerie glowing 511 keV positron-electron annihilation cloud blazing right across the Milky Way's central bulge — millions of tons of antimatter vanishing every second.",
+    "credit": "J. Knödlseder (CESR) & INTEGRAL SPI Team / ESA",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/511_integral.html",
+    "img": "chandra/img/ch1129_integral_511kev.jpg",
+    "thumb": "chandra/thumbs/ch1129_integral_511kev_thumb.jpg",
+    "aspect": 1.4124,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "511 keV Bulge",
+        "band": "INTEGRAL SPI",
+        "src": "chandra/img/ch1129_integral_511kev.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1130",
+    "id": "ch1130_cta1_pulsar_cxc",
+    "name": "CTA 1 Pulsar — Curved Relativistic Jet & Bow Shock (Chandra)",
+    "short_name": "CTA 1 · Pulsar Jet",
+    "target": "CTA 1 Pulsar / SNR G119.5+10.2",
+    "location": "CTA 1 (G119.5+10.2)",
+    "location_key": "cta-1-snr",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS",
+    "obs_ids": "HEAPOW 2004 (J. P. Halpern et al.)",
+    "exposure": "650×650 Pure X-Ray",
+    "constellation": "Cepheus",
+    "coords": "RA 00h 06m 36s · Dec +72° 47′ 00″",
+    "distance": "≈4,600 ly (1.4 kpc)",
+    "scale": "Curving X-ray pulsar wind jet",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amber/Gold)",
+    "release_date": "2004-08-02",
+    "size": "650×650",
+    "note": "Mastered from NASA HEASARC's Chandra portrait of the newborn pulsar inside supernova remnant CTA 1, revealing a bright glowing head and a curving molten-amber X-ray jet bent backward by its supersonic flight through Cepheus.",
+    "credit": "J. P. Halpern et al. / NASA/CXC",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/compact_objects/cta1_pulsar_chandra.html",
+    "img": "chandra/img/ch1130_cta1_pulsar_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1130_cta1_pulsar_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Curved Pulsar Jet",
+        "band": "ACIS",
+        "src": "chandra/img/ch1130_cta1_pulsar_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1131",
+    "id": "ch1131_ngc891_cxc",
+    "name": "NGC 891 — Edge-On Spiral X-Ray Halo (Chandra + Optical)",
+    "short_name": "NGC 891 · Silver Sliver",
+    "target": "NGC 891 (Edge-On Spiral Galaxy)",
+    "location": "NGC 891 (Silver Sliver)",
+    "location_key": "ngc-891",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS + Optical",
+    "obs_ids": "HEAPOW 2002 (Bregman & Irwin)",
+    "exposure": "Side-by-Side Pair (850×376)",
+    "constellation": "Andromeda",
+    "coords": "RA 02h 22m 33.4s · Dec +42° 20′ 57″",
+    "distance": "≈27–30 Mly",
+    "scale": "Supernova-heated galactic fountain halo",
+    "wavelengths": "Optical w/ X-Ray Contours (Left) + Chandra Sapphire X-Ray (Right)",
+    "release_date": "2002-05-06",
+    "size": "850×376",
+    "note": "Mastered from NASA HEASARC's razor-sharp pairing of Milky Way look-alike NGC 891, tracing billowing electric-sapphire clouds of hot X-ray gas vented far above and below the edge-on dusty spiral disk by relentless supernovae.",
+    "credit": "NASA/CXC/U. Mich./J. Bregman & J. Irwin",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/ngc891_chandra.html",
+    "img": "chandra/img/ch1131_ngc891_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1131_ngc891_cxc_thumb.jpg",
+    "aspect": 2.2606,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Opt + X-Ray Halo",
+        "band": "ACIS",
+        "src": "chandra/img/ch1131_ngc891_cxc.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1132",
+    "id": "ch1132_m61_ngc4303_cxc",
+    "name": "M61 (NGC 4303) — Starburst Spiral Core (Chandra + HST UV)",
+    "short_name": "M61 · Starburst X",
+    "target": "Messier 61 / NGC 4303 (Virgo Spiral)",
+    "location": "M61 (NGC 4303)",
+    "location_key": "m61-ngc-4303",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS + HST UV",
+    "obs_ids": "HEAPOW 2003 (Jiménez-Bailón et al.)",
+    "exposure": "Multi-Panel Zoom (650×689)",
+    "constellation": "Virgo",
+    "coords": "RA 12h 21m 54.9s · Dec +04° 28′ 26″",
+    "distance": "≈52–54 Mly (Virgo Cluster)",
+    "scale": "Circumnuclear starburst ring + AGN",
+    "wavelengths": "Chandra ACIS X-Ray (Amber/Gold) + HST UV",
+    "release_date": "2003-08-25",
+    "size": "650×689",
+    "note": "Mastered from NASA HEASARC's four-panel Chandra + Hubble UV study of Virgo spiral M61 (NGC 4303), zooming deep into the glowing amber circumnuclear starburst ring surrounding its active central black hole.",
+    "credit": "X-ray: E. Jiménez-Bailón et al. (2003 ApJ 593, 127); UV: L. Colina et al. (2002)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/ngc4303_chandra.html",
+    "img": "chandra/img/ch1132_m61_ngc4303_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1132_m61_ngc4303_cxc_thumb.jpg",
+    "aspect": 0.9434,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + HST",
+        "band": "ACIS + UV",
+        "src": "chandra/img/ch1132_m61_ngc4303_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1133",
+    "id": "ch1133_castor_yygem_xmm",
+    "name": "Castor & YY Gem — Sextuple Star X-Ray Twins (ESA XMM-Newton)",
+    "short_name": "Castor · XMM Twins",
+    "target": "Castor (Alpha Gem) & YY Geminorum",
+    "location": "Castor & YY Geminorum",
+    "location_key": "castor-yy-gem",
+    "category": "Stars",
+    "tags": [
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW 2000 (ESA EPIC Team)",
+    "exposure": "649×572 Pure X-Ray",
+    "constellation": "Gemini",
+    "coords": "RA 07h 34m 35.9s · Dec +31° 53′ 18″",
+    "distance": "≈49.2 ly (15.1 pc)",
+    "scale": "Resolved sextuple binary coronas",
+    "wavelengths": "ESA XMM-Newton EPIC Soft X-Ray (Ember/Gold)",
+    "release_date": "2000-06-26",
+    "size": "649×572",
+    "note": "Mastered from ESA XMM-Newton's iconic 2000 portrait resolving the bright sextuple star system Castor (top) and its flaring eclipsing red-dwarf companion pair YY Geminorum (bottom) blazing in hot coronal X-rays just 49 light-years away.",
+    "credit": "ESA/XMM-Newton/EPIC Team",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/stars/castor_xmm.html",
+    "img": "chandra/img/ch1133_castor_yygem_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1133_castor_yygem_xmm_thumb.jpg",
+    "aspect": 1.1346,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "EPIC Coronas",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1133_castor_yygem_xmm.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

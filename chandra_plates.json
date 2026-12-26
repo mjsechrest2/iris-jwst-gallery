@@ -110333,5 +110333,205 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1166",
+    "id": "ch1166_pks1209_rosat",
+    "name": "PKS 1209−51/52 — Bilateral Shell & Neutron Star (ROSAT PSPC)",
+    "short_name": "PKS 1209 · ROSAT SNR",
+    "target": "PKS 1209−51/52 / G296.5+10.0 (incl. 1E 1207.4−5209)",
+    "location": "PKS 1209−51/52 (SNR G296.5+10.0)",
+    "location_key": "pks-1209-51-52",
+    "category": "Supernova Remnants",
+    "tags": [
+      "Supernova Remnants",
+      "Pulsars"
+    ],
+    "featured": true,
+    "instrument": "ROSAT PSPC (0.1–2.4 keV)",
+    "obs_ids": "ROSAT Gallery (snr_pks1209)",
+    "exposure": "0.1–2.4 keV PSPC Soft X-Ray Map",
+    "constellation": "Centaurus",
+    "coords": "RA 12h 09m 40s · Dec −52° 25′ 00″",
+    "distance": "≈4,200–12,700 ly (1.3–3.9 kpc)",
+    "scale": "Bilateral supernova shell & central neutron star",
+    "wavelengths": "ROSAT PSPC Broad-Band X-Ray (0.1–2.4 keV)",
+    "release_date": "1997-08-01",
+    "size": "911×914",
+    "note": "Mastered from the classic ROSAT PSPC archive (with outer coordinate margins trimmed), revealing the luminous golden-amber horseshoe shell of supernova remnant PKS 1209−51/52 (G296.5+10.0) cradling the isolated central neutron star 1E 1207.4−5209.",
+    "credit": "MPE / NASA HEASARC (ROSAT PSPC)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/rosat/gallery/snr_pks1209.html",
+    "img": "chandra/img/ch1166_pks1209_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1166_pks1209_rosat_thumb.jpg",
+    "aspect": 0.9967,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT PSPC",
+        "band": "ROSAT",
+        "src": "chandra/img/ch1166_pks1209_rosat.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1167",
+    "id": "ch1167_north_polar_spur_rosat",
+    "name": "North Polar Spur (Loop I) — Giant Galactic X-Ray Arch (ROSAT PSPC)",
+    "short_name": "North Polar Spur · ROSAT",
+    "target": "North Polar Spur / Loop I Superbubble",
+    "location": "North Polar Spur (Loop I)",
+    "location_key": "north-polar-spur",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "ROSAT PSPC All-Sky Survey Mosaic",
+    "obs_ids": "ROSAT Gallery (misc_nps · R. Egger 4/95)",
+    "exposure": "Multi-Band Soft X-Ray Mosaic (10° bar)",
+    "constellation": "Scorpius / Ophiuchus / Aquila",
+    "coords": "RA ~15h–17h · Dec −30° to +50°",
+    "distance": "≈300–3,000 ly (Galactic superbubble/halo)",
+    "scale": "Colossal sky-spanning X-ray superbubble arch",
+    "wavelengths": "ROSAT PSPC True-Color Soft X-Ray (0.1–2.4 keV)",
+    "release_date": "1995-04-01",
+    "size": "920×924",
+    "note": "Mastered from R. Egger's landmark 1995 ROSAT PSPC true-color mosaic tracing the North Polar Spur (Loop I), a colossal glowing arc of million-degree plasma towering above the Galactic plane.",
+    "credit": "R. Egger / MPE / NASA HEASARC (ROSAT)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/rosat/gallery/misc_nps.html",
+    "img": "chandra/img/ch1167_north_polar_spur_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1167_north_polar_spur_rosat_thumb.jpg",
+    "aspect": 0.9957,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT Mosaic",
+        "band": "ROSAT",
+        "src": "chandra/img/ch1167_north_polar_spur_rosat.jpg",
+        "color": "#ec4899",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1168",
+    "id": "ch1168_comet_levy_rosat",
+    "name": "Comet C/1990 K1 (Levy) — Archival 1991 X-Ray Coma (ROSAT PSPC)",
+    "short_name": "Comet Levy · ROSAT 1991",
+    "target": "Comet C/1990 K1 (Levy)",
+    "location": "Comet C/1990 K1 (Levy)",
+    "location_key": "comet-levy-1990-k1",
+    "category": "Exotic",
+    "tags": [
+      "Exotic",
+      "Solar System"
+    ],
+    "featured": false,
+    "instrument": "ROSAT PSPC (All-Sky Survey)",
+    "obs_ids": "ROSAT Gallery (misc_levy · Jan 10–12, 1991)",
+    "exposure": "Jan 10.8–12.7, 1991 · Soft X-Ray Map",
+    "constellation": "Dynamic (1991 epoch)",
+    "coords": "Moving solar-system ephemeris",
+    "distance": "Perihelion 0.94 AU (Oct 1990)",
+    "scale": "10′ ≈ 600,000 km X-ray coma",
+    "wavelengths": "ROSAT PSPC Soft X-Ray (Blue/White + Optical Contours)",
+    "release_date": "1996-11-01",
+    "size": "910×916",
+    "note": "Mastered from ROSAT's archival 1991 observation of Comet C/1990 K1 (Levy), retroactively uncovered after Hyakutake to prove that solar-wind charge-exchange X-ray glows are a universal signature of active comets.",
+    "credit": "K. Dennerl, J. Englhauser, J. Trümper / MPE / HEASARC",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/rosat/gallery/misc_levy.html",
+    "img": "chandra/img/ch1168_comet_levy_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1168_comet_levy_rosat_thumb.jpg",
+    "aspect": 0.9934,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT Jan 1991",
+        "band": "ROSAT",
+        "src": "chandra/img/ch1168_comet_levy_rosat.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1169",
+    "id": "ch1169_comet_c1990n1_rosat",
+    "name": "Comet C/1990 N1 (Tsuchiya-Kiuchi) — 1990 X-Ray Detection (ROSAT PSPC)",
+    "short_name": "C/1990 N1 · ROSAT 1990",
+    "target": "Comet C/1990 N1 (Tsuchiya-Kiuchi)",
+    "location": "Comet C/1990 N1 (Tsuchiya-Kiuchi)",
+    "location_key": "comet-c1990-n1",
+    "category": "Exotic",
+    "tags": [
+      "Exotic",
+      "Solar System"
+    ],
+    "featured": false,
+    "instrument": "ROSAT PSPC (All-Sky Survey)",
+    "obs_ids": "ROSAT Gallery (misc_cn1 · Nov 18–20, 1990)",
+    "exposure": "Soft X-Ray Survey Detection",
+    "constellation": "Dynamic (1990 epoch)",
+    "coords": "Moving solar-system ephemeris",
+    "distance": "Inner Solar System (Nov 1990 pass)",
+    "scale": "15′ ≈ 700,000 km X-ray halo",
+    "wavelengths": "ROSAT PSPC Soft X-Ray (Amber/Crimson)",
+    "release_date": "1996-11-01",
+    "size": "928×715",
+    "note": "Mastered from ROSAT's archival 1990 all-sky survey detection of Comet C/1990 N1 (Tsuchiya-Kiuchi), highlighting a golden-crimson X-ray coma ignited when heavy solar-wind ions stripped electrons from neutral cometary gas.",
+    "credit": "K. Dennerl, J. Englhauser, J. Trümper / MPE / HEASARC",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/rosat/gallery/misc_cn1.html",
+    "img": "chandra/img/ch1169_comet_c1990n1_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1169_comet_c1990n1_rosat_thumb.jpg",
+    "aspect": 1.2979,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT Nov 1990",
+        "band": "ROSAT",
+        "src": "chandra/img/ch1169_comet_c1990n1_rosat.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

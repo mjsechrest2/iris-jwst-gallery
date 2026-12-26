@@ -1690,5 +1690,23 @@
     "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the warped starburst core of NGC 4490 (the Cocoon Galaxy, observed 2013-10-30). Opalescent lilac-and-ivory star fields are torn open by terracotta-crimson dust canyons, glowing emerald H II starburst knots, and cascades of resolved sapphire supergiants; 99.999% valid 3000×3000 crop with zero chip gaps.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_42_wfc3_uvis_f555w_icdm42_drc.fits"
+  },
+  {
+    "plate": "H-095",
+    "slug": "hubble_95_ngc1614",
+    "name": "NGC 1614 (Arp 186 — Emerald-Heart Tidal Merger)",
+    "category": "UV+Hα Starburst Merger",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-14066",
+    "constellation": "Eridanus",
+    "distance": "~205 Mly",
+    "wavelengths": "F336W (U) · F555W (V) · F665N (Hα)",
+    "exposure": "10,675 s total (6,510 / 1,450 / 2,715 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_95_ngc1614.jpg?v=20261226ha95",
+    "thumb": "thumbs/hubble/hubble_95_ngc1614.jpg?v=20261226ha95",
+    "note": "Ultra-deep 10.7 ks WFC3/UVIS near-UV, optical, and Hα portrait of the luminous infrared merger NGC 1614 (Arp 186) in Eridanus (observed 2015-12-12). A ghostly emerald tidal shroud wraps a molten-scarlet and amber Hα starburst cyclone beside an electric-sapphire UV crescent, launching an upper-right tidal plume studded with ruby-and-violet super-star-clusters; 100.00% valid 2000×2000 crop.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14066)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_02_wfc3_uvis_f336w_icx102_drc.fits"
   }
 ]

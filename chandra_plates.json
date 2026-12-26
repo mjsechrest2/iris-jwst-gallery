@@ -109485,5 +109485,507 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1268",
+    "id": "ch1268_psr_j1400_pwn_cxc",
+    "name": "PSR J1400−6325 — Sapphire Butterfly PWN & Ring (Chandra ACIS HiPS RGB)",
+    "short_name": "J1400−6325 · PWN Ring",
+    "target": "PSR J1400−6325 / SNR G310.6−1.6 (Young Pulsar Wind Nebula & Shell)",
+    "location": "PSR J1400−6325 (G310.6−1.6)",
+    "location_key": "psr-j1400-6325",
+    "category": "Pulsars",
+    "tags": [
+      "Pulsars",
+      "Supernovae",
+      "Nebulae",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "Archival Deep ACIS PWN Exposure",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Centaurus",
+    "coords": "RA 14h 00m 46.0s · Dec −63° 25′ 41″",
+    "distance": "≈22,800 ly (≈7.0 kpc)",
+    "scale": "4.9′ × 4.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official Harvard-Smithsonian CXC HiPS archive revealing PSR J1400−6325 inside supernova remnant G310.6−1.6 in Centaurus — a breathtaking sapphire-cyan butterfly pulsar wind nebula framed inside an almost perfect glowing X-ray ring.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=210.1917&dec=-63.4281&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1268_psr_j1400_pwn_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1268_psr_j1400_pwn_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1268_psr_j1400_pwn_cxc.jpg",
+        "color": "#22d3ee",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1269",
+    "id": "ch1269_g15_snr_cxc",
+    "name": "G15.9+0.2 — Emerald-Sapphire Crescent SNR (Chandra ACIS HiPS RGB)",
+    "short_name": "G15.9+0.2 · SNR",
+    "target": "G15.9+0.2 (Shell Supernova Remnant & CCO)",
+    "location": "G15.9+0.2",
+    "location_key": "g15-9-0-2",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "6289, 10098, 16766",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Serpens",
+    "coords": "RA 18h 18m 52.0s · Dec −15° 02′ 00″",
+    "distance": "≈27,700–35,900 ly (≈8.5–11 kpc)",
+    "scale": "6.6′ × 6.6′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying supernova remnant G15.9+0.2 in Serpens — a ghostly emerald-teal and sapphire crescent shock shell cradling a young Central Compact Object neutron star.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=274.7167&dec=-15.0333&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1269_g15_snr_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1269_g15_snr_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1269_g15_snr_cxc.jpg",
+        "color": "#2dd4bf",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1270",
+    "id": "ch1270_g337_snr_cxc",
+    "name": "G337.2−0.7 — Ejecta-Dominated Emerald SNR (Chandra ACIS HiPS RGB)",
+    "short_name": "G337.2−0.7 · SNR",
+    "target": "G337.2−0.7 (Type Ia Candidate Ejecta-Dominated SNR)",
+    "location": "G337.2−0.7",
+    "location_key": "g337-2-0-7",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Nebulae",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3844",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Ara",
+    "coords": "RA 16h 39m 30.0s · Dec −47° 51′ 00″",
+    "distance": "≈10,000–26,000 ly (≈3–8 kpc)",
+    "scale": "5.9′ × 5.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying supernova remnant G337.2−0.7 in Ara — tangled emerald and sapphire shock-heated knots of metal-rich supernova ejecta glowing softly in obsidian space.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=249.8750&dec=-47.8500&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1270_g337_snr_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1270_g337_snr_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1270_g337_snr_cxc.jpg",
+        "color": "#34d399",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1271",
+    "id": "ch1271_dragonfly_pwn_cxc",
+    "name": "PSR J2021+3651 — Dragonfly Pulsar Wind Nebula (Chandra ACIS HiPS RGB)",
+    "short_name": "Dragonfly · PWN",
+    "target": "PSR J2021+3651 / PWN G75.2+0.1 (Dragonfly Nebula)",
+    "location": "PSR J2021+3651 (Dragonfly)",
+    "location_key": "psr-j2021-3651",
+    "category": "Pulsars",
+    "tags": [
+      "Pulsars",
+      "Nebulae",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "4478 (+ Deep ACIS)",
+    "exposure": "Chandra ACIS Archival PWN Exposure",
+    "constellation": "Cygnus",
+    "coords": "RA 20h 21m 05.4s · Dec +36° 51′ 04″",
+    "distance": "≈5,900 ly (≈1.8 kpc)",
+    "scale": "4.0′ × 4.0′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive zoomed onto PSR J2021+3651 in Cygnus — the Dragonfly Nebula — revealing an electric sapphire-cyan pulsar wind torus and collimated polar jets sweeping out from the spinning neutron star.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=305.2725&dec=36.8511&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1271_dragonfly_pwn_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1271_dragonfly_pwn_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1271_dragonfly_pwn_cxc.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1272",
+    "id": "ch1272_1e1547_magnetar_cxc",
+    "name": "1E 1547.0−5408 — Cobalt Magnetar & Dust Halo (Chandra ACIS HiPS RGB)",
+    "short_name": "1E 1547.0 · Magnetar",
+    "target": "1E 1547.0−5408 / PSR J1550−5418 (Fastest-Spinning Magnetar)",
+    "location": "1E 1547.0−5408 (PSR J1550−5418)",
+    "location_key": "1e-1547-0-5408",
+    "category": "Pulsars",
+    "tags": [
+      "Pulsars",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "10927, 11049, 11050",
+    "exposure": "Combined Outburst ACIS Exposure",
+    "constellation": "Norma",
+    "coords": "RA 15h 50m 54.1s · Dec −54° 18′ 24″",
+    "distance": "≈13,000–29,000 ly (≈4–9 kpc)",
+    "scale": "4.3′ × 4.3′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying 1E 1547.0−5408 in Norma — one of the fastest-spinning magnetars known, blazing cobalt-sapphire inside a luminous interstellar dust-scattering X-ray halo.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=237.7254&dec=-54.3067&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1272_1e1547_magnetar_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1272_1e1547_magnetar_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1272_1e1547_magnetar_cxc.jpg",
+        "color": "#60a5fa",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1273",
+    "id": "ch1273_sgr1806_magnetar_cxc",
+    "name": "SGR 1806−20 — Record Hyper-Magnetar (Chandra ACIS HiPS RGB)",
+    "short_name": "SGR 1806−20 · Magnetar",
+    "target": "SGR 1806−20 (Soft Gamma Repeater Magnetar)",
+    "location": "SGR 1806−20",
+    "location_key": "sgr-1806-20",
+    "category": "Pulsars",
+    "tags": [
+      "Pulsars",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "5459, 5460",
+    "exposure": "Post-Giant-Flare ACIS Exposure",
+    "constellation": "Sagittarius",
+    "coords": "RA 18h 08m 39.4s · Dec −20° 24′ 40″",
+    "distance": "≈28,000–42,000 ly (≈8.7–13 kpc)",
+    "scale": "2.5′ × 2.5′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive centered on SGR 1806−20 in Sagittarius — the extreme magnetar behind the brightest extrasolar flare ever recorded at Earth (December 2004), gleaming pure sapphire in velvet obsidian.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=272.1642&dec=-20.4111&fov=0.08&width=1024&height=1024",
+    "img": "chandra/img/ch1273_sgr1806_magnetar_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1273_sgr1806_magnetar_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1273_sgr1806_magnetar_cxc.jpg",
+        "color": "#3b82f6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1274",
+    "id": "ch1274_rxj1720_cxc",
+    "name": "RX J1720.1+2638 — Aquamarine Sloshing Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "RX J1720.1 · Sloshing",
+    "target": "RX J1720.1+2638 (Cool-Core Sloshing Galaxy Cluster)",
+    "location": "RX J1720.1+2638",
+    "location_key": "rx-j1720-1-2638",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "4361",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Hercules",
+    "coords": "RA 17h 20m 10.0s · Dec +26° 37′ 32″",
+    "distance": "≈2.31 billion ly (z ≈ 0.160)",
+    "scale": "6.0′ × 6.0′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying RX J1720.1+2638 in Hercules — a luminous aquamarine-pearl cool-core cluster over two billion light-years away hosting sharp cold fronts from intracluster gas sloshing.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=260.0417&dec=26.6256&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1274_rxj1720_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1274_rxj1720_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1274_rxj1720_cxc.jpg",
+        "color": "#5eead4",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1275",
+    "id": "ch1275_zwcl2701_cxc",
+    "name": "ZwCl 2701 — Platinum Cool-Core Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "ZwCl 2701 · Cool Core",
+    "target": "ZwCl 2701 (Massive Distant Cool-Core Cluster)",
+    "location": "ZwCl 2701 (Zwicky 2701)",
+    "location_key": "zwcl-2701",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "ACCEPT Cool-Core Archive",
+    "exposure": "Deep Chandra ACIS Exposure",
+    "constellation": "Ursa Major",
+    "coords": "RA 09h 52m 49.1s · Dec +51° 53′ 06″",
+    "distance": "≈3.11 billion ly (z ≈ 0.215)",
+    "scale": "5.8′ × 5.8′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive peering 3.1 billion light-years into ZwCl 2701 in Ursa Major — a radiant platinum-pearl cool-core cluster amid diamond-sharp background X-ray quasars.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=148.2046&dec=51.8850&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1275_zwcl2701_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1275_zwcl2701_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1275_zwcl2701_cxc.jpg",
+        "color": "#e2e8f0",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1276",
+    "id": "ch1276_abell2556_cxc",
+    "name": "Abell 2556 — Copper-Amber Cool-Core Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 2556 · Cool Core",
+    "target": "Abell 2556 (Relaxed Cool-Core Cluster, ACCEPT)",
+    "location": "Abell 2556",
+    "location_key": "abell-2556",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "2226",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Aquarius",
+    "coords": "RA 23h 13m 01.7s · Dec −21° 38′ 06″",
+    "distance": "≈1.1–1.2 billion ly (z ≈ 0.087)",
+    "scale": "6.4′ × 6.4′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying Abell 2556 in Aquarius — a glowing copper-amber cool-core galaxy cluster over a billion light-years away.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=348.2571&dec=-21.6350&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1276_abell2556_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1276_abell2556_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1276_abell2556_cxc.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1277",
+    "id": "ch1277_abell3827_cxc",
+    "name": "Abell 3827 — Cannibal Cluster Dark-Matter Lab (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 3827 · Cannibal",
+    "target": "Abell 3827 (Four-Galaxy Central Merger Cluster)",
+    "location": "Abell 3827 (Cannibal Cluster)",
+    "location_key": "abell-3827",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "7920",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Indus",
+    "coords": "RA 22h 01m 53.5s · Dec −59° 56′ 47″",
+    "distance": "≈1.44 billion ly (z ≈ 0.099)",
+    "scale": "6.9′ × 6.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive showing Abell 3827 in Indus — the famous Cannibal Cluster where four massive elliptical galaxies are actively merging at the core, serving as a benchmark laboratory for dark matter physics.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=330.4729&dec=-59.9464&fov=0.16&width=1024&height=1024",
+    "img": "chandra/img/ch1277_abell3827_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1277_abell3827_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1277_abell3827_cxc.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

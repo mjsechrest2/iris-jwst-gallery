@@ -1726,5 +1726,23 @@
     "note": "Cross-PID WFC3/UVIS WCS composite pairing GO-15649 F275W (2019-11-02) with GO-14066 F555W/F665N (2016-06-12) across the colliding luminous infrared merger Arp 299 (NGC 3690 / IC 694). A molten-scarlet and amber Hα shock ridge tears between electric-sapphire UV starburst knots inside an emerald-jade tidal shroud, framed with its dwarf companion galaxy; 100.00% valid 2200×2200 crop with 10,844 isolated sky CR specks cleaned.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14066, 15649)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_03_wfc3_uvis_f555w_icx103_drc.fits"
+  },
+  {
+    "plate": "H-097",
+    "slug": "hubble_97_ngc3274",
+    "name": "NGC 3274 (Amber & Emerald Dwarf Starburst)",
+    "category": "Resolved Dwarf Starburst",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Leo",
+    "distance": "~21 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,070 s total (956 / 1,134 / 980 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_97_ngc3274.jpg?v=20261226ha97",
+    "thumb": "thumbs/hubble/hubble_97_ngc3274.jpg?v=20261226ha97",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the nearby late-type starburst galaxy NGC 3274 in Leo (observed 2014-02-06). A warm amber-gold core glows beneath emerald H II starburst knots and sapphire-cyan young supergiant arcs, suspended against velvet obsidian sky dotted with crimson background galaxies; 100.000% valid 3200×3200 crop with zero chip gaps.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_39_wfc3_uvis_f555w_icdm39_drc.fits"
   }
 ]

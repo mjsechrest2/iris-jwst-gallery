@@ -1312,5 +1312,23 @@
     "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS portrait of M100, the flagship grand-design spiral of the Virgo Cluster. A dazzling blue-white circumnuclear starburst ring hugs the golden galactic core as delicate dark dust lanes wind outward into glittering outer OB star-forming arms.",
     "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
+  },
+  {
+    "plate": "H-074",
+    "slug": "hubble_74_ngc3351_m95",
+    "name": "M95 (NGC 3351) — Barred Starburst Ring & Dust Arcs (WFC3/UVIS)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15654",
+    "constellation": "Leo",
+    "distance": "≈33 Mly",
+    "wavelengths": "F438W / F555W / F814W",
+    "exposure": "2,550 s (F438W 1,050 · F555W 670 · F814W 830 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_74_ngc3351_m95.jpg",
+    "thumb": "thumbs/hubble/hubble_74_ngc3351_m95.jpg",
+    "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS portrait of M95 in Leo (100% valid, FFT 0,0 aligned). Dark sweeping dust lanes trace the golden galactic bar into a blazing diamond-bright circumnuclear ring of young star clusters.",
+    "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
   }
 ]

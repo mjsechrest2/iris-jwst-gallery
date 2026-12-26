@@ -1366,5 +1366,41 @@
     "note": "PHANGS-HST portrait of the Virgo barred spiral NGC 4535 (observed 2019-12-07). Rust-amber dust lanes spiral directly into a pearl-gold nucleus while sapphire OB star clusters stud the sweeping arms across a spotless 100.0% valid WFC3/UVIS crop.",
     "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_28_wfc3_uvis_f555w_idxr28_drc.fits"
+  },
+  {
+    "plate": "H-077",
+    "slug": "hubble_77_ngc5248",
+    "name": "NGC 5248 (Circumnuclear Starburst Ring)",
+    "category": "Grand-Design Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Boötes",
+    "distance": "~42 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,535 s total (1,050 / 670 / 815 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_77_ngc5248.jpg?v=20261225ha78",
+    "thumb": "thumbs/hubble/hubble_77_ngc5248.jpg?v=20261225ha78",
+    "note": "PHANGS-HST portrait of NGC 5248 in Boötes (observed 2019-06-27). A luminous starburst core swirls inside terracotta dust lanes wrapped by an outer wreath of sapphire OB star clusters, with 100.0% valid WFC3/UVIS overlap.",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_40_wfc3_uvis_f555w_idxr40_drc.fits"
+  },
+  {
+    "plate": "H-078",
+    "slug": "hubble_78_ngc4569_m90",
+    "name": "M90 (NGC 4569)",
+    "category": "Virgo Cluster Anemic Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Virgo",
+    "distance": "~55 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,550 s total (1,050 / 670 / 830 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_78_ngc4569_m90.jpg?v=20261225ha78",
+    "thumb": "thumbs/hubble/hubble_78_ngc4569_m90.jpg?v=20261225ha78",
+    "note": "Dramatic inclined PHANGS-HST view of Messier 90 (NGC 4569) in Virgo (observed 2019-12-17). Sculpted amber-rust dust lanes slash diagonally across a sapphire starburst ridge beside a blazing white-gold nucleus, 100.0% valid overlap.",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_32_wfc3_uvis_f555w_idxr32_drc.fits"
   }
 ]

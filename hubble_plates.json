@@ -1258,5 +1258,41 @@
     "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS close-up of M66 (100% valid, FFT 0,0 aligned). Sweeping dark dust filaments pour along the bright galactic bar into electric-sapphire star-forming cascades sculpted by gravitational tugs from its Leo Triplet neighbors.",
     "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
+  },
+  {
+    "plate": "H-071",
+    "slug": "hubble_71_ngc1365_barred_spiral",
+    "name": "NGC 1365 — The Great Barred Spiral Core & Dust Lanes (WFC3/UVIS)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15654",
+    "constellation": "Fornax",
+    "distance": "≈56 Mly",
+    "wavelengths": "F438W / F555W / F814W",
+    "exposure": "2,550 s (F438W 1,050 · F555W 664 · F814W 836 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_71_ngc1365_barred_spiral.jpg",
+    "thumb": "thumbs/hubble/hubble_71_ngc1365_barred_spiral.jpg",
+    "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS portrait of NGC 1365 (Fornax Cluster). Towering rust-amber dust lanes spiral into the luminous starburst ring surrounding the active nucleus, fringed by newborn blue super-star-clusters along the bar.",
+    "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
+  },
+  {
+    "plate": "H-072",
+    "slug": "hubble_72_ngc4303_m61",
+    "name": "M61 (NGC 4303) — Grand-Design Starburst Spiral (WFC3/UVIS)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15654",
+    "constellation": "Virgo",
+    "distance": "≈52 Mly",
+    "wavelengths": "F438W / F555W / F814W",
+    "exposure": "2,523 s (F438W 1,050 · F555W 670 · F814W 803 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_72_ngc4303_m61.jpg",
+    "thumb": "thumbs/hubble/hubble_72_ngc4303_m61.jpg",
+    "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS portrait of M61 in the Virgo Cluster. Sweeping dark dust lanes coil cleanly into the luminous pearl-gold vortex core while a bright outer ring sparkles with sapphire star-forming complexes.",
+    "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
   }
 ]

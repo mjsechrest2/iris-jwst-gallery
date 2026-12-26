@@ -95137,5 +95137,1494 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-926",
+    "id": "ch926_a2146_xray22",
+    "name": "Abell 2146 — Pure 4.5K Supersonic Shock Front (2022 · 68 MB TIF)",
+    "short_name": "A2146 · 4.5K Pure X",
+    "target": "Abell 2146 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (67-Obs Stack)",
+    "obs_ids": "67 observations",
+    "exposure": "Ultra-deep 5.3 Mly collision · 4500×2532 TIF (68.4 MB)",
+    "constellation": "Corona Borealis",
+    "coords": "RA 15h 58m 19.8s · Dec +27° 13′ 45″",
+    "distance": "≈2.8 Gly",
+    "scale": "≈7.2 arcmin (5.3 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amethyst/Ice)",
+    "release_date": "2022-06-07",
+    "size": "1800×1013 px (Obsidian HDR Master)",
+    "note": "Mastered at 1800 px wide from the 68.4 MB uncompressed 4500×2532 TIF isolating the razor-sharp supersonic bow shock and turbulent wake of merging cluster Abell 2146 (Russell et al. 2022).",
+    "credit": "X-ray: NASA/CXC/U. Nottingham/H. Russell et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2022/a2146/",
+    "img": "chandra/img/ch926_a2146_xray22_museum.jpg",
+    "thumb": "chandra/thumbs/ch926_a2146_xray22_thumb.jpg",
+    "aspect": "1800 / 1013",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "4.5K Bow Shock",
+        "band": "ACIS 4.5K",
+        "src": "chandra/layers/ch926_a2146_xray22_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-927",
+    "id": "ch927_a1775_xray21",
+    "name": "Abell 1775 — Pure 3.6K Swirling Cold Front (2021 · 78 MB TIF)",
+    "short_name": "A1775 · 3.6K Pure X",
+    "target": "Abell 1775 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (July 2021 Release)",
+    "obs_ids": "July 2021 Release",
+    "exposure": "5.3 Mly sloshing merger · 3600×3600 TIF (77.8 MB)",
+    "constellation": "Boötes",
+    "coords": "RA 13h 41m 55.6s · Dec +26° 21′ 53″",
+    "distance": "≈960 Mly",
+    "scale": "≈19.4 arcmin (5.3 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Sapphire/Cyan)",
+    "release_date": "2021-07-15",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the uncompressed 77.8 MB 3600×3600 TIF revealing the exquisite spiral cold front carved by sloshing intracluster gas inside Abell 1775 (Botteon et al. 2021).",
+    "credit": "X-ray: NASA/CXC/Leiden/A. Botteon et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2021/a1775/",
+    "img": "chandra/img/ch927_a1775_xray21_museum.jpg",
+    "thumb": "chandra/thumbs/ch927_a1775_xray21_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Sloshing Spiral",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch927_a1775_xray21_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-928",
+    "id": "ch928_a2384_xray20",
+    "name": "Abell 2384 — Pure 3.7K Ice-Blue Gas Bridge (2020 · 62 MB TIF)",
+    "short_name": "A2384 · 3.7K Pure X",
+    "target": "Abell 2384 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · XMM-Newton",
+    "obs_ids": "4202 (Nov 18, 2002)",
+    "exposure": "8 h 04 m · 3726×2755 TIF (61.6 MB)",
+    "constellation": "Capricornus",
+    "coords": "RA 21h 52m 18.9s · Dec −19° 34′ 42″",
+    "distance": "≈1.2 Gly",
+    "scale": "50 arcmin (17 Mly across)",
+    "wavelengths": "Chandra ACIS & XMM-Newton Pure X-Ray (Ice Blue)",
+    "release_date": "2020-05-11",
+    "size": "1600×1183 px (Obsidian HDR Master)",
+    "note": "Mastered from the 61.6 MB 3726×2755 uncompressed TIF isolating the 3-million-light-year superheated plasma bridge stretched between two colliding galaxy clusters in Abell 2384.",
+    "credit": "X-ray: NASA/CXC/SAO/V. Parekh et al. & ESA/XMM-Newton",
+    "source_url": "https://chandra.harvard.edu/photo/2020/a2384/",
+    "img": "chandra/img/ch928_a2384_xray20_museum.jpg",
+    "thumb": "chandra/thumbs/ch928_a2384_xray20_thumb.jpg",
+    "aspect": "1600 / 1183",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.7K Plasma Bridge",
+        "band": "ACIS 3.7K",
+        "src": "chandra/layers/ch928_a2384_xray20_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#60a5fa"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-929",
+    "id": "ch929_stephan_cxc22",
+    "name": "Stephan's Quintet — Pure 2.4K Shockwave Bridge (2022 · Webb Pair TIF)",
+    "short_name": "Stephan · 2.4K Pure X",
+    "target": "Stephan's Quintet (2022 Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "JWST + Chandra"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Webb Companion Release)",
+    "obs_ids": "Oct 2022 Chandra-Webb Release",
+    "exposure": "Shock-heated intergalactic arc · 2409×2310 TIF (16.7 MB)",
+    "constellation": "Pegasus",
+    "coords": "RA 22h 35m 57.5s · Dec +33° 57′ 36″",
+    "distance": "≈290 Mly",
+    "scale": "Intergalactic collision shock ridge",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Electric Cyan/Sapphire)",
+    "release_date": "2022-10-04",
+    "size": "1600×1534 px (Obsidian HDR Master)",
+    "note": "Companion Chandra X-ray plate from the October 2022 Chandra-Webb release, isolating the incandescent cyan shock ridge blasted across Stephan's Quintet by a runaway galaxy plowing through the group.",
+    "credit": "X-ray: NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/2022/chandrawebb/",
+    "img": "chandra/img/ch929_stephan_cxc22_museum.jpg",
+    "thumb": "chandra/thumbs/ch929_stephan_cxc22_thumb.jpg",
+    "aspect": "1600 / 1534",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2.4K Shock Ridge",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch929_stephan_cxc22_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#22d3ee"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-930",
+    "id": "ch930_cygob2_xray24",
+    "name": "Cygnus OB2 — Pure 3.3K Amethyst Superbubble (2024 TIF)",
+    "short_name": "Cyg OB2 · 3.3K Pure X",
+    "target": "Cygnus OB2 (Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Oct 2024 Release)",
+    "obs_ids": "Oct 2024 Release",
+    "exposure": "Deep OB association survey · 3300×3404 TIF (4.6 MB)",
+    "constellation": "Cygnus",
+    "coords": "RA 20h 33m 12s · Dec +41° 19′ 00″",
+    "distance": "≈4,700 ly",
+    "scale": "≈1.5° (120 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amethyst)",
+    "release_date": "2024-10-28",
+    "size": "1551×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 3300×3404 uncompressed TIF with ACIS background pedestal cleaned to pure obsidian, revealing diffuse amethyst stellar-wind plasma pooling around Cygnus OB2 (Drake et al. 2024).",
+    "credit": "X-ray: NASA/CXC/SAO/J. Drake et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2024/cygob2/",
+    "img": "chandra/img/ch930_cygob2_xray24_museum.jpg",
+    "thumb": "chandra/thumbs/ch930_cygob2_xray24_thumb.jpg",
+    "aspect": "1551 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.3K Amethyst Wind",
+        "band": "ACIS 3.3K",
+        "src": "chandra/layers/ch930_cygob2_xray24_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-931",
+    "id": "ch931_g344_xray21",
+    "name": "G344.7−0.1 — Pure 2.6K Sapphire Reverse Shock (2021 · 39 MB TIF)",
+    "short_name": "G344 · 2.6K Pure X",
+    "target": "G344.7−0.1 (Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Oct 2021 Release)",
+    "obs_ids": "Oct 2021 Release",
+    "exposure": "Deep reverse-shock map · 2561×2561 TIF (39.4 MB)",
+    "constellation": "Scorpius",
+    "coords": "RA 17h 03m 56s · Dec −41° 42′ 59″",
+    "distance": "≈19,600 ly",
+    "scale": "≈17.6 arcmin (100 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Cobalt/Sapphire)",
+    "release_date": "2021-10-12",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 39.4 MB 2561×2561 uncompressed TIF isolating the glowing cobalt shell of supernova remnant G344.7−0.1 as a reverse shock wave rushes inward toward the blast center.",
+    "credit": "X-ray: NASA/CXC/Tokyo Univ. of Science",
+    "source_url": "https://chandra.harvard.edu/photo/2021/g344/",
+    "img": "chandra/img/ch931_g344_xray21_museum.jpg",
+    "thumb": "chandra/thumbs/ch931_g344_xray21_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2.6K Reverse Shock",
+        "band": "ACIS 2.6K",
+        "src": "chandra/layers/ch931_g344_xray21_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-932",
+    "id": "ch932_gc_ixpe_only23",
+    "name": "Galactic Center — Pure IXPE 4.2K Molten-Amber Echoes (2023 TIF)",
+    "short_name": "GC · IXPE Amber 4.2K",
+    "target": "Sagittarius A* Region (Pure IXPE)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA IXPE Polarimetry",
+    "obs_ids": "2022–2023 IXPE Polarization Survey",
+    "exposure": "4200×3289 uncompressed IXPE TIF (2.3 MB)",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 23.5s · Dec −29° 02′ 00.1″",
+    "distance": "≈26,000 ly",
+    "scale": "13 arcmin (100 ly across)",
+    "wavelengths": "IXPE Polarized X-Ray (Molten Amber/Crimson)",
+    "release_date": "2023-06-21",
+    "size": "1600×1253 px (Obsidian HDR Master)",
+    "note": "Standalone 4200×3289 IXPE polarization map isolating the molten-amber X-ray glow reflected off giant molecular clouds around Sgr A*, revealing a colossal flare that lit up the Milky Way core roughly 200 years ago (Marin et al. 2023).",
+    "credit": "IXPE: NASA/MSFC/F. Marin et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2023/gcenter/",
+    "img": "chandra/img/ch932_gc_ixpe_only23_museum.jpg",
+    "thumb": "chandra/thumbs/ch932_gc_ixpe_only23_thumb.jpg",
+    "aspect": "1600 / 1253",
+    "layers": [
+      {
+        "id": "ixpe",
+        "label": "IXPE 4.2K Echoes",
+        "band": "IXPE 4.2K",
+        "src": "chandra/layers/ch932_gc_ixpe_only23_ixpe.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f97316"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "ixpe": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-933",
+    "id": "ch933_h1821_xray22",
+    "name": "H1821+643 Quasar — Pure 3.6K Violet Cooling Halo (2022 · 55 MB TIF)",
+    "short_name": "H1821 · 3.6K Violet",
+    "target": "H1821+643 (2022 Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2022 Quasar Cluster Study)",
+    "obs_ids": "2022 Quasar Cluster Study",
+    "exposure": "Ultra-deep quasar halo · 3600×2564 TIF (55.4 MB)",
+    "constellation": "Draco",
+    "coords": "RA 18h 21m 57.3s · Dec +64° 20′ 36″",
+    "distance": "≈3.4 Gly",
+    "scale": "Closest hyperluminous quasar in a cluster",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Violet/White)",
+    "release_date": "2022-09-22",
+    "size": "1600×1140 px (Obsidian HDR Master)",
+    "note": "Mastered from the 55.4 MB 3600×2564 uncompressed TIF of Chandra's 2022 study showing the radiant violet X-ray cooling halo surrounding hyperluminous quasar H1821+643.",
+    "credit": "X-ray: NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/2022/h1821/",
+    "img": "chandra/img/ch933_h1821_xray22_museum.jpg",
+    "thumb": "chandra/thumbs/ch933_h1821_xray22_thumb.jpg",
+    "aspect": "1600 / 1140",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Violet Halo",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch933_h1821_xray22_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#8b5cf6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-934",
+    "id": "ch934_h1821_xray24",
+    "name": "H1821+643 Quasar — Pure 2.4K Sapphire Core (2024 · 94h TIF)",
+    "short_name": "H1821 · 2.4K Core",
+    "target": "H1821+643 (2024 Pure X-Ray)",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2024 Deep Release)",
+    "obs_ids": "21558–21561, 22105–22108 (+11 obs)",
+    "exposure": "93 h 44 m · 2400×2400 TIF (34.6 MB)",
+    "constellation": "Draco",
+    "coords": "RA 18h 21m 57.4s · Dec +64° 20′ 37.0″",
+    "distance": "≈3.4 Gly",
+    "scale": "1.1 arcmin (960,000 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Sapphire)",
+    "release_date": "2024-03-21",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 34.6 MB 2400×2400 TIF zooming tight on the blazing quasar nucleus and surrounding sapphire intracluster medium sculpted by the black hole (Russell et al. 2024).",
+    "credit": "X-ray: NASA/CXC/Univ. of Nottingham/H. Russell et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2024/h1821/",
+    "img": "chandra/img/ch934_h1821_xray24_museum.jpg",
+    "thumb": "chandra/thumbs/ch934_h1821_xray24_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "94h Sapphire Core",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch934_h1821_xray24_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-935",
+    "id": "ch935_msh1552_2009_3k",
+    "name": "MSH 15−52 ('Cosmic Hand') — Classic 3.6K Fiery Cloud (2009/2021 TIF)",
+    "short_name": "MSH 15−52 · 3.6K Hand",
+    "target": "MSH 15−52 (2009 Archive Master)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Classic Deep Master)",
+    "obs_ids": "5562, 9138, 19299–19300, 20910, 20932–20933",
+    "exposure": "75 h 26 m · 3601×3601 TIF (10.2 MB)",
+    "constellation": "Circinus",
+    "coords": "RA 15h 13m 35.0s · Dec −59° 00′ 12″",
+    "distance": "≈17,000 ly",
+    "scale": "150-ly spectral pulsar hand",
+    "wavelengths": "Chandra ACIS Soft (Red/Gold) · Medium (Teal) · Hard (Blue)",
+    "release_date": "2021-06-24",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the iconic 3601×3601 uncompressed TIF accompanying Chandra's 2021 blastwave-motion study, showing the sapphire pulsar-wind fingers reaching straight into fiery crimson RCW 89.",
+    "credit": "X-ray: NASA/SAO/NCSU/Borkowski et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2021/msh1552/",
+    "img": "chandra/img/ch935_msh1552_2009_3k_museum.jpg",
+    "thumb": "chandra/thumbs/ch935_msh1552_2009_3k_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Cosmic Hand",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch935_msh1552_2009_3k_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-936",
+    "id": "ch936_msh1552_ixpe23",
+    "name": "MSH 15−52 — Pure IXPE 3K Violet Polarization Hand (2023 TIF)",
+    "short_name": "MSH 15−52 · IXPE 3K",
+    "target": "MSH 15−52 (Pure IXPE)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "NASA IXPE Polarimetry",
+    "obs_ids": "2023 IXPE Cosmic Hand Study",
+    "exposure": "3000×2884 uncompressed IXPE TIF (1.6 MB)",
+    "constellation": "Circinus",
+    "coords": "RA 15h 13m 55.52s · Dec −59° 08′ 08.8″",
+    "distance": "≈16,000 ly",
+    "scale": "150-ly magnetic bone structure",
+    "wavelengths": "IXPE Polarized X-Ray (Violet)",
+    "release_date": "2023-10-30",
+    "size": "1600×1538 px (Obsidian HDR Master)",
+    "note": "Standalone 3000×2884 IXPE polarization map isolating the ghostly violet X-ray glow that traced the magnetic field 'bones' along the fingers of the Cosmic Hand (Romani et al. 2023).",
+    "credit": "X-ray: NASA/MSFC (IXPE)",
+    "source_url": "https://chandra.harvard.edu/photo/2023/msh1552/",
+    "img": "chandra/img/ch936_msh1552_ixpe23_museum.jpg",
+    "thumb": "chandra/thumbs/ch936_msh1552_ixpe23_thumb.jpg",
+    "aspect": "1600 / 1538",
+    "layers": [
+      {
+        "id": "ixpe",
+        "label": "IXPE 3K Glow",
+        "band": "IXPE 3K",
+        "src": "chandra/layers/ch936_msh1552_ixpe23_ixpe.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "ixpe": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-937",
+    "id": "ch937_ngc4839_inset23",
+    "name": "NGC 4839 — Inset 3.2K Magenta Head & Wake (2023 · 55 MB TIF)",
+    "short_name": "NGC 4839 · Inset 3K",
+    "target": "NGC 4839 (Inset Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS & XMM-Newton",
+    "obs_ids": "June 2023 Release (Mirakhor et al.)",
+    "exposure": "Coma Cluster infall head · 3155×2918 TIF (55.3 MB)",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 57m 24s · Dec +27° 29′ 52″",
+    "distance": "≈340 Mly",
+    "scale": "Leading edge of 1.5-Mly stripped tail",
+    "wavelengths": "Chandra ACIS & XMM-Newton Pure X-Ray (Magenta)",
+    "release_date": "2023-06-06",
+    "size": "1600×1480 px (Obsidian HDR Master)",
+    "note": "High-resolution 3155×2918 close-up TIF (55.3 MB) zooming directly onto the bright magenta core of galaxy NGC 4839 as hot intracluster gas strips backward into a record-breaking tail.",
+    "credit": "X-ray: Chandra/XMM/U. Alabama/M.S. Mirakhor",
+    "source_url": "https://chandra.harvard.edu/photo/2023/ngc4839/",
+    "img": "chandra/img/ch937_ngc4839_inset23_museum.jpg",
+    "thumb": "chandra/thumbs/ch937_ngc4839_inset23_thumb.jpg",
+    "aspect": "1600 / 1480",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.2K Magenta Head",
+        "band": "ACIS 3.2K",
+        "src": "chandra/layers/ch937_ngc4839_inset23_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#e879f9"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-938",
+    "id": "ch938_ophiuchus_xray20",
+    "name": "Ophiuchus Supercluster — Pure 3K Magenta Cavity Edge (2020 · 54 MB TIF)",
+    "short_name": "Ophiuchus · 3K Pure X",
+    "target": "Ophiuchus Cluster (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS · XMM-Newton",
+    "obs_ids": "Feb 2020 Discovery",
+    "exposure": "Ultra-deep cavity study · 3000×3000 TIF (54.0 MB)",
+    "constellation": "Ophiuchus",
+    "coords": "RA 17h 12m 27.6s · Dec −23° 22′ 10″",
+    "distance": "≈390 Mly",
+    "scale": "≈25.2 arcmin (2.8 Mly across)",
+    "wavelengths": "Chandra ACIS & XMM-Newton Pure X-Ray (Magenta)",
+    "release_date": "2020-02-27",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 54.0 MB 3000×3000 uncompressed TIF highlighting the sharp curved inner wall of the colossal cavity carved in Ophiuchus by the largest known eruption in the universe (Giacintucci et al. 2020).",
+    "credit": "X-ray: Chandra/NRL/S. Giacintucci & XMM",
+    "source_url": "https://chandra.harvard.edu/photo/2020/ophiuchus/",
+    "img": "chandra/img/ch938_ophiuchus_xray20_museum.jpg",
+    "thumb": "chandra/thumbs/ch938_ophiuchus_xray20_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3K Cavity Wall",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch938_ophiuchus_xray20_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f472b6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-939",
+    "id": "ch939_rcw36_xray22",
+    "name": "RCW 36 — Pure 3.6K Violet Star Nursery (2022 · 78 MB TIF)",
+    "short_name": "RCW 36 · 3.6K Pure X",
+    "target": "RCW 36 (Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 6433)",
+    "obs_ids": "6433",
+    "exposure": "19 h 33 m (Sep 23, 2006) · 3600×3593 TIF (77.6 MB)",
+    "constellation": "Vela",
+    "coords": "RA 08h 59m 00.9s · Dec −43° 44′ 10″",
+    "distance": "≈2,900 ly",
+    "scale": "≈17 arcmin (≈14 ly) across",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Indigo/Violet)",
+    "release_date": "2022-11-29",
+    "size": "1600×1597 px (Obsidian HDR Master)",
+    "note": "Mastered from the 77.6 MB 3600×3593 uncompressed TIF isolating the hot violet X-ray plasma expanding inside the hourglass cavity of the RCW 36 star-forming cloud (Bonne et al. 2022).",
+    "credit": "X-ray: NASA/CXC/Ames/L. Bonne et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2022/rcw36/",
+    "img": "chandra/img/ch939_rcw36_xray22_museum.jpg",
+    "thumb": "chandra/thumbs/ch939_rcw36_xray22_thumb.jpg",
+    "aspect": "1600 / 1597",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Hot Cavity",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch939_rcw36_xray22_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#818cf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-940",
+    "id": "ch940_sgra_eht_xray22",
+    "name": "Sagittarius A* — Pure EHT 3.6K Sapphire Flare Field (2022 · 39 MB TIF)",
+    "short_name": "Sgr A* · EHT 3.6K X",
+    "target": "Sagittarius A* (EHT Pure X-Ray)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (4-Obs EHT Campaign)",
+    "obs_ids": "4 obs (Apr 6–12, 2017)",
+    "exposure": "31 h 45 m · 3600×3600 TIF (38.9 MB)",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.0″",
+    "distance": "≈26,670 ly",
+    "scale": "55 arcsec (7.0 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Sapphire/Cyan)",
+    "release_date": "2022-05-12",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 38.9 MB 3600×3600 uncompressed TIF isolating pure Chandra X-ray data collected alongside the Event Horizon Telescope's historic first image of Sagittarius A*.",
+    "credit": "X-ray: NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/2022/sgra/",
+    "img": "chandra/img/ch940_sgra_eht_xray22_museum.jpg",
+    "thumb": "chandra/thumbs/ch940_sgra_eht_xray22_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Sapphire Core",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch940_sgra_eht_xray22_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-941",
+    "id": "ch941_sgrae_xray21",
+    "name": "Sagittarius A East — Pure 3.1K Sapphire Deep Field (2021 · 46 MB TIF)",
+    "short_name": "Sgr A East · 3.1K X",
+    "target": "Sagittarius A East (Pure X-Ray)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Galactic Center Deep Map)",
+    "obs_ids": "Feb 2021 Discovery",
+    "exposure": "Galactic Center deep map · 3091×2497 TIF (46.3 MB)",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40.0s · Dec −29° 00′ 28.1″",
+    "distance": "≈26,000 ly",
+    "scale": "≈5.0 arcmin (37 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Electric Sapphire)",
+    "release_date": "2021-02-08",
+    "size": "1600×1293 px (Obsidian HDR Master)",
+    "note": "Mastered from the 46.3 MB 3091×2497 uncompressed TIF revealing the crisp sapphire X-ray glow of Type Iax supernova remnant Sgr A East nestled beside the Milky Way's central black hole (Zhou et al. 2021).",
+    "credit": "X-ray: NASA/CXC/Nanjing Univ./P. Zhou et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2021/sgrae/",
+    "img": "chandra/img/ch941_sgrae_xray21_museum.jpg",
+    "thumb": "chandra/thumbs/ch941_sgrae_xray21_thumb.jpg",
+    "aspect": "1600 / 1293",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.1K Sapphire Remnant",
+        "band": "ACIS 3.1K",
+        "src": "chandra/layers/ch941_sgrae_xray21_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-942",
+    "id": "ch942_spiderweb_xray22",
+    "name": "Spiderweb Protocluster — Pure 4.1K Magenta City (2022 · 57 MB TIF)",
+    "short_name": "Spiderweb · 4.1K X",
+    "target": "Spiderweb Protocluster (Pure X-Ray)",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (700 ks Deep Exposure)",
+    "obs_ids": "2022 Release",
+    "exposure": "700 ks galaxy-city assembly · 4093×2324 TIF (57.1 MB)",
+    "constellation": "Hydra",
+    "coords": "RA 11h 40m 48s · Dec −26° 29′ 09″",
+    "distance": "≈10.6 Gly",
+    "scale": "14 growing supermassive black holes",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Magenta)",
+    "release_date": "2022-03-08",
+    "size": "1600×908 px (Obsidian HDR Master)",
+    "note": "Mastered from the 57.1 MB 4093×2324 uncompressed TIF isolating 14 glowing magenta supermassive black holes firing across a budding galaxy city 10.6 billion light-years away (Tozzi et al. 2022).",
+    "credit": "X-ray: NASA/CXC/INAF/P. Tozzi et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2022/spiderweb/",
+    "img": "chandra/img/ch942_spiderweb_xray22_museum.jpg",
+    "thumb": "chandra/thumbs/ch942_spiderweb_xray22_thumb.jpg",
+    "aspect": "1600 / 908",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "4.1K Black Hole Web",
+        "band": "ACIS 4.1K",
+        "src": "chandra/layers/ch942_spiderweb_xray22_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ec4899"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-943",
+    "id": "ch943_tycho_cxc23",
+    "name": "Tycho's SNR (SN 1572) — Pure 2023 Chandra Remaster (2.5K TIF)",
+    "short_name": "Tycho · 2023 Pure X",
+    "target": "Tycho's SNR (2023 Pure Chandra)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (336h Stack)",
+    "obs_ids": "115, 3837, 7539, 8551 (+14 obs)",
+    "exposure": "336 h 02 m (14 days) · 2502×1878 TIF (2.0 MB)",
+    "constellation": "Cassiopeia",
+    "coords": "RA 00h 25m 17s · Dec +64° 08′ 37″",
+    "distance": "≈8,000 ly",
+    "scale": "Expanding Type Ia remnant",
+    "wavelengths": "Chandra ACIS Soft (Crimson) · Hard (Sapphire/Violet)",
+    "release_date": "2023-02-28",
+    "size": "1600×1201 px (Obsidian HDR Master)",
+    "note": "Standalone Chandra 336-hour plate extracted from the February 2023 IXPE magnetic-field release, isolating the blistering crimson-and-sapphire clumpy debris dome of Tycho's supernova.",
+    "credit": "X-ray: NASA/CXC/RIKEN & GSFC",
+    "source_url": "https://chandra.harvard.edu/photo/2023/tycho/",
+    "img": "chandra/img/ch943_tycho_cxc23_museum.jpg",
+    "thumb": "chandra/thumbs/ch943_tycho_cxc23_thumb.jpg",
+    "aspect": "1600 / 1201",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "336h Pure Chandra",
+        "band": "ACIS 2.5K",
+        "src": "chandra/layers/ch943_tycho_cxc23_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-944",
+    "id": "ch944_tycho_2band23",
+    "name": "Tycho's SNR — Chandra + IXPE 2-Band Studio (2023 · 1:1 2.5K TIF)",
+    "short_name": "Tycho · CXC+IXPE 2B",
+    "target": "Tycho's SNR (CXC+IXPE 2-Band)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · NASA IXPE Polarimetry",
+    "obs_ids": "115, 3837, 7539, 8551 (+14 obs) + IXPE",
+    "exposure": "336 h 02 m Chandra · 2502×1878 2-layer TIF",
+    "constellation": "Cassiopeia",
+    "coords": "RA 00h 25m 17s · Dec +64° 08′ 37″",
+    "distance": "≈8,000 ly",
+    "scale": "Expanding Type Ia remnant",
+    "wavelengths": "Chandra ACIS (Crimson/Blue) · IXPE Polarimetry (Pearl/Violet)",
+    "release_date": "2023-02-28",
+    "size": "1600×1201 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 2502×1878 interactive 2-observatory studio pairing Chandra's razor-sharp clumpy supernova ejecta directly with IXPE's pearlescent violet polarized X-ray shock shell.",
+    "credit": "X-ray: NASA/ASI/MSFC/INAF (IXPE), NASA/CXC/RIKEN & GSFC (Chandra)",
+    "source_url": "https://chandra.harvard.edu/photo/2023/tycho/",
+    "img": "chandra/img/ch944_tycho_2band23_museum.jpg",
+    "thumb": "chandra/thumbs/ch944_tycho_2band23_thumb.jpg",
+    "aspect": "1600 / 1201",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 336h Ejecta",
+        "band": "ACIS 2.5K",
+        "src": "chandra/layers/ch944_tycho_2band23_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": true,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "ixpe",
+        "label": "IXPE Polarized Rim",
+        "band": "IXPE 2.5K",
+        "src": "chandra/layers/ch944_tycho_2band23_ixpe.jpg",
+        "defaultOpacity": 0.62,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": true,
+        "color": "#e879f9"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0,
+          "ixpe": 0.62
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "xray": 1.0,
+          "ixpe": 0.1
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "xray": 1.0,
+          "ixpe": 0.85
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "xray": 1.0,
+          "ixpe": 0.9
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "IXPE 2.5K Only",
+        "layers": {
+          "xray": 0.0,
+          "ixpe": 1.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-945",
+    "id": "ch945_uhz1_xray23",
+    "name": "UHZ1 / Abell 2744 — Pure 3K Amethyst Lensing Cluster (2023 TIF)",
+    "short_name": "UHZ1 · 3K Pure X",
+    "target": "UHZ1 / Abell 2744 (Pure X-Ray)",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Black Holes",
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Abell 2744 Deep Field)",
+    "obs_ids": "Abell 2744 Deep Field (2023)",
+    "exposure": "Ultra-deep Chandra · 3000×2282 TIF (1.3 MB)",
+    "constellation": "Sculptor",
+    "coords": "RA 00h 14m 16.1s · Dec −30° 22′ 40.3″",
+    "distance": "≈13.2 Gly (z ≈ 10.1)",
+    "scale": "470 Myr after the Big Bang",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amethyst)",
+    "release_date": "2023-11-06",
+    "size": "1600×1217 px (Obsidian HDR Master)",
+    "note": "Mastered from the 3000×2282 uncompressed TIF isolating the glowing amethyst X-ray gas of gravitational lens Abell 2744, behind which Chandra pinpointed the oldest known supermassive black hole UHZ1 (Bogdan et al. 2023).",
+    "credit": "X-ray: NASA/CXC/SAO/Á. Bogdán",
+    "source_url": "https://chandra.harvard.edu/photo/2023/uhz1/",
+    "img": "chandra/img/ch945_uhz1_xray23_museum.jpg",
+    "thumb": "chandra/thumbs/ch945_uhz1_xray23_thumb.jpg",
+    "aspect": "1600 / 1217",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3K Cluster Lens",
+        "band": "ACIS 3K",
+        "src": "chandra/layers/ch945_uhz1_xray23_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-946",
+    "id": "ch946_v404cyg_6k21",
+    "name": "V404 Cygni — Pure 6.2K Cyan Light-Echo Rings (2021 · 66 MB TIF)",
+    "short_name": "V404 Cyg · 6.2K Rings",
+    "target": "V404 Cygni (Pure X-Ray Echoes)",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (2015 Outburst Echoes)",
+    "obs_ids": "2015 Outburst Echoes",
+    "exposure": "Multi-ring dust tomography · 6227×3532 TIF (66.0 MB)",
+    "constellation": "Cygnus",
+    "coords": "RA 20h 24m 03s · Dec +33° 52′ 02″",
+    "distance": "≈7,800 ly",
+    "scale": "≈35 arcmin (80 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Electric Cyan)",
+    "release_date": "2021-08-05",
+    "size": "1800×1021 px (Obsidian HDR Master)",
+    "note": "Mastered at 1800 px wide from the colossal 66.0 MB 6227×3532 uncompressed TIF isolating the razor-sharp concentric cyan X-ray echo rings bounced off intervening Milky Way dust sheets by black hole V404 Cygni (Heinz et al. 2021).",
+    "credit": "X-ray: NASA/CXC/UW-Madison/S. Heinz et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2021/v404cyg/",
+    "img": "chandra/img/ch946_v404cyg_6k21_museum.jpg",
+    "thumb": "chandra/thumbs/ch946_v404cyg_6k21_thumb.jpg",
+    "aspect": "1800 / 1021",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "6.2K Light Echoes",
+        "band": "ACIS 6.2K",
+        "src": "chandra/layers/ch946_v404cyg_6k21_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#22d3ee"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-947",
+    "id": "ch947_30dor_alma25",
+    "name": "30 Doradus (Tarantula) — Pure 3.8K Crimson ALMA Filaments (2025 TIF)",
+    "short_name": "30 Dor · ALMA 3.8K",
+    "target": "30 Doradus (ALMA Radio)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "ALMA Radio Interferometer",
+    "obs_ids": "Feb 2025 Release",
+    "exposure": "Cold molecular filaments · 3798×2553 TIF (29.1 MB)",
+    "constellation": "Dorado",
+    "coords": "RA 05h 38m 38s · Dec −69° 05′ 42″",
+    "distance": "≈160,000 ly",
+    "scale": "30 arcmin (1,400 ly across)",
+    "wavelengths": "ALMA Millimeter Radio (Crimson/Gold)",
+    "release_date": "2025-02-12",
+    "size": "1800×1210 px (Obsidian HDR Master)",
+    "note": "Standalone 3798×2553 ALMA plate isolating the razor-sharp crimson molecular gas filaments feeding star formation at the heart of the Tarantula Nebula.",
+    "credit": "Radio: ESO/NAOJ/NRAO/ALMA",
+    "source_url": "https://chandra.harvard.edu/photo/2025/30dor/",
+    "img": "chandra/img/ch947_30dor_alma25_museum.jpg",
+    "thumb": "chandra/thumbs/ch947_30dor_alma25_thumb.jpg",
+    "aspect": "1800 / 1210",
+    "layers": [
+      {
+        "id": "radio",
+        "label": "ALMA 3.8K Filaments",
+        "band": "ALMA 3.8K",
+        "src": "chandra/layers/ch947_30dor_alma25_radio.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "radio": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-948",
+    "id": "ch948_30dor_xray25",
+    "name": "30 Doradus (Tarantula) — Pure 541-Hour 3.8K X-Ray (2025 TIF)",
+    "short_name": "30 Dor · 541h Pure X",
+    "target": "30 Doradus (2025 Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (54-Obs Stack)",
+    "obs_ids": "54 obs (Sep 1999 – Jan 2016)",
+    "exposure": "541 h · 3798×2553 TIF (29.1 MB)",
+    "constellation": "Dorado",
+    "coords": "RA 05h 38m 38s · Dec −69° 05′ 42″",
+    "distance": "≈160,000 ly",
+    "scale": "30 arcmin (1,400 ly across)",
+    "wavelengths": "Chandra ACIS 541h Pure X-Ray (Violet/Emerald/Sapphire)",
+    "release_date": "2025-02-12",
+    "size": "1800×1210 px (Obsidian HDR Master)",
+    "note": "Mastered at 1800 px wide from the 29.1 MB 3798×2553 uncompressed TIF revealing 541 hours of blazing multi-million-degree gas carved by stellar winds and supernova explosions across the Tarantula Nebula (Townsley et al. 2025).",
+    "credit": "X-ray: NASA/CXC/Penn State/L. Townsley et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2025/30dor/",
+    "img": "chandra/img/ch948_30dor_xray25_museum.jpg",
+    "thumb": "chandra/thumbs/ch948_30dor_xray25_thumb.jpg",
+    "aspect": "1800 / 1210",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "541h Pure X-Ray",
+        "band": "ACIS 3.8K",
+        "src": "chandra/layers/ch948_30dor_xray25_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-949",
+    "id": "ch949_30dor_2band25",
+    "name": "30 Doradus — Chandra 541h + ALMA 2-Band Studio (2025 · 1:1 3.8K TIF)",
+    "short_name": "30 Dor · CXC+ALMA 2B",
+    "target": "30 Doradus (CXC+ALMA 2-Band)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · ALMA Radio Interferometer",
+    "obs_ids": "54 obs (Sep 1999 – Jan 2016) + ALMA",
+    "exposure": "541 h Chandra · 3798×2553 2-layer TIF",
+    "constellation": "Dorado",
+    "coords": "RA 05h 38m 38s · Dec −69° 05′ 42″",
+    "distance": "≈160,000 ly",
+    "scale": "30 arcmin (1,400 ly across)",
+    "wavelengths": "Chandra 541h X-Ray (Violet/Emerald) · ALMA Radio (Crimson)",
+    "release_date": "2025-02-12",
+    "size": "1800×1210 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 3798×2553 interactive 2-observatory studio dropping fiery crimson ALMA cold molecular filaments directly into the heart of Chandra's 541-hour violet-and-emerald Tarantula X-ray mosaic.",
+    "credit": "X-ray: NASA/CXC/Penn State/L. Townsley et al.; Radio: ESO/NAOJ/NRAO/ALMA",
+    "source_url": "https://chandra.harvard.edu/photo/2025/30dor/",
+    "img": "chandra/img/ch949_30dor_2band25_museum.jpg",
+    "thumb": "chandra/thumbs/ch949_30dor_2band25_thumb.jpg",
+    "aspect": "1800 / 1210",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 541h Plasma",
+        "band": "ACIS 3.8K",
+        "src": "chandra/layers/ch949_30dor_2band25_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": true,
+        "color": "#a855f7"
+      },
+      {
+        "id": "radio",
+        "label": "ALMA Cold Filaments",
+        "band": "ALMA 3.8K",
+        "src": "chandra/layers/ch949_30dor_2band25_radio.jpg",
+        "defaultOpacity": 0.92,
+        "defaultOn": true,
+        "blend": "screen",
+        "isXray": false,
+        "color": "#f43f5e"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0,
+          "radio": 0.92
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "xray": 1.0,
+          "radio": 0.1
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.25,
+        "blend": "screen"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "xray": 1.0,
+          "radio": 0.85
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "xray": 1.0,
+          "radio": 0.9
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      },
+      {
+        "name": "ALMA 3.8K Only",
+        "layers": {
+          "xray": 0.0,
+          "radio": 1.0
+        },
+        "palette": "original",
+        "glow": 0.0,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      }
+    ]
+  },
+  {
+    "plate": "CH-950",
+    "id": "ch950_g292_3k22",
+    "name": "G292.0+1.8 — Pure 3.6K Oxygen-Rich Filigree (2022 · #950 Finale!)",
+    "short_name": "G292 · 3.6K #950",
+    "target": "G292.0+1.8 (Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (6-Pointing Mosaic)",
+    "obs_ids": "6 pointings (2016)",
+    "exposure": "Deep oxygen-rich remnant · 3600×3600 TIF (13.9 MB)",
+    "constellation": "Centaurus",
+    "coords": "RA 11h 24m 36s · Dec −59° 16′ 00″",
+    "distance": "≈20,000 ly",
+    "scale": "≈11.4 arcmin (66 ly across)",
+    "wavelengths": "Chandra ACIS Multi-Energy Pure X-Ray (Crimson/Violet/Sapphire)",
+    "release_date": "2022-06-15",
+    "size": "1800×1800 px (Obsidian HDR Master)",
+    "note": "950th-Plate Finale! Mastered at 1800 px from the breathtaking 3600×3600 uncompressed TIF of rare oxygen-rich supernova remnant G292.0+1.8—crimson, amethyst, and ice-blue shock filigree blazing across 66 light-years (Xi et al. 2022).",
+    "credit": "X-ray: NASA/CXC/SAO/L. Xi et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2022/g292/",
+    "img": "chandra/img/ch950_g292_3k22_museum.jpg",
+    "thumb": "chandra/thumbs/ch950_g292_3k22_thumb.jpg",
+    "aspect": "1800 / 1800",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Pure Filigree",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch950_g292_3k22_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
   }
 ]

@@ -309,10 +309,11 @@ def sync_index_counts(idx_path: Path, new_ch: int) -> tuple[int, int, int, int]:
     """Safely sync Chandra count and global live total across index.html without touching sibling arrays."""
     html = idx_path.read_text(encoding="utf-8")
     m_ch = re.search(r'id="portalChandraCount"[^>]*>([\d,]+)\s+Plates<', html)
-    m_tot = re.search(r'v2\.0\s*·\s*([\d,]+)\s*Total', html)
-    assert m_ch and m_tot, "Could not locate portalChandraCount or v2.0 Total badge in index.html"
+    m_tot = re.search(r'(v\d+\.\d+)\s*·\s*([\d,]+)\s*Total', html)
+    assert m_ch and m_tot, "Could not locate portalChandraCount or vX.Y Total badge in index.html"
+    ver = m_tot.group(1)
     old_ch = int(m_ch.group(1).replace(",", ""))
-    old_tot = int(m_tot.group(1).replace(",", ""))
+    old_tot = int(m_tot.group(2).replace(",", ""))
     delta = new_ch - old_ch
     new_tot = old_tot + delta
     old_ch_s, new_ch_s = f"{old_ch:,}", f"{new_ch:,}"
@@ -322,9 +323,10 @@ def sync_index_counts(idx_path: Path, new_ch: int) -> tuple[int, int, int, int]:
         (f"({old_tot_s} Plates)", f"({new_tot_s} Plates)"),
         (f"of {old_tot_s} calibrated", f"of {new_tot_s} calibrated"),
         (f'content="{old_tot_s} calibrated', f'content="{new_tot_s} calibrated'),
-        (f"v2.0 · {old_tot_s} Total", f"v2.0 · {new_tot_s} Total"),
+        (f"{ver} · {old_tot_s} Total", f"{ver} · {new_tot_s} Total"),
         (f"{old_tot_s} live plates across 9 tabs", f"{new_tot_s} live plates across 9 tabs"),
         (f"({old_tot_s} live ·", f"({new_tot_s} live ·"),
+        (f"{old_tot_s} in JSON", f"{new_tot_s} in JSON"),
         (f"Chandra ({old_ch_s})", f"Chandra ({new_ch_s})"),
         (f"Chandra X-Ray ({old_ch_s})", f"Chandra X-Ray ({new_ch_s})"),
         (f"(Chandra, {old_ch_s})", f"(Chandra, {new_ch_s})"),

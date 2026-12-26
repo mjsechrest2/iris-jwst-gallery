@@ -1528,5 +1528,41 @@
     "note": "PHANGS-HST portrait of NGC 1087 in Cetus (observed 2019-09-11). Luminous twin central starburst knots drive filamentary rust dust webs and electric-blue OB star-forming pockets across a 100.00% valid 2400×2400 WFC3/UVIS crop (dy=0, dx=0).",
     "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_03_wfc3_uvis_f555w_idxr03_drc.fits"
+  },
+  {
+    "plate": "H-086",
+    "slug": "hubble_86_ngc4654",
+    "name": "NGC 4654 (Virgo Ram-Pressure Spiral)",
+    "category": "Ram-Pressure-Stripped Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Virgo",
+    "distance": "~55 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,550 s total (1,050 / 670 / 830 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_86_ngc4654.jpg?v=20261225ha87",
+    "thumb": "thumbs/hubble/hubble_86_ngc4654.jpg?v=20261225ha87",
+    "note": "PHANGS-HST portrait of NGC 4654 in Virgo (observed 2019-12-06). Fierce rust-bronze dust ribbons slash across a pearl-gold core toward a compressed blue starburst edge shaped by ram pressure inside the Virgo Cluster; 99.96% valid 2400×2400 WFC3/UVIS crop.",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_35_wfc3_uvis_f555w_idxr35_drc.fits"
+  },
+  {
+    "plate": "H-087",
+    "slug": "hubble_87_ngc4689",
+    "name": "NGC 4689 (Feathery Coma Spiral)",
+    "category": "Anemic Face-On Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Coma Berenices",
+    "distance": "~49 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,550 s total (1,050 / 670 / 830 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_87_ngc4689.jpg?v=20261225ha87",
+    "thumb": "thumbs/hubble/hubble_87_ngc4689.jpg?v=20261225ha87",
+    "note": "PHANGS-HST portrait of NGC 4689 in Coma Berenices (observed 2020-01-28). Intricate mahogany dust webs radiate from a luminous golden-pearl nucleus surrounded by sapphire OB star knots and a crisp ruby foreground star at upper right; 100.00% valid overlap (dy=0, dx=0).",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_36_wfc3_uvis_f555w_idxr36_drc.fits"
   }
 ]

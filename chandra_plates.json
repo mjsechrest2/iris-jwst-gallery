@@ -107545,5 +107545,603 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1110",
+    "id": "ch1110_xmmuj2235_xmm",
+    "name": "XMMU J2235.3−2557 — Distant Massive Cluster at 9 Bly (XMM-Newton + VLT)",
+    "short_name": "XMMU J2235 · 9 Bly",
+    "target": "XMMU J2235.3−2557 (z=1.4 Galaxy Cluster)",
+    "location": "XMMU J2235.3−2557",
+    "location_key": "xmmu-j2235-3-2557",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + ESO VLT",
+    "obs_ids": "Mullis et al. 2005 (ApJ 623, L85)",
+    "exposure": "Multi-Band Composite (650×620)",
+    "constellation": "Sculptor",
+    "coords": "RA 22h 35m 20s · Dec −25° 57′ 00″",
+    "distance": "≈9–10 Bly (z ≈ 1.4)",
+    "scale": "Massive distant galaxy cluster",
+    "wavelengths": "ESA XMM-Newton X-Ray (Ember/Gold) + VLT Optical/IR",
+    "release_date": "2006-11-27",
+    "size": "650×620",
+    "note": "Mastered from NASA HEASARC's XMM-Newton + ESO VLT composite of XMMU J2235.3−2557, one of the most massive galaxy clusters discovered in the distant early Universe, blazing with ember-gold million-degree intracluster gas nine billion light-years away.",
+    "credit": "C. R. Mullis et al. 2005 (ApJ 623, L85); ESA/XMM-Newton & ESO",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/xmmuj2235_composite.html",
+    "img": "chandra/img/ch1110_xmmuj2235_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1110_xmmuj2235_xmm_thumb.jpg",
+    "aspect": 1.0484,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + VLT",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1110_xmmuj2235_xmm.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1111",
+    "id": "ch1111_abell222_223_xmm",
+    "name": "Abell 222 & Abell 223 — Cosmic-Web Bridge (ESA XMM-Newton + Subaru)",
+    "short_name": "A222/A223 · XMM Bridge",
+    "target": "Abell 222 / Abell 223 Intercluster Filament",
+    "location": "Abell 222 & Abell 223",
+    "location_key": "abell-222-223",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + Optical",
+    "obs_ids": "HEAPOW Archive (Werner, Finoguenov & Dietrich 2008)",
+    "exposure": "Multi-Band Composite (700×700)",
+    "constellation": "Cetus",
+    "coords": "RA 01h 37m 41s · Dec −12° 54′ 00″",
+    "distance": "≈2.4–2.8 Bly (z ≈ 0.21)",
+    "scale": "Intercluster baryon filament bridge",
+    "wavelengths": "ESA XMM-Newton X-Ray (Crimson/Gold) + Optical Starfield",
+    "release_date": "2008-05-12",
+    "size": "700×700",
+    "note": "Mastered from NASA HEASARC's landmark cosmic-web showcase capturing a glowing crimson-and-gold filament of hot missing baryons stretching directly between colliding galaxy clusters Abell 222 and Abell 223 over 2.4 billion light-years away.",
+    "credit": "ESA/XMM-Newton/EPIC/ESO (J. Dietrich)/SRON (N. Werner)/MPE (A. Finoguenov)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/a2223_xmm.html",
+    "img": "chandra/img/ch1111_abell222_223_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1111_abell222_223_xmm_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "WHIM Bridge",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1111_abell222_223_xmm.jpg",
+        "color": "#ef4444",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1112",
+    "id": "ch1112_abell3266_xmm",
+    "name": "Abell 3266 — Superheated Merger Temperature Map (ESA XMM-Newton)",
+    "short_name": "Abell 3266 · Thermal X",
+    "target": "Abell 3266 (Colliding Galaxy Cluster)",
+    "location": "Abell 3266",
+    "location_key": "abell-3266",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC Mosaic",
+    "obs_ids": "HEAPOW Archive (Finoguenov / MPE / ESA)",
+    "exposure": "Thermal Mosaic (849×594)",
+    "constellation": "Reticulum",
+    "coords": "RA 04h 31m 12s · Dec −61° 28′ 00″",
+    "distance": "≈810 Mly (z ≈ 0.0589)",
+    "scale": "Massive stretching cluster shockfront",
+    "wavelengths": "ESA XMM-Newton EPIC Thermal X-Ray Map (Gold/Crimson/Emerald)",
+    "release_date": "2006-06-12",
+    "size": "849×594",
+    "note": "Mastered from NASA HEASARC's vivid XMM-Newton temperature mosaic of Abell 3266, showing a colossal superheated plume of intracluster gas stretched and torn like molten glass by an ongoing violent cluster merger in Reticulum.",
+    "credit": "A. Finoguenov (UMBC), MPE & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/a3266_xmm.html",
+    "img": "chandra/img/ch1112_abell3266_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1112_abell3266_xmm_thumb.jpg",
+    "aspect": 1.4293,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Thermal Mosaic",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1112_abell3266_xmm.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1113",
+    "id": "ch1113_abell3128_xmm",
+    "name": "Abell 3128 — Twin-Lobe Cluster & Background Giant (ESA XMM-Newton)",
+    "short_name": "Abell 3128 · Twin XMM",
+    "target": "Abell 3128 (Galaxy Cluster)",
+    "location": "Abell 3128",
+    "location_key": "abell-3128",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW Archive (N. Werner et al.)",
+    "exposure": "X-Ray Contour Map (750×620)",
+    "constellation": "Horologium",
+    "coords": "RA 03h 30m 36s · Dec −52° 35′ 30″",
+    "distance": "≈800 Mly (245 Mpc)",
+    "scale": "Foreground twin-lobe + distant cluster",
+    "wavelengths": "ESA XMM-Newton EPIC X-Ray Intensity (Sapphire/Emerald/Crimson)",
+    "release_date": "2008-01-21",
+    "size": "750×620",
+    "note": "Mastered from NASA HEASARC's XMM-Newton observation of Abell 3128 in Horologium, resolving two brilliant glowing gas peaks where a distant background cluster aligns right behind the foreground merging system.",
+    "credit": "N. Werner et al.; ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/abell3128_xmm.html",
+    "img": "chandra/img/ch1113_abell3128_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1113_abell3128_xmm_thumb.jpg",
+    "aspect": 1.2097,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Twin-Lobe Gas",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1113_abell3128_xmm.jpg",
+        "color": "#22d3ee",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1114",
+    "id": "ch1114_plck_supercluster_xmm",
+    "name": "PLCK G214.6+37.0 — First Planck-Discovered Supercluster (XMM-Newton)",
+    "short_name": "PLCK G214.6 · XMM",
+    "target": "PLCK G214.6+37.0 (Triple-Cluster Supercluster)",
+    "location": "PLCK G214.6+37.0 (Planck Supercluster)",
+    "location_key": "plck-g214-6-37-0",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC (Planck Discovery)",
+    "obs_ids": "HEAPOW 2010 (Planck/XMM Collaboration)",
+    "exposure": "Cropped XMM Panel (534×446)",
+    "constellation": "Leo / Sextans",
+    "coords": "Galactic l = 214.6° · b = +37.0°",
+    "distance": "≈4.8 Bly (z ≈ 0.45)",
+    "scale": "Triple-cluster supercluster core",
+    "wavelengths": "ESA XMM-Newton EPIC X-Ray (Amethyst/Violet) + SZ Contours",
+    "release_date": "2010-09-27",
+    "size": "534×446",
+    "note": "Cropped cleanly to the royal-amethyst XMM-Newton confirmation frame of PLCK G214.6+37.0, the very first distant supercluster discovered via Planck's Sunyaev-Zel'dovich imprint on the Cosmic Microwave Background.",
+    "credit": "XMM-Newton image: ESA; Planck discovery: ESA/LFI & HFI Consortia",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/planck_xmm.html",
+    "img": "chandra/img/ch1114_plck_supercluster_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1114_plck_supercluster_xmm_thumb.jpg",
+    "aspect": 1.1973,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM Supercluster",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1114_plck_supercluster_xmm.jpg",
+        "color": "#c084fc",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1115",
+    "id": "ch1115_berkeley87_xmm",
+    "name": "Berkeley 87 — Young Star Cluster & WR 142 (ESA XMM-Newton + Spitzer)",
+    "short_name": "Berkeley 87 · XMM + IR",
+    "target": "Berkeley 87 (Open Cluster & Wolf-Rayet Cloud)",
+    "location": "Berkeley 87 (WR 142)",
+    "location_key": "berkeley-87",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + NASA Spitzer",
+    "obs_ids": "HEAPOW 2010 (Oskinova & Gruendl)",
+    "exposure": "Multi-Band Composite (746×658)",
+    "constellation": "Cygnus",
+    "coords": "RA 20h 21m 43s · Dec +37° 22′ 14″",
+    "distance": "≈5,400 ly (1.65 kpc)",
+    "scale": "Massive star-forming cluster in Cygnus",
+    "wavelengths": "ESA XMM-Newton X-Ray (Sapphire) + Spitzer IR (Gold/Crimson)",
+    "release_date": "2010-04-12",
+    "size": "746×658",
+    "note": "Mastered from NASA HEASARC's jewel-toned composite uniting ESA XMM-Newton sapphire young-star X-rays with Spitzer's glowing golden-amber dust billows swirling around Berkeley 87 and the rare oxygen-sequence Wolf-Rayet star WR 142.",
+    "credit": "L. M. Oskinova, R. A. Gruendl, Spitzer Space Telescope, JPL, NASA & ESA",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/stars/berk87_xmm.html",
+    "img": "chandra/img/ch1115_berkeley87_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1115_berkeley87_xmm_thumb.jpg",
+    "aspect": 1.1337,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + Spitzer",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1115_berkeley87_xmm.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1116",
+    "id": "ch1116_1e1547_echo_xmm",
+    "name": "1E 1547.0−5408 — Emerald Magnetar Dust-Echo Rings (ESA XMM-Newton)",
+    "short_name": "1E 1547 · Echo Rings",
+    "target": "1E 1547.0−5408 / PSR J1550−5418 (Magnetar)",
+    "location": "1E 1547.0−5408 (Magnetar)",
+    "location_key": "1e-1547-0-5408",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW 2010 (Tiengo et al.)",
+    "exposure": "Clean Cropped Echo Map (700×583)",
+    "constellation": "Norma",
+    "coords": "RA 15h 50m 54s · Dec −54° 18′ 24″",
+    "distance": "≈29,000 ly (9 kpc)",
+    "scale": "Concentric dust-scattering echo rings",
+    "wavelengths": "ESA XMM-Newton EPIC Soft X-Ray (Emerald/Cyan)",
+    "release_date": "2010-03-08",
+    "size": "700×583",
+    "note": "Trimmed cleanly to remove the bottom caption bar, this XMM-Newton observation captures electric-emerald concentric X-ray light-echo rings bouncing off three intervening Galactic dust clouds after a violent outburst from magnetar 1E 1547.0−5408 (Tiengo et al. 2010).",
+    "credit": "ESA/XMM-Newton & A. Tiengo et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/compact_objects/xmagnetar_xmm.html",
+    "img": "chandra/img/ch1116_1e1547_echo_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1116_1e1547_echo_xmm_thumb.jpg",
+    "aspect": 1.2007,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Magnetar Rings",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1116_1e1547_echo_xmm.jpg",
+        "color": "#10b981",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1117",
+    "id": "ch1117_ctb109_1e2259_xmm",
+    "name": "CTB 109 & 1E 2259+586 — Anti-Glitch Magnetar Remnant (ESA XMM-Newton)",
+    "short_name": "CTB 109 · Anti-Glitch",
+    "target": "CTB 109 SNR & Magnetar 1E 2259+586",
+    "location": "CTB 109 / 1E 2259+586",
+    "location_key": "ctb-109-1e2259",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW 2013 (M. Sasaki et al.)",
+    "exposure": "Multi-Band X-Ray (950×535)",
+    "constellation": "Cassiopeia",
+    "coords": "RA 23h 01m 08s · Dec +58° 52′ 45″",
+    "distance": "≈10,000–13,000 ly",
+    "scale": "Half-shell SNR + central magnetar",
+    "wavelengths": "ESA XMM-Newton EPIC X-Ray (Emerald/Gold Shell · Sapphire Magnetar)",
+    "release_date": "2013-06-10",
+    "size": "950×535",
+    "note": "Mastered from NASA HEASARC's blazing XMM-Newton portrait of the semi-circular supernova remnant CTB 109 glowing in emerald-gold X-rays beside its dazzling sapphire core — the magnetar 1E 2259+586, famous for the first observed stellar 'anti-glitch' sudden spin-down.",
+    "credit": "ESA/XMM-Newton/M. Sasaki et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/compact_objects/antiglitch_swift.html",
+    "img": "chandra/img/ch1117_ctb109_1e2259_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1117_ctb109_1e2259_xmm_thumb.jpg",
+    "aspect": 1.7757,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "SNR + Magnetar",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1117_ctb109_1e2259_xmm.jpg",
+        "color": "#10b981",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1118",
+    "id": "ch1118_grb080319b_swift",
+    "name": "GRB 080319B — Naked-Eye Gamma-Ray Burst at 7.5 Bly (NASA Swift)",
+    "short_name": "GRB 080319B · Swift",
+    "target": "GRB 080319B (X-Ray & Optical Afterglow)",
+    "location": "GRB 080319B (Naked-Eye Burst)",
+    "location_key": "grb-080319b",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "NASA Neil Gehrels Swift (XRT + UVOT)",
+    "obs_ids": "HEAPOW 2008 (S. Immler et al.)",
+    "exposure": "Side-by-Side X-Ray & Optical (1,074×530)",
+    "constellation": "Boötes",
+    "coords": "RA 14h 31m 41.0s · Dec +36° 18′ 09″",
+    "distance": "≈7.5 Bly (z ≈ 0.937)",
+    "scale": "X-ray flare (left) · optical flash (right)",
+    "wavelengths": "NASA Swift XRT (Amber-Crimson) + UVOT Optical",
+    "release_date": "2008-03-24",
+    "size": "1074×530",
+    "note": "Mastered from NASA Swift's iconic twin capture of GRB 080319B — a catastrophic stellar collapse halfway across the observable Universe that briefly flared bright enough to be glimpsed by the unaided human eye.",
+    "credit": "NASA/Swift/Stefan Immler et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/grb080319b_swift.html",
+    "img": "chandra/img/ch1118_grb080319b_swift.jpg",
+    "thumb": "chandra/thumbs/ch1118_grb080319b_swift_thumb.jpg",
+    "aspect": 2.0264,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Swift XRT+UVOT",
+        "band": "Swift",
+        "src": "chandra/img/ch1118_grb080319b_swift.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1119",
+    "id": "ch1119_ngc1316_swift",
+    "name": "NGC 1316 (Fornax A) — Twin Supernovae (NASA Swift)",
+    "short_name": "NGC 1316 · Swift SNe",
+    "target": "NGC 1316 / Fornax A (Merger Elliptical)",
+    "location": "NGC 1316 (Fornax A)",
+    "location_key": "ngc-1316-fornax-a",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "NASA Neil Gehrels Swift (UVOT + XRT)",
+    "obs_ids": "HEAPOW 2006 (S. Immler)",
+    "exposure": "Multi-Band Composite (650×654)",
+    "constellation": "Fornax",
+    "coords": "RA 03h 22m 41.7s · Dec −37° 12′ 30″",
+    "distance": "≈60–62 Mly (19 Mpc)",
+    "scale": "Twin Type Ia supernovae in one galaxy",
+    "wavelengths": "NASA Swift UV/Optical/X-Ray (Rose/Violet/White)",
+    "release_date": "2006-11-20",
+    "size": "650×654",
+    "note": "Mastered from NASA Swift's rare capture of two separate Type Ia supernovae blazing simultaneously inside the dusty rose-violet core of giant merger galaxy NGC 1316 (Fornax A) within just five months of each other.",
+    "credit": "NASA/Swift/Stefan Immler",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/ngc1316_swift.html",
+    "img": "chandra/img/ch1119_ngc1316_swift.jpg",
+    "thumb": "chandra/thumbs/ch1119_ngc1316_swift_thumb.jpg",
+    "aspect": 0.9939,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Swift Twin SNe",
+        "band": "Swift",
+        "src": "chandra/img/ch1119_ngc1316_swift.jpg",
+        "color": "#e879f9",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1120",
+    "id": "ch1120_m60_ucd1_cxc",
+    "name": "M60-UCD1 & M60 — Densest Known Dwarf Galaxy (Chandra + HST)",
+    "short_name": "M60-UCD1 · Chandra+HST",
+    "target": "M60-UCD1 (Ultracompact Dwarf Galaxy)",
+    "location": "M60-UCD1 (NGC 4649 Companion)",
+    "location_key": "m60-ucd1",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS + HST",
+    "obs_ids": "HEAPOW 2013 (Strader et al.)",
+    "exposure": "Clean Cropped Composite (864×820)",
+    "constellation": "Virgo",
+    "coords": "RA 12h 43m 36.0s · Dec +11° 32′ 05″",
+    "distance": "≈50–54 Mly",
+    "scale": "Ultracompact dwarf next to giant M60",
+    "wavelengths": "Chandra ACIS X-Ray (Royal Magenta) + HST Optical",
+    "release_date": "2013-09-30",
+    "size": "864×820",
+    "note": "Trimmed cleanly to exclude the bottom caption, this Chandra + Hubble portrait showcases giant elliptical M60 glowing in royal-magenta hot gas beside M60-UCD1 — the densest galaxy known, cramming 200 million suns and a monster black hole inside 160 light-years.",
+    "credit": "X-ray: NASA/CXC/MSU/J. Strader et al.; Optical: NASA/STScI",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/m60-ucd1.html",
+    "img": "chandra/img/ch1120_m60_ucd1_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1120_m60_ucd1_cxc_thumb.jpg",
+    "aspect": 1.0537,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + HST",
+        "band": "ACIS + HST",
+        "src": "chandra/img/ch1120_m60_ucd1_cxc.jpg",
+        "color": "#d946ef",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1121",
+    "id": "ch1121_ngc4555_cxc",
+    "name": "NGC 4555 — Isolated Dark-Matter X-Ray Halo (Chandra + DSS)",
+    "short_name": "NGC 4555 · DM Halo",
+    "target": "NGC 4555 (Isolated Elliptical Galaxy)",
+    "location": "NGC 4555",
+    "location_key": "ngc-4555",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS + DSS Optical",
+    "obs_ids": "HEAPOW 2005 (O'Sullivan & Ponman)",
+    "exposure": "Side-by-Side Pair (760×314)",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 35m 41.2s · Dec +26° 31′ 23″",
+    "distance": "≈300–310 Mly",
+    "scale": "10× galaxy-sized dark-matter halo",
+    "wavelengths": "Chandra ACIS X-Ray (Sapphire, Left) + DSS Optical (Gold, Right)",
+    "release_date": "2005-01-10",
+    "size": "750×314",
+    "note": "Mastered from NASA HEASARC's classic pairing showing solitary elliptical galaxy NGC 4555 wrapped in a colossal sapphire cloud of hot X-ray gas held together by a dark-matter halo roughly ten times heavier than all its stars combined.",
+    "credit": "NASA/CXC/SAO/E. O'Sullivan & T. Ponman (MNRAS 354, 935)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/ngc4555_chandra.html",
+    "img": "chandra/img/ch1121_ngc4555_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1121_ngc4555_cxc_thumb.jpg",
+    "aspect": 2.3885,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra + DSS",
+        "band": "ACIS",
+        "src": "chandra/img/ch1121_ngc4555_cxc.jpg",
+        "color": "#3b82f6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

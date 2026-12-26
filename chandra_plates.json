@@ -110830,5 +110830,204 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1176",
+    "id": "ch1176_vro42_rosat",
+    "name": "VRO 42.05.01 — Winged Supernova Remnant (ROSAT PSPC + Radio)",
+    "short_name": "VRO 42.05.01 · ROSAT",
+    "target": "VRO 42.05.01 / G166.0+4.3 (Auriga Supernova Remnant)",
+    "location": "VRO 42.05.01 (SNR G166.0+4.3)",
+    "location_key": "vro-42-05-01",
+    "category": "Supernova Remnants",
+    "tags": [
+      "Supernova Remnants"
+    ],
+    "featured": true,
+    "instrument": "ROSAT PSPC + Radio Continuum",
+    "obs_ids": "ROSAT Gallery (snr_vro)",
+    "exposure": "ROSAT Soft X-Ray + Radio Contours",
+    "constellation": "Auriga",
+    "coords": "RA 05h 26m 30s · Dec +42° 56′",
+    "distance": "≈10,400–14,700 ly (3.2–4.5 kpc)",
+    "scale": "Winged breakout shell + thermal core",
+    "wavelengths": "ROSAT PSPC Soft X-Ray (Blue/Green/Red) + Radio Contours",
+    "release_date": "1995-01-01",
+    "size": "960×933",
+    "note": "Mastered from the classic ROSAT PSPC archive, unveiling the rare winged morphology of supernova remnant VRO 42.05.01 (G166.0+4.3) where expanding ejecta broke through a dense wall into a low-density interstellar cavity.",
+    "credit": "MPE / NASA HEASARC (ROSAT PSPC)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/rosat/gallery/snr_vro.html",
+    "img": "chandra/img/ch1176_vro42_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1176_vro42_rosat_thumb.jpg",
+    "aspect": 1.0289,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT + Radio",
+        "band": "ROSAT",
+        "src": "chandra/img/ch1176_vro42_rosat.jpg",
+        "color": "#3b82f6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1177",
+    "id": "ch1177_rcra_shadow_rosat",
+    "name": "R Coronae Australis — Soft X-Ray Shadow (ROSAT PSPC)",
+    "short_name": "R CrA · X-Ray Shadow",
+    "target": "Corona Australis Molecular Cloud Shadow (rcra_cband)",
+    "location": "R Coronae Australis Cloud X-Ray Shadow",
+    "location_key": "r-cra-cloud-shadow",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Exotic"
+    ],
+    "featured": false,
+    "instrument": "ROSAT PSPC (C-Band Soft X-Ray)",
+    "obs_ids": "ROSAT Gallery (misc_shadow_rcra)",
+    "exposure": "ROSAT C-Band Shadowing Map",
+    "constellation": "Corona Australis",
+    "coords": "RA 19h 01m 53.6s · Dec −36° 57′ 08″",
+    "distance": "≈430–500 ly (153 pc)",
+    "scale": "Molecular cloud blocking soft X-ray sky",
+    "wavelengths": "ROSAT PSPC C-Band Soft X-Ray + Dust Contours",
+    "release_date": "1994-01-01",
+    "size": "960×821",
+    "note": "Completes our classic four-cloud ROSAT shadowing quartet alongside Draco, Chamaeleon, and Eridanus, revealing the cold Corona Australis molecular complex silhouetted in emerald and cobalt against incandescent background X-rays.",
+    "credit": "MPE / NASA HEASARC (ROSAT PSPC)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/rosat/gallery/misc_shadow_rcra.html",
+    "img": "chandra/img/ch1177_rcra_shadow_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1177_rcra_shadow_rosat_thumb.jpg",
+    "aspect": 1.1693,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT C-Band",
+        "band": "ROSAT",
+        "src": "chandra/img/ch1177_rcra_shadow_rosat.jpg",
+        "color": "#10b981",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1178",
+    "id": "ch1178_novaher1991_rosat",
+    "name": "Nova Herculis 1991 (V838 Her) — Supersoft X-Ray Outburst (ROSAT PSPC)",
+    "short_name": "V838 Her · ROSAT 1991",
+    "target": "V838 Herculis / Nova Herculis 1991",
+    "location": "Nova Herculis 1991 (V838 Her)",
+    "location_key": "nova-herculis-1991",
+    "category": "Exotic",
+    "tags": [
+      "Exotic",
+      "Supernova Remnants"
+    ],
+    "featured": false,
+    "instrument": "ROSAT PSPC (0.1–2.4 keV)",
+    "obs_ids": "ROSAT Gallery (misc_novaher / rosat01)",
+    "exposure": "Post-Outburst PSPC Soft X-Ray Field",
+    "constellation": "Hercules",
+    "coords": "RA 18h 46m 31.5s · Dec +12° 14′ 02″",
+    "distance": "≈8,000–10,000 ly (2.5–3 kpc)",
+    "scale": "Fast ONeMg classical nova X-ray beacon",
+    "wavelengths": "ROSAT PSPC Soft X-Ray (Crimson/Amber)",
+    "release_date": "1991-04-01",
+    "size": "960×900",
+    "note": "Mastered from ROSAT's historic April 1991 target-of-opportunity observation just days after Nova Herculis 1991 erupted, catching the faint golden ember of an ultra-fast thermonuclear white-dwarf outburst at the center of the crimson PSPC field.",
+    "credit": "MPE / NASA HEASARC (ROSAT PSPC)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/rosat/gallery/misc_novaher.html",
+    "img": "chandra/img/ch1178_novaher1991_rosat.jpg",
+    "thumb": "chandra/thumbs/ch1178_novaher1991_rosat_thumb.jpg",
+    "aspect": 1.0667,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ROSAT Apr 1991",
+        "band": "ROSAT",
+        "src": "chandra/img/ch1178_novaher1991_rosat.jpg",
+        "color": "#ef4444",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1179",
+    "id": "ch1179_hyades_einstein",
+    "name": "Hyades Open Cluster — First Focusing X-Ray View (Einstein Observatory)",
+    "short_name": "Hyades · Einstein 1979",
+    "target": "Hyades Star Cluster / Caldwell 41 (HEAO-2)",
+    "location": "Hyades Star Cluster (Caldwell 41)",
+    "location_key": "hyades-cluster",
+    "category": "Exotic",
+    "tags": [
+      "Exotic",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "NASA Einstein Observatory (HEAO-2)",
+    "obs_ids": "HEASARC Einstein Archive (hyades.gif)",
+    "exposure": "HEAO-2 X-Ray Imaging Field (1978–1981)",
+    "constellation": "Taurus",
+    "coords": "RA 04h 26m 54s · Dec +15° 52′ 00″",
+    "distance": "≈153 ly (47 pc)",
+    "scale": "Nearest open cluster's blazing stellar coronas",
+    "wavelengths": "Einstein HEAO-2 Soft X-Ray (0.2–4.5 keV · Violet/Gold)",
+    "release_date": "1980-01-01",
+    "size": "949×960",
+    "note": "Our museum's first plate from NASA's pioneering Einstein Observatory (HEAO-2, 1978–1981), the first fully focusing X-ray space telescope ever built — resolving blazing million-degree stellar coronas across the Hyades open cluster just 153 light-years away.",
+    "credit": "NASA / SAO / HEASARC (Einstein Observatory)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/einstein/heao2_images.html",
+    "img": "chandra/img/ch1179_hyades_einstein.jpg",
+    "thumb": "chandra/thumbs/ch1179_hyades_einstein_thumb.jpg",
+    "aspect": 0.9885,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Einstein HEAO-2",
+        "band": "HEAO-2",
+        "src": "chandra/img/ch1179_hyades_einstein.jpg",
+        "color": "#a855f7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

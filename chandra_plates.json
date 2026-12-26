@@ -96626,5 +96626,1611 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-951",
+    "id": "ch951_tycho_opal19",
+    "name": "Tycho's SNR (SN 1572) — Pure 2019 Opal & Amber Ejecta (2.7K TIF)",
+    "short_name": "Tycho · 2019 Pure X",
+    "target": "Tycho's SNR (2019 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (14-Obs 2001–2016 Stack)",
+    "obs_ids": "14 obs (Oct 2001 – Apr 2016)",
+    "exposure": "336 h 02 m · 2700×2702 TIF (37.0 MB)",
+    "constellation": "Cassiopeia",
+    "coords": "RA 00h 25m 17s · Dec +64° 08′ 37″",
+    "distance": "≈8,000 ly",
+    "scale": "14-day Chandra debris census",
+    "wavelengths": "Chandra ACIS Multi-Energy Pure X-Ray (Opal/Amber/Cobalt)",
+    "release_date": "2019-09-24",
+    "size": "1599×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 37.0 MB 2700×2702 pure X-ray TIF showcasing the clumpy opal, amber, and cobalt silicon/sulfur/iron debris of Tycho's supernova (Sato et al. 2019).",
+    "credit": "X-ray: NASA/CXC/RIKEN/T. Sato et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/tycho/",
+    "img": "chandra/img/ch951_tycho_opal19_museum.jpg",
+    "thumb": "chandra/thumbs/ch951_tycho_opal19_thumb.jpg",
+    "aspect": "1599 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "336h Opal Ejecta",
+        "band": "ACIS 2.7K",
+        "src": "chandra/layers/ch951_tycho_opal19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-952",
+    "id": "ch952_teacup_xray19",
+    "name": "Teacup Galaxy — Pure 2.4K Cobalt Quasar Bubble (2019 TIF)",
+    "short_name": "Teacup · 2.4K Pure X",
+    "target": "Teacup Galaxy (Pure X-Ray)",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2019 Release)",
+    "obs_ids": "2019 Release",
+    "exposure": "30,000-ly quasar bubble · 2400×2400 TIF (17.3 MB)",
+    "constellation": "Boötes",
+    "coords": "RA 14h 30m 30s · Dec +13° 39′ 12″",
+    "distance": "≈1.1 Gly",
+    "scale": "30,000-ly quasar-inflated loop",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Cobalt)",
+    "release_date": "2019-06-11",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Standalone 2400×2400 pure X-ray plate isolating the superheated cobalt bubble blown out of the Teacup Galaxy by a fierce quasar wind (Lansbury et al. 2019).",
+    "credit": "X-ray: NASA/CXC/Cambridge/G. Lansbury et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/teacup/",
+    "img": "chandra/img/ch952_teacup_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch952_teacup_xray19_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2.4K Quasar Bubble",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch952_teacup_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-953",
+    "id": "ch953_phoenix_xray19",
+    "name": "Phoenix Cluster — Pure 3.6K Violet Twin Cavities (2019 TIF)",
+    "short_name": "Phoenix · 3.6K Pure X",
+    "target": "Phoenix Cluster (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (153h Stack)",
+    "obs_ids": "13401, 16135, 16545, 19581+ (+12 obs)",
+    "exposure": "153 h 07 m · 3600×3600 TIF (38.9 MB)",
+    "constellation": "Phoenix",
+    "coords": "RA 23h 44m 42.0s · Dec −42° 42′ 52.6″",
+    "distance": "≈5.8 Gly",
+    "scale": "45 arcsec (990,000 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amethyst/Violet)",
+    "release_date": "2019-11-18",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 38.9 MB 3600×3600 pure X-ray TIF revealing the colossal twin cavities punched through scorching violet intracluster gas in the Phoenix Cluster (McDonald et al. 2019).",
+    "credit": "X-ray: NASA/CXC/MIT/M. McDonald et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/phoenix/",
+    "img": "chandra/img/ch953_phoenix_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch953_phoenix_xray19_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "153h Twin Cavities",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch953_phoenix_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-954",
+    "id": "ch954_phoenix_2lyr19",
+    "name": "Phoenix Cluster — 153h Multi-Band Toggle Studio (2019 · 1:1 3.6K)",
+    "short_name": "Phoenix · 2-Layer 3.6K",
+    "target": "Phoenix Cluster (2-Layer Studio)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · NRAO/VLA Radio · Hubble Optical",
+    "obs_ids": "13401, 16135, 16545, 19581+ (+12 obs)",
+    "exposure": "153 h 07 m · 3600×3600 1:1 twin TIFs",
+    "constellation": "Phoenix",
+    "coords": "RA 23h 44m 42.0s · Dec −42° 42′ 52.6″",
+    "distance": "≈5.8 Gly",
+    "scale": "45 arcsec (990,000 ly across)",
+    "wavelengths": "Chandra X-Ray (Violet) · VLA Radio · Hubble Optical",
+    "release_date": "2019-11-18",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 pixel-locked (dx=0, dy=0) 3600×3600 studio pairing the 3-observatory Phoenix Cluster starburst portrait with an isolated toggleable 153-hour Chandra cavity layer.",
+    "credit": "X-ray: NASA/CXC/MIT/M. McDonald et al.; Radio: NRAO/VLA; Optical: NASA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2019/phoenix/",
+    "img": "chandra/img/ch954_phoenix_2lyr19_museum.jpg",
+    "thumb": "chandra/thumbs/ch954_phoenix_2lyr19_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "3-Band Museum Comp",
+        "band": "CXC+VLA+HST",
+        "src": "chandra/layers/ch954_phoenix_2lyr19_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra 153h Isolated",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch954_phoenix_2lyr19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": false,
+        "blend": "normal",
+        "isXray": true,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "comp": 0.0,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.2,
+        "blend": "normal"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "comp": 0.85,
+          "xray": 0.75
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "comp": 0.9,
+          "xray": 0.85
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      }
+    ]
+  },
+  {
+    "plate": "CH-955",
+    "id": "ch955_ngc6338_xray19",
+    "name": "NGC 6338 — Pure 3.6K Sapphire Group Collision (2019 · 78 MB TIF)",
+    "short_name": "NGC 6338 · 3.6K Pure X",
+    "target": "NGC 6338 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (2019 Release)",
+    "obs_ids": "2019 Release",
+    "exposure": "1.4-million-mph slam · 3600×3600 TIF (77.8 MB)",
+    "constellation": "Draco",
+    "coords": "RA 17h 15m 23s · Dec +57° 24′ 40″",
+    "distance": "≈380 Mly",
+    "scale": "1.4-million-mph group collision",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Sapphire/Cyan)",
+    "release_date": "2019-10-03",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 77.8 MB 3600×3600 pure X-ray TIF showing the incandescent sapphire dual-core gas plumes colliding at 1.4 million mph inside NGC 6338 (O'Sullivan et al. 2019).",
+    "credit": "X-ray: NASA/CXC/CfA/E. O'Sullivan et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/ngc6338/",
+    "img": "chandra/img/ch955_ngc6338_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch955_ngc6338_xray19_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Dual Plumes",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch955_ngc6338_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-956",
+    "id": "ch956_ngc6338_2lyr19",
+    "name": "NGC 6338 — Crimson & Sapphire Shock Studio (2019 · 1:1 3.6K)",
+    "short_name": "NGC 6338 · 2-Layer",
+    "target": "NGC 6338 (2-Layer Studio)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · SDSS/Pan-STARRS Optical",
+    "obs_ids": "2019 Release",
+    "exposure": "3600×3600 1:1 twin TIFs (77.8 MB each)",
+    "constellation": "Draco",
+    "coords": "RA 17h 15m 23s · Dec +57° 24′ 40″",
+    "distance": "≈380 Mly",
+    "scale": "1.4-million-mph group collision",
+    "wavelengths": "Chandra Cool/Hot Gas (Sapphire/Crimson) · Optical",
+    "release_date": "2019-10-03",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 3600×3600 studio pairing the crimson-and-sapphire shock-heated composite of colliding galaxy group NGC 6338 with a toggleable isolated Chandra X-ray layer.",
+    "credit": "X-ray: NASA/CXC/CfA/E. O'Sullivan et al.; Opt: SDSS/Pan-STARRS",
+    "source_url": "https://chandra.harvard.edu/photo/2019/ngc6338/",
+    "img": "chandra/img/ch956_ngc6338_2lyr19_museum.jpg",
+    "thumb": "chandra/thumbs/ch956_ngc6338_2lyr19_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "Crimson & Sapphire Comp",
+        "band": "CXC+Opt",
+        "src": "chandra/layers/ch956_ngc6338_2lyr19_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f43f5e"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra 3.6K Isolated",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch956_ngc6338_2lyr19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": false,
+        "blend": "normal",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "comp": 0.0,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.2,
+        "blend": "normal"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "comp": 0.85,
+          "xray": 0.75
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "comp": 0.9,
+          "xray": 0.85
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      }
+    ]
+  },
+  {
+    "plate": "CH-957",
+    "id": "ch957_ngc3079_xray19",
+    "name": "NGC 3079 — Pure 3.3K Magenta Twin Superbubbles (2019 TIF)",
+    "short_name": "NGC 3079 · 3.3K Pure X",
+    "target": "NGC 3079 (Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 2038+)",
+    "obs_ids": "2038 (+2006 & 2018 obs)",
+    "exposure": "35 h 45 m · 3281×1755 TIF (34.6 MB)",
+    "constellation": "Ursa Major",
+    "coords": "RA 10h 01m 57.8s · Dec +55° 40′ 47.2″",
+    "distance": "≈67 Mly",
+    "scale": "3.2 arcmin (62,000 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Neon Magenta)",
+    "release_date": "2019-02-28",
+    "size": "1600×856 px (Obsidian HDR Master)",
+    "note": "Mastered from the 34.6 MB 3281×1755 pure X-ray TIF isolating the neon-magenta twin superbubbles acting as giant cosmic particle accelerators around NGC 3079 (Li et al. 2019).",
+    "credit": "X-ray: NASA/CXC/Univ. of Michigan/J-T Li et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/ngc3079/",
+    "img": "chandra/img/ch957_ngc3079_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch957_ngc3079_xray19_thumb.jpg",
+    "aspect": "1600 / 856",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "35h Twin Bubbles",
+        "band": "ACIS 3.3K",
+        "src": "chandra/layers/ch957_ngc3079_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#e879f9"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-958",
+    "id": "ch958_ngc3079_2lyr19",
+    "name": "NGC 3079 — HST + Chandra Superbubble Studio (2019 · 1:1 3.3K)",
+    "short_name": "NGC 3079 · 2-Layer",
+    "target": "NGC 3079 (2-Layer Studio)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "2038 (+2006 & 2018 obs)",
+    "exposure": "35 h 45 m · 3281×1755 1:1 twin TIFs",
+    "constellation": "Ursa Major",
+    "coords": "RA 10h 01m 57.8s · Dec +55° 40′ 47.2″",
+    "distance": "≈67 Mly",
+    "scale": "3.2 arcmin (62,000 ly across)",
+    "wavelengths": "Hubble Optical · Chandra X-Ray (Magenta)",
+    "release_date": "2019-02-28",
+    "size": "1600×856 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 pixel-locked (dx=0, dy=0) 3281×1755 studio pairing edge-on spiral NGC 3079's blazing superbubble eruption with a toggleable isolated Chandra X-ray layer.",
+    "credit": "X-ray: NASA/CXC/Univ. of Michigan/J-T Li et al.; Optical: NASA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2019/ngc3079/",
+    "img": "chandra/img/ch958_ngc3079_2lyr19_museum.jpg",
+    "thumb": "chandra/thumbs/ch958_ngc3079_2lyr19_thumb.jpg",
+    "aspect": "1600 / 856",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "HST + CXC Museum Comp",
+        "band": "CXC+HST",
+        "src": "chandra/layers/ch958_ngc3079_2lyr19_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#e879f9"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra 35h Isolated",
+        "band": "ACIS 3.3K",
+        "src": "chandra/layers/ch958_ngc3079_2lyr19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": false,
+        "blend": "normal",
+        "isXray": true,
+        "color": "#f472b6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "comp": 0.0,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.2,
+        "blend": "normal"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "comp": 0.85,
+          "xray": 0.75
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "comp": 0.9,
+          "xray": 0.85
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      }
+    ]
+  },
+  {
+    "plate": "CH-959",
+    "id": "ch959_mrk1216_ruby19",
+    "name": "Markarian 1216 — Pure Ruby 116-Hour Relic Halo (2019 TIF)",
+    "short_name": "Mrk 1216 · Ruby 116h",
+    "target": "Markarian 1216 (Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (5-Obs Stack)",
+    "obs_ids": "17061, 20342, 20924–20926",
+    "exposure": "116 h 07 m · 1200×1200 TIF (8.7 MB)",
+    "constellation": "Hydra",
+    "coords": "RA 08h 26m 19.8s · Dec −06° 46′ 23.0″",
+    "distance": "≈295 Mly",
+    "scale": "1 arcmin (85,000 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Crimson/Ruby)",
+    "release_date": "2019-06-03",
+    "size": "1200×1200 px (Obsidian HDR Master)",
+    "note": "Standalone 116-hour ruby X-ray halo isolating the dense dark-matter-dominated hot atmosphere of ancient 'red nugget' relic galaxy Markarian 1216 (Buote et al. 2019).",
+    "credit": "X-ray: NASA/CXC/Univ. of CA Irvine/D. Buote",
+    "source_url": "https://chandra.harvard.edu/photo/2019/mrk1216/",
+    "img": "chandra/img/ch959_mrk1216_ruby19_museum.jpg",
+    "thumb": "chandra/thumbs/ch959_mrk1216_ruby19_thumb.jpg",
+    "aspect": "1200 / 1200",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "116h Ruby Halo",
+        "band": "ACIS 1.2K",
+        "src": "chandra/layers/ch959_mrk1216_ruby19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ef4444"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-960",
+    "id": "ch960_casa_20th_xray19",
+    "name": "Cassiopeia A — 20th Anniversary Pure 3.6K X-Ray Master (2019 TIF)",
+    "short_name": "Cas A · 20th Pure X",
+    "target": "Cassiopeia A (20th Anniv Pure X)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (15-Obs 353h Stack)",
+    "obs_ids": "114, 1952, 4634–4639, 5196, 5319–5320, 6690, 10935–10936, 12020, 13177",
+    "exposure": "353 h · 3600×2686 TIF (29.0 MB)",
+    "constellation": "Cassiopeia",
+    "coords": "RA 23h 23m 26.7s · Dec +58° 49′ 03.00″",
+    "distance": "≈11,000 ly",
+    "scale": "8.9 arcmin (≈29 ly across)",
+    "wavelengths": "Chandra ACIS Multi-Energy Pure X-Ray (Gold/Rose/Sapphire)",
+    "release_date": "2019-08-26",
+    "size": "1800×1343 px (Obsidian HDR Master)",
+    "note": "Mastered at 1800 px wide from the iconic 29.0 MB 3600×2686 pure X-ray TIF celebrating Chandra's 20th anniversary—353 hours of razor-sharp supernova ejecta and outer blast ring.",
+    "credit": "X-ray: NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/2019/firstlight/",
+    "img": "chandra/img/ch960_casa_20th_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch960_casa_20th_xray19_thumb.jpg",
+    "aspect": "1800 / 1343",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "353h 20th-Anniv X",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch960_casa_20th_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-961",
+    "id": "ch961_cyga_xray19",
+    "name": "Cygnus A — Pure 2.4K Amethyst Jet Cocoon (2019 · 28 MB TIF)",
+    "short_name": "Cygnus A · 2.4K Pure X",
+    "target": "Cygnus A (2019 Pure X-Ray)",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (2019 Study)",
+    "obs_ids": "2019 Cygnus A Study",
+    "exposure": "2400×1928 uncompressed TIF (27.8 MB)",
+    "constellation": "Cygnus",
+    "coords": "RA 19h 59m 28.4s · Dec +40° 44′ 02.1″",
+    "distance": "≈760 Mly",
+    "scale": "2.5 arcmin (540,000 ly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amethyst/Pearl)",
+    "release_date": "2019-01-09",
+    "size": "1600×1285 px (Obsidian HDR Master)",
+    "note": "Mastered from the 27.8 MB 2400×1928 pure X-ray TIF revealing the dazzling amethyst jet cocoon, blazing quasar nucleus, and twin terminal hotspots of monster radio galaxy Cygnus A (Johnson et al. 2019).",
+    "credit": "X-ray: NASA/CXC/Columbia Univ./A. Johnson et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/cyga/",
+    "img": "chandra/img/ch961_cyga_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch961_cyga_xray19_thumb.jpg",
+    "aspect": "1600 / 1285",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2.4K Jet Cocoon",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch961_cyga_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-962",
+    "id": "ch962_coma_417h19",
+    "name": "Coma Cluster — Pure 417-Hour Magenta Turbulence (2019 TIF)",
+    "short_name": "Coma · 417h Pure X",
+    "target": "Coma Cluster (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (39-Obs Stack)",
+    "obs_ids": "9714, 10672, 13993+ (+36 obs)",
+    "exposure": "416 h 40 m (17.4 days) · 2700×1800 TIF (29.2 MB)",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 59m 42s · Dec +27° 56′ 40.9″",
+    "distance": "≈336 Mly",
+    "scale": "25 arcmin (2.2 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Magenta)",
+    "release_date": "2019-06-18",
+    "size": "1600×1067 px (Obsidian HDR Master)",
+    "note": "Mastered from the 29.2 MB 2700×1800 pure X-ray TIF revealing 417 hours of glowing magenta turbulent plasma sweeping across 2.2 million light-years of the Coma Cluster (Zhuravleva et al. 2019).",
+    "credit": "X-ray: NASA/CXC/Univ. of Chicago/I. Zhuravleva et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/coma/",
+    "img": "chandra/img/ch962_coma_417h19_museum.jpg",
+    "thumb": "chandra/thumbs/ch962_coma_417h19_thumb.jpg",
+    "aspect": "1600 / 1067",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "417h Turbulence",
+        "band": "ACIS 2.7K",
+        "src": "chandra/layers/ch962_coma_417h19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#e879f9"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-963",
+    "id": "ch963_a2426_xray19",
+    "name": "Abell 2426 Merger — Pure 2.5K Violet Bridge (2019 · 36 MB TIF)",
+    "short_name": "A2426 · 2.5K Pure X",
+    "target": "Abell 2426 / Pre-Merger Bridge",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (5-Obs Stack)",
+    "obs_ids": "20778, 21131–21134",
+    "exposure": "40 h · 2492×2396 TIF (35.9 MB)",
+    "constellation": "Aquarius",
+    "coords": "RA 22h 18m 20.3s · Dec −03° 49′ 41″",
+    "distance": "≈1.0 Gly",
+    "scale": "30 arcmin (10 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Indigo/Violet)",
+    "release_date": "2019-06-25",
+    "size": "1600×1538 px (Obsidian HDR Master)",
+    "note": "Mastered from the 35.9 MB 2492×2396 pure X-ray TIF showing the swirling violet plasma ridge connecting two colliding galaxy clusters across 10 million light-years (Gu et al. 2019).",
+    "credit": "X-ray: NASA/CXC/RIKEN/L. Gu et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/cluster_merge/",
+    "img": "chandra/img/ch963_a2426_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch963_a2426_xray19_thumb.jpg",
+    "aspect": "1600 / 1538",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "40h Merger Ridge",
+        "band": "ACIS 2.5K",
+        "src": "chandra/layers/ch963_a2426_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#8b5cf6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-964",
+    "id": "ch964_j1030_crimson19",
+    "name": "SDSS J1030+0524 — Pure 3.4K Crimson Feedback Bubble (2019 TIF)",
+    "short_name": "J1030 · Crimson 133h",
+    "target": "SDSS J1030+0524 (Pure X-Ray)",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Black Holes",
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (7-Obs Stack)",
+    "obs_ids": "18185–18187, 19926, 19987, 19994–19995",
+    "exposure": "132 h 58 m · 3432×1830 TIF (37.7 MB)",
+    "constellation": "Sextans",
+    "coords": "RA 10h 30m 27s · Dec +05° 24′ 55″",
+    "distance": "≈9.9 Gly",
+    "scale": "2 arcmin (3.4 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Crimson)",
+    "release_date": "2019-11-26",
+    "size": "1600×853 px (Obsidian HDR Master)",
+    "note": "Mastered from the 37.7 MB 3432×1830 pure X-ray TIF showing the colossal crimson bubble inflated by a distant supermassive black hole sparking star formation 1 million light-years away (Gilli et al. 2019).",
+    "credit": "X-ray: NASA/CXC/INAF/R. Gilli et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/bhfeedback/",
+    "img": "chandra/img/ch964_j1030_crimson19_museum.jpg",
+    "thumb": "chandra/thumbs/ch964_j1030_crimson19_thumb.jpg",
+    "aspect": "1600 / 853",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "133h Crimson Bubble",
+        "band": "ACIS 3.4K",
+        "src": "chandra/layers/ch964_j1030_crimson19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ef4444"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-965",
+    "id": "ch965_a1758_xray19",
+    "name": "Abell 1758 — Pure 2.4K Quadruple Cluster Merger (2019 TIF)",
+    "short_name": "A1758 · 2.4K Pure X",
+    "target": "Abell 1758 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Oct 2019 Release)",
+    "obs_ids": "Oct 2019 Release",
+    "exposure": "14 Mly twin-pair merger · 2400×2400 TIF (34.6 MB)",
+    "constellation": "Canes Venatici",
+    "coords": "RA 13h 32m 43.0s · Dec +50° 32′ 30″",
+    "distance": "≈3.2 Gly",
+    "scale": "≈16.7 arcmin (14 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Electric Sapphire)",
+    "release_date": "2019-10-24",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 34.6 MB 2400×2400 pure X-ray TIF isolating the twin pairs of colliding sapphire galaxy clusters converging across 14 million light-years (Schellenberger et al. 2019).",
+    "credit": "X-ray: NASA/CXC/SAO/G. Schellenberger et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/a1758/",
+    "img": "chandra/img/ch965_a1758_xray19_museum.jpg",
+    "thumb": "chandra/thumbs/ch965_a1758_xray19_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2.4K Quad Merger",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch965_a1758_xray19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#3b82f6"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-966",
+    "id": "ch966_fornax_magenta19",
+    "name": "Fornax Cluster — Pure 15-Day Magenta Mosaic (2019 · 3.6K TIF)",
+    "short_name": "Fornax · Magenta 15d",
+    "target": "Fornax Cluster (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (29-Obs 1999–2015 Stack)",
+    "obs_ids": "239, 319, 624, 2942, 3949, 4168–4177, 9530, 9798–9799, 14527–17549",
+    "exposure": "15 d total overlap · 3600×3600 TIF (38.9 MB)",
+    "constellation": "Fornax",
+    "coords": "RA 03h 38m 24.30s · Dec −35° 27′ 04.80″",
+    "distance": "≈60 Mly",
+    "scale": "≈23 arcmin (≈400,000 ly) across",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Magenta)",
+    "release_date": "2019-05-28",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 38.9 MB 3600×3600 pure X-ray TIF showing the sweeping magenta hot gas enveloping NGC 1399 and neighboring galaxies inside the Fornax Cluster (Jin et al. 2019).",
+    "credit": "X-ray: NASA/CXC/McGill Univ./X. Jin et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/fornax/",
+    "img": "chandra/img/ch966_fornax_magenta19_museum.jpg",
+    "thumb": "chandra/thumbs/ch966_fornax_magenta19_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "15d Magenta Core",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch966_fornax_magenta19_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ec4899"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-967",
+    "id": "ch967_gc_wind_viz19",
+    "name": "Galactic Center — 5.4K 3D Stellar-Wind Visualization (2019 TIF)",
+    "short_name": "GC · 5.4K Wind Viz",
+    "target": "Galactic Center (3D Model Viz)",
+    "category": "Galactic Core",
+    "tags": [
+      "Galactic Core",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS Data · 3D Hydrodynamic Simulation",
+    "obs_ids": "Multi-year Galactic Center model (Russell et al. 2017)",
+    "exposure": "Data-driven 3D panorama · 5400×2700 TIF (43.8 MB)",
+    "constellation": "Sagittarius",
+    "coords": "RA 17h 45m 40s · Dec −29° 00′ 28.00″",
+    "distance": "≈26,000 ly",
+    "scale": "360° inner parsec panorama",
+    "wavelengths": "Hydrodynamic Simulation (Disclosed Viz · Sapphire/Crimson)",
+    "release_date": "2019-03-21",
+    "size": "1800×900 px (Obsidian HDR Master)",
+    "note": "Disclosed scientific visualization (not a raw telescope exposure): 5400×2700 equirectangular 3D hydrodynamic model driven by Chandra Galactic Center observations of colliding massive-star winds around Sgr A* (Russell et al. 2019).",
+    "credit": "NASA/CXC/Pontifical Catholic Univ. of Chile/C. Russell et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2019/gcenter/",
+    "img": "chandra/img/ch967_gc_wind_viz19_museum.jpg",
+    "thumb": "chandra/thumbs/ch967_gc_wind_viz19_thumb.jpg",
+    "aspect": "1800 / 900",
+    "layers": [
+      {
+        "id": "viz",
+        "label": "5.4K 3D Wind Model",
+        "band": "Sim 5.4K",
+        "src": "chandra/layers/ch967_gc_wind_viz19_viz.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "viz": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-968",
+    "id": "ch968_a1033_xray18",
+    "name": "Abell 1033 — Pure 2.4K Magenta Cluster Core (2018 · 35 MB TIF)",
+    "short_name": "A1033 · 2.4K Pure X",
+    "target": "Abell 1033 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Nov 2018 Release)",
+    "obs_ids": "Nov 2018 Release",
+    "exposure": "3.3 Mly merger · 2400×2395 TIF (34.5 MB)",
+    "constellation": "Leo Minor",
+    "coords": "RA 10h 31m 44s · Dec +35° 02′ 29″",
+    "distance": "≈1.6 Gly",
+    "scale": "≈7.4 arcmin (3.3 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Magenta)",
+    "release_date": "2018-11-15",
+    "size": "1600×1597 px (Obsidian HDR Master)",
+    "note": "Mastered from the 34.5 MB 2400×2395 pure X-ray TIF isolating the hot magenta intracluster gas driving the shock re-energization of the Radio Phoenix inside Abell 1033 (de Gasperin et al. 2018).",
+    "credit": "X-ray: NASA/CXC/Leiden/F. de Gasperin et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2018/a1033/",
+    "img": "chandra/img/ch968_a1033_xray18_museum.jpg",
+    "thumb": "chandra/thumbs/ch968_a1033_xray18_thumb.jpg",
+    "aspect": "1600 / 1597",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2.4K Magenta Core",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch968_a1033_xray18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#ec4899"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-969",
+    "id": "ch969_a2142_xray18",
+    "name": "Abell 2142 — Pure 2.4K Violet Cold-Front Pair (2018 TIF)",
+    "short_name": "A2142 · 2.4K Pure X",
+    "target": "Abell 2142 (Pure X-Ray)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Sept 2018 Release)",
+    "obs_ids": "Sept 2018 Release",
+    "exposure": "11.5 Mly wide-field cluster · 2400×1772 TIF (12.8 MB)",
+    "constellation": "Corona Borealis",
+    "coords": "RA 15h 58m 20s · Dec +27° 14′ 00″",
+    "distance": "≈1.2 Gly",
+    "scale": "≈33.5 arcmin (11.5 Mly across)",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amethyst/Violet)",
+    "release_date": "2018-09-27",
+    "size": "1600×1181 px (Obsidian HDR Master)",
+    "note": "Mastered from the 12.8 MB 2400×1772 pure X-ray TIF showing the sweeping violet cold front and infalling subcluster slicing through Abell 2142 (Eckert et al. 2018).",
+    "credit": "X-ray: NASA/CXC/Univ. Geneva/D. Eckert",
+    "source_url": "https://chandra.harvard.edu/photo/2018/a2142/",
+    "img": "chandra/img/ch969_a2142_xray18_museum.jpg",
+    "thumb": "chandra/thumbs/ch969_a2142_xray18_thumb.jpg",
+    "aspect": "1600 / 1181",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2.4K Cold Front",
+        "band": "ACIS 2.4K",
+        "src": "chandra/layers/ch969_a2142_xray18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-970",
+    "id": "ch970_a2597_fountain18",
+    "name": "Abell 2597 — 174h Gold & Violet Cosmic Fountain (2018 · 2.4K TIF)",
+    "short_name": "A2597 · Gold 174h",
+    "target": "Abell 2597 (174h Fountain)",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (14-Obs 2000–2017 Stack)",
+    "obs_ids": "922, 6934, 7329, 19596–19598, 20626–20629, 20805–20806, 20811, 20817",
+    "exposure": "173 h 52 m (7d 5h 52m) · 2400×2406 TIF (17.4 MB)",
+    "constellation": "Aquarius",
+    "coords": "Coordinates unlisted on 2018/a2597 page",
+    "distance": "≈1.1 Gly (z = 0.0821)",
+    "scale": "15 arcmin (core ≈75,000 ly)",
+    "wavelengths": "Chandra ACIS X-Ray (Violet) · ALMA/VLT Fountain (Gold)",
+    "release_date": "2018-12-13",
+    "size": "1596×1600 px (Obsidian HDR Master)",
+    "note": "Mastered from the 17.4 MB 2400×2406 uncompressed TIF revealing the blazing molten-gold molecular fountain powered by a central black hole inside Abell 2597's violet X-ray halo (Tremblay et al. 2018).",
+    "credit": "X-ray: NASA/CXC/SAO/G. Tremblay et al.; Radio: ALMA; Optical: ESO/VLT",
+    "source_url": "https://chandra.harvard.edu/photo/2018/a2597/",
+    "img": "chandra/img/ch970_a2597_fountain18_museum.jpg",
+    "thumb": "chandra/thumbs/ch970_a2597_fountain18_thumb.jpg",
+    "aspect": "1596 / 1600",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "174h Gold Fountain",
+        "band": "CXC+ALMA+VLT",
+        "src": "chandra/layers/ch970_a2597_fountain18_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-971",
+    "id": "ch971_crab_ice_xray18",
+    "name": "Crab Nebula — Pure 2018 Ice-Blue 3.6K X-Ray Master (48-Obs TIF)",
+    "short_name": "Crab · 2018 Ice 3.6K",
+    "target": "Crab Nebula (2018 Pure X-Ray)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (48-Obs Stack)",
+    "obs_ids": "48 obs (Mar 2000 – Nov 2013)",
+    "exposure": "25 h 28 m · 3600×2338 TIF (4.3 MB)",
+    "constellation": "Taurus",
+    "coords": "RA 05h 34m 32s · Dec +22° 00′ 52.0″",
+    "distance": "≈6,500 ly",
+    "scale": "AD 1054 pulsar wind nebula",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Glacial Ice Blue)",
+    "release_date": "2018-04-12",
+    "size": "1800×1169 px (Obsidian HDR Master)",
+    "note": "Mastered at 1800 px wide from the razor-sharp 3600×2338 pure X-ray TIF of Chandra's 2018 Crab release—concentrated glacial-blue synchrotron waves rippling outward from the rapidly spinning pulsar.",
+    "credit": "X-ray: NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/2018/crab/",
+    "img": "chandra/img/ch971_crab_ice_xray18_museum.jpg",
+    "thumb": "chandra/thumbs/ch971_crab_ice_xray18_thumb.jpg",
+    "aspect": "1800 / 1169",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3.6K Ice-Blue Pulsar",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch971_crab_ice_xray18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-972",
+    "id": "ch972_crab_2lyr18",
+    "name": "Crab Nebula — 2018 CXC+HST+Spitzer Studio (1:1 3.6K)",
+    "short_name": "Crab · 2018 2-Layer",
+    "target": "Crab Nebula (2018 2-Layer Studio)",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · Hubble · Spitzer IR",
+    "obs_ids": "48 obs (Mar 2000 – Nov 2013)",
+    "exposure": "25 h 28 m · 3600×2338 1:1 twin TIFs",
+    "constellation": "Taurus",
+    "coords": "RA 05h 34m 32s · Dec +22° 00′ 52.0″",
+    "distance": "≈6,500 ly",
+    "scale": "AD 1054 pulsar wind nebula",
+    "wavelengths": "Chandra Ice X-Ray · Hubble Violet · Spitzer Crimson IR",
+    "release_date": "2018-04-12",
+    "size": "1800×1169 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 pixel-locked (dx=0, dy=0, corr=0.87) 3600×2338 museum studio pairing the 3-observatory Crab Nebula masterpiece with a toggleable isolated glacial-blue Chandra layer.",
+    "credit": "X-ray: NASA/CXC/SAO; Opt: NASA/STScI; IR: NASA/JPL-Caltech",
+    "source_url": "https://chandra.harvard.edu/photo/2018/crab/",
+    "img": "chandra/img/ch972_crab_2lyr18_museum.jpg",
+    "thumb": "chandra/thumbs/ch972_crab_2lyr18_thumb.jpg",
+    "aspect": "1800 / 1169",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "3-Band Museum Comp",
+        "band": "CXC+HST+IR",
+        "src": "chandra/layers/ch972_crab_2lyr18_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#a855f7"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra Ice Isolated",
+        "band": "ACIS 3.6K",
+        "src": "chandra/layers/ch972_crab_2lyr18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": false,
+        "blend": "normal",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "comp": 0.0,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.2,
+        "blend": "normal"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "comp": 0.85,
+          "xray": 0.75
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "comp": 0.9,
+          "xray": 0.85
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      }
+    ]
+  },
+  {
+    "plate": "CH-973",
+    "id": "ch973_m16_xray18",
+    "name": "Eagle Nebula (M16) — Pure 2.6K X-Ray Star Swarm (2018 TIF)",
+    "short_name": "M16 · 2.6K Pure X",
+    "target": "Eagle Nebula M16 (Pure X-Ray)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 978)",
+    "obs_ids": "978 (Jul 2001)",
+    "exposure": "22 h · 2562×2550 TIF (2.1 MB)",
+    "constellation": "Serpens",
+    "coords": "RA 18h 18m 51.79s · Dec −13° 49′ 54.93″",
+    "distance": "≈5,700 ly",
+    "scale": "2.5 arcmin (5.13 ly across)",
+    "wavelengths": "Chandra ACIS Multi-Energy Pure X-Ray (Jewel Starfield)",
+    "release_date": "2018-07-12",
+    "size": "1600×1593 px (Obsidian HDR Master)",
+    "note": "Standalone 2562×2550 pure X-ray plate piercing cleanly through the dense dust columns of the Pillars of Creation to expose dozens of blazing young amber, emerald, and sapphire protostars (Guarcello et al. 2018).",
+    "credit": "X-ray: NASA/CXC/INAF/M. Guarcello et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2018/m16/",
+    "img": "chandra/img/ch973_m16_xray18_museum.jpg",
+    "thumb": "chandra/thumbs/ch973_m16_xray18_thumb.jpg",
+    "aspect": "1600 / 1593",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "22h X-Ray Swarm",
+        "band": "ACIS 2.6K",
+        "src": "chandra/layers/ch973_m16_xray18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-974",
+    "id": "ch974_m16_2lyr18",
+    "name": "Pillars of Creation (M16) — HST + Chandra Studio (2018 · 1:1 2.6K)",
+    "short_name": "M16 · 2-Layer 2.6K",
+    "target": "Pillars of Creation (2-Layer Studio)",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS · Hubble Optical",
+    "obs_ids": "978 (Jul 2001)",
+    "exposure": "22 h · 2562×2550 1:1 twin TIFs",
+    "constellation": "Serpens",
+    "coords": "RA 18h 18m 51.79s · Dec −13° 49′ 54.93″",
+    "distance": "≈5,700 ly",
+    "scale": "2.5 arcmin (5.13 ly across)",
+    "wavelengths": "Hubble Optical · Chandra X-Ray Protostars",
+    "release_date": "2018-07-12",
+    "size": "1600×1593 px (Obsidian HDR Master)",
+    "note": "Exact 1:1 pixel-locked (dx=0, dy=0) 2562×2550 studio pairing Hubble's iconic Pillars of Creation dotted with Chandra X-ray stars alongside a toggleable pure X-ray layer.",
+    "credit": "X-ray: NASA/CXC/INAF/M. Guarcello et al.; Optical: NASA/STScI",
+    "source_url": "https://chandra.harvard.edu/photo/2018/m16/",
+    "img": "chandra/img/ch974_m16_2lyr18_museum.jpg",
+    "thumb": "chandra/thumbs/ch974_m16_2lyr18_thumb.jpg",
+    "aspect": "1600 / 1593",
+    "layers": [
+      {
+        "id": "comp",
+        "label": "HST + CXC Pillars",
+        "band": "CXC+HST",
+        "src": "chandra/layers/ch974_m16_2lyr18_comp.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#f59e0b"
+      },
+      {
+        "id": "xray",
+        "label": "Chandra 22h Isolated",
+        "band": "ACIS 2.6K",
+        "src": "chandra/layers/ch974_m16_2lyr18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": false,
+        "blend": "normal",
+        "isXray": true,
+        "color": "#38bdf8"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "comp": 1.0,
+          "xray": 0.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "normal"
+      },
+      {
+        "name": "Pure X-Ray",
+        "layers": {
+          "comp": 0.0,
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.3,
+        "stretch": 1.15,
+        "dim": 0.2,
+        "blend": "normal"
+      },
+      {
+        "name": "Deep Violet Surge",
+        "layers": {
+          "comp": 0.85,
+          "xray": 0.75
+        },
+        "palette": "violet",
+        "glow": 0.42,
+        "stretch": 1.2,
+        "dim": 0.18,
+        "blend": "screen"
+      },
+      {
+        "name": "Electric Diamond",
+        "layers": {
+          "comp": 0.9,
+          "xray": 0.85
+        },
+        "palette": "diamond",
+        "glow": 0.38,
+        "stretch": 1.2,
+        "dim": 0.12,
+        "blend": "lighter"
+      }
+    ]
+  },
+  {
+    "plate": "CH-975",
+    "id": "ch975_m51_amethyst18",
+    "name": "M51 Whirlpool Galaxy — Pure 232h Amethyst Spiral (2018 · #975 Finale!)",
+    "short_name": "M51 · 232h #975",
+    "target": "M51 Whirlpool (Pure X-Ray)",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (16-Obs 232h Stack)",
+    "obs_ids": "353, 354, 1622, 3932, 13812+ (+11 obs)",
+    "exposure": "232 h 10 m · 2318×2318 TIF (5.7 MB)",
+    "constellation": "Canes Venatici",
+    "coords": "RA 13h 29m 55.7s · Dec +47° 13′ 53″",
+    "distance": "≈28 Mly",
+    "scale": "6×6 arcmin (52,000 ly across)",
+    "wavelengths": "Chandra ACIS 232h Pure X-Ray (Amethyst/Violet)",
+    "release_date": "2018-03-01",
+    "size": "1600×1600 px (Obsidian HDR Master)",
+    "note": "975th-Plate Finale! Mastered from the exquisite 2318×2318 pure X-ray TIF of M51—232 hours of razor-sharp amethyst spiral arms studded with ultraluminous X-ray binaries and the glowing core of NGC 5194 (Brightman et al. 2018).",
+    "credit": "X-ray: NASA/CXC/Caltech/M. Brightman et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2018/m51/",
+    "img": "chandra/img/ch975_m51_amethyst18_museum.jpg",
+    "thumb": "chandra/thumbs/ch975_m51_amethyst18_thumb.jpg",
+    "aspect": "1600 / 1600",
+    "layers": [
+      {
+        "id": "xray",
+        "label": "232h Pure Amethyst",
+        "band": "ACIS 2.3K",
+        "src": "chandra/layers/ch975_m51_amethyst18_xray.jpg",
+        "defaultOpacity": 1.0,
+        "defaultOn": true,
+        "blend": "normal",
+        "isXray": false,
+        "color": "#c084fc"
+      }
+    ],
+    "presets": [
+      {
+        "name": "Museum Composite",
+        "layers": {
+          "xray": 1.0
+        },
+        "palette": "original",
+        "glow": 0.18,
+        "stretch": 1.0,
+        "dim": 0.0,
+        "blend": "screen"
+      }
+    ]
   }
 ]

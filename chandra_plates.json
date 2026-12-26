@@ -106966,5 +106966,207 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1218",
+    "id": "ch1218_sn2026gzf_rubin_cxc",
+    "name": "SN 2026gzf — COSMOS Deep Drilling Field (Vera Rubin LSST · CXC Press 2026)",
+    "short_name": "SN 2026gzf · Rubin Field",
+    "target": "SN 2026gzf / EP260321a (Broad-Lined Type Ic Supernova Field)",
+    "location": "SN 2026gzf (EP260321a)",
+    "location_key": "sn-2026gzf-ep260321a",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Vera C. Rubin Observatory LSST Camera (Chandra Follow-Up Target)",
+    "obs_ids": "noirlab2619a · press_080526",
+    "exposure": "5,558×3,243 Native LSST Master",
+    "constellation": "Sextans",
+    "coords": "RA 09h 59m 31.49s · Dec +00° 25′ 13.37″",
+    "distance": "≈500 Mly (z ≈ 0.0343)",
+    "scale": "18.54′ × 10.82′ COSMOS Deep Drilling Field pre-explosion mosaic",
+    "wavelengths": "Rubin LSST Optical/Near-IR (direct Chandra X-ray & VLA jet follow-up)",
+    "release_date": "2026-08-05",
+    "size": "2048×1195",
+    "note": "Razor-sharp NSF–DOE Vera C. Rubin Observatory pre-explosion field around SN 2026gzf (EP260321a), featured in Chandra's August 5, 2026 press release. Rapid Chandra X-ray follow-up combined with VLA radio data ruled out a powerful relativistic jet normally expected from such a broad-lined Type Ic explosion.",
+    "credit": "NSF–DOE Vera C. Rubin Observatory/NOIRLab/SLAC/AURA (CXC Follow-Up: press_080526)",
+    "source_url": "https://chandra.harvard.edu/press/26_releases/press_080526.html",
+    "img": "chandra/img/ch1218_sn2026gzf_rubin_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1218_sn2026gzf_rubin_cxc_thumb.jpg",
+    "aspect": 1.7138,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Rubin LSST · CXC Target",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1218_sn2026gzf_rubin_cxc.jpg",
+        "color": "#60a5fa",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1219",
+    "id": "ch1219_ngc4254_m99_eso",
+    "name": "NGC 4254 / Messier 99 — Hypnotic Golden Spiral (ESO VLT MUSE · CXC/XMM Target)",
+    "short_name": "M99 · Golden Spiral",
+    "target": "NGC 4254 / Messier 99 (Grand-Design Spiral, Virgo Cluster)",
+    "location": "NGC 4254 (Messier 99)",
+    "location_key": "ngc-4254-m99",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESO VLT / MUSE (Chandra/XMM Target)",
+    "obs_ids": "potw2211a",
+    "exposure": "1,280×874 PHANGS MUSE Master",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 18m 49.6s · Dec +14° 24′ 59″",
+    "distance": "≈49–55 Mly (≈15–17 Mpc)",
+    "scale": "Lopsided grand-design spiral arms mapped in ionized gas",
+    "wavelengths": "ESO VLT MUSE Optical/Hα/O III/S II (Chandra/XMM ULX & XRB study target)",
+    "release_date": "2022-03-14",
+    "size": "1280×874",
+    "note": "Jewel-like PHANGS portrait of Messier 99 (NGC 4254) from MUSE on ESO's Very Large Telescope — revealing glowing golden ionized gas clouds tracing intense star formation across sweeping spiral arms studied with Chandra and XMM-Newton for X-ray binaries and ultraluminous sources.",
+    "credit": "ESO/PHANGS",
+    "source_url": "https://www.eso.org/public/images/potw2211a/",
+    "img": "chandra/img/ch1219_ngc4254_m99_eso.jpg",
+    "thumb": "chandra/thumbs/ch1219_ngc4254_m99_eso_thumb.jpg",
+    "aspect": 1.4645,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "VLT MUSE · CXC Target",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1219_ngc4254_m99_eso.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1220",
+    "id": "ch1220_ngc4192_m98_eso",
+    "name": "NGC 4192 / Messier 98 — Inclined Virgo Spiral (ESO NTT · CXC/XMM Target)",
+    "short_name": "M98 · Virgo Spiral",
+    "target": "NGC 4192 / Messier 98 (Intermediate Spiral, Virgo Cluster)",
+    "location": "NGC 4192 (Messier 98)",
+    "location_key": "ngc-4192-m98",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Stars"
+    ],
+    "featured": true,
+    "instrument": "ESO NTT / EFOSC2 (Chandra/XMM Target)",
+    "obs_ids": "potw1636a",
+    "exposure": "1,280×1,067 La Silla NTT Master",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 13m 48.3s · Dec +14° 54′ 01″",
+    "distance": "≈44–50 Mly (≈13.5–15 Mpc)",
+    "scale": "Dust-laced inclined spiral approaching us at ~140 km/s",
+    "wavelengths": "ESO NTT Optical/RGB (Chandra & XMM-Newton X-ray nuclear target)",
+    "release_date": "2016-09-05",
+    "size": "1280×1067",
+    "note": "Sweeping obsidian-framed portrait of Messier 98 (NGC 4192) captured by ESO's New Technology Telescope at La Silla — an edge-on Virgo Cluster spiral threaded with bright blue nurseries of young massive stars and a weak LINER/Seyfert nucleus studied with Chandra and XMM-Newton.",
+    "credit": "ESO",
+    "source_url": "https://www.eso.org/public/images/potw1636a/",
+    "img": "chandra/img/ch1220_ngc4192_m98_eso.jpg",
+    "thumb": "chandra/thumbs/ch1220_ngc4192_m98_eso_thumb.jpg",
+    "aspect": 1.1996,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ESO NTT · CXC Target",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1220_ngc4192_m98_eso.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1221",
+    "id": "ch1221_ngc4449_hst",
+    "name": "NGC 4449 — Dwarf Starburst Fireworks (Hubble ACS · CXC/XMM Target)",
+    "short_name": "NGC 4449 · Starburst",
+    "target": "NGC 4449 (Magellanic Dwarf Starburst Galaxy)",
+    "location": "NGC 4449 (Caldwell 21)",
+    "location_key": "ngc-4449",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Stars",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Hubble Space Telescope ACS (Chandra/XMM Target)",
+    "obs_ids": "heic0711a",
+    "exposure": "1,280×825 Hubble Heritage Master",
+    "constellation": "Canes Venatici",
+    "coords": "RA 12h 28m 11.1s · Dec +44° 05′ 37″",
+    "distance": "≈12.5 Mly (≈3.8 Mpc)",
+    "scale": "Boxy dwarf irregular glowing with hydrogen-alpha star factories",
+    "wavelengths": "Hubble ACS Optical/Hα (Chandra X-ray superbubble & SNR target)",
+    "release_date": "2007-07-03",
+    "size": "1280×825",
+    "note": "Classic Hubble Heritage portrait of the nearby dwarf starburst galaxy NGC 4449 — ablaze with ruby hydrogen clouds, brilliant blue star clusters, and dark dust lanes. Its ferocious star-formation rate inflates hot X-ray-emitting superbubbles and supernova remnants mapped in detail by Chandra.",
+    "credit": "NASA, ESA, A. Aloisi (STScI/ESA), and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration",
+    "source_url": "https://esahubble.org/images/heic0711a/",
+    "img": "chandra/img/ch1221_ngc4449_hst.jpg",
+    "thumb": "chandra/thumbs/ch1221_ngc4449_hst_thumb.jpg",
+    "aspect": 1.5515,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "HST ACS · CXC Target",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1221_ngc4449_hst.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

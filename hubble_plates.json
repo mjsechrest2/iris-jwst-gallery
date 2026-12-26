@@ -1294,5 +1294,23 @@
     "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS portrait of M61 in the Virgo Cluster. Sweeping dark dust lanes coil cleanly into the luminous pearl-gold vortex core while a bright outer ring sparkles with sapphire star-forming complexes.",
     "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
+  },
+  {
+    "plate": "H-073",
+    "slug": "hubble_73_ngc4321_m100",
+    "name": "M100 (NGC 4321) — Circumnuclear Starburst Ring & Spiral (WFC3/UVIS)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15654",
+    "constellation": "Coma Berenices",
+    "distance": "≈55 Mly",
+    "wavelengths": "F438W / F555W / F814W",
+    "exposure": "2,556 s (F438W 1,050 · F555W 670 · F814W 836 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_73_ngc4321_m100.jpg",
+    "thumb": "thumbs/hubble/hubble_73_ngc4321_m100.jpg",
+    "note": "Zero-gap 3-band PHANGS-HST WFC3/UVIS portrait of M100, the flagship grand-design spiral of the Virgo Cluster. A dazzling blue-white circumnuclear starburst ring hugs the golden galactic core as delicate dark dust lanes wind outward into glittering outer OB star-forming arms.",
+    "credit": "NASA / ESA / STScI (GO-15654) · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654"
   }
 ]

@@ -389,5 +389,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654",
     "img": "hubble_violet/img/hv023_ngc3627_f275w_900.jpg",
     "thumb": "hubble_violet/thumbs/hv023_ngc3627_f275w_thumb.jpg"
+  },
+  {
+    "plate": "HV-024",
+    "name": "NGC 1097 — Circumnuclear Starburst Ring & AGN Nucleus",
+    "target": "NGC-1097-N",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15654",
+    "constellation": "Fornax",
+    "distance": "≈45 Mly",
+    "wavelengths": "F275W (near-UV 275 nm)",
+    "exposure": "2,322 s (IDXR58 drizzled DRC)",
+    "size": "800×800 px tight nucleus crop · 100.0% spotless",
+    "note": "Showstopper PHANGS-HST near-UV core portrait: a blazing electric-violet circumnuclear starburst ring of newborn super-clusters encircling NGC 1097's pinpoint supermassive black hole nucleus.",
+    "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654",
+    "img": "hubble_violet/img/hv024_ngc1097_ring_f275w_900.jpg",
+    "thumb": "hubble_violet/thumbs/hv024_ngc1097_ring_f275w_thumb.jpg"
+  },
+  {
+    "plate": "HV-025",
+    "name": "NGC 4298 — Virgo Pair Flocculent UV Disk",
+    "target": "NGC-4298",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "15654",
+    "constellation": "Coma Berenices",
+    "distance": "≈55 Mly",
+    "wavelengths": "F275W (near-UV 275 nm)",
+    "exposure": "2,250 s (IDXR25050 drizzled DRC)",
+    "size": "3,200×3,200 px centered crop · 100.0% valid",
+    "note": "25th Hubble Violet milestone plate: flocculent Virgo spiral disk glowing with chains of young UV-bright star-forming knots sculpted by tidal interaction with neighbor NGC 4302.",
+    "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654",
+    "img": "hubble_violet/img/hv025_ngc4298_f275w_900.jpg",
+    "thumb": "hubble_violet/thumbs/hv025_ngc4298_f275w_thumb.jpg"
   }
 ]

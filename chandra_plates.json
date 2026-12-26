@@ -111501,5 +111501,506 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1308",
+    "id": "ch1308_ngc4278_cxc",
+    "name": "NGC 4278 — Ruby Elliptical & 458-ks Binary Swarm (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 4278 · Binaries",
+    "target": "NGC 4278 (Low-Luminosity AGN Elliptical & X-Ray Binary Population)",
+    "location": "NGC 4278",
+    "location_key": "ngc-4278",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "5935, 5949, 7080, 7181",
+    "exposure": "Combined ~458 ks Deep ACIS Exposure",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 20m 06.8s · Dec +29° 16′ 50″",
+    "distance": "≈52.5 Mly (≈16.1 Mpc)",
+    "scale": "4.8′ × 4.8′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official Harvard-Smithsonian CXC HiPS archive portraying NGC 4278 in Coma Berenices — an ultra-deep 458-kilosecond exposure resolving a blazing ruby core ringed by a dense jeweled swarm of X-ray binary stars.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=185.0283&dec=29.2806&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1308_ngc4278_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1308_ngc4278_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1308_ngc4278_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1309",
+    "id": "ch1309_ngc4365_cxc",
+    "name": "NGC 4365 — Virgo Jewel-Box Elliptical (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 4365 · Jewel Box",
+    "target": "NGC 4365 (Giant Elliptical Galaxy & Globular Cluster LMXBs)",
+    "location": "NGC 4365",
+    "location_key": "ngc-4365",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "2069, 3154",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Virgo",
+    "coords": "RA 12h 24m 28.2s · Dec +07° 19′ 03″",
+    "distance": "≈75–76 Mly (≈23.3 Mpc)",
+    "scale": "4.9′ × 4.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying elliptical galaxy NGC 4365 in Virgo — dozens of razor-sharp low-mass X-ray binaries sparkling like diamonds around a warm amber core.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=186.1175&dec=7.3175&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1309_ngc4365_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1309_ngc4365_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1309_ngc4365_cxc.jpg",
+        "color": "#fb923c",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1310",
+    "id": "ch1310_ngc7618_cxc",
+    "name": "NGC 7618 — Amber Spiral Cold-Front Group (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 7618 · Cold Front",
+    "target": "NGC 7618 (Galaxy Group with Spiral Sloshing Cold Front)",
+    "location": "NGC 7618",
+    "location_key": "ngc-7618",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "802 (+ Deep Follow-up)",
+    "exposure": "Deep Chandra ACIS Group Exposure",
+    "constellation": "Andromeda",
+    "coords": "RA 23h 19m 47.3s · Dec +42° 51′ 08″",
+    "distance": "≈242 Mly (≈74 Mpc)",
+    "scale": "5.2′ × 5.2′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying galaxy group NGC 7618 in Andromeda — a blazing copper-amber reservoir of hot gas sculpted into a classic spiral sloshing cold front by a passing neighbor.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=349.9471&dec=42.8522&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1310_ngc7618_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1310_ngc7618_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1310_ngc7618_cxc.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1311",
+    "id": "ch1311_3c390_3_cxc",
+    "name": "3C 390.3 — Broad-Line Radio Galaxy & Streak (Chandra ACIS HiPS RGB)",
+    "short_name": "3C 390.3 · Radio AGN",
+    "target": "3C 390.3 (Broad-Line FR II Radio Galaxy & Active Nucleus)",
+    "location": "3C 390.3",
+    "location_key": "3c-390-3",
+    "category": "Quasars",
+    "tags": [
+      "Quasars",
+      "Black Holes",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3105, 7260",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Draco",
+    "coords": "RA 18h 42m 08.9s · Dec +79° 46′ 17″",
+    "distance": "≈750 Mly (z ≈ 0.056)",
+    "scale": "5.2′ × 5.2′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive centered on broad-line radio galaxy 3C 390.3 in Draco — an intense sapphire-violet active nucleus blazing so brightly it paints a razor-sharp diagonal ACIS readout streak across the frame.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=280.5371&dec=79.7714&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1311_3c390_3_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1311_3c390_3_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1311_3c390_3_cxc.jpg",
+        "color": "#c084fc",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1312",
+    "id": "ch1312_abell611_cxc",
+    "name": "Abell 611 — Rose-Pearl Lensing Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 611 · Lensing",
+    "target": "Abell 611 (Strong-Lensing Cool-Core Cluster, z = 0.288)",
+    "location": "Abell 611",
+    "location_key": "abell-611",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3194",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Cancer",
+    "coords": "RA 08h 00m 56.8s · Dec +36° 03′ 24″",
+    "distance": "≈3.2 billion ly (z ≈ 0.288)",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive peering 3.2 billion light-years into Abell 611 in Cancer — a serene rose-pearl gravitational-lensing galaxy cluster mapping dark matter across cosmic time.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=120.2367&dec=36.0567&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1312_abell611_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1312_abell611_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1312_abell611_cxc.jpg",
+        "color": "#fda4af",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1313",
+    "id": "ch1313_abell963_cxc",
+    "name": "Abell 963 — Amber-Pearl Lensing Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 963 · Lensing",
+    "target": "Abell 963 (Rich Gravitational-Lensing Galaxy Cluster, z = 0.206)",
+    "location": "Abell 963",
+    "location_key": "abell-963",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "1655, 9410",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Leo Minor",
+    "coords": "RA 10h 17m 03.8s · Dec +39° 02′ 49″",
+    "distance": "≈2.97 billion ly (z ≈ 0.206)",
+    "scale": "6.0′ × 6.0′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying Abell 963 nearly three billion light-years away in Leo Minor — a luminous champagne-amber galaxy cluster famous for bending distant blue background galaxies into giant arcs.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=154.2658&dec=39.0469&fov=0.16&width=1024&height=1024",
+    "img": "chandra/img/ch1313_abell963_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1313_abell963_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1313_abell963_cxc.jpg",
+        "color": "#fde68a",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1314",
+    "id": "ch1314_abell2667_cxc",
+    "name": "Abell 2667 — Rose-Gold Giant-Arc Lensing Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 2667 · Giant Arc",
+    "target": "Abell 2667 (Strong-Lensing Cool-Core Galaxy Cluster, z = 0.230)",
+    "location": "Abell 2667",
+    "location_key": "abell-2667",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "2214",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Sculptor",
+    "coords": "RA 23h 51m 39.4s · Dec −26° 05′ 03″",
+    "distance": "≈3.0 billion ly (z ≈ 0.230)",
+    "scale": "4.9′ × 4.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying Abell 2667 in Sculptor — a dazzling rose-ruby and gold cool-core cluster three billion light-years away hosting one of the brightest gravitational lensing arcs in the sky.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=357.9142&dec=-26.0842&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1314_abell2667_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1314_abell2667_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1314_abell2667_cxc.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1315",
+    "id": "ch1315_abell3017_cxc",
+    "name": "Abell 3017 — Emerald Distant Merging Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 3017 · Merger",
+    "target": "Abell 3017 (Merging Galaxy Cluster Bridge System, z = 0.220)",
+    "location": "Abell 3017",
+    "location_key": "abell-3017",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "15152",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Phoenix",
+    "coords": "RA 02h 25m 52.0s · Dec −41° 54′ 30″",
+    "distance": "≈3.4 billion ly (z ≈ 0.220)",
+    "scale": "5.4′ × 5.4′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive peering 3.4 billion light-years into Abell 3017 in Phoenix — a glowing emerald-aquamarine galaxy cluster actively merging along a colossal intercluster gas bridge.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=36.4667&dec=-41.9083&fov=0.16&width=1024&height=1024",
+    "img": "chandra/img/ch1315_abell3017_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1315_abell3017_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1315_abell3017_cxc.jpg",
+        "color": "#34d399",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1316",
+    "id": "ch1316_ngc326_cxc",
+    "name": "NGC 326 — X-Shaped Radio Galaxy Twin Core (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 326 · Twin Core",
+    "target": "NGC 326 (Dumbbell Twin-Core X-Shaped Radio Galaxy)",
+    "location": "NGC 326 (4C +26.03)",
+    "location_key": "ngc-326",
+    "category": "Quasars",
+    "tags": [
+      "Quasars",
+      "Black Holes",
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "6830",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Pisces",
+    "coords": "RA 00h 58m 22.6s · Dec +26° 51′ 57″",
+    "distance": "≈670 Mly (≈206 Mpc)",
+    "scale": "3.9′ × 3.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive zoomed onto NGC 326 in Pisces — the famous X-shaped radio galaxy resolving a dramatic pair of orbiting golden-amber galactic nuclei embedded in hot X-ray gas.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=14.5942&dec=26.8658&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1316_ngc326_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1316_ngc326_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1316_ngc326_cxc.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1317",
+    "id": "ch1317_3c433_cxc",
+    "name": "3C 433 — Asymmetric FR II Radio Galaxy (Chandra ACIS HiPS RGB)",
+    "short_name": "3C 433 · FR II AGN",
+    "target": "3C 433 (Asymmetric FR II Radio Galaxy & Obscured Quasar)",
+    "location": "3C 433",
+    "location_key": "3c-433",
+    "category": "Quasars",
+    "tags": [
+      "Quasars",
+      "Black Holes",
+      "Exotic"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3108, 12884",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Vulpecula",
+    "coords": "RA 21h 23m 44.5s · Dec +25° 04′ 07″",
+    "distance": "≈1.38 billion ly (z ≈ 0.102)",
+    "scale": "3.5′ × 3.5′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying 3C 433 in Vulpecula — a strongly asymmetric FR II radio galaxy glowing violet-sapphire in deep velvet obsidian.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=320.9354&dec=25.0686&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1317_3c433_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1317_3c433_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1317_3c433_cxc.jpg",
+        "color": "#8b5cf6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

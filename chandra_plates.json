@@ -107168,5 +107168,304 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1222",
+    "id": "ch1222_ic1262_cxc",
+    "name": "IC 1262 — Sloshing Cold-Front Loop & Cavities (Chandra ACIS HiPS RGB)",
+    "short_name": "IC 1262 · Cold Front",
+    "target": "IC 1262 Galaxy Group (AGN Cavity & Sloshing Core)",
+    "location": "IC 1262",
+    "location_key": "ic-1262",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Exotic",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "2018, 6949, 7321, 7322",
+    "exposure": "≈120–150 ks Combined ACIS Archival Mosaic",
+    "constellation": "Hercules",
+    "coords": "RA 17h 33m 02.6s · Dec +43° 45′ 35″",
+    "distance": "≈450–460 Mly (z ≈ 0.032)",
+    "scale": "7.4′ × 7.4′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data rendered from the official Harvard-Smithsonian CXC HiPS archive with adaptive multi-scale smoothing. IC 1262 in Hercules reveals a dramatic amber-gold sloshing gas loop and twin AGN-carved X-ray cavities wrapping around the central elliptical core.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=263.2608&dec=43.7597&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1222_ic1262_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1222_ic1262_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1222_ic1262_cxc.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1223",
+    "id": "ch1223_abell133_cxc",
+    "name": "Abell 133 — Uplifted X-Ray Tongue & Relic Core (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 133 · X-Ray Tongue",
+    "target": "Abell 133 (Cool-Core Galaxy Cluster, ESO 541-13)",
+    "location": "Abell 133",
+    "location_key": "abell-133",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "2203 (+ XVP Mosaic)",
+    "exposure": "Deep Chandra ACIS XVP Archival Field",
+    "constellation": "Cetus",
+    "coords": "RA 01h 02m 41.8s · Dec −21° 52′ 56″",
+    "distance": "≈763 Mly (z = 0.0566)",
+    "scale": "7.6′ × 7.6′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive showing Abell 133 in Cetus. The blazing cool core is accompanied by its famous uplifted amber-orange tongue of cooler gas dragged outward by a buoyant plasma bubble tied to a filamentary radio relic.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=15.6741&dec=-21.8822&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1223_abell133_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1223_abell133_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1223_abell133_cxc.jpg",
+        "color": "#fb923c",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1224",
+    "id": "ch1224_abell1068_cxc",
+    "name": "Abell 1068 — Sculpted Cool-Core Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 1068 · Cool Core",
+    "target": "Abell 1068 (Cool-Core Galaxy Cluster)",
+    "location": "Abell 1068",
+    "location_key": "abell-1068",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "1652, 5006, 5007",
+    "exposure": "Deep Chandra ACIS Archival Mosaic",
+    "constellation": "Ursa Major",
+    "coords": "RA 10h 40m 44.5s · Dec +39° 57′ 11″",
+    "distance": "≈2.0 billion ly (z ≈ 0.138)",
+    "scale": "5.2′ × 5.2′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive revealing the elongated cool core of Abell 1068 in Ursa Major — an intensely radiating intracluster medium sculpted by central galaxy feedback and merger dynamics two billion light-years away.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=160.1854&dec=39.9531&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1224_abell1068_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1224_abell1068_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1224_abell1068_cxc.jpg",
+        "color": "#e2e8f0",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1225",
+    "id": "ch1225_abell1650_cxc",
+    "name": "Abell 1650 — Cool-Core Cluster Halo (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 1650 · Cool Core",
+    "target": "Abell 1650 (Cool-Core Galaxy Cluster)",
+    "location": "Abell 1650",
+    "location_key": "abell-1650",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "4178, 5822, 5823, 6356, 6357, 6358, 7242, 7691",
+    "exposure": "Deep Combined ACIS Archival Mosaic",
+    "constellation": "Virgo",
+    "coords": "RA 12h 58m 41.5s · Dec −01° 45′ 41″",
+    "distance": "≈1.2 billion ly (z ≈ 0.084)",
+    "scale": "7.4′ × 7.4′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official Harvard-Smithsonian CXC HiPS archive depicting Abell 1650 in Virgo — a luminous benchmark cool-core cluster whose silky emerald-silver intracluster plasma stretches across hundreds of thousands of light-years.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=194.6729&dec=-1.7615&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1225_abell1650_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1225_abell1650_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1225_abell1650_cxc.jpg",
+        "color": "#86efac",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1226",
+    "id": "ch1226_abell907_cxc",
+    "name": "Abell 907 — Sloshing Cool-Core Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 907 · Cool Core",
+    "target": "Abell 907 (Cool-Core Galaxy Cluster)",
+    "location": "Abell 907",
+    "location_key": "abell-907",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3185",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Sextans",
+    "coords": "RA 09h 58m 22.0s · Dec −11° 03′ 50″",
+    "distance": "≈2.07 billion ly (z ≈ 0.153)",
+    "scale": "6.3′ × 6.3′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive of Abell 907 in Sextans — a relaxed-looking galaxy cluster over two billion light-years away whose cool core harbors subtle line-of-sight gas sloshing detected in high-resolution X-ray spectroscopy.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=149.5917&dec=-11.0639&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1226_abell907_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1226_abell907_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1226_abell907_cxc.jpg",
+        "color": "#5eead4",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1227",
+    "id": "ch1227_ngc5098_cxc",
+    "name": "NGC 5098 — Sloshing Spiral Cold Front (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 5098 · Cold Front",
+    "target": "NGC 5098 Galaxy Group (Sloshing Cold-Front Spiral)",
+    "location": "NGC 5098",
+    "location_key": "ngc-5098",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Exotic",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "891, 4977, 2231, 3352",
+    "exposure": "≈39+ ks Combined ACIS Archival Exposure",
+    "constellation": "Canes Venatici",
+    "coords": "RA 13h 20m 14.7s · Dec +33° 08′ 36″",
+    "distance": "≈559 Mly (≈171 Mpc)",
+    "scale": "6.0′ × 6.0′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive showing NGC 5098 in Canes Venatici. An off-axis encounter with companion galaxy NGC 5098b set the group's cool gas sloshing into a glowing crimson-amber spiral cold front 30 kpc across.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=200.0613&dec=33.1433&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1227_ngc5098_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1227_ngc5098_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1227_ngc5098_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

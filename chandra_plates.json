@@ -105851,5 +105851,950 @@
     ],
     "location": "Cassiopeia A (Cas A)",
     "location_key": "cassiopeia-a-cas-a"
+  },
+  {
+    "plate": "CH-1076",
+    "id": "ch1076_erosita_erass1_10k",
+    "name": "eRASS1 All-Sky X-Ray Map — eROSITA Bubbles (10K Master)",
+    "short_name": "eROSITA · All-Sky 10K",
+    "target": "Entire X-Ray Sky & eROSITA Bubbles",
+    "location": "eROSITA All-Sky (eRASS1)",
+    "location_key": "erosita-erass1-all-sky",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Galactic Core"
+    ],
+    "featured": true,
+    "instrument": "SRG/eROSITA (7 X-Ray Telescopes · eRASS1)",
+    "obs_ids": "eRASS1 All-Sky Survey (6-month scan)",
+    "exposure": "10,000×5,000 JPG (14.5 MB · 0.3–2.3 keV)",
+    "constellation": "All-Sky (Galactic Coordinates)",
+    "coords": "Galactic l = 0° · b = 0° (Full-Sky Projection)",
+    "distance": "Local to z > 1",
+    "scale": "360° × 180° entire X-ray sky",
+    "wavelengths": "eROSITA 0.3–2.3 keV (Red 0.3–0.6 · Green 0.6–1.0 · Blue 1.0–2.3 keV)",
+    "release_date": "2026-09-30",
+    "size": "1600×800",
+    "note": "Mastered from the 10,000×5,000 NOIRLab/MPE eRASS1 equirectangular sky map revealing the giant hourglass eROSITA Bubbles towering above and below the Milky Way plane alongside over 900,000 X-ray sources.",
+    "credit": "eROSITA/MPE/IKI/J. Sanders/H. Brunner/E. Churazov/M. Gilfanov & eSASS team (MPE)",
+    "source_url": "https://noirlab.edu/public/images/erass1-car-rgb-gal-10K/",
+    "img": "chandra/img/ch1076_erosita_erass1_10k.jpg",
+    "thumb": "chandra/thumbs/ch1076_erosita_erass1_10k_thumb.jpg",
+    "aspect": 2.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "eRASS1 10K Sky",
+        "band": "eROSITA 0.3–2.3 keV",
+        "src": "chandra/img/ch1076_erosita_erass1_10k.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1077",
+    "id": "ch1077_maxij1348_erosita",
+    "name": "MAXI J1348−630 — Giant X-Ray Light-Echo Ring (eROSITA)",
+    "short_name": "MAXI J1348 · Echo Ring",
+    "target": "MAXI J1348−630 (Black-Hole Transient)",
+    "location": "MAXI J1348−630",
+    "location_key": "maxi-j1348-630",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "SRG/eROSITA (MPE)",
+    "obs_ids": "eRASS1 (2019–2020 · Lamer et al. 2021)",
+    "exposure": "SRG/eROSITA Survey Scan (7° wide field)",
+    "constellation": "Circinus",
+    "coords": "RA 13h 48m 12.79s · Dec −63° 16′ 28.5″",
+    "distance": "≈11,000 ly (3.39 kpc)",
+    "scale": "Giant dust-scattering light-echo ring",
+    "wavelengths": "SRG/eROSITA Soft/Medium X-Ray (Emerald/Sapphire)",
+    "release_date": "2021-03-01",
+    "size": "896×836",
+    "note": "Trimmed cleanly from the MPE eROSITA release capturing a breathtaking circular light-echo ring scattered off Galactic dust clouds by a fierce 2019 X-ray outburst from the black-hole binary MAXI J1348−630 (Lamer et al. 2021).",
+    "credit": "X-ray: SRG/eROSITA/MPE/G. Lamer et al.",
+    "source_url": "https://www.mpe.mpg.de/7461950/erass1-presskit",
+    "img": "chandra/img/ch1077_maxij1348_erosita.jpg",
+    "thumb": "chandra/thumbs/ch1077_maxij1348_erosita_thumb.jpg",
+    "aspect": 1.0718,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Dust Echo Ring",
+        "band": "eROSITA",
+        "src": "chandra/img/ch1077_maxij1348_erosita.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1078",
+    "id": "ch1078_snr_j0614_xmm",
+    "name": "SNR J0614−7251 — Stray Type Ia Remnant (ESA XMM-Newton · 2025)",
+    "short_name": "J0614−7251 · XMM 2025",
+    "target": "SNR J0614−7251 (LMC Outskirts)",
+    "location": "SNR J0614−7251 (LMC)",
+    "location_key": "snr-j0614-7251",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "XMM-Newton LMC Outskirts Program (Sasaki et al. 2025)",
+    "exposure": "ESA Feb 2025 Release (PNG)",
+    "constellation": "Mensa",
+    "coords": "RA 06h 14m · Dec −72° 51′ (J2000)",
+    "distance": "≈163,000 ly (LMC)",
+    "scale": "Iron-rich Type Ia remnant in LMC halo",
+    "wavelengths": "ESA XMM-Newton Soft/Medium/Hard X-Ray (Gold/Magenta)",
+    "release_date": "2025-02-18",
+    "size": "673×673",
+    "note": "Discovered on the sparse outer fringe of the Large Magellanic Cloud by ESA XMM-Newton. Its blazing gold iron-rich core surrounded by a magenta shock shell identifies it as a rare stray Type Ia supernova remnant expanding near intergalactic space.",
+    "credit": "ESA/XMM-Newton/M. Sasaki et al. (2025); ack. F. Zangrandi",
+    "source_url": "https://www.esa.int/ESA_Multimedia/Images/2025/02/Supernova_remnant_J0614-7251_as_observed_by_XMM-Newton",
+    "img": "chandra/img/ch1078_snr_j0614_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1078_snr_j0614_xmm_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM Type Ia Core",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1078_snr_j0614_xmm.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1079",
+    "id": "ch1079_snr_j0624_xmm",
+    "name": "SNR J0624−6948 — Intergalactic Ring Remnant (ESA XMM-Newton · 2025)",
+    "short_name": "J0624−6948 · XMM 2025",
+    "target": "SNR J0624−6948 (LMC Outskirts)",
+    "location": "SNR J0624−6948 (LMC)",
+    "location_key": "snr-j0624-6948",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "XMM-Newton LMC Outskirts Program (Sasaki et al. 2025)",
+    "exposure": "ESA Feb 2025 Release (PNG)",
+    "constellation": "Dorado",
+    "coords": "RA 06h 24m · Dec −69° 48′ (J2000)",
+    "distance": "≈163,000 ly (LMC)",
+    "scale": "Rogue circular ring on LMC outskirts",
+    "wavelengths": "ESA XMM-Newton Soft/Medium/Hard X-Ray (Magenta/Amber)",
+    "release_date": "2025-02-18",
+    "size": "852×852",
+    "note": "First spotted as a mysterious circular radio ring between galaxies, this XMM-Newton X-ray view confirmed SNR J0624−6948 as an expanding supernova remnant carving a delicate magenta halo through the tenuous outskirts of the Large Magellanic Cloud.",
+    "credit": "ESA/XMM-Newton/M. Sasaki et al. (2025); ack. F. Zangrandi",
+    "source_url": "https://www.esa.int/ESA_Multimedia/Images/2025/02/Supernova_remnant_J0624-6948_as_observed_by_XMM-Newton",
+    "img": "chandra/img/ch1079_snr_j0624_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1079_snr_j0624_xmm_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM Ring Shell",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1079_snr_j0624_xmm.jpg",
+        "color": "#e879f9",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1080",
+    "id": "ch1080_hess_j1731_xmm",
+    "name": "HESS J1731−347 — 3-Color X-Ray Shell (ESA XMM-Newton · 2.5K)",
+    "short_name": "HESS J1731 · XMM 3-Color",
+    "target": "HESS J1731−347 / SNR G353.6−0.7",
+    "location": "HESS J1731−347 (G353.6−0.7)",
+    "location_key": "hess-j1731-347",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC (3-Color Mosaic)",
+    "obs_ids": "XMM-Newton SOC Gallery ID 1222",
+    "exposure": "2,493×2,493 EPIC 3-Color",
+    "constellation": "Scorpius",
+    "coords": "RA 17h 31m 55.0s · Dec −34° 42′ 36″",
+    "distance": "≈10,400–17,000 ly (3.2–5.2 kpc)",
+    "scale": "TeV gamma-ray & non-thermal X-ray shell",
+    "wavelengths": "ESA XMM-Newton EPIC 3-Color X-Ray (Gold/Emerald/Cobalt)",
+    "release_date": "2014-05-01",
+    "size": "1600×1600",
+    "note": "Mastered from the 2493×2493 ESA XMM-Newton 3-color EPIC mosaic of HESS J1731−347 (SNR G353.6−0.7), a luminous non-thermal supernova shell harboring one of the lightest neutron star candidates ever measured.",
+    "credit": "X-ray: ESA/XMM-Newton SOC",
+    "source_url": "https://commons.wikimedia.org/wiki/File:HESSJ1731-347_XMMNewton_3color.jpg",
+    "img": "chandra/img/ch1080_hess_j1731_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1080_hess_j1731_xmm_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "3-Color Shell",
+        "band": "XMM EPIC 2.5K",
+        "src": "chandra/img/ch1080_hess_j1731_xmm.jpg",
+        "color": "#2dd4bf",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1081",
+    "id": "ch1081_grb031203_xmm",
+    "name": "GRB 031203 — 4-Epoch Expanding X-Ray Echo Rings (XMM-Newton)",
+    "short_name": "GRB 031203 · Echo Rings",
+    "target": "GRB 031203 (Gamma-Ray Burst Dust Echo)",
+    "location": "GRB 031203",
+    "location_key": "grb-031203",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton MOS",
+    "obs_ids": "XMM-Newton ToO (Dec 4, 2003 · 6.9h–15.2h)",
+    "exposure": "4-Epoch Time Sequence (1,822×1,894)",
+    "constellation": "Puppis",
+    "coords": "RA 08h 02m 30.20s · Dec −39° 51′ 03.90″",
+    "distance": "≈1.3 Bly (z ≈ 0.105)",
+    "scale": "Echo rings off dust 2,900–4,500 ly away",
+    "wavelengths": "ESA XMM-Newton MOS X-Ray (Crimson/Amber/Gold)",
+    "release_date": "2004-08-04",
+    "size": "1443×1500",
+    "note": "Four sequential XMM-Newton MOS snapshots taken 6.9, 9.7, 12.5, and 15.2 hours after the gamma-ray burst GRB 031203, capturing two concentric crimson-gold light-echo rings expanding outward across intervening Milky Way dust sheets.",
+    "credit": "X-ray: ESA/XMM-Newton/S. Vaughan et al.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GRB_031203_X-ray_rings.jpg",
+    "img": "chandra/img/ch1081_grb031203_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1081_grb031203_xmm_thumb.jpg",
+    "aspect": 0.962,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "4-Epoch Rings",
+        "band": "XMM MOS",
+        "src": "chandra/img/ch1081_grb031203_xmm.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1082",
+    "id": "ch1082_bullet_group_xmm",
+    "name": "SL2S J08544−0121 — The Bullet Group (ESA XMM-Newton)",
+    "short_name": "Bullet Group · XMM",
+    "target": "SL2S J08544−0121 (Merging Galaxy Group)",
+    "location": "SL2S J08544−0121 (Bullet Group)",
+    "location_key": "sl2s-j08544-0121",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton + Optical Lensing",
+    "obs_ids": "ESA XMM-Newton Press Release (Gastaldello et al. 2014)",
+    "exposure": "1,458×1,314 Multi-Band Composite",
+    "constellation": "Hydra",
+    "coords": "RA 08h 54m 46.5s · Dec −01° 21′ 37″",
+    "distance": "≈3.9–4.0 Bly (z ≈ 0.351)",
+    "scale": "Dark matter offset from hot X-ray gas",
+    "wavelengths": "XMM-Newton X-Ray (Magenta) + Dark Matter (Sapphire) + Optical",
+    "release_date": "2014-06-11",
+    "size": "1458×1314",
+    "note": "Known as the Bullet Group, SL2S J08544−0121 is the lowest-mass merging system ever found exhibiting a clean separation between its glowing magenta shock-heated X-ray gas and its sapphire-mapped dark matter potential.",
+    "credit": "ESA/XMM-Newton/CFHT/F. Gastaldello et al.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:XMM_Bullet_Group_625.jpg",
+    "img": "chandra/img/ch1082_bullet_group_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1082_bullet_group_xmm_thumb.jpg",
+    "aspect": 1.1096,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Bullet Group Gas",
+        "band": "XMM + DM",
+        "src": "chandra/img/ch1082_bullet_group_xmm.jpg",
+        "color": "#ec4899",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1083",
+    "id": "ch1083_rxj1416_xmm",
+    "name": "RX J1416.4+2315 — Fossil Galaxy Group (ESA XMM-Newton)",
+    "short_name": "RX J1416 · Fossil XMM",
+    "target": "RX J1416.4+2315 (Fossil Group)",
+    "location": "RX J1416.4+2315 (Fossil Group)",
+    "location_key": "rx-j1416-4-2315",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC + Optical",
+    "obs_ids": "XMM-Newton SOC Gallery ID 326",
+    "exposure": "Cropped Clean Composite (785×628)",
+    "constellation": "Boötes",
+    "coords": "RA 14h 16m 26.9s · Dec +23° 15′ 31″",
+    "distance": "≈1 Bly",
+    "scale": "3-Mly halo of 50-million-degree gas",
+    "wavelengths": "ESA XMM-Newton Hot Gas (Sapphire) + Optical Core",
+    "release_date": "2006-05-01",
+    "size": "785×628",
+    "note": "Trimmed cleanly to remove the corner label, this ESA XMM-Newton composite reveals an immense 3-million-light-year sapphire shroud of 50-million-degree gas cradling the dominant elliptical remnant of a merged fossil galaxy group.",
+    "credit": "ESA/XMM-Newton/H. Khosroshahi et al.",
+    "source_url": "https://commons.wikimedia.org/wiki/File:RX_J1416.5%2B2315.jpg",
+    "img": "chandra/img/ch1083_rxj1416_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1083_rxj1416_xmm_thumb.jpg",
+    "aspect": 1.25,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "50 MK Halo",
+        "band": "XMM + Opt",
+        "src": "chandra/img/ch1083_rxj1416_xmm.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1084",
+    "id": "ch1084_shapley_filament_xmm",
+    "name": "Shapley Filament — 23-Mly Bridge of Missing Matter (XMM-Newton + Suzaku · 4K)",
+    "short_name": "Shapley · 23-Mly Bridge",
+    "target": "A3528–A3530–A3532 Filament (Shapley Supercluster)",
+    "location": "Shapley Supercluster Filament",
+    "location_key": "shapley-supercluster-filament",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton + JAXA Suzaku",
+    "obs_ids": "ESA509961 (Migliaccio et al. / Veronica et al. 2025)",
+    "exposure": "4,000×2,250 Unannotated Master",
+    "constellation": "Centaurus / Hydra",
+    "coords": "RA 12h 55m 36s · Dec −30° 21′ (A3528–A3532 Spine)",
+    "distance": "≈650 Mly",
+    "scale": "23-Mly superheated WHIM filament",
+    "wavelengths": "ESA XMM-Newton + JAXA Suzaku X-Ray (Violet/Magenta)",
+    "release_date": "2025-06-19",
+    "size": "1600×900",
+    "note": "Mastered from the 4000×2250 unannotated ESA release (ESA509961). Pairing XMM-Newton source subtraction with Suzaku wide-field sensitivity uncovered a 23-million-light-year bridge of 10-million-degree gas linking four galaxy clusters inside the Shapley Supercluster.",
+    "credit": "ESA/XMM-Newton & JAXA/Suzaku",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Astronomers_discover_vast_filament_of_%E2%80%98missing%E2%80%99_matter_ESA509961_-.png",
+    "img": "chandra/img/ch1084_shapley_filament_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1084_shapley_filament_xmm_thumb.jpg",
+    "aspect": 1.7778,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "WHIM Filament",
+        "band": "XMM + Suzaku 4K",
+        "src": "chandra/img/ch1084_shapley_filament_xmm.jpg",
+        "color": "#c084fc",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1085",
+    "id": "ch1085_cosmosweb_potm2504b",
+    "name": "COSMOS-Web Group — Infrared to X-Ray Feast (JWST + HST + XMM + Chandra · 12K)",
+    "short_name": "COSMOS-Web · potm2504b",
+    "target": "COSMOS-Web Galaxy Group (potm2504b)",
+    "location": "COSMOS-Web Group (J0959+0231)",
+    "location_key": "cosmos-web-group-j0959",
+    "category": "JWST + Chandra",
+    "tags": [
+      "JWST + Chandra",
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "JWST NIRCam + HST + XMM-Newton + Chandra",
+    "obs_ids": "ESA/Webb potm2504b (COSMOS-Web Survey)",
+    "exposure": "12,882×12,882 Master (52.9 MB JPG)",
+    "constellation": "Sextans",
+    "coords": "RA 09h 59m 42.75s · Dec +02° 31′ 52.00″",
+    "distance": "≈6.5 Gly lookback time",
+    "scale": "6.44′ × 6.44′ field",
+    "wavelengths": "JWST NIRCam + HST (Gold/White) + XMM-Newton & Chandra X-Ray (Amethyst)",
+    "release_date": "2025-04-29",
+    "size": "1600×1600",
+    "note": "Mastered from the staggering 12,882×12,882 ESA/Webb Picture of the Month (potm2504b). Thousands of crisp golden-white galaxies seen 6.5 billion years in the past glow beneath a sweeping amethyst veil of superheated intragroup gas mapped by ESA XMM-Newton and NASA Chandra.",
+    "credit": "ESA/Webb, NASA & CSA, G. Gozaliasl, A. Koekemoer, M. Franco, COSMOS-Web, XMM-Newton & Chandra",
+    "source_url": "https://esawebb.org/images/potm2504b/",
+    "img": "chandra/img/ch1085_cosmosweb_potm2504b.jpg",
+    "thumb": "chandra/thumbs/ch1085_cosmosweb_potm2504b_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "JWST+XMM+CXC",
+        "band": "12K Multi-Obs",
+        "src": "chandra/img/ch1085_cosmosweb_potm2504b.jpg",
+        "color": "#a855f7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1086",
+    "id": "ch1086_abell2319_xrism",
+    "name": "Abell 2319 — First-Light Xtend View (JAXA/NASA XRISM · 2024)",
+    "short_name": "Abell 2319 · XRISM",
+    "target": "Abell 2319 (Colliding Galaxy Cluster)",
+    "location": "Abell 2319",
+    "location_key": "abell-2319",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "JAXA/NASA XRISM Xtend + DSS",
+    "obs_ids": "XRISM First Light (SVS14492)",
+    "exposure": "2,912×2,912 Xtend Wide-Field",
+    "constellation": "Cygnus",
+    "coords": "RA 19h 20m 45s · Dec +43° 57′",
+    "distance": "≈770 Mly (z ≈ 0.055)",
+    "scale": "Massive merging cluster",
+    "wavelengths": "JAXA/NASA XRISM Xtend X-Ray (Amethyst/Violet) + DSS Optical",
+    "release_date": "2024-01-05",
+    "size": "1600×1600",
+    "note": "Mastered from JAXA/NASA XRISM's historic First-Light release (SVS14492). The wide-field Xtend imager maps the searing violet intracluster gas of the violent colliding cluster Abell 2319 framed cleanly over the optical starfield of Cygnus.",
+    "credit": "JAXA/NASA/XRISM Xtend Team/SVS",
+    "source_url": "https://commons.wikimedia.org/wiki/File:XRISM_Reveals_Its_First_Look_at_X-ray_Cosmos_(SVS14492_-_Xtend_Abell_2319_with_DSS_and_frame).jpg",
+    "img": "chandra/img/ch1086_abell2319_xrism.jpg",
+    "thumb": "chandra/thumbs/ch1086_abell2319_xrism_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XRISM Xtend",
+        "band": "Xtend 2.9K",
+        "src": "chandra/img/ch1086_abell2319_xrism.jpg",
+        "color": "#d946ef",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1087",
+    "id": "ch1087_ngc1448_nustar",
+    "name": "NGC 1448 — Hidden Supermassive Black Hole (NASA NuSTAR + CIGS)",
+    "short_name": "NGC 1448 · NuSTAR",
+    "target": "NGC 1448 (Compton-Thick AGN Spiral)",
+    "location": "NGC 1448",
+    "location_key": "ngc-1448",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA NuSTAR + Carnegie-Irvine Galaxy Survey",
+    "obs_ids": "NASA/JPL PIA21086",
+    "exposure": "1,750×1,750 Multi-Band Composite",
+    "constellation": "Horologium",
+    "coords": "RA 03h 44m 31.9s · Dec −44° 38′ 41″",
+    "distance": "≈38–50 Mly",
+    "scale": "Edge-on spiral with buried AGN",
+    "wavelengths": "NASA NuSTAR Hard X-Ray (Magenta) + CIGS Optical (Cyan/Gold)",
+    "release_date": "2017-01-07",
+    "size": "1600×1600",
+    "note": "Mastered from NASA/JPL PIA21086. NuSTAR's penetrating high-energy X-ray eyes pierce through dense curtains of galactic dust to expose a fiercely glowing magenta supermassive black hole hiding in the core of edge-on spiral galaxy NGC 1448.",
+    "credit": "NASA/JPL-Caltech/Carnegie-Irvine Galaxy Survey",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PIA21086_-_Galaxy_NGC_1448_with_Active_Galactic_Nucleus.jpg",
+    "img": "chandra/img/ch1087_ngc1448_nustar.jpg",
+    "thumb": "chandra/thumbs/ch1087_ngc1448_nustar_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "NuSTAR + Optical",
+        "band": "NuSTAR 3–79 keV",
+        "src": "chandra/img/ch1087_ngc1448_nustar.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1088",
+    "id": "ch1088_beta_ceti_cxc",
+    "name": "Beta Ceti — Blazing Giant-Star Corona (Chandra · 24h · 2.4K TIF)",
+    "short_name": "Beta Ceti · 24h Corona",
+    "target": "Beta Ceti (Red Giant Star)",
+    "location": "Beta Ceti (Diphda)",
+    "location_key": "beta-ceti",
+    "category": "Stars",
+    "tags": [
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 974)",
+    "obs_ids": "974 (Jun 29, 2001)",
+    "exposure": "24 h · 2,400×2,400 TIF",
+    "constellation": "Cetus",
+    "coords": "RA 00h 43m 35.40s · Dec −17° 59′ 11.80″",
+    "distance": "95 ly",
+    "scale": "1′ × 1′ field",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Amber/Gold Intensity)",
+    "release_date": "2004-12-30",
+    "size": "1600×1600",
+    "note": "Mastered from the 2400×2400 pure X-ray TIF of Beta Ceti (Diphda), a nearby aging giant star whose intensely magnetized corona blazes with amber X-ray fire over a thousand times brighter than the Sun's.",
+    "credit": "X-ray: NASA/CXC",
+    "source_url": "https://chandra.harvard.edu/photo/2004/bceti/",
+    "img": "chandra/img/ch1088_beta_ceti_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1088_beta_ceti_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "24h Amber Corona",
+        "band": "ACIS 2.4K",
+        "src": "chandra/img/ch1088_beta_ceti_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1089",
+    "id": "ch1089_4c4117_cxc",
+    "name": "4C 41.17 — Radio Galaxy at 12 Billion Light-Years (Chandra · 38h)",
+    "short_name": "4C 41.17 · z=3.8 Lobes",
+    "target": "4C 41.17 (High-Redshift Radio Galaxy)",
+    "location": "4C 41.17",
+    "location_key": "4c-41-17",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Black Holes"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 3208, 4379)",
+    "obs_ids": "3208, 4379 (Sep 25, 2002)",
+    "exposure": "38 h · 60″ × 60″ panel",
+    "constellation": "Auriga",
+    "coords": "RA 06h 50m 52.10s · Dec +41° 30′ 30.80″",
+    "distance": "12 Bly (z = 3.8)",
+    "scale": "60″ on a side",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Electric Sapphire)",
+    "release_date": "2003-05-21",
+    "size": "1386×1368",
+    "note": "Cropped cleanly from the left frame of NASA/CXC's 2003 pairing, this 38-hour Chandra ACIS exposure catches colossal sapphire X-ray lobes radiating from the distant radio galaxy 4C 41.17 when the Universe was less than two billion years old.",
+    "credit": "X-ray: NASA/CXC/Columbia/C. Scharf et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2003/4c41/",
+    "img": "chandra/img/ch1089_4c4117_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1089_4c4117_cxc_thumb.jpg",
+    "aspect": 1.0132,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "38h Sapphire Lobes",
+        "band": "ACIS z=3.8",
+        "src": "chandra/img/ch1089_4c4117_cxc.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1090",
+    "id": "ch1090_3c294_cxc",
+    "name": "3C 294 — Hourglass Quasar Cocoon at 10 Bly (Chandra · 2.1K TIF)",
+    "short_name": "3C 294 · z=1.79 Cocoon",
+    "target": "3C 294 (Radio Galaxy & Cluster)",
+    "location": "3C 294",
+    "location_key": "3c-294",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Black Holes",
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 1041)",
+    "obs_ids": "1041 (Oct 29, 2000)",
+    "exposure": "5 h · 2,100×2,100 TIF",
+    "constellation": "Boötes",
+    "coords": "RA 14h 06m 44.10s · Dec +34° 11′ 24.80″",
+    "distance": "10 Bly (z = 1.786)",
+    "scale": "1.2′ across",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Emerald/Crimson/Violet)",
+    "release_date": "2001-02-15",
+    "size": "1600×1600",
+    "note": "Mastered from the 2100×2100 pure X-ray TIF revealing a vivid hourglass cocoon of hot intracluster plasma carved by relativistic jets blasting out of the distant radio galaxy 3C 294 ten billion light-years away (Fabian et al. 2001).",
+    "credit": "X-ray: NASA/IoA/A. Fabian et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/3c294/",
+    "img": "chandra/img/ch1090_3c294_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1090_3c294_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "5h Hourglass Cocoon",
+        "band": "ACIS 2.1K",
+        "src": "chandra/img/ch1090_3c294_cxc.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1091",
+    "id": "ch1091_pks0637_cxc",
+    "name": "PKS 0637−752 — Chandra's First Discovery Jet (1999 · 2.2K TIF)",
+    "short_name": "PKS 0637 · First Jet",
+    "target": "PKS 0637−752 (Quasar X-Ray Jet)",
+    "location": "PKS 0637−752",
+    "location_key": "pks-0637-752",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (First-Light Discovery)",
+    "obs_ids": "Aug 15, 1999 (Historic First Discovery)",
+    "exposure": "1 h · 2,250×2,255 TIF",
+    "constellation": "Mensa",
+    "coords": "RA 06h 35m 46s · Dec −75° 16′ 12″",
+    "distance": "6 Bly lookback",
+    "scale": "1′ across",
+    "wavelengths": "Chandra ACIS Pure X-Ray (Cobalt/Sapphire Jet)",
+    "release_date": "1999-08-26",
+    "size": "1596×1600",
+    "note": "Mastered from the 2250×2255 TIF of Chandra's very first surprise discovery after launch in 1999: a luminous 200,000-light-year relativistic jet shooting out from the blazing 10-trillion-solar-luminosity quasar PKS 0637−752.",
+    "credit": "X-ray: NASA/CXC/SAO",
+    "source_url": "https://chandra.harvard.edu/photo/1999/0064/",
+    "img": "chandra/img/ch1091_pks0637_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1091_pks0637_cxc_thumb.jpg",
+    "aspect": 0.9975,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "First-Light Jet",
+        "band": "ACIS 1999",
+        "src": "chandra/img/ch1091_pks0637_cxc.jpg",
+        "color": "#3b82f6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1092",
+    "id": "ch1092_hh2_cxc",
+    "name": "Herbig-Haro 2 — Protostellar Shock Front (Chandra ACIS · 6h)",
+    "short_name": "HH 2 · Shock Front",
+    "target": "HH 2 (Herbig-Haro Outflow)",
+    "location": "Herbig-Haro 2 (HH 2)",
+    "location_key": "herbig-haro-2",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (ObsID 21) + HST",
+    "obs_ids": "21 (Oct 8, 2000)",
+    "exposure": "6 h · Cropped X-Ray Shock Panel",
+    "constellation": "Orion",
+    "coords": "RA 05h 36m 25.06s · Dec −06° 46′ 16.00″",
+    "distance": "≈1,350 ly (Orion)",
+    "scale": "Supersonic protostellar bow-shock",
+    "wavelengths": "Chandra ACIS X-Ray (Gold/Crimson/Blue)",
+    "release_date": "2001-10-18",
+    "size": "1311×870",
+    "note": "Cropped cleanly to the fiery right-hand Chandra ACIS frame of Herbig-Haro 2, revealing superheated million-degree plasma flashing where a supersonic jet from a newborn star smashes into surrounding interstellar gas (Pravdo et al. 2001).",
+    "credit": "X-ray: NASA/JPL/S. Pravdo et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2001/hh2/",
+    "img": "chandra/img/ch1092_hh2_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1092_hh2_cxc_thumb.jpg",
+    "aspect": 1.5069,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "6h Bow-Shock",
+        "band": "ACIS 6h",
+        "src": "chandra/img/ch1092_hh2_cxc.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1093",
+    "id": "ch1093_xtej1118_cxc",
+    "name": "XTE J1118+480 — Black-Hole Nova Grating Spectrum (Chandra LETG)",
+    "short_name": "XTE J1118 · LETG Prism",
+    "target": "XTE J1118+480 (Black-Hole X-Ray Nova)",
+    "location": "XTE J1118+480",
+    "location_key": "xte-j1118-480",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "Chandra LETG (ObsID 1701)",
+    "obs_ids": "1701 (Apr 18, 2000)",
+    "exposure": "8 h · 2,224×1,742 TIF",
+    "constellation": "Ursa Major",
+    "coords": "RA 11h 18m 10.80s · Dec +48° 02′ 12.30″",
+    "distance": "5,000 ly",
+    "scale": "Dispersed X-ray grating prism image",
+    "wavelengths": "Chandra LETG Dispersed X-Ray (Cyan/Emerald/Violet)",
+    "release_date": "2001-05-07",
+    "size": "1600×1253",
+    "note": "Mastered from the 2224×1742 Chandra Low Energy Transmission Grating (LETG) TIF. Five hundred forty microscopic gold grating bars fan X-rays from the flaring black-hole binary XTE J1118+480 into a jewel-like diagonal spectrum.",
+    "credit": "X-ray: NASA/CfA/J. McClintock & M. Garcia",
+    "source_url": "https://chandra.harvard.edu/photo/2001/xtej1118/",
+    "img": "chandra/img/ch1093_xtej1118_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1093_xtej1118_cxc_thumb.jpg",
+    "aspect": 1.2769,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "8h Grating Prism",
+        "band": "LETG 2.2K",
+        "src": "chandra/img/ch1093_xtej1118_cxc.jpg",
+        "color": "#22d3ee",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1094",
+    "id": "ch1094_the_moon_cxc",
+    "name": "The Moon — Optical Crescent & Solar-Fluorescence X-Ray Glow (Chandra · 5h)",
+    "short_name": "The Moon · X-Ray Glow",
+    "target": "Earth's Moon (Solar System X-Rays)",
+    "location": "The Moon (Luna)",
+    "location_key": "the-moon",
+    "category": "Solar System",
+    "tags": [
+      "Solar System"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (6-Obs 5h) + Optical",
+    "obs_ids": "2469, 2487–2490, 2493 (Jul 26, 2001)",
+    "exposure": "5 h · 3,150×1,685 TIF",
+    "constellation": "Corvus (at observation)",
+    "coords": "RA 12h 02m 31.55s · Dec −13° 45′ 57.52″ (Jul 2001)",
+    "distance": "≈230,000 mi (370,149 km at obs.)",
+    "scale": "Radius ≈17′ across",
+    "wavelengths": "Optical Crescent (Left) + Chandra ACIS Fluorescent X-Ray (Right)",
+    "release_date": "2003-09-16",
+    "size": "1600×856",
+    "note": "Mastered from the 3150×1685 NASA/CXC side-by-side TIF pairing Robert Gendler's razor-sharp optical lunar crescent with Chandra's 5-hour ACIS X-ray portrait showing solar X-rays fluorescing off oxygen, magnesium, aluminum, and silicon in the sunlit regolith (Wargelin et al. 2004).",
+    "credit": "Optical: Robert Gendler; X-ray: NASA/CXC/SAO/J. Drake et al.",
+    "source_url": "https://chandra.harvard.edu/photo/2003/moon/",
+    "img": "chandra/img/ch1094_the_moon_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1094_the_moon_cxc_thumb.jpg",
+    "aspect": 1.8692,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Optical + X-Ray",
+        "band": "ACIS 5h",
+        "src": "chandra/img/ch1094_the_moon_cxc.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

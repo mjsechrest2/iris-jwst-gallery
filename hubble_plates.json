@@ -1618,5 +1618,41 @@
     "note": "Deep-cut exotic WFC3/UVIS narrow+medium-band composite of NGC 6240 in Ophiuchus (observed 2012-08-02/03). Electric-teal tidal plumes are torn open by molten tangerine-crimson [S II] (F673N) starburst shock wings erupting around twin buried supermassive black holes; sky despeckled and framed to drop the left-edge star.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 12552)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12552_03_wfc3_uvis_f621m_ibsx03_drc.fits"
+  },
+  {
+    "plate": "H-091",
+    "slug": "hubble_91_ic5273",
+    "name": "IC 5273 (Fresh Cycle 31 Hα Barred Spiral)",
+    "category": "Zero-Press-Release Hα Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-17502",
+    "constellation": "Grus",
+    "distance": "~45 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F657N (Hα) · F814W (I)",
+    "exposure": "4,444 s total (1,050 / 625 / 2,020 / 749 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_91_ic5273.jpg?v=20261225ha92",
+    "thumb": "thumbs/hubble/hubble_91_ic5273.jpg?v=20261225ha92",
+    "note": "Unseen Cycle 31 WFC3/UVIS 4-band composite of the barred spiral IC 5273 in Grus (observed 2024-06-24 & 2025-05-14, PI David Thilker). Sapphire outer arms and rust-gold dust lanes wrap a blazing magenta-gold starburst bar studded with continuum-subtracted ruby Hα emission knots; 100.00% valid 3000×3000 frame.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 17502)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_17502_c6_wfc3_uvis_f555w_ifabc6_drc.fits"
+  },
+  {
+    "plate": "H-092",
+    "slug": "hubble_92_ngc34",
+    "name": "NGC 34 (Mrk 938 — Ghost-Shell Tidal Merger)",
+    "category": "UV+Hα Starburst Merger",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-14066",
+    "constellation": "Cetus",
+    "distance": "~255 Mly",
+    "wavelengths": "F336W (U) · F555W (V) · F665N (Hα)",
+    "exposure": "13,240 s total (8,500 / 1,940 / 2,800 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_92_ngc34.jpg?v=20261225ha92",
+    "thumb": "thumbs/hubble/hubble_92_ngc34.jpg?v=20261225ha92",
+    "note": "Ultra-deep 13.2 ks WFC3/UVIS near-UV, optical, and Hα portrait of the luminous infrared merger NGC 34 (Mrk 938) in Cetus (observed 2016-11-09). Luminous sapphire-and-emerald tidal shells envelop swirling amber-and-magenta core shocks, anchored by a sweeping diagonal tidal tail erupting into UV-blue and ruby Hα super-star-clusters; 100.00% valid 2000×2000 crop.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14066)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_01_wfc3_uvis_f336w_icx101_drc.fits"
   }
 ]

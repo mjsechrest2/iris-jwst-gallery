@@ -21677,5 +21677,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1060_048m38x31y56_fornax_silver_ring_cyan_starburst_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1060_048m38x31y56_fornax_silver_ring_cyan_starburst_1200.jpg"
+  },
+  {
+    "slug": "roman_asdf_1060_052m38x64y62_fornax_edgeon_ivory_disk_1200",
+    "name": "Diagonal Edge-On Ivory-Gold Disk in Deep Field (4-Band)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 052m38x64y62 crop (840×840 → 1200×1200 px)",
+    "coords": "Fornax A Field 052m38 (RA ~50.64°, Dec ~-37.09°)",
+    "distance": "Fornax Galaxy Cluster / background deep field (~62 Mly cluster ref)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-25",
+    "exposure": "4-band L3 coadd · PID 1060 · 2D local sky subtraction · WB polished · 100.00% valid",
+    "note": "Clean diagonal edge-on ivory-gold lenticular/spiral disk centered on pure obsidian sky, balanced by a bright silver-white elliptical at upper-left and warm distant background galaxies (PID 1060 skycell 052m38x64y62, 4-band L3 coadd, 100.00% valid).",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x64y62_f146_coadd.asdf",
+    "plate": "R-1142",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1060_052m38x64y62_fornax_edgeon_ivory_disk_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x64y62_fornax_edgeon_ivory_disk_1200.jpg"
+  },
+  {
+    "slug": "roman_asdf_1060_052m38x64y62_fornax_sapphire_ivory_oval_1200",
+    "name": "Sapphire-Ivory Spiral Disk & Deep Field (4-Band)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 052m38x64y62 crop (840×840 → 1200×1200 px)",
+    "coords": "Fornax A Field 052m38 (RA ~50.64°, Dec ~-37.09°)",
+    "distance": "Fornax Galaxy Cluster / background deep field (~62 Mly cluster ref)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-25",
+    "exposure": "4-band L3 coadd · PID 1060 · 2D local sky subtraction · WB polished · 100.00% valid",
+    "note": "Compact sapphire-ivory spiral disk showing delicate blue-violet arms around an ivory core on a spotless zero-gap obsidian field (PID 1060 skycell 052m38x64y62, 4-band L3 coadd, 100.00% valid).",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x64y62_f146_coadd.asdf",
+    "plate": "R-1143",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1060_052m38x64y62_fornax_sapphire_ivory_oval_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x64y62_fornax_sapphire_ivory_oval_1200.jpg"
   }
 ]

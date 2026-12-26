@@ -1906,5 +1906,23 @@
     "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the iconic blue compact dwarf galaxy NGC 1705 in Pictor (observed 2013-09-04). The dazzling super star cluster NGC 1705-1 blasts emerald-green ionized gas plumes through a golden halo of individually resolved ancient stars; clean trimmed crop with zero wedges or chip gaps.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_57_wfc3_uvis_f555w_icdm57_drc.fits"
+  },
+  {
+    "plate": "H-107",
+    "slug": "hubble_107_ngc1512",
+    "name": "NGC 1512 (Circumnuclear Starburst Ring)",
+    "category": "Barred Ring Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Horologium",
+    "distance": "~38 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,061 s total (953 / 1,131 / 977 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_107_ngc1512.jpg?v=20261226ha107",
+    "thumb": "thumbs/hubble/hubble_107_ngc1512.jpg?v=20261226ha107",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the barred spiral galaxy NGC 1512 in Horologium (observed 2013-09-10). A dazzling circumnuclear ring of sapphire-blue supergiant clusters blazes around a radiant golden core as rust-bronze dust streams funnel inward against velvet obsidian sky; 99.981% valid 2400×2400 crop with zero chip gaps, streaks, or wedges.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_69_wfc3_uvis_f555w_icdm69_drc.fits"
   }
 ]

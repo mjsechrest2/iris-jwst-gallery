@@ -108475,5 +108475,510 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1248",
+    "id": "ch1248_ngc1407_cxc",
+    "name": "NGC 1407 — Eridanus Group Dominant Corona (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 1407 · Corona",
+    "target": "NGC 1407 (Brightest Group Elliptical, Eridanus A)",
+    "location": "NGC 1407",
+    "location_key": "ngc-1407",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-S (Order-11 CXC HiPS RGB)",
+    "obs_ids": "791",
+    "exposure": "≈49 ks ACIS-S Archival Exposure",
+    "constellation": "Eridanus",
+    "coords": "RA 03h 40m 11.9s · Dec −18° 34′ 49″",
+    "distance": "≈76 Mly (≈23–25 Mpc)",
+    "scale": "7.3′ × 7.3′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official Harvard-Smithsonian CXC HiPS archive portraying NGC 1407 — the dark-matter-rich giant elliptical dominating the Eridanus A group, glowing with a concentrated ruby-amber X-ray corona.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=55.0494&dec=-18.5801&fov=0.18&width=1024&height=1024",
+    "img": "chandra/img/ch1248_ngc1407_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1248_ngc1407_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1248_ngc1407_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1249",
+    "id": "ch1249_ngc7619_cxc",
+    "name": "NGC 7619 — Pegasus I Ram-Pressure Stripped Halo (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 7619 · Pegasus I",
+    "target": "NGC 7619 (Brightest Elliptical, Pegasus I Group)",
+    "location": "NGC 7619",
+    "location_key": "ngc-7619",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Galaxy Clusters",
+      "Exotic"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "Pegasus I Archival Mosaic",
+    "exposure": "Chandra ACIS Group Exposure",
+    "constellation": "Pegasus",
+    "coords": "RA 23h 20m 14.5s · Dec +08° 12′ 23″",
+    "distance": "≈150–175 Mly (≈54 Mpc)",
+    "scale": "6.0′ × 6.0′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive showing NGC 7619 in Pegasus — a bright elliptical plowing through the Pegasus I group medium, trailing a swept tail of ruby-amber soft X-ray gas.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=350.0604&dec=8.2064&fov=0.16&width=1024&height=1024",
+    "img": "chandra/img/ch1249_ngc7619_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1249_ngc7619_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1249_ngc7619_cxc.jpg",
+        "color": "#fb923c",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1250",
+    "id": "ch1250_ngc1600_cxc",
+    "name": "NGC 1600 — 17-Billion-Solar-Mass SMBH Fossil Host (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 1600 · Giant SMBH",
+    "target": "NGC 1600 (Isolated Giant Elliptical & Ultramassive SMBH)",
+    "location": "NGC 1600",
+    "location_key": "ngc-1600",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "21375, 22878",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Eridanus",
+    "coords": "RA 04h 31m 39.9s · Dec −05° 05′ 10″",
+    "distance": "≈149–209 Mly (≈46–64 Mpc)",
+    "scale": "4.8′ × 4.8′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying NGC 1600 in Eridanus — an isolated fossil-like elliptical famous for harboring a 17-billion-solar-mass supermassive black hole shrouded in a hot amber-gold X-ray atmosphere.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=67.9163&dec=-5.0861&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1250_ngc1600_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1250_ngc1600_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1250_ngc1600_cxc.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1251",
+    "id": "ch1251_abell1201_cxc",
+    "name": "Abell 1201 — Ultramassive-SMBH Lensing Cluster (Chandra ACIS HiPS RGB)",
+    "short_name": "Abell 1201 · Cluster",
+    "target": "Abell 1201 (Strong-Lensing Cool-Core Galaxy Cluster)",
+    "location": "Abell 1201",
+    "location_key": "abell-1201",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Black Holes",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "4216",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Leo",
+    "coords": "RA 11h 12m 54.5s · Dec +13° 26′ 09″",
+    "distance": "≈2.7 billion ly (z ≈ 0.169)",
+    "scale": "4.7′ × 4.7′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive peering 2.7 billion light-years into Abell 1201 in Leo — a massive gravitational-lensing cluster whose brightest central galaxy hosts one of the most massive black holes ever weighed.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=168.2271&dec=13.4358&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1251_abell1201_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1251_abell1201_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1251_abell1201_cxc.jpg",
+        "color": "#cbd5e1",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1252",
+    "id": "ch1252_ngc6861_cxc",
+    "name": "NGC 6861 — Telescopium Lenticular X-Ray Plume (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 6861 · Plume",
+    "target": "NGC 6861 (Telescopium Group Lenticular Galaxy)",
+    "location": "NGC 6861",
+    "location_key": "ngc-6861",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3190, 11752",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Telescopium",
+    "coords": "RA 20h 07m 19.5s · Dec −48° 22′ 13″",
+    "distance": "≈129 Mly (≈39.5 Mpc)",
+    "scale": "4.3′ × 4.3′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive showing NGC 6861 in Telescopium — a fast-rotating giant lenticular galaxy whose elongated hot-gas corona and bright X-ray binary population gleam amber-gold in velvet obsidian.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=301.8313&dec=-48.3703&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1252_ngc6861_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1252_ngc6861_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1252_ngc6861_cxc.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1253",
+    "id": "ch1253_ngc5129_cxc",
+    "name": "NGC 5129 — Bright Soft-X-Ray Group Elliptical (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 5129 · Group",
+    "target": "NGC 5129 (Brightest Group Elliptical, Virgo)",
+    "location": "NGC 5129",
+    "location_key": "ngc-5129",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "6944, 7325",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Virgo",
+    "coords": "RA 13h 24m 10.0s · Dec +13° 58′ 35″",
+    "distance": "≈345 Mly (≈105.8 Mpc)",
+    "scale": "5.4′ × 5.4′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive showing NGC 5129 in Virgo — a bright group-dominant elliptical enshrouded in soft amber-crimson intragroup plasma.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=201.0417&dec=13.9764&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1253_ngc5129_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1253_ngc5129_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1253_ngc5129_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1254",
+    "id": "ch1254_ic4296_cxc",
+    "name": "IC 4296 — Twin-Jet Radio Elliptical Core (Chandra ACIS HiPS RGB)",
+    "short_name": "IC 4296 · Radio AGN",
+    "target": "IC 4296 / PKS 1333−33 (Giant Twin-Jet FR I Radio Galaxy)",
+    "location": "IC 4296 (PKS 1333−33)",
+    "location_key": "ic-4296",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "11269, 12124",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Centaurus",
+    "coords": "RA 13h 36m 39.0s · Dec −33° 57′ 57″",
+    "distance": "≈166 Mly (≈50.8 Mpc)",
+    "scale": "3.9′ × 3.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying IC 4296 in Centaurus — a massive FR I radio elliptical powering twin megaparsec jets from a luminous compact X-ray nucleus.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=204.1625&dec=-33.9658&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1254_ic4296_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1254_ic4296_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1254_ic4296_cxc.jpg",
+        "color": "#f472b6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1255",
+    "id": "ch1255_3c296_cxc",
+    "name": "3C 296 / NGC 5532 — Symmetric Twin-Jet AGN Core (Chandra ACIS HiPS RGB)",
+    "short_name": "3C 296 · Twin-Jet",
+    "target": "3C 296 / NGC 5532 (FR I Twin-Jet Radio Galaxy)",
+    "location": "3C 296 (NGC 5532)",
+    "location_key": "3c-296-ngc-5532",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3968",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Bootes",
+    "coords": "RA 14h 16m 52.6s · Dec +10° 48′ 27″",
+    "distance": "≈320 Mly (z = 0.0237)",
+    "scale": "3.9′ × 3.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive zoomed onto 3C 296 (NGC 5532) in Bootes — a classic twin-jet radio elliptical whose hot inner corona wraps a blazing ruby-white AGN core.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=214.2192&dec=10.8075&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1255_3c296_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1255_3c296_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1255_3c296_cxc.jpg",
+        "color": "#ef4444",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1256",
+    "id": "ch1256_ngc4579_m58_cxc",
+    "name": "NGC 4579 / Messier 58 — Active Barred Virgo Spiral (Chandra ACIS HiPS RGB)",
+    "short_name": "M58 · Active Core",
+    "target": "NGC 4579 / Messier 58 (LINER/Seyfert Barred Spiral)",
+    "location": "NGC 4579 (Messier 58)",
+    "location_key": "ngc-4579-m58",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3932, 5901",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Virgo",
+    "coords": "RA 12h 37m 43.5s · Dec +11° 49′ 05″",
+    "distance": "≈63–68 Mly (≈20 Mpc)",
+    "scale": "3.1′ × 3.1′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive centered on Messier 58 (NGC 4579) in Virgo — an active barred spiral whose luminous low-luminosity Seyfert/LINER nucleus blazes crimson-white with a sharp diagonal ACIS readout streak.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=189.4313&dec=11.8181&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1256_ngc4579_m58_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1256_ngc4579_m58_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1256_ngc4579_m58_cxc.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1257",
+    "id": "ch1257_3c219_cxc",
+    "name": "3C 219 — FR II Double-Lobed Radio Galaxy (Chandra ACIS HiPS RGB)",
+    "short_name": "3C 219 · X-Ray Lobes",
+    "target": "3C 219 (FR II Double-Lobed Radio Quasar)",
+    "location": "3C 219",
+    "location_key": "3c-219",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "827",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Ursa Major",
+    "coords": "RA 09h 21m 08.6s · Dec +45° 38′ 57″",
+    "distance": "≈2.26 billion ly (z = 0.1747)",
+    "scale": "3.7′ × 3.7′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying 3C 219 in Ursa Major — a giant FR II radio galaxy over two billion light-years away whose glowing inverse-Compton X-ray lobes flank a bright central active nucleus.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=140.2858&dec=45.6492&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1257_3c219_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1257_3c219_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1257_3c219_cxc.jpg",
+        "color": "#5eead4",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

@@ -21715,5 +21715,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1060_052m38x64y62_fornax_sapphire_ivory_oval_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1060_052m38x64y62_fornax_sapphire_ivory_oval_1200.jpg"
+  },
+  {
+    "slug": "roman_asdf_1089_056m46x59y31_horologium_spiral_quartet_1200",
+    "name": "Horologium Interacting Spiral Quartet (5-Band)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 056m46x59y31 crop (900×900 → 1200×1200 px)",
+    "coords": "Horologium / NGC 1433 Field 056m46 (RA ~56.25°, Dec ~-45.72°)",
+    "distance": "Background galaxy group / Horologium deep field (z unmeasured)",
+    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "release_date": "2026-12-25",
+    "exposure": "5-band L3 coadd · PID 1089 · 2D local sky subtraction · neutral WB · zero-gap",
+    "note": "Compact Stephan's-Quintet-style galaxy group packed into one frame: two luminous face-on golden spirals, a twin-nucleated elliptical/merger halo directly south, and a razor edge-on disk tucked beneath the western spiral (PID 1089 skycell 056m46x59y31, 5-band L3 coadd).",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v03037001002001_056m46x59y31_f158_coadd.asdf",
+    "plate": "R-1144",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1089_056m46x59y31_horologium_spiral_quartet_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1089_056m46x59y31_horologium_spiral_quartet_1200.jpg"
+  },
+  {
+    "slug": "roman_asdf_1089_056m46x59y31_horologium_barred_spiral_1200",
+    "name": "Inclined Golden Barred Spiral & Deep Field (5-Band)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 056m46x59y31 crop (760×760 → 1200×1200 px)",
+    "coords": "Horologium / NGC 1433 Field 056m46 (RA ~56.25°, Dec ~-45.72°)",
+    "distance": "Background galaxy / Horologium deep field (z unmeasured)",
+    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "release_date": "2026-12-25",
+    "exposure": "5-band L3 coadd · PID 1089 · 2D local sky subtraction · neutral WB · zero-gap",
+    "note": "Crisp inclined golden barred spiral galaxy resolving winding outer arms and central bar structure, framed by smaller amber ellipticals and inclined companions on obsidian sky (PID 1089 skycell 056m46x59y31, 5-band L3 coadd).",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v03037001002001_056m46x59y31_f158_coadd.asdf",
+    "plate": "R-1145",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1089_056m46x59y31_horologium_barred_spiral_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1089_056m46x59y31_horologium_barred_spiral_1200.jpg"
   }
 ]

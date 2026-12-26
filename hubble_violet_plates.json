@@ -423,5 +423,39 @@
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654",
     "img": "hubble_violet/img/hv025_ngc4298_f275w_900.jpg",
     "thumb": "hubble_violet/thumbs/hv025_ngc4298_f275w_thumb.jpg"
+  },
+  {
+    "plate": "HV-026",
+    "name": "NGC 6302 — Butterfly Nebula [O II]",
+    "target": "NGC-6302-V2",
+    "instrument": "WFC3/UVIS",
+    "pid": "11504",
+    "constellation": "Scorpius",
+    "distance": "~3,800 ly",
+    "wavelengths": "F373N ([O II] 372.6/372.9 nm)",
+    "exposure": "5,600 s",
+    "size": "900 × 900 px",
+    "note": "Deep 5,600 s narrowband WFC3/UVIS F373N capture (2009-07-27, visit IACO02) isolating shock-ionized singly ionized oxygen along the bipolar wings of the Butterfly Nebula. Mastered with obsidian MAD-sigma floor and IRIS Violet arcsinh stretch.",
+    "credit": "NASA / ESA / STScI · MAST L3 · IRIS Violet Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=IACO02",
+    "img": "hubble_violet/img/hv026_ngc6302_butterfly.jpg",
+    "thumb": "hubble_violet/thumbs/hv026_ngc6302_butterfly.jpg"
+  },
+  {
+    "plate": "HV-027",
+    "name": "Cygnus Loop — [O II] Shock Filament (P2)",
+    "target": "Cygnus Loop (IDK503)",
+    "instrument": "WFC3/UVIS",
+    "pid": "15285",
+    "constellation": "Cygnus",
+    "distance": "~2,400 ly",
+    "wavelengths": "F373N ([O II] 372.6/372.9 nm)",
+    "exposure": "2,754 s",
+    "size": "900 × 900 px",
+    "note": "Second deep narrowband F373N pointing from GO-15285 (2019-03-29, visit IDK503), tracing razor-sharp supernova shock ribbons glowing in forbidden [O II] violet emission against a deep starfield.",
+    "credit": "NASA / ESA / STScI · MAST L3 · IRIS Violet Master",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=IDK503",
+    "img": "hubble_violet/img/hv027_cygnus_loop_p2.jpg",
+    "thumb": "hubble_violet/thumbs/hv027_cygnus_loop_p2.jpg"
   }
 ]

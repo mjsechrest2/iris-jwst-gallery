@@ -110033,5 +110033,305 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1160",
+    "id": "ch1160_3i_atlas_xmm",
+    "name": "3I/ATLAS — First X-Ray View of the Interstellar Comet (ESA XMM-Newton)",
+    "short_name": "3I/ATLAS · XMM X-Ray",
+    "target": "3I/ATLAS (Interstellar Comet · 20 h EPIC-pn)",
+    "location": "Comet 3I/ATLAS",
+    "location_key": "comet-3i-atlas",
+    "category": "Exotic",
+    "tags": [
+      "Exotic",
+      "Solar System"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC-pn",
+    "obs_ids": "ESA XMM-Newton (Dec 3, 2025 · ~20 h)",
+    "exposure": "20 h · 2,257×2,011 Low-Energy X-Ray",
+    "constellation": "Leo (at Dec 2025)",
+    "coords": "Moving solar-system/interstellar ephemeris",
+    "distance": "≈282–285 million km from XMM-Newton",
+    "scale": "Solar-wind charge-exchange X-ray coma",
+    "wavelengths": "ESA XMM-Newton EPIC-pn Soft X-Ray (Crimson = bright, Blue = void)",
+    "release_date": "2025-12-17",
+    "size": "2000×1782",
+    "note": "Mastered from ESA XMM-Newton's historic 20-hour EPIC-pn observation of interstellar comet 3I/ATLAS, capturing a crimson low-energy X-ray glow produced as exotic volatile gases escaping from beyond the Solar System collide with the solar wind.",
+    "credit": "ESA/XMM-Newton/C. Lisse, S. Cabot & the XMM ISO Team",
+    "source_url": "https://www.esa.int/ESA_Multimedia/Images/2025/12/XMM-Newton_sees_comet_3I_ATLAS_in_X-ray_light",
+    "img": "chandra/img/ch1160_3i_atlas_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1160_3i_atlas_xmm_thumb.jpg",
+    "aspect": 1.1223,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM EPIC-pn 20h",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1160_3i_atlas_xmm.jpg",
+        "color": "#ef4444",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1161",
+    "id": "ch1161_xlssc105_furnace",
+    "name": "XLSSC 105 — Cosmic Furnace Cluster Merger (XMM-Newton + Subaru + GBT)",
+    "short_name": "XLSSC 105 · Furnace",
+    "target": "HSC J023336−053022 / XLSSC 105 (Merging Cluster)",
+    "location": "HSC J023336−053022 (XLSSC 105)",
+    "location_key": "xlssc-105",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton + Subaru HSC + GBT MUSTANG-2",
+    "obs_ids": "ESA Multimedia (Nov 12, 2020 · XXL Survey)",
+    "exposure": "3,200×3,200 Multi-Band Composite",
+    "constellation": "Cetus",
+    "coords": "RA 02h 33m 36s · Dec −05° 30′ 22″",
+    "distance": "≈4.0 Bly (z ≈ 0.43)",
+    "scale": "Hundreds-of-millions-degree shock-heated merger",
+    "wavelengths": "XMM-Newton X-Ray + GBT SZ Radio + Subaru HSC Optical",
+    "release_date": "2020-11-12",
+    "size": "2400×2400",
+    "note": "Mastered from ESA's breathtaking Cosmic Furnace composite of colliding galaxy cluster XLSSC 105 (HSC J023336−053022), where XMM-Newton X-rays, Green Bank Telescope Sunyaev-Zel'dovich pressure maps, and Subaru optical imaging ignite in electric sapphire, emerald, and magenta.",
+    "credit": "GBT/NSF/NAOJ/HSC-SSP/ESA/XMM-Newton/XXL Survey Consortium",
+    "source_url": "https://www.esa.int/ESA_Multimedia/Images/2020/11/Cosmic_furnace_seen_by_XMM-Newton",
+    "img": "chandra/img/ch1161_xlssc105_furnace.jpg",
+    "thumb": "chandra/thumbs/ch1161_xlssc105_furnace_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM+Subaru+GBT",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1161_xlssc105_furnace.jpg",
+        "color": "#8b5cf6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1162",
+    "id": "ch1162_xxl_south_xmm",
+    "name": "XXL-South Field — 25 deg² Deep X-Ray Mosaic (ESA XMM-Newton)",
+    "short_name": "XXL-South · 25 deg²",
+    "target": "XXL-South Extragalactic Legacy Field (Moon Scale)",
+    "location": "XXL-South Survey Field",
+    "location_key": "xxl-south-field",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC (XXL Survey)",
+    "obs_ids": "eso1548a (S. Snowden, L. Faccioli, F. Pacaud)",
+    "exposure": "1,944×1,854 Multi-Pointing Mosaic",
+    "constellation": "Sculptor / Cetus",
+    "coords": "RA 02h 20m 00s · Dec −04° 30′ 00″",
+    "distance": "Local to z > 2",
+    "scale": "25 deg² extragalactic survey (Moon inset for scale)",
+    "wavelengths": "ESA XMM-Newton EPIC Broad-Band X-Ray (Sapphire/Crimson)",
+    "release_date": "2015-12-15",
+    "size": "1944×1854",
+    "note": "Mastered from ESO and ESA's landmark XXL-South X-ray mosaic built from hundreds of XMM-Newton pointings, mapping thousands of supermassive black holes and galaxy clusters across 25 square degrees with the full Moon shown at scale in the corner.",
+    "credit": "ESA/XMM-Newton/XXL survey consortium (S. Snowden, L. Faccioli, F. Pacaud)",
+    "source_url": "https://www.eso.org/public/images/eso1548a/",
+    "img": "chandra/img/ch1162_xxl_south_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1162_xxl_south_xmm_thumb.jpg",
+    "aspect": 1.0485,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM 25 deg²",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1162_xxl_south_xmm.jpg",
+        "color": "#3b82f6",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1163",
+    "id": "ch1163_xlssc122_xmm",
+    "name": "XLSSC 122 — Distant Galaxy Cluster at 10.4 Bly (XMM-Newton + CFHT)",
+    "short_name": "XLSSC 122 · z=1.98",
+    "target": "XLSSC 122 (XXL Survey High-Redshift Cluster)",
+    "location": "XLSSC 122",
+    "location_key": "xlssc-122",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + CFHT Optical",
+    "obs_ids": "eso1548d (XXL Survey · Mantz et al.)",
+    "exposure": "2,261×2,261 Multi-Band Composite",
+    "constellation": "Cetus",
+    "coords": "RA 02h 10m 56.4s · Dec −06° 12′ 00″",
+    "distance": "≈10.4 Bly (z ≈ 1.98)",
+    "scale": "Massive mature cluster at cosmic noon",
+    "wavelengths": "ESA XMM-Newton X-Ray Gas (Cyan/Blue) + CFHT Optical",
+    "release_date": "2015-12-15",
+    "size": "2261×2261",
+    "note": "Mastered from ESO and ESA's smooth XMM-Newton and CFHT composite of XLSSC 122, capturing the luminous sapphire cloud of superheated intracluster plasma surrounding one of the most distant massive clusters confirmed in the XXL survey at redshift 1.98.",
+    "credit": "ESA/XXL consortium/Canada France Hawaii Telescope",
+    "source_url": "https://www.eso.org/public/images/eso1548d/",
+    "img": "chandra/img/ch1163_xlssc122_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1163_xlssc122_xmm_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM + CFHT",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1163_xlssc122_xmm.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1164",
+    "id": "ch1164_ngc4666_eso",
+    "name": "NGC 4666 — Superwind Starburst Galaxy (ESO WFI · XMM-Newton Study)",
+    "short_name": "NGC 4666 · Superwind",
+    "target": "NGC 4666 (Edge-On Starburst & Companion NGC 4668)",
+    "location": "NGC 4666 (Superwind Galaxy)",
+    "location_key": "ngc-4666",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "MPG/ESO 2.2m WFI (XMM-Newton Superwind Release)",
+    "obs_ids": "eso1036a (Release eso1036)",
+    "exposure": "3,946×3,168 Optical Wide Field",
+    "constellation": "Virgo",
+    "coords": "RA 12h 45m 08.7s · Dec −00° 27′ 43″",
+    "distance": "≈80 Mly (24.5 Mpc; ESO 2010)",
+    "scale": "Starburst driving a massive X-ray superwind",
+    "wavelengths": "MPG/ESO 2.2m WFI Visible (paired with XMM-Newton X-ray superwind study)",
+    "release_date": "2010-09-01",
+    "size": "2400×1927",
+    "note": "Mastered from ESO's crisp Wide Field Imager portrait of starburst spiral NGC 4666 and its interacting neighbor NGC 4668, released alongside XMM-Newton X-ray observations tracking a colossal galactic superwind erupting from its blazing core.",
+    "credit": "ESO/J. Dietrich",
+    "source_url": "https://www.eso.org/public/images/eso1036a/",
+    "img": "chandra/img/ch1164_ngc4666_eso.jpg",
+    "thumb": "chandra/thumbs/ch1164_ngc4666_eso_thumb.jpg",
+    "aspect": 1.2455,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "ESO WFI Plate",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1164_ngc4666_eso.jpg",
+        "color": "#60a5fa",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1165",
+    "id": "ch1165_xmm_lss_survey",
+    "name": "XMM-LSS — First Large-Scale Structure Mosaic (ESA XMM-Newton)",
+    "short_name": "XMM-LSS · First Mosaic",
+    "target": "XMM-Newton Large-Scale Structure (14-Pointing Field)",
+    "location": "XMM-LSS Wide-Field Survey",
+    "location_key": "xmm-lss-survey",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Clusters"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "eso0320a (Release eso0320 · 14 pointings)",
+    "exposure": "1,130×680 Founding Survey Mosaic",
+    "constellation": "Cetus",
+    "coords": "RA 02h 24m 00s · Dec −04° 09′ 48″",
+    "distance": "Local to z > 1",
+    "scale": "14 overlapping XMM-Newton fields",
+    "wavelengths": "ESA XMM-Newton EPIC Multi-Band X-Ray (Amber/Crimson)",
+    "release_date": "2003-07-14",
+    "size": "1130×680",
+    "note": "Mastered from the founding 2003 XMM-LSS wide-field mosaic released by ESO and ESA, stitching 14 XMM-Newton pointings into a glowing amber tapestry of distant supermassive black holes and extended galaxy clusters tracing the cosmic web.",
+    "credit": "ESO / ESA XMM-Newton (XMM-LSS)",
+    "source_url": "https://www.eso.org/public/images/eso0320a/",
+    "img": "chandra/img/ch1165_xmm_lss_survey.jpg",
+    "thumb": "chandra/thumbs/ch1165_xmm_lss_survey_thumb.jpg",
+    "aspect": 1.6618,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM 14-Field",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1165_xmm_lss_survey.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

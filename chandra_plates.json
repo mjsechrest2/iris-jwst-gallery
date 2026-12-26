@@ -109733,5 +109733,305 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1154",
+    "id": "ch1154_ic342_nustar",
+    "name": "IC 342 (Caldwell 5) — Twin Blazing Black Holes (NASA NuSTAR + DSS)",
+    "short_name": "IC 342 · NuSTAR ULXs",
+    "target": "IC 342 / Caldwell 5 (Intermediate Spiral Galaxy)",
+    "location": "IC 342 (Hidden Galaxy)",
+    "location_key": "ic-342",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA NuSTAR + Digitized Sky Survey",
+    "obs_ids": "nustar130107a (IC 342 ULX-1 & ULX-2)",
+    "exposure": "1,700×1,700 Multi-Band Composite",
+    "constellation": "Camelopardalis",
+    "coords": "RA 03h 46m 48.5s · Dec +68° 05′ 47″",
+    "distance": "≈10.7 Mly (3.3 Mpc)",
+    "scale": "Two blazing hard X-ray ULXs in spiral arms",
+    "wavelengths": "NASA NuSTAR Hard X-Ray (Magenta) + DSS Visible",
+    "release_date": "2013-01-07",
+    "size": "1700×1700",
+    "note": "Mastered from NASA NuSTAR's debut focused high-energy X-ray portrait of IC 342, the dust-veiled Hidden Galaxy, revealing twin electric-magenta ultraluminous black holes burning across its star-studded face-on spiral arms.",
+    "credit": "NASA/JPL-Caltech (NuSTAR)",
+    "source_url": "https://nustar.caltech.edu/image/nustar130107a-blazing-black-holes-spotted-in-spiral-beauty",
+    "img": "chandra/img/ch1154_ic342_nustar.jpg",
+    "thumb": "chandra/thumbs/ch1154_ic342_nustar_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "NuSTAR + DSS",
+        "band": "NuSTAR",
+        "src": "chandra/img/ch1154_ic342_nustar.jpg",
+        "color": "#e879f9",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1155",
+    "id": "ch1155_ngc1313_nustar",
+    "name": "NGC 1313 — Topsy Turvy Twin ULX Black Holes (NASA NuSTAR + DSS)",
+    "short_name": "NGC 1313 · NuSTAR ULXs",
+    "target": "NGC 1313 (X-1 & X-2 Ultraluminous X-Ray Sources)",
+    "location": "NGC 1313 (Topsy Turvy Galaxy)",
+    "location_key": "ngc-1313",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA NuSTAR + Digitized Sky Survey",
+    "obs_ids": "nustar131126a (NGC 1313 X-1 & X-2)",
+    "exposure": "1,400×1,400 Multi-Band Composite",
+    "constellation": "Reticulum",
+    "coords": "RA 03h 18m 15.4s · Dec −66° 29′ 50″",
+    "distance": "≈13–14 Mly (4.0 Mpc)",
+    "scale": "70–100 M☉ & ~30 M☉ feeding black holes",
+    "wavelengths": "NASA NuSTAR Hard X-Ray (Magenta) + DSS Visible",
+    "release_date": "2013-11-26",
+    "size": "1400×1400",
+    "note": "Mastered from NASA NuSTAR's high-energy composite of the lopsided Topsy Turvy Galaxy NGC 1313, lighting up two blazing magenta ultraluminous X-ray black holes embedded within its luminous sapphire starburst disk.",
+    "credit": "NASA/JPL-Caltech (NuSTAR)",
+    "source_url": "https://nustar.caltech.edu/image/nustar131126a-topsy-turvy-black-holes",
+    "img": "chandra/img/ch1155_ngc1313_nustar.jpg",
+    "thumb": "chandra/thumbs/ch1155_ngc1313_nustar_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "NuSTAR + DSS",
+        "band": "NuSTAR",
+        "src": "chandra/img/ch1155_ngc1313_nustar.jpg",
+        "color": "#d946ef",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1156",
+    "id": "ch1156_ic3639_nustar",
+    "name": "IC 3639 — Compton-Thick Active Nucleus (Hubble + ESO · NuSTAR Study)",
+    "short_name": "IC 3639 · Obscured AGN",
+    "target": "IC 3639 (Heavily Obscured Seyfert 2 Galaxy)",
+    "location": "IC 3639",
+    "location_key": "ic-3639",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "HST + ESO (NuSTAR/Chandra/Suzaku Target)",
+    "obs_ids": "nustar170107b (IC 3639 Compton-Thick Study)",
+    "exposure": "1,300×1,300 Multi-Band Composite",
+    "constellation": "Centaurus",
+    "coords": "RA 12h 40m 52.8s · Dec −36° 45′ 21″",
+    "distance": "≈154–172 Mly (47–53 Mpc)",
+    "scale": "Gas-shrouded supermassive black hole",
+    "wavelengths": "HST + ESO Optical (paired with NuSTAR/CXC/Suzaku X-ray analysis)",
+    "release_date": "2017-01-07",
+    "size": "1300×1300",
+    "note": "Mastered from the NASA/JPL-Caltech/ESO/STScI release plate accompanying NuSTAR's hard X-ray confirmation (with Chandra and Suzaku) that barred spiral IC 3639 hides a luminous, heavily obscured supermassive black hole behind dense clouds of gas and dust.",
+    "credit": "NASA/JPL-Caltech/ESO/STScI",
+    "source_url": "https://nustar.caltech.edu/image/nustar170107b-galaxy-ic-3639-with-obscured-active-galactic-nucleus",
+    "img": "chandra/img/ch1156_ic3639_nustar.jpg",
+    "thumb": "chandra/thumbs/ch1156_ic3639_nustar_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "HST + ESO Plate",
+        "band": "Multi-Obs",
+        "src": "chandra/img/ch1156_ic3639_nustar.jpg",
+        "color": "#c084fc",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1157",
+    "id": "ch1157_ngc7331_sn2014c",
+    "name": "NGC 7331 & SN 2014C — Chameleon Supernova (Chandra 3-Color X-Ray)",
+    "short_name": "SN 2014C · NGC 7331",
+    "target": "NGC 7331 / Caldwell 30 & SN 2014C",
+    "location": "NGC 7331 & SN 2014C",
+    "location_key": "ngc-7331-sn-2014c",
+    "category": "Supernova Remnants",
+    "tags": [
+      "Supernova Remnants",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "NASA Chandra ACIS + NuSTAR Campaign",
+    "obs_ids": "nustar170124b (R. Margutti et al. 2017)",
+    "exposure": "1,536×1,536 Three-Color X-Ray",
+    "constellation": "Pegasus",
+    "coords": "RA 22h 37m 04.1s · Dec +34° 24′ 57″",
+    "distance": "≈44–47 Mly (13.4 Mpc)",
+    "scale": "Type Ib→IIn transforming supernova",
+    "wavelengths": "Chandra Soft (Red), Medium (Green) & Hard (Blue) X-Rays",
+    "release_date": "2017-01-24",
+    "size": "1536×1536",
+    "note": "Mastered from NASA Chandra's jewel-toned three-color X-ray portrait of spiral galaxy NGC 7331, home to the extraordinary chameleon supernova SN 2014C studied alongside NuSTAR as its shockwave slammed into a dense ejected shell.",
+    "credit": "NASA/CXC/CIERA/R.Margutti et al",
+    "source_url": "https://nustar.caltech.edu/image/nustar170124b-supernova-sn-2014c-x-ray",
+    "img": "chandra/img/ch1157_ngc7331_sn2014c.jpg",
+    "thumb": "chandra/thumbs/ch1157_ngc7331_sn2014c_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra 3-Color",
+        "band": "ACIS RGB",
+        "src": "chandra/img/ch1157_ngc7331_sn2014c.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1158",
+    "id": "ch1158_psr_j1640_nustar",
+    "name": "PSR J1640−4631 — 0.2s Gamma-Ray Pulsar (NuSTAR + Chandra + Spitzer)",
+    "short_name": "PSR J1640 · NuSTAR",
+    "target": "PSR J1640−4631 / HESS J1640−465 (SNR G338.3−0.0)",
+    "location": "PSR J1640−4631 (HESS J1640−465)",
+    "location_key": "psr-j1640-4631",
+    "category": "Pulsars",
+    "tags": [
+      "Pulsars",
+      "Supernova Remnants"
+    ],
+    "featured": true,
+    "instrument": "NASA NuSTAR + Chandra + Spitzer IR",
+    "obs_ids": "nustar140916a (Gotthelf et al. 2014)",
+    "exposure": "1,400×1,400 Multi-Band Composite",
+    "constellation": "Ara",
+    "coords": "RA 16h 40m 43.5s · Dec −46° 31′ 35″",
+    "distance": "≈39,000 ly (12 kpc; range 10–13.5 kpc)",
+    "scale": "0.206 s spinning neutron star inside G338.3−0.0",
+    "wavelengths": "NuSTAR 3–79 keV (Blue) + Chandra 0.5–10 keV (Pink) + Spitzer IR",
+    "release_date": "2014-09-16",
+    "size": "1400×1400",
+    "note": "Mastered from NASA NuSTAR's discovery portrait pinning down the enigmatic gamma-ray beacon HESS J1640−465 to a blazing sapphire pulsar spinning five times per second amid golden Spitzer dust and pink Chandra point sources.",
+    "credit": "NASA/JPL-Caltech (NuSTAR / Chandra / Spitzer)",
+    "source_url": "https://nustar.caltech.edu/image/nustar140916a-powerful-pulsating-core-of-star",
+    "img": "chandra/img/ch1158_psr_j1640_nustar.jpg",
+    "thumb": "chandra/thumbs/ch1158_psr_j1640_nustar_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "NuSTAR+CXC+Spitzer",
+        "band": "NuSTAR",
+        "src": "chandra/img/ch1158_psr_j1640_nustar.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1159",
+    "id": "ch1159_ngc300_xmm",
+    "name": "NGC 300 — Past & Future Generations of Stars (XMM-Newton + ESO + Spitzer)",
+    "short_name": "NGC 300 · XMM-Newton",
+    "target": "NGC 300 / Caldwell 70 (incl. NGC 300 X-1)",
+    "location": "NGC 300 (Sculptor Pinwheel)",
+    "location_key": "ngc-300",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton + MPG/ESO 2.2m WFI + Spitzer",
+    "obs_ids": "ESA Multimedia (S. Carpano, MPE)",
+    "exposure": "2,000×1,361 Multi-Band Composite",
+    "constellation": "Sculptor",
+    "coords": "RA 00h 54m 53.5s · Dec −37° 41′ 04″",
+    "distance": "≈6.1–6.8 Mly (1.9 Mpc)",
+    "scale": "Wolf-Rayet / black hole binary NGC 300 X-1",
+    "wavelengths": "ESA XMM-Newton X-Ray (Blue) + ESO Optical (Green) + Spitzer IR (Red)",
+    "release_date": "2019-02-25",
+    "size": "2000×1361",
+    "note": "Mastered from ESA's full-resolution composite of the Sculptor Pinwheel galaxy NGC 300, pairing MPG/ESO emerald starlight and Spitzer amber dust clouds with electric-blue XMM-Newton X-ray beacons marking supernova remnants and the Wolf-Rayet black-hole binary NGC 300 X-1.",
+    "credit": "ESA/XMM-Newton, MPG/ESO & NASA/Spitzer (S. Carpano, MPE)",
+    "source_url": "https://www.esa.int/ESA_Multimedia/Images/2019/02/Past_and_future_generations_of_stars_in_NGC_300",
+    "img": "chandra/img/ch1159_ngc300_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1159_ngc300_xmm_thumb.jpg",
+    "aspect": 1.4695,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM+ESO+Spitzer",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1159_ngc300_xmm.jpg",
+        "color": "#60a5fa",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

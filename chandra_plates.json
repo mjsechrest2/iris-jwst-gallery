@@ -112499,5 +112499,506 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1328",
+    "id": "ch1328_ngc3310_cxc",
+    "name": "NGC 3310 — Ring Starburst & ULX Swarm (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 3310 · Starburst",
+    "target": "NGC 3310 (Ring Starburst Spiral Galaxy & ULX Population)",
+    "location": "NGC 3310",
+    "location_key": "ngc-3310",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "Archival Deep ACIS Starburst Exposure",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Ursa Major",
+    "coords": "RA 10h 38m 45.9s · Dec +53° 30′ 12″",
+    "distance": "≈42–46 Mly (≈13.5 Mpc)",
+    "scale": "3.5′ × 3.5′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official Harvard-Smithsonian CXC HiPS archive portraying starburst galaxy NGC 3310 in Ursa Major — a blazing ruby-gold-white ring of furious star formation packed with luminous ultraluminous X-ray sources.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=159.6913&dec=53.5033&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1328_ngc3310_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1328_ngc3310_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1328_ngc3310_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1329",
+    "id": "ch1329_ngc5253_cxc",
+    "name": "NGC 5253 — Dwarf Starburst Superbubbles (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 5253 · Superbubble",
+    "target": "NGC 5253 (Dwarf Starburst Galaxy & Young Super Star Clusters)",
+    "location": "NGC 5253",
+    "location_key": "ngc-5253",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "Archival Deep ACIS Exposure",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Centaurus",
+    "coords": "RA 13h 39m 56.0s · Dec −31° 38′ 24″",
+    "distance": "≈10.9 Mly (≈3.3 Mpc)",
+    "scale": "3.4′ × 3.4′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying nearby dwarf starburst galaxy NGC 5253 in Centaurus — molten crimson and amber superbubbles blasted out by newborn super star clusters.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=204.9833&dec=-31.6400&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1329_ngc5253_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1329_ngc5253_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1329_ngc5253_cxc.jpg",
+        "color": "#ef4444",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1330",
+    "id": "ch1330_ngc5775_cxc",
+    "name": "NGC 5775 — Edge-On Galactic Chimneys (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 5775 · Chimneys",
+    "target": "NGC 5775 (Edge-On Star-Forming Spiral & Extraplanar Hot Gas)",
+    "location": "NGC 5775",
+    "location_key": "ngc-5775",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "Archival Deep ACIS-S Halo Exposure",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Virgo",
+    "coords": "RA 14h 53m 57.7s · Dec +03° 32′ 40″",
+    "distance": "≈66–85 Mly (≈23 Mpc)",
+    "scale": "4.9′ × 4.9′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying edge-on spiral galaxy NGC 5775 in Virgo — a slashing diagonal ribbon of fiery ruby gas, emerald filaments, and sapphire ULXs venting hot plasma into the halo.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=223.4904&dec=3.5444&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1330_ngc5775_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1330_ngc5775_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1330_ngc5775_cxc.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1331",
+    "id": "ch1331_ngc6752_cxc",
+    "name": "NGC 6752 — Globular Cluster Binary Jewel Box (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 6752 · Globular",
+    "target": "NGC 6752 (Core-Collapsed Globular Cluster X-Ray Binaries)",
+    "location": "NGC 6752",
+    "location_key": "ngc-6752",
+    "category": "Pulsars",
+    "tags": [
+      "Pulsars",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "2675, 2676, 5476",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Pavo",
+    "coords": "RA 19h 10m 52.1s · Dec −59° 59′ 04″",
+    "distance": "≈13,000 ly (≈4.0 kpc)",
+    "scale": "4.0′ × 4.0′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive zoomed into the dense heart of globular cluster NGC 6752 in Pavo — a sparkling constellation of cataclysmic variables, X-ray binaries, and millisecond pulsars forged by stellar collisions.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=287.7171&dec=-59.9844&fov=0.12&width=1024&height=1024",
+    "img": "chandra/img/ch1331_ngc6752_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1331_ngc6752_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1331_ngc6752_cxc.jpg",
+        "color": "#fef3c7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1332",
+    "id": "ch1332_wr140_cxc",
+    "name": "WR 140 — Wolf-Rayet Colliding-Wind Binary (Chandra ACIS HiPS RGB)",
+    "short_name": "WR 140 · Colliding Wind",
+    "target": "WR 140 / HD 193793 (Extreme Colliding-Wind Binary Star)",
+    "location": "WR 140 (HD 193793)",
+    "location_key": "wr-140",
+    "category": "Stars",
+    "tags": [
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "6267, 12423, 24673",
+    "exposure": "Combined Periastron ACIS Monitoring",
+    "constellation": "Cygnus",
+    "coords": "RA 20h 20m 27.8s · Dec +43° 51′ 16″",
+    "distance": "≈5,200 ly (≈1.6 kpc)",
+    "scale": "3.7′ × 3.7′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive centered on WR 140 in Cygnus — a ferocious Wolf-Rayet and O-star colliding-wind binary whose shock-heated X-rays shine aquamarine-white with a sharp ACIS readout streak.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=305.1158&dec=43.8544&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1332_wr140_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1332_wr140_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1332_wr140_cxc.jpg",
+        "color": "#22d3ee",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1333",
+    "id": "ch1333_hcg16_cxc",
+    "name": "HCG 16 — Compact Starburst Quartet (Chandra ACIS HiPS RGB)",
+    "short_name": "HCG 16 · Quartet",
+    "target": "Hickson Compact Group 16 (Four Interacting Starburst & AGN Galaxies)",
+    "location": "HCG 16",
+    "location_key": "hcg-16",
+    "category": "Galaxy Clusters",
+    "tags": [
+      "Galaxy Clusters",
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "2927, 3930, 15181, 15666, 15667",
+    "exposure": "Combined Deep ACIS Group Exposure",
+    "constellation": "Cetus",
+    "coords": "RA 02h 09m 32.6s · Dec −10° 09′ 14″",
+    "distance": "≈110–175 Mly (≈43 Mpc)",
+    "scale": "7.5′ × 7.5′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying Hickson Compact Group 16 in Cetus — four tightly interacting starburst and Seyfert galaxies glowing like amber and crimson jewels across a seven-arcminute field.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=32.3858&dec=-10.1539&fov=0.16&width=1024&height=1024",
+    "img": "chandra/img/ch1333_hcg16_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1333_hcg16_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1333_hcg16_cxc.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1334",
+    "id": "ch1334_ngc2782_cxc",
+    "name": "NGC 2782 — Merger-Driven Starburst Core (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 2782 · Arp 215",
+    "target": "NGC 2782 / Arp 215 (Post-Merger Starburst & Nuclear Outflow)",
+    "location": "NGC 2782 (Arp 215)",
+    "location_key": "ngc-2782",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Exotic"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "3968",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Lynx",
+    "coords": "RA 09h 14m 05.1s · Dec +40° 06′ 49″",
+    "distance": "≈55–75 Mly (≈20 Mpc)",
+    "scale": "3.1′ × 3.1′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying Arp 215 (NGC 2782) in Lynx — a post-merger starburst galaxy blazing fiery gold and ruby from an exploding nuclear ring.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=138.5213&dec=40.1136&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1334_ngc2782_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1334_ngc2782_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1334_ngc2782_cxc.jpg",
+        "color": "#fb923c",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1335",
+    "id": "ch1335_mrk463_cxc",
+    "name": "Mrk 463 — Dual Supermassive Black Hole Merger (Chandra ACIS HiPS RGB)",
+    "short_name": "Mrk 463 · Dual SMBH",
+    "target": "Mrk 463 (ULIRG Galaxy Merger with Twin Active Black Holes)",
+    "location": "Mrk 463 (Markarian 463)",
+    "location_key": "mrk-463",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies",
+      "Quasars",
+      "Exotic"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "4913, 18194",
+    "exposure": "Combined ACIS Archival Exposure",
+    "constellation": "Boötes",
+    "coords": "RA 13h 56m 02.9s · Dec +18° 22′ 19″",
+    "distance": "≈706 Mly (≈216.5 Mpc)",
+    "scale": "3.2′ × 3.2′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying Markarian 463 in Boötes — a dramatic colliding galaxy merger blazing ruby-pearl around a pair of actively feeding supermassive black holes.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=209.0121&dec=18.3719&fov=0.10&width=1024&height=1024",
+    "img": "chandra/img/ch1335_mrk463_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1335_mrk463_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1335_mrk463_cxc.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1336",
+    "id": "ch1336_m88_cxc",
+    "name": "Messier 88 (NGC 4501) — Virgo Seyfert Spiral (Chandra ACIS HiPS RGB)",
+    "short_name": "M88 · Virgo Spiral",
+    "target": "Messier 88 / NGC 4501 (Ram-Pressure Stripped Seyfert 2 Spiral)",
+    "location": "M88 (NGC 4501)",
+    "location_key": "m88-ngc-4501",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "Archival ACIS Virgo Exposure",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 31m 59.2s · Dec +14° 25′ 14″",
+    "distance": "≈47–50 Mly (≈14.5 Mpc)",
+    "scale": "4.7′ × 4.7′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying Messier 88 (NGC 4501) — a grand Virgo Cluster spiral galaxy glowing warm amber-ruby as ram-pressure strips gas from its Seyfert 2 disk.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=187.9967&dec=14.4206&fov=0.14&width=1024&height=1024",
+    "img": "chandra/img/ch1336_m88_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1336_m88_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1336_m88_cxc.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1337",
+    "id": "ch1337_ngc4565_cxc",
+    "name": "NGC 4565 — The Needle Galaxy in X-Rays (Chandra ACIS HiPS RGB)",
+    "short_name": "NGC 4565 · Needle",
+    "target": "NGC 4565 (Iconic Edge-On Spiral Galaxy & Binary Disk)",
+    "location": "NGC 4565 (Needle Galaxy)",
+    "location_key": "ngc-4565",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Order-11 CXC HiPS RGB)",
+    "obs_ids": "Archival Deep ACIS Exposure",
+    "exposure": "Chandra ACIS Archival Exposure",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 36m 20.8s · Dec +25° 59′ 16″",
+    "distance": "≈30–40 Mly (≈11 Mpc)",
+    "scale": "7.1′ × 7.1′ adaptive-smoothed Chandra ACIS RGB field",
+    "wavelengths": "Chandra X-ray Tri-Band (Soft = Red/Amber · Medium = Green · Hard = Blue)",
+    "release_date": "2026-12-26",
+    "size": "1280×1280",
+    "note": "Real Order-11 Chandra X-ray Observatory RGB data from the official CXC HiPS archive portraying the iconic Needle Galaxy (NGC 4565) in Coma Berenices — a delicate diagonal line of sparkling ruby, gold, and sapphire X-ray binaries tracing its razor-thin edge-on disk.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive HiPS Order-11 RGB; Obsidian HDR Master)",
+    "source_url": "https://alasky.cds.unistra.fr/hips-image-services/hips2fits?hips=cxc.harvard.edu/P/cda/hips/allsky/rgb&ra=189.0867&dec=25.9878&fov=0.18&width=1024&height=1024",
+    "img": "chandra/img/ch1337_ngc4565_cxc.jpg",
+    "thumb": "chandra/thumbs/ch1337_ngc4565_cxc_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS RGB",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1337_ngc4565_cxc.jpg",
+        "color": "#fda4af",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

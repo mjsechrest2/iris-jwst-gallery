@@ -1492,5 +1492,41 @@
     "note": "PHANGS-HST portrait of the face-on flocculent spiral NGC 4571 in Coma Berenices (observed 2019-12-12/13). Delicate feathery dust filaments and icy-blue star-forming knots encircle a golden nucleus, with a crisp amber edge-on background galaxy peeking at lower left; 100.00% valid overlap (dy=0, dx=0).",
     "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_33_wfc3_uvis_f555w_idxr33_drc.fits"
+  },
+  {
+    "plate": "H-084",
+    "slug": "hubble_84_ic1954",
+    "name": "IC 1954 (Horologium Barred Spiral)",
+    "category": "Barred Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Horologium",
+    "distance": "~45 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,595 s total (1,050 / 670 / 875 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_84_ic1954.jpg?v=20261225ha85",
+    "thumb": "thumbs/hubble/hubble_84_ic1954.jpg?v=20261225ha85",
+    "note": "PHANGS-HST portrait of IC 1954 in Horologium (observed 2020-07-22). A glowing pearl-gold central bar unwinds into sinuous chestnut dust lanes and icy-blue star-forming knots across a 100.00% valid 2200×2200 WFC3/UVIS crop (dy=0, dx=0).",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_57_wfc3_uvis_f555w_idxr57_drc.fits"
+  },
+  {
+    "plate": "H-085",
+    "slug": "hubble_85_ngc1087",
+    "name": "NGC 1087 (Cetus Starburst Spiral)",
+    "category": "Flocculent Starburst Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Cetus",
+    "distance": "~80 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,523 s total (1,050 / 670 / 803 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_85_ngc1087.jpg?v=20261225ha85",
+    "thumb": "thumbs/hubble/hubble_85_ngc1087.jpg?v=20261225ha85",
+    "note": "PHANGS-HST portrait of NGC 1087 in Cetus (observed 2019-09-11). Luminous twin central starburst knots drive filamentary rust dust webs and electric-blue OB star-forming pockets across a 100.00% valid 2400×2400 WFC3/UVIS crop (dy=0, dx=0).",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_03_wfc3_uvis_f555w_idxr03_drc.fits"
   }
 ]

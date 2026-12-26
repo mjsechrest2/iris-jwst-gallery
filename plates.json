@@ -255,14 +255,14 @@
     "category": "Galaxies",
     "pid": "2727",
     "filters": "F277W / F356W / F444W",
-    "edition": "MAST L3 · Obsidian",
+    "edition": "MAST L3 · Obsidian Remaster",
     "img": "images/plate_014.jpg",
     "thumb": "thumbs/plate_014.jpg",
-    "size": "1360×1392",
+    "size": "2048×1845",
     "band": "LW",
     "pure_band": true,
     "instrument": "NIRCam (LW)",
-    "exposure": "",
+    "exposure": "8,246 s (3×2,749 s)",
     "is_coord_only": false
   },
   {

@@ -1474,5 +1474,23 @@
     "note": "PHANGS-HST view of Messier 91 (NGC 4548) in Coma Berenices (observed 2019-12-09/10). Terracotta dust filaments wind smoothly along the central bar into an alabaster nucleus flanked by blue outer spiral star-forming knots; tightened 2200×2200 crop is 100.00% valid.",
     "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_31_wfc3_uvis_f555w_idxr31_drc.fits"
+  },
+  {
+    "plate": "H-083",
+    "slug": "hubble_83_ngc4571",
+    "name": "NGC 4571 (Flocculent Virgo Spiral)",
+    "category": "Flocculent Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Coma Berenices",
+    "distance": "~49 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,550 s total (1,050 / 670 / 830 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_83_ngc4571.jpg?v=20261225ha83",
+    "thumb": "thumbs/hubble/hubble_83_ngc4571.jpg?v=20261225ha83",
+    "note": "PHANGS-HST portrait of the face-on flocculent spiral NGC 4571 in Coma Berenices (observed 2019-12-12/13). Delicate feathery dust filaments and icy-blue star-forming knots encircle a golden nucleus, with a crisp amber edge-on background galaxy peeking at lower left; 100.00% valid overlap (dy=0, dx=0).",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_33_wfc3_uvis_f555w_idxr33_drc.fits"
   }
 ]

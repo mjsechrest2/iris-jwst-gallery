@@ -1402,5 +1402,41 @@
     "note": "Dramatic inclined PHANGS-HST view of Messier 90 (NGC 4569) in Virgo (observed 2019-12-17). Sculpted amber-rust dust lanes slash diagonally across a sapphire starburst ridge beside a blazing white-gold nucleus, 100.0% valid overlap.",
     "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_32_wfc3_uvis_f555w_idxr32_drc.fits"
+  },
+  {
+    "plate": "H-079",
+    "slug": "hubble_79_ngc1317",
+    "name": "NGC 1317 (Double-Ring Barred Spiral)",
+    "category": "Double-Ring Barred Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Fornax",
+    "distance": "~62 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,550 s total (1,050 / 670 / 830 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_79_ngc1317.jpg?v=20261225ha80",
+    "thumb": "thumbs/hubble/hubble_79_ngc1317.jpg?v=20261225ha80",
+    "note": "PHANGS-HST portrait of NGC 1317 in Fornax (observed 2019-06-02). A bright barred pearl-gold nucleus threaded by delicate rust dust lanes sits suspended inside a vivid sapphire star-forming ring; tightened 1500×1500 crop yields 100.00% valid overlap.",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_08_wfc3_uvis_f555w_idxr08_drc.fits"
+  },
+  {
+    "plate": "H-080",
+    "slug": "hubble_80_ngc2835",
+    "name": "NGC 2835 (Hydra Face-On Spiral)",
+    "category": "Grand-Design Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Hydra",
+    "distance": "~35 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,556 s total (1,050 / 670 / 836 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_80_ngc2835.jpg?v=20261225ha80",
+    "thumb": "thumbs/hubble/hubble_80_ngc2835.jpg?v=20261225ha80",
+    "note": "Sweeping PHANGS-HST face-on spiral NGC 2835 in Hydra (observed 2019-12-31). Dense rust dust filaments and blue star-forming knots wrap a warm golden core with distant amber background galaxies visible past the upper-left arm; 100.00% valid overlap.",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_16_wfc3_uvis_f555w_idxr16_drc.fits"
   }
 ]

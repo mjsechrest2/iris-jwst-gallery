@@ -1600,5 +1600,23 @@
     "note": "Deep 4-band WFC3/UVIS portrait (observed 2016-08-04) of the head-on merger NGC 6052 (Arp 209) in Hercules. Two colliding spirals fuse into a luminous neon-violet, sapphire, and crimson Hα starburst fireball; isolated CR specks cleaned and re-framed to remove the right-edge field star.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14066)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_05_wfc3_uvis_f555w_icx105_drc.fits"
+  },
+  {
+    "plate": "H-090",
+    "slug": "hubble_90_ngc6240",
+    "name": "NGC 6240 (Double-SMBH Butterfly Merger)",
+    "category": "Double-SMBH LIRG Merger",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-12552",
+    "constellation": "Ophiuchus",
+    "distance": "~340 Mly",
+    "wavelengths": "F467M (b) · F621M (R) · F673N ([S II])",
+    "exposure": "2,240 s total (1,540 / 310 / 390 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_90_ngc6240.jpg?v=20261225ha90",
+    "thumb": "thumbs/hubble/hubble_90_ngc6240.jpg?v=20261225ha90",
+    "note": "Deep-cut exotic WFC3/UVIS narrow+medium-band composite of NGC 6240 in Ophiuchus (observed 2012-08-02/03). Electric-teal tidal plumes are torn open by molten tangerine-crimson [S II] (F673N) starburst shock wings erupting around twin buried supermassive black holes; sky despeckled and framed to drop the left-edge star.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 12552)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12552_03_wfc3_uvis_f621m_ibsx03_drc.fits"
   }
 ]

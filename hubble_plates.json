@@ -1654,5 +1654,23 @@
     "note": "Ultra-deep 13.2 ks WFC3/UVIS near-UV, optical, and Hα portrait of the luminous infrared merger NGC 34 (Mrk 938) in Cetus (observed 2016-11-09). Luminous sapphire-and-emerald tidal shells envelop swirling amber-and-magenta core shocks, anchored by a sweeping diagonal tidal tail erupting into UV-blue and ruby Hα super-star-clusters; 100.00% valid 2000×2000 crop.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14066)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_01_wfc3_uvis_f336w_icx101_drc.fits"
+  },
+  {
+    "plate": "H-093",
+    "slug": "hubble_93_ngc4351",
+    "name": "NGC 4351 (April 2026 Cycle 32 Hα Starburst Spiral)",
+    "category": "Zero-Press-Release Hα Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-18103",
+    "constellation": "Virgo",
+    "distance": "~55 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F657N (Hα) · F814W (I)",
+    "exposure": "4,477 s total (1,044 / 616 / 2,130 / 687 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_93_ngc4351.jpg?v=20261226ha93",
+    "thumb": "thumbs/hubble/hubble_93_ngc4351.jpg?v=20261226ha93",
+    "note": "Unseen Cycle 32 WFC3/UVIS 4-band composite of the Virgo ram-pressure-sculpted starburst spiral NGC 4351 (observed 2026-04-09). Blazing hot-magenta and ruby continuum-subtracted Hα knots ignite across the central starburst bar inside sapphire OB-association arcs and a copper-bronze outer disk; 100.00% valid 2600×2600 crop with zero chip gaps.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 18103)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_18103_17_wfc3_uvis_f555w_ifoq17_drc.fits"
   }
 ]

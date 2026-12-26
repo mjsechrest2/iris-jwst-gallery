@@ -1870,5 +1870,41 @@
     "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the face-on grand-design spiral NGC 3344 in Leo Minor (observed 2014-03-02). Concentric sapphire-blue arms speckled with young star clusters and carved bronze dust lanes swirl cleanly around a radiant pearl-gold core against velvet black sky; 99.785% valid 2800×2800 crop with zero wedges or chip gaps.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_22_wfc3_uvis_f555w_icdm22_drc.fits"
+  },
+  {
+    "plate": "H-105",
+    "slug": "hubble_105_ngc4605",
+    "name": "NGC 4605 (Resolved Star-Ribbon Dwarf Spiral)",
+    "category": "Dark-Matter-Poor Dwarf Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Ursa Major",
+    "distance": "~16 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,133 s total (977 / 1,155 / 1,001 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_105_ngc4605.jpg?v=20261226ha106",
+    "thumb": "thumbs/hubble/hubble_105_ngc4605.jpg?v=20261226ha106",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the nearby dark-matter-anomalous dwarf spiral NGC 4605 in Ursa Major (observed 2013-08-22). A sweeping diagonal ribbon of millions of diamond-crisp resolved stars is carved by rust-brown dust lanes against velvet obsidian sky; 100.000% valid 3400×3400 crop with zero chip gaps or wedges.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_23_wfc3_uvis_f555w_icdm23_drc.fits"
+  },
+  {
+    "plate": "H-106",
+    "slug": "hubble_106_ngc1705",
+    "name": "NGC 1705 (Super Star Cluster Starburst)",
+    "category": "Blue Compact Dwarf Starburst",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Pictor",
+    "distance": "~17 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,097 s total (965 / 1,143 / 989 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_106_ngc1705.jpg?v=20261226ha106",
+    "thumb": "thumbs/hubble/hubble_106_ngc1705.jpg?v=20261226ha106",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the iconic blue compact dwarf galaxy NGC 1705 in Pictor (observed 2013-09-04). The dazzling super star cluster NGC 1705-1 blasts emerald-green ionized gas plumes through a golden halo of individually resolved ancient stars; clean trimmed crop with zero wedges or chip gaps.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_57_wfc3_uvis_f555w_icdm57_drc.fits"
   }
 ]

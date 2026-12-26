@@ -109236,5 +109236,352 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1144",
+    "id": "ch1144_mcsnr_j0511_xmm",
+    "name": "MCSNR J0511−6759 — Iron-Rich Type Ia Remnant (ESA XMM-Newton)",
+    "short_name": "J0511−6759 · XMM Ia",
+    "target": "MCSNR J0511−6759 (LMC Type Ia SNR)",
+    "location": "MCSNR J0511−6759 (LMC)",
+    "location_key": "mcsnr-j0511-6759",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + Optical + IR",
+    "obs_ids": "HEAPOW 2013 (P. Maggi et al.)",
+    "exposure": "Clean Cropped Composite (642×585)",
+    "constellation": "Dorado",
+    "coords": "RA 05h 11m · Dec −67° 59′ (J2000)",
+    "distance": "≈163,000 ly (LMC)",
+    "scale": "Thermonuclear white-dwarf iron core",
+    "wavelengths": "ESA XMM-Newton X-Ray (Violet/Sapphire) + Optical Shell + IR",
+    "release_date": "2013-12-16",
+    "size": "616×585",
+    "note": "Cropped cleanly to the primary composite frame of Maggi et al. (2013), showcasing an iron-rich violet X-ray core forged by up to one solar mass of freshly synthesized iron inside the Large Magellanic Cloud Type Ia remnant MCSNR J0511−6759.",
+    "credit": "P. Maggi et al. / ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/nebulae/lmcsnr_xmm.html",
+    "img": "chandra/img/ch1144_mcsnr_j0511_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1144_mcsnr_j0511_xmm_thumb.jpg",
+    "aspect": 1.053,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM+Opt+IR",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1144_mcsnr_j0511_xmm.jpg",
+        "color": "#a855f7",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1145",
+    "id": "ch1145_abell2028_xmm",
+    "name": "Abell 2028 — Double-Cluster Gravitational Dance (ESA XMM-Newton)",
+    "short_name": "Abell 2028 · Double X",
+    "target": "Abell 2028 (Merging Double Cluster)",
+    "location": "Abell 2028",
+    "location_key": "abell-2028",
+    "category": "Clusters",
+    "tags": [
+      "Clusters"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW Archive (F. Gastaldello / INAF-UCI)",
+    "exposure": "698×638 EPIC Brightness Map",
+    "constellation": "Boötes",
+    "coords": "RA 15h 08m · Dec +05° 43′",
+    "distance": "≈1.2 Bly (z ≈ 0.08)",
+    "scale": "Interacting double galaxy cluster",
+    "wavelengths": "ESA XMM-Newton EPIC X-Ray Intensity (Gold/Crimson/Emerald)",
+    "release_date": "2010-03-01",
+    "size": "698×638",
+    "note": "Mastered from NASA HEASARC's XMM-Newton thermal showcase of Abell 2028 in Boötes, capturing two massive subclusters spiraling together inside a blazing golden-crimson halo of superheated intracluster gas.",
+    "credit": "Fabio Gastaldello (INAF-IASF Milano & UC Irvine) & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/a2028_xmm.html",
+    "img": "chandra/img/ch1145_abell2028_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1145_abell2028_xmm_thumb.jpg",
+    "aspect": 1.094,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM Thermal",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1145_abell2028_xmm.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1146",
+    "id": "ch1146_ngc4565_needle_xmm",
+    "name": "NGC 4565 (Needle Galaxy) — Seven ULXs (ESA XMM-Newton)",
+    "short_name": "NGC 4565 · 7 ULXs",
+    "target": "NGC 4565 (Edge-On Spiral Galaxy)",
+    "location": "NGC 4565 (Needle Galaxy)",
+    "location_key": "ngc-4565",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW Archive (L. Foschini / INAF Bologna)",
+    "exposure": "750×647 XMM ULX Map",
+    "constellation": "Coma Berenices",
+    "coords": "RA 12h 36m 20.8s · Dec +25° 59′ 15″",
+    "distance": "≈30–50 Mly",
+    "scale": "Edge-on spiral hosting 7 ultraluminous sources",
+    "wavelengths": "ESA XMM-Newton EPIC X-Ray (Sapphire/Gold/Magenta)",
+    "release_date": "2004-11-15",
+    "size": "750×588",
+    "note": "Mastered from NASA HEASARC's XMM-Newton map of the iconic edge-on Needle Galaxy (NGC 4565), pinpointing a remarkable lineup of seven ultraluminous X-ray sources blazing along its slender disk.",
+    "credit": "Luigi Foschini (INAF/IASF Bologna) & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/normal_galaxies/ngc4565_xmm.html",
+    "img": "chandra/img/ch1146_ngc4565_needle_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1146_ngc4565_needle_xmm_thumb.jpg",
+    "aspect": 1.2755,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM 7 ULXs",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1146_ngc4565_needle_xmm.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1147",
+    "id": "ch1147_was49_nustar",
+    "name": "Was 49 — Monster Black Hole in a Dwarf Merger (NASA NuSTAR + DCT)",
+    "short_name": "Was 49 · NuSTAR",
+    "target": "Was 49a/49b (Merging Galaxy System)",
+    "location": "Was 49 (Dual-AGN Merger)",
+    "location_key": "was-49",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA NuSTAR + Discovery Channel Telescope",
+    "obs_ids": "HEAPOW 2017 (Secrest et al. / NRL)",
+    "exposure": "650×650 Multi-Band Composite",
+    "constellation": "Corvus",
+    "coords": "RA 12h 02m 42s · Dec −35° 01′ 12″",
+    "distance": "≈850 Mly (z ≈ 0.063)",
+    "scale": "Oversized black hole inside smaller companion",
+    "wavelengths": "NASA NuSTAR Hard X-Ray (Magenta/Violet) + DCT Optical (Emerald/Gold)",
+    "release_date": "2017-10-09",
+    "size": "650×650",
+    "note": "Mastered from NASA HEASARC's stunning NuSTAR + Discovery Channel Telescope composite of merging pair Was 49, exposing an outrageously massive magenta-glowing black hole sitting inside the smaller dwarf galaxy Was 49b.",
+    "credit": "Discovery Channel Telescope / Naval Research Laboratory / NASA NuSTAR",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/active_galaxies/was49_nustar.html",
+    "img": "chandra/img/ch1147_was49_nustar.jpg",
+    "thumb": "chandra/thumbs/ch1147_was49_nustar_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "NuSTAR + DCT",
+        "band": "NuSTAR",
+        "src": "chandra/img/ch1147_was49_nustar.jpg",
+        "color": "#e879f9",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1148",
+    "id": "ch1148_61cygni_xmm",
+    "name": "61 Cygni — Stellar Magnetic Cycle & Proper Motion (ESA XMM-Newton)",
+    "short_name": "61 Cygni · XMM Cycle",
+    "target": "61 Cygni A & B (Nearby Binary Stars)",
+    "location": "61 Cygni (Binary Star)",
+    "location_key": "61-cygni",
+    "category": "Stars",
+    "tags": [
+      "Stars"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "Oct 2006 & Oct 2009 (J. Robrade / ESA)",
+    "exposure": "Twin Epoch Pair (967×550)",
+    "constellation": "Cygnus",
+    "coords": "RA 21h 06m 54.6s · Dec +38° 44′ 45″",
+    "distance": "11.4 ly (3.49 pc)",
+    "scale": "Visible 3-year motion across background sky",
+    "wavelengths": "ESA XMM-Newton EPIC Soft X-Ray (Amber/Gold)",
+    "release_date": "2012-06-25",
+    "size": "967×550",
+    "note": "Mastered from ESA XMM-Newton's paired 2006 and 2009 snapshots of 61 Cygni just 11.4 light-years away, catching both the dramatic magnetic brightening of component A and the pair's swift proper motion against deep space.",
+    "credit": "Jan Robrade & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/stars/61cyg_xmm.html",
+    "img": "chandra/img/ch1148_61cygni_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1148_61cygni_xmm_thumb.jpg",
+    "aspect": 1.7582,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "2006 vs 2009",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1148_61cygni_xmm.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1149",
+    "id": "ch1149_ngc6383_xmm",
+    "name": "NGC 6383 — Young Star Cluster Around HD 159176 (ESA XMM-Newton)",
+    "short_name": "NGC 6383 · XMM Cluster",
+    "target": "NGC 6383 Open Cluster",
+    "location": "NGC 6383 (HD 159176)",
+    "location_key": "ngc-6383",
+    "category": "Stars",
+    "tags": [
+      "Stars",
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "ESA XMM-Newton EPIC",
+    "obs_ids": "HEAPOW 2003 (G. Rauw et al., A&A 407, 925)",
+    "exposure": "Clean Cropped Left Frame (475×466)",
+    "constellation": "Scorpius",
+    "coords": "RA 17h 34m 42s · Dec −32° 34′ 54″",
+    "distance": "≈3,540–3,720 ly",
+    "scale": "Massive binary surrounded by X-ray protostars",
+    "wavelengths": "ESA XMM-Newton EPIC True-Color X-Ray (Gold/Sapphire)",
+    "release_date": "2003-07-07",
+    "size": "475×466",
+    "note": "Cropped cleanly to the sparkling left-hand XMM-Newton frame of Rauw et al. (2003), uncovering dozens of golden low-mass newborn stars clustering closely around the massive binary HD 159176 inside NGC 6383.",
+    "credit": "X-ray: G. Rauw et al. (2003, A&A 407, 925) & ESA/XMM-Newton",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/stars/ngc6383_xmm.html",
+    "img": "chandra/img/ch1149_ngc6383_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1149_ngc6383_xmm_thumb.jpg",
+    "aspect": 1.0193,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM Starfield",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1149_ngc6383_xmm.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1150",
+    "id": "ch1150_grb090429b_swift",
+    "name": "GRB 090429B — Cosmic-Dawn Burst at 13.14 Bly (NASA Swift · #1150!)",
+    "short_name": "GRB 090429B · z≈9.4",
+    "target": "GRB 090429B (Extreme-Redshift GRB)",
+    "location": "GRB 090429B (z ≈ 9.4)",
+    "location_key": "grb-090429b",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "NASA Neil Gehrels Swift XRT",
+    "obs_ids": "HEAPOW 2011 (Cucchiara et al.)",
+    "exposure": "800×800 XRT Afterglow",
+    "constellation": "Canes Venatici",
+    "coords": "RA 14h 02m 40.1s · Dec +32° 10′ 14.6″",
+    "distance": "≈13.14 Bly (z ≈ 9.4)",
+    "scale": "520 million years post-Big Bang",
+    "wavelengths": "NASA Swift XRT Soft X-Ray (Amber/Gold)",
+    "release_date": "2011-05-30",
+    "size": "800×800",
+    "note": "Our 1,150th X-ray museum plate! Mastered from NASA Swift's extraordinary XRT detection of GRB 090429B — the fiery amber glow of a collapsing star detonating just 520 million years after the Big Bang, 13.14 billion light-years away.",
+    "credit": "NASA/Swift/A. Cucchiara et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/transients/grb090429b_swift.html",
+    "img": "chandra/img/ch1150_grb090429b_swift.jpg",
+    "thumb": "chandra/thumbs/ch1150_grb090429b_swift_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "z≈9.4 Afterglow",
+        "band": "Swift XRT",
+        "src": "chandra/img/ch1150_grb090429b_swift.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

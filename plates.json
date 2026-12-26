@@ -14751,5 +14751,24 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "2,061 s",
     "is_coord_only": false
+  },
+  {
+    "plate": 787,
+    "label": "Plate 787",
+    "name": "IC 2006 — Counter-Rotating Ringed Elliptical",
+    "constellation": "Eridanus",
+    "distance": "~65 Mly",
+    "category": "Galaxies & Clusters",
+    "pid": "7034",
+    "filters": "F277W · F356W",
+    "edition": "NIRCam Pure-LW 2025",
+    "img": "images/plate_787.jpg",
+    "thumb": "thumbs/plate_787.jpg",
+    "size": "1200×1200",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "4,595 s",
+    "is_coord_only": false
   }
 ]

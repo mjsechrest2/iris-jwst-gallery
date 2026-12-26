@@ -1438,5 +1438,41 @@
     "note": "Sweeping PHANGS-HST face-on spiral NGC 2835 in Hydra (observed 2019-12-31). Dense rust dust filaments and blue star-forming knots wrap a warm golden core with distant amber background galaxies visible past the upper-left arm; 100.00% valid overlap.",
     "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_16_wfc3_uvis_f555w_idxr16_drc.fits"
+  },
+  {
+    "plate": "H-081",
+    "slug": "hubble_81_ngc1385",
+    "name": "NGC 1385 (Asymmetric Starburst Spiral)",
+    "category": "Barred Starburst Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Fornax",
+    "distance": "~68 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,556 s total (1,050 / 670 / 836 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_81_ngc1385.jpg?v=20261225ha82",
+    "thumb": "thumbs/hubble/hubble_81_ngc1385.jpg?v=20261225ha82",
+    "note": "PHANGS-HST portrait of NGC 1385 in Fornax (observed 2020-06-17). Sculpted amber-brown dust lanes cut through a blazing ivory core studded with icy-blue star-forming knots across a 100.00% valid 2400×2400 WFC3/UVIS crop (dy=0, dx=0).",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_10_wfc3_uvis_f555w_idxr10_drc.fits"
+  },
+  {
+    "plate": "H-082",
+    "slug": "hubble_82_ngc4548_m91",
+    "name": "M91 (NGC 4548)",
+    "category": "Barred Spiral",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15654",
+    "constellation": "Coma Berenices",
+    "distance": "~53 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "2,550 s total (1,050 / 670 / 830 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_82_ngc4548_m91.jpg?v=20261225ha82",
+    "thumb": "thumbs/hubble/hubble_82_ngc4548_m91.jpg?v=20261225ha82",
+    "note": "PHANGS-HST view of Messier 91 (NGC 4548) in Coma Berenices (observed 2019-12-09/10). Terracotta dust filaments wind smoothly along the central bar into an alabaster nucleus flanked by blue outer spiral star-forming knots; tightened 2200×2200 crop is 100.00% valid.",
+    "credit": "NASA / ESA / STScI · PHANGS-HST WFC3/UVIS DRC (PID 15654)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15654_31_wfc3_uvis_f555w_idxr31_drc.fits"
   }
 ]

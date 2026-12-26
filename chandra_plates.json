@@ -109583,5 +109583,155 @@
         }
       }
     ]
+  },
+  {
+    "plate": "CH-1151",
+    "id": "ch1151_sxdf_xmm_deep",
+    "name": "SXDF — Golden Honeycomb Deep Field (ESA XMM-Newton · 100+ h)",
+    "short_name": "SXDF · XMM Deep Field",
+    "target": "Subaru/XMM-Newton Deep Survey (SXDF)",
+    "location": "Subaru/XMM-Newton Deep Field (SXDF)",
+    "location_key": "subaru-xmm-deep-field",
+    "category": "Deep Fields",
+    "tags": [
+      "Deep Fields",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC (MOS + pn)",
+    "obs_ids": "HEAPOW Archive (Leicester SSC / ESA)",
+    "exposure": ">100 h · 647×616 Deep Mosaic",
+    "constellation": "Cetus",
+    "coords": "RA 02h 18m 00s · Dec −05° 00′ 00″",
+    "distance": "Local to z > 4",
+    "scale": "1.22 deg² multi-pointing mosaic",
+    "wavelengths": "ESA XMM-Newton EPIC True-Color X-Ray (Gold/Amber/Sapphire)",
+    "release_date": "2007-11-26",
+    "size": "647×616",
+    "note": "Mastered from ESA XMM-Newton's iconic 100-plus-hour Subaru/XMM-Newton Deep Field mosaic, where overlapping telescope pointings bloom into a golden honeycomb flower packed with over a thousand distant supermassive black holes.",
+    "credit": "Leicester University / XMM-Newton Survey Science Centre & ESA",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/sxdf_xmm.html",
+    "img": "chandra/img/ch1151_sxdf_xmm_deep.jpg",
+    "thumb": "chandra/thumbs/ch1151_sxdf_xmm_deep_thumb.jpg",
+    "aspect": 1.0503,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "100h+ Deep Field",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1151_sxdf_xmm_deep.jpg",
+        "color": "#f59e0b",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1152",
+    "id": "ch1152_clj1449_xmm",
+    "name": "CL J1449+0856 — Mature Cluster at 10.5 Bly (XMM-Newton + ESO + Subaru)",
+    "short_name": "CL J1449 · z=2.07",
+    "target": "CL J1449+0856 (High-Redshift Galaxy Cluster)",
+    "location": "CL J1449+0856",
+    "location_key": "cl-j1449-0856",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Deep Fields"
+    ],
+    "featured": true,
+    "instrument": "ESA XMM-Newton EPIC + ESO + Subaru",
+    "obs_ids": "HEAPOW Archive (R. Gobat et al. 2011)",
+    "exposure": "800×800 Multi-Band Composite",
+    "constellation": "Boötes",
+    "coords": "RA 14h 49m 15.1s · Dec +08° 56′ 08″",
+    "distance": "≈10.5–11 Bly (z ≈ 2.07)",
+    "scale": "Mature cluster only 3 Gyr post-Big Bang",
+    "wavelengths": "ESA XMM-Newton X-Ray (Royal Magenta) + ESO/Subaru Optical-IR",
+    "release_date": "2011-03-14",
+    "size": "800×800",
+    "note": "Mastered from ESA XMM-Newton's breathtaking discovery composite with ESO and Subaru, unveiling a blazing royal-magenta shroud of superheated cluster gas already assembled around CL J1449+0856 when the Universe was just three billion years old.",
+    "credit": "ESA/XMM-Newton, ESO, Subaru & R. Gobat et al.",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/large_scale_structure/hizcluster_xmm.html",
+    "img": "chandra/img/ch1152_clj1449_xmm.jpg",
+    "thumb": "chandra/thumbs/ch1152_clj1449_xmm_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "XMM+ESO+Subaru",
+        "band": "XMM EPIC",
+        "src": "chandra/img/ch1152_clj1449_xmm.jpg",
+        "color": "#d946ef",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
+  },
+  {
+    "plate": "CH-1153",
+    "id": "ch1153_ic751_nustar",
+    "name": "IC 751 — Hidden High-Energy Black Holes (NASA NuSTAR + SDSS)",
+    "short_name": "IC 751 · NuSTAR AGN",
+    "target": "IC 751 (Obscured AGN Spiral & Field)",
+    "location": "IC 751",
+    "location_key": "ic-751",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies",
+      "Black Holes"
+    ],
+    "featured": true,
+    "instrument": "NASA NuSTAR + SDSS Optical",
+    "obs_ids": "HEAPOW 2013 (NuSTAR Serendipitous Survey)",
+    "exposure": "1,024×576 Multi-Band Composite",
+    "constellation": "Ursa Major",
+    "coords": "RA 11h 58m 52.6s · Dec +42° 34′ 13″",
+    "distance": "≈420–430 Mly (130 Mpc)",
+    "scale": "Buried AGN pierced by hard X-rays",
+    "wavelengths": "NASA NuSTAR Hard X-Ray (Magenta/Violet) + SDSS Optical",
+    "release_date": "2013-09-09",
+    "size": "1024×576",
+    "note": "Mastered from NASA NuSTAR's debut black-hole-hunt release overlaying piercing magenta hard X-ray detections directly onto SDSS optical imaging of spiral galaxy IC 751 and its newly uncovered obscured neighbors.",
+    "credit": "NASA/JPL-Caltech (NuSTAR)",
+    "source_url": "https://heasarc.gsfc.nasa.gov/docs/objects/heapow/archive/compact_objects/newbhs_nustar.html",
+    "img": "chandra/img/ch1153_ic751_nustar.jpg",
+    "thumb": "chandra/thumbs/ch1153_ic751_nustar_thumb.jpg",
+    "aspect": 1.7778,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "NuSTAR + SDSS",
+        "band": "NuSTAR",
+        "src": "chandra/img/ch1153_ic751_nustar.jpg",
+        "color": "#e879f9",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "id": "obsidian",
+        "label": "Obsidian HDR",
+        "opacities": {
+          "xray": 1.0
+        }
+      }
+    ]
   }
 ]

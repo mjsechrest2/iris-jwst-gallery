@@ -26028,5 +26028,43 @@
     "size": "1200×1200",
     "img": "assets/roman/roman-carina-1059-160m57x55y34-s1-1370.jpg",
     "thumb": "assets/roman/roman-carina-1059-160m57x55y34-s1-1370_thumb.jpg"
+  },
+  {
+    "plate": "R-1371",
+    "slug": "roman-carina-1059-160m57x34y47-s1-1371",
+    "name": "Carina Sapphire Beacon & Smoky Dust",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x34y47)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-27",
+    "exposure": "3-band coadd · peak 1,610 (F158) · zero-pinhole HDR",
+    "note": "Zero-pinhole Carina sweep centered on a crisp sapphire-white 12-spike star paired with a warm gold-white companion over whisper-faint smoky blue dust sprinkled with crimson stars.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005001_160m57x34y47_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "assets/roman/roman-carina-1059-160m57x34y47-s1-1371.jpg",
+    "thumb": "assets/roman/roman-carina-1059-160m57x34y47-s1-1371_thumb.jpg"
+  },
+  {
+    "plate": "R-1372",
+    "slug": "roman-carina-1059-160m57x54y33-s1-1372",
+    "name": "Carina Emerald Beacon & Sapphire Doubles",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x54y33)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-27",
+    "exposure": "3-band coadd · peak 2,020 (F158) · zero-pinhole HDR",
+    "note": "Spotless multi-star field pairing a central emerald-white 12-spike beacon above two matching close sapphire-white visual doubles and an upper-right ruby star.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005002_160m57x54y33_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "assets/roman/roman-carina-1059-160m57x54y33-s1-1372.jpg",
+    "thumb": "assets/roman/roman-carina-1059-160m57x54y33-s1-1372_thumb.jpg"
   }
 ]

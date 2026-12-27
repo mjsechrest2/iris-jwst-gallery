@@ -24926,5 +24926,24 @@
     "size": "1200×1200",
     "img": "assets/roman/roman-carina-1059-160m57x54y38-s2-1312.jpg",
     "thumb": "assets/roman/roman-carina-1059-160m57x54y38-s2-1312_thumb.jpg"
+  },
+  {
+    "plate": "R-1313",
+    "slug": "roman-carina-1059-160m57x32y52-s2-1313",
+    "name": "Carina Copper-Ruby Starfield",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x32y52)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-26",
+    "exposure": "12-spike chromatic PSF HDR (F062 B · F106 G · F158 R, peak 4,161, B/R 0.01)",
+    "note": "Spotless Carina jewelbox centered on a copper-ruby 12-spike star surrounded by crisp emerald-diamond and amber-gold 12-spike companions with zero saturation pinholes across the full frame.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005002_160m57x32y52_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "assets/roman/roman-carina-1059-160m57x32y52-s2-1313.jpg",
+    "thumb": "assets/roman/roman-carina-1059-160m57x32y52-s2-1313_thumb.jpg"
   }
 ]

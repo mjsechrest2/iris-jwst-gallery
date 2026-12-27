@@ -2050,5 +2050,23 @@
     "note": "Deep WFC3/UVIS 3-band narrowband close-up of the sculpted southern ionization pillars inside NGC 7635, the Bubble Nebula (observed 2016-02-26). Towering molten-amber [N II] and golden-emerald Hα dust ridges rise into a midnight sapphire [O III] cavity carved by winds from the massive central star, flanked by dark Bok globule silhouettes; 100.00% valid 2200×2200 sub-field with zero chip gaps, wedges, or trails.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14471)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14471_04_wfc3_uvis_f658n_id3b04_drc.fits"
+  },
+  {
+    "plate": "H-115",
+    "slug": "hubble_115_hh111",
+    "name": "HH 111 (Supersonic [Fe II] Protostellar Jet)",
+    "category": "Herbig-Haro Protostellar Jet",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-15178",
+    "constellation": "Orion",
+    "distance": "~1,350 ly",
+    "wavelengths": "F126N ([Fe II] 1.26 μm) · F164N ([Fe II] 1.64 μm) · F167N (1.67 μm)",
+    "exposure": "6,176 s total (2109 / 2109 / 1959 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_115_hh111.jpg?v=20261227ha115",
+    "thumb": "thumbs/hubble/hubble_115_hh111.jpg?v=20261227ha115",
+    "note": "Ultra-deep WFC3/IR narrowband portrait of Herbig-Haro 111 in Orion (observed 2019-03-28). Razor-straight supersonic [Fe II] plasma jets glow electric sapphire-cyan as they erupt in opposite directions from a golden edge-on protostellar cavity buried inside a warm dusty molecular cloud; 100.00% valid 640×640 crop cleanly excluding all detector border wedges and WFC3/IR blobs.",
+    "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 15178)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15178_04_wfc3_ir_f164n_idgz04_drz.fits"
   }
 ]

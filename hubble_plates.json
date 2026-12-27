@@ -1942,5 +1942,23 @@
     "note": "Exotic UV-to-Hα WFC3/UVIS portrait of the luminous infrared starburst galaxy Markarian 331 in Pegasus (observed 2019-10-25). A blazing golden-and-crimson Hα nuclear starburst ring is cradled by an electric-sapphire F275W ultraviolet tidal bow shock against deep velvet obsidian sky; tightly centered crop completely clear of detector chip gaps, streaks, and border wedges.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 15649)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15649_25_wfc3_uvis_f555w_idy425_drc.fits"
+  },
+  {
+    "plate": "H-109",
+    "slug": "hubble_109_ngc6744",
+    "name": "NGC 6744 (Milky Way Twin Nuclear Core)",
+    "category": "Barred Spiral Core",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-13364",
+    "constellation": "Pavo",
+    "distance": "~30 Mly",
+    "wavelengths": "F438W (B) · F555W (V) · F814W (I)",
+    "exposure": "3,133 s total (977 / 1,155 / 1,001 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_109_ngc6744.jpg?v=20261226ha109",
+    "thumb": "thumbs/hubble/hubble_109_ngc6744.jpg?v=20261226ha109",
+    "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the inner bulge of NGC 6744 in Pavo, often called the Milky Way's closest structural twin (observed 2014-07-11). A radiant pearl-gold core is draped in delicate copper dust filaments and flanked by razor-spiked foreground stars against velvet obsidian sky; 99.531% valid 2400×2400 crop with zero chip gaps or wedges.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_83_wfc3_uvis_f555w_icdm83_drc.fits"
   }
 ]

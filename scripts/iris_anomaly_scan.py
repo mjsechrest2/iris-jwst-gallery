@@ -1,0 +1,246 @@
+#!/usr/bin/env python3
+"""
+OURANOS IRIS — Quantitative Multi-Band Anomaly Scanner v1.1
+Scans real 5-band Roman WFI L3 coadds (F062/F106/F146/F158/F213) for:
+  1. ULTRA_RED_DROPOUT      - Extended F213-bright source vanishing in F062 (LRD / high-z dropout)
+  2. BLUE_TRANSIENT_OR_ELG  - Extended F062-bright source vanishing in F213 (transient / ELG)
+  3. SINGLE_BAND_ORPHAN     - Extended strong peak in F106 absent from flanking bands
+  4. EXTENDED_ARC_OR_RING   - High-aspect-ratio curved filament / gravitational-lens arc candidate
+
+v1.1: enforces area >= 12 px on all classes to automatically reject 2-pixel cosmic-ray / hot-pixel hits.
+"""
+import argparse, json, os, sys, time
+from concurrent.futures import ThreadPoolExecutor
+import numpy as np
+from scipy import ndimage
+from PIL import Image, ImageDraw
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import iris_roman_line_v4 as v4
+
+
+def load_5band(pid, skycell):
+    cache = v4.get_cached_index([pid], max_pages=40)
+    keys = cache[pid][skycell]
+    bands = ["F062", "F106", "F146", "F158", "F213"]
+    missing = [b for b in bands if b not in keys]
+    if missing:
+        raise RuntimeError(f"Skycell {skycell} missing bands: {missing}")
+    raw = {}
+    def _fetch(b):
+        npy = f"/tmp/_anom_{pid}_{skycell}_{b}.npy"
+        k = keys[b][0] if isinstance(keys[b], list) else keys[b]
+        v4.download_and_extract_one(k, npy, b)
+        arr = np.load(npy)
+        os.remove(npy)
+        return b, arr
+    with ThreadPoolExecutor(max_workers=5) as ex:
+        for b, arr in ex.map(_fetch, bands):
+            raw[b] = arr
+    return raw, keys
+
+
+def calibrate_band(arr):
+    valid = np.isfinite(arr) & (arr != 0)
+    if valid.sum() < 1000:
+        return np.zeros_like(arr, dtype=np.float32), 1.0, valid
+    sample = arr[valid]
+    med = float(np.median(sample))
+    mad = float(np.median(np.abs(sample - med))) * 1.4826
+    sigma = max(mad, 1e-6)
+    bg = ndimage.uniform_filter(np.where(valid, np.clip(arr, med - 3*sigma, med + 3*sigma), med).astype(np.float32), size=128)
+    sub = np.where(valid, arr - bg, 0.0).astype(np.float32)
+    return sub, sigma, valid
+
+
+def build_rgb_crop(subs, sigmas, x0, y0, size=1200):
+    sl = (slice(y0, y0 + size), slice(x0, x0 + size))
+    crop = {b: subs[b][sl] for b in ["F062", "F106", "F146", "F158", "F213"]}
+    return v4.master_rgb_v4(crop, sigmas, "ipac_5band")[0]
+
+
+def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
+    H, W = subs["F146"].shape
+    snr = {b: subs[b] / max(sigmas[b], 1e-6) for b in ["F062", "F106", "F146", "F158", "F213"]}
+
+    bright_star = ndimage.binary_dilation(snr["F146"] > 220.0, iterations=26)
+    edge_bad = ~ndimage.binary_erosion(valid_all, iterations=18)
+    ok_mask = (~bright_star) & (~edge_bad)
+    ok_mask[:margin, :] = False; ok_mask[-margin:, :] = False
+    ok_mask[:, :margin] = False; ok_mask[:, -margin:] = False
+
+    def pick_peaks(score_map, label, thresh, min_dist=260):
+        candidates = []
+        sm = np.where(ok_mask, score_map, 0.0)
+        lbl, n = ndimage.label(sm >= thresh)
+        if n == 0:
+            return []
+        slices = ndimage.find_objects(lbl)
+        objs = []
+        for idx, sl in enumerate(slices, start=1):
+            if sl is None:
+                continue
+            ys, xs = np.where(lbl[sl] == idx)
+            area = len(ys)
+            if area < 12 or area > 4000:
+                continue
+            vals = sm[sl][ys, xs]
+            bi = int(np.argmax(vals))
+            cy = int(sl[0].start + ys[bi])
+            cx = int(sl[1].start + xs[bi])
+            peak = float(vals[bi])
+            h = sl[0].stop - sl[0].start
+            w = sl[1].stop - sl[1].start
+            elong = max(h, w) / max(1, min(h, w))
+            py0, py1 = max(0, cy-4), min(H, cy+5)
+            px0, px1 = max(0, cx-4), min(W, cx+5)
+            b_snr = {b: float(np.max(snr[b][py0:py1, px0:px1])) for b in snr}
+            objs.append({
+                "class": label,
+                "cx": cx,
+                "cy": cy,
+                "score": round(peak, 2),
+                "area": area,
+                "elong": round(elong, 2),
+                "snr": {b: round(v, 1) for b, v in b_snr.items()},
+            })
+        objs.sort(key=lambda d: -d["score"])
+        for o in objs:
+            if all((o["cx"] - c["cx"])**2 + (o["cy"] - c["cy"])**2 >= min_dist**2 for c in candidates):
+                candidates.append(o)
+                if len(candidates) >= max_per_class:
+                    break
+        return candidates
+
+    red_map = np.where((snr["F213"] >= 14) & (snr["F158"] >= 8) & (snr["F062"] < 2.2),
+                       snr["F213"] / np.maximum(snr["F062"], 0.8), 0.0)
+    c_red = pick_peaks(red_map, "ULTRA_RED_DROPOUT", thresh=10.0)
+
+    blue_map = np.where((snr["F062"] >= 14) & (snr["F213"] < 2.5),
+                        snr["F062"] / np.maximum(snr["F213"], 0.8), 0.0)
+    c_blue = pick_peaks(blue_map, "BLUE_TRANSIENT_OR_ELG", thresh=10.0)
+
+    f106_orph = np.where((snr["F106"] >= 18) & (snr["F062"] < 3.0) & (snr["F213"] < 3.0),
+                         snr["F106"] / np.maximum(np.maximum(snr["F062"], snr["F213"]), 1.0), 0.0)
+    c_orph = pick_peaks(f106_orph, "SINGLE_BAND_ORPHAN", thresh=9.0)
+
+    arc_mask = (snr["F146"] >= 6.0) & ok_mask
+    lbl, n = ndimage.label(arc_mask)
+    c_arcs = []
+    if n > 0:
+        slices = ndimage.find_objects(lbl)
+        raw_arcs = []
+        for idx, sl in enumerate(slices, start=1):
+            if sl is None:
+                continue
+            ys, xs = np.where(lbl[sl] == idx)
+            area = len(ys)
+            if area < 90 or area > 3500:
+                continue
+            if np.std(xs) < 1e-3 and np.std(ys) < 1e-3:
+                continue
+            pts = np.vstack([xs - xs.mean(), ys - ys.mean()])
+            cov = np.cov(pts)
+            evals = np.linalg.eigvalsh(cov)
+            ratio = float(np.sqrt(max(evals[-1], 1e-6) / max(evals[0], 1e-6)))
+            if ratio < 4.5:
+                continue
+            cy = int(sl[0].start + ys.mean())
+            cx = int(sl[1].start + xs.mean())
+            py0, py1 = max(0, cy-6), min(H, cy+7)
+            px0, px1 = max(0, cx-6), min(W, cx+7)
+            b_snr = {b: float(np.max(snr[b][py0:py1, px0:px1])) for b in snr}
+            raw_arcs.append({
+                "class": "EXTENDED_ARC_OR_RING",
+                "cx": cx,
+                "cy": cy,
+                "score": round(ratio, 2),
+                "area": area,
+                "elong": round(ratio, 2),
+                "snr": {b: round(v, 1) for b, v in b_snr.items()},
+            })
+        raw_arcs.sort(key=lambda d: -d["score"])
+        for o in raw_arcs:
+            if all((o["cx"] - c["cx"])**2 + (o["cy"] - c["cy"])**2 >= 300**2 for c in c_arcs):
+                c_arcs.append(o)
+                if len(c_arcs) >= max_per_class:
+                    break
+
+    return c_red + c_blue + c_orph + c_arcs
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--pid", required=True)
+    ap.add_argument("--skycell", required=True)
+    ap.add_argument("--out", default=None)
+    ap.add_argument("--max-per-class", type=int, default=4)
+    args = ap.parse_args()
+
+    out_dir = args.out or f"/tmp/anom_scan_{args.pid}_{args.skycell}"
+    os.makedirs(out_dir, exist_ok=True)
+    t0 = time.time()
+    print(f"=== ANOMALY SCAN v1.1 | PID {args.pid} | {args.skycell} ===")
+    raw, keys = load_5band(args.pid, args.skycell)
+    subs, sigmas = {}, {}
+    valid_all = None
+    for b in ["F062", "F106", "F146", "F158", "F213"]:
+        s, sg, v = calibrate_band(raw[b])
+        subs[b], sigmas[b] = s, sg
+        valid_all = v if valid_all is None else (valid_all & v)
+        print(f"  [calib] {b}: sigma={sg:.5f} valid={100.0*v.mean():.1f}%")
+
+    cands = scan_anomalies(subs, sigmas, valid_all, max_per_class=args.max_per_class)
+    print(f"  [scan] Found {len(cands)} candidate anomalies")
+    H, W = subs["F146"].shape
+    saved = []
+    panels = []
+
+    for i, c in enumerate(cands, start=1):
+        cx, cy = c["cx"], c["cy"]
+        size = 1200
+        x0 = max(0, min(W - size, cx - size // 2))
+        y0 = max(0, min(H - size, cy - size // 2))
+        rgb = build_rgb_crop(subs, sigmas, x0, y0, size=size)
+        fname = f"anom_{i:02d}_{c['class'].lower()}_{cx}_{cy}.jpg"
+        fpath = os.path.join(out_dir, fname)
+        Image.fromarray(rgb).save(fpath, quality=94, optimize=True)
+
+        zx0 = max(0, min(W - 360, cx - 180))
+        zy0 = max(0, min(H - 360, cy - 180))
+        zrgb = build_rgb_crop(subs, sigmas, zx0, zy0, size=360)
+        zimg = Image.fromarray(zrgb).resize((480, 480), Image.Resampling.LANCZOS)
+        dr = ImageDraw.Draw(zimg)
+        rx = int((cx - zx0) * 480 / 360)
+        ry = int((cy - zy0) * 480 / 360)
+        dr.ellipse((rx - 28, ry - 28, rx + 28, ry + 28), outline=(255, 80, 80), width=2)
+        dr.rectangle((0, 0, 480, 40), fill=(0, 0, 0))
+        dr.text((8, 6), f"#{i} {c['class']} sc={c['score']} ({cx},{cy})", fill=(255, 220, 120))
+        dr.text((8, 22), f"SNR B/J/W/H/K={c['snr']['F062']}/{c['snr']['F106']}/{c['snr']['F146']}/{c['snr']['F158']}/{c['snr']['F213']}", fill=(190, 220, 255))
+        panels.append(zimg)
+
+        c["idx"] = i
+        c["crop_origin"] = [x0, y0]
+        c["path"] = fpath
+        saved.append(c)
+        print(f"  [CAND #{i}] {c['class']} @ ({cx},{cy}) sc={c['score']} area={c['area']} elong={c['elong']} SNR={c['snr']}")
+
+    if panels:
+        cols = 4
+        rows = (len(panels) + cols - 1) // cols
+        sheet = Image.new("RGB", (cols * 480, rows * 480), (10, 10, 14))
+        for idx, p in enumerate(panels):
+            r, col = divmod(idx, cols)
+            sheet.paste(p, (col * 480, r * 480))
+        sheet_path = os.path.join(out_dir, "sheet.jpg")
+        sheet.save(sheet_path, quality=92)
+        print(f"=== DONE in {time.time()-t0:.1f}s | sheet={sheet_path} ===")
+    else:
+        print(f"=== DONE in {time.time()-t0:.1f}s | 0 candidates ===")
+
+    with open(os.path.join(out_dir, "meta.json"), "w") as f:
+        json.dump({"pid": args.pid, "skycell": args.skycell, "keys": keys, "candidates": saved}, f, indent=2)
+
+
+if __name__ == "__main__":
+    main()

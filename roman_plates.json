@@ -26009,5 +26009,24 @@
     "size": "1200×1200",
     "img": "assets/roman/roman-carina-1059-160m57x56y38-s2-1369.jpg",
     "thumb": "assets/roman/roman-carina-1059-160m57x56y38-s2-1369_thumb.jpg"
+  },
+  {
+    "plate": "R-1370",
+    "slug": "roman-carina-1059-160m57x55y34-s1-1370",
+    "name": "Carina Prismatic Rainbow & Crimson Pair",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x55y34)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-27",
+    "exposure": "3-band coadd · peak 5,036 (F158) · zero-pinhole HDR",
+    "note": "Zero-pinhole Carina sweep centered on a razor-sharp rainbow-spiked white 12-spike beacon paired tightly beside a fiery crimson-orange companion, flanked by emerald and sapphire-white stars.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005001_160m57x55y34_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "assets/roman/roman-carina-1059-160m57x55y34-s1-1370.jpg",
+    "thumb": "assets/roman/roman-carina-1059-160m57x55y34-s1-1370_thumb.jpg"
   }
 ]

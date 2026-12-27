@@ -2158,5 +2158,23 @@
     "note": "Milestone H-120 WFC3/IR narrowband portrait of the dense star-forming cliffs flanking super star cluster Westerlund 2 in Carina (observed 2013-09-08). Backlit jade-and-ivory F128N Paschen-β ionization fronts sculpt a towering lower-left dust ridge and a suspended dark stalactite Bok globule against deep infrared voids; 100.00% valid 700×700 crop cleanly excluding all detector edges, notches, and IR blobs.",
     "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 13038)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13038_11_wfc3_ir_f128n_ibya11_drz.fits"
+  },
+  {
+    "plate": "H-121",
+    "slug": "hubble_121_m8_tempest",
+    "name": "M8 (Lagoon Nebula — Sapphire & Copper Tempest)",
+    "category": "Giant H II Starburst Region",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15449",
+    "constellation": "Sagittarius",
+    "distance": "~4,100 ly",
+    "wavelengths": "F502N ([O III]) · F656N (Hα) · F658N ([N II])",
+    "exposure": "6,600 s total (2400 / 2100 / 2100 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_121_m8_tempest.jpg?v=20261227ha121",
+    "thumb": "thumbs/hubble/hubble_121_m8_tempest.jpg?v=20261227ha121",
+    "note": "Ultra-deep WFC3/UVIS 3-band narrowband study of the turbulent ionization fronts deep inside M8, the Lagoon Nebula (observed 2018-02-14). Billowing sapphire-azure [O III] gas waves collide against molten copper and burnt-sienna [N II] dust ridges along a razor-sharp shock crest; 100.00% valid 2200×2200 interior frame with zero chip gaps, wedges, spikes, or trails.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 15449)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15449_13_wfc3_uvis_f502n_idry13_drc.fits"
   }
 ]

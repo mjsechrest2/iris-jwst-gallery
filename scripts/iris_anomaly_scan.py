@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-OURANOS IRIS — Quantitative Multi-Band Anomaly Scanner v1.2
+OURANOS IRIS — Quantitative Multi-Band Anomaly Scanner v1.3
 Scans real 5-band Roman WFI L3 coadds (F062/F106/F146/F158/F213) for:
   1. ULTRA_RED_DROPOUT      - Extended F213-bright source vanishing in F062 (LRD / high-z dropout)
   2. BLUE_TRANSIENT_OR_ELG  - Extended F062-bright source vanishing in F213 (transient / ELG)
@@ -82,7 +82,7 @@ def build_star_exclusion(snr_f146):
     bright = snr_f146 > 200.0
     mask = np.zeros_like(hyper, dtype=bool)
     if np.any(hyper):
-        mask |= (ndimage.distance_transform_edt(~hyper) <= 180.0)
+        mask |= (ndimage.distance_transform_edt(~hyper) <= 240.0)
     if np.any(bright):
         mask |= (ndimage.distance_transform_edt(~bright) <= 100.0)
     return mask
@@ -104,6 +104,7 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
         "rejected_near_bright_star": 0,
         "rejected_area_lt_12": 0,
         "rejected_low_f146": 0,
+        "rejected_edge_crop": 0,
     }
 
     def pick_peaks(score_map, label, thresh, min_dist=260, min_f146=0.0):
@@ -143,6 +144,11 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
                 continue
             if not sed_consistent(b_snr):
                 qc["rejected_sed_mismatch"] += 1
+                continue
+            cx0 = max(0, min(W - 1200, cx - 600))
+            cy0 = max(0, min(H - 1200, cy - 600))
+            if float(valid_all[cy0:cy0+1200, cx0:cx0+1200].mean()) < 0.90:
+                qc["rejected_edge_crop"] += 1
                 continue
             objs.append({
                 "class": label,
@@ -202,6 +208,11 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
             if not sed_consistent(b_snr):
                 qc["rejected_sed_mismatch"] += 1
                 continue
+            cx0 = max(0, min(W - 1200, cx - 600))
+            cy0 = max(0, min(H - 1200, cy - 600))
+            if float(valid_all[cy0:cy0+1200, cx0:cx0+1200].mean()) < 0.90:
+                qc["rejected_edge_crop"] += 1
+                continue
             raw_arcs.append({
                 "class": "EXTENDED_ARC_OR_RING",
                 "cx": cx,
@@ -232,7 +243,7 @@ def main():
     out_dir = args.out or f"/tmp/anom_scan_{args.pid}_{args.skycell}"
     os.makedirs(out_dir, exist_ok=True)
     t0 = time.time()
-    print(f"=== ANOMALY SCAN v1.2 | PID {args.pid} | {args.skycell} ===")
+    print(f"=== ANOMALY SCAN v1.3 | PID {args.pid} | {args.skycell} ===")
     raw, keys = load_5band(args.pid, args.skycell)
     subs, sigmas = {}, {}
     valid_all = None
@@ -243,7 +254,7 @@ def main():
         print(f"  [calib] {b}: sigma={sg:.5f} valid={100.0*v.mean():.1f}%")
 
     cands, qc = scan_anomalies(subs, sigmas, valid_all, max_per_class=args.max_per_class)
-    print(f"  [QC] rejected: sed_mismatch={qc['rejected_sed_mismatch']} near_bright_star={qc['rejected_near_bright_star']} area<12={qc['rejected_area_lt_12']} low_f146={qc['rejected_low_f146']}")
+    print(f"  [QC] rejected: sed_mismatch={qc['rejected_sed_mismatch']} near_bright_star={qc['rejected_near_bright_star']} area<12={qc['rejected_area_lt_12']} low_f146={qc['rejected_low_f146']} edge_crop={qc['rejected_edge_crop']}")
     print(f"  [scan] Found {len(cands)} clean candidate anomalies")
     H, W = subs["F146"].shape
     saved = []
@@ -292,7 +303,7 @@ def main():
         print(f"=== DONE in {time.time()-t0:.1f}s | 0 candidates ===")
 
     with open(os.path.join(out_dir, "meta.json"), "w") as f:
-        json.dump({"scanner_version": "1.2", "pid": args.pid, "skycell": args.skycell, "keys": keys, "qc": qc, "candidates": saved}, f, indent=2)
+        json.dump({"scanner_version": "1.3", "pid": args.pid, "skycell": args.skycell, "keys": keys, "qc": qc, "candidates": saved}, f, indent=2)
 
 
 if __name__ == "__main__":

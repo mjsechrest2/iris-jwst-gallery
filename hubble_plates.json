@@ -2140,5 +2140,23 @@
     "note": "Deep ACS/WFC portrait of the giant starburst nursery NGC 346 inside the Small Magellanic Cloud (observed 2004-07-15). A velvet blood-crimson F658N Hα shock dome and ink-dark dust lanes arch above a dense diamond-white cluster of massive newborn OB stars; 99.997% valid 1680×1680 single-chip crop cleanly clear of the central ACS chip gap and border wedges.",
     "credit": "NASA / ESA / STScI · ACS/WFC DRC (PID 10248)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_10248_a3_acs_wfc_f658n_j92fa3_drc.fits"
+  },
+  {
+    "plate": "H-120",
+    "slug": "hubble_120_westerlund2",
+    "name": "Westerlund 2 (Paschen-β Pillars & Stalactite)",
+    "category": "Giant H II Starburst Region",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13038",
+    "constellation": "Carina",
+    "distance": "~20,000 ly",
+    "wavelengths": "F125W (J) · F128N (Paβ 1.28 μm) · F160W (H)",
+    "exposure": "2,642 s total (947 / 748 / 947 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_120_westerlund2.jpg?v=20261227ha120",
+    "thumb": "thumbs/hubble/hubble_120_westerlund2.jpg?v=20261227ha120",
+    "note": "Milestone H-120 WFC3/IR narrowband portrait of the dense star-forming cliffs flanking super star cluster Westerlund 2 in Carina (observed 2013-09-08). Backlit jade-and-ivory F128N Paschen-β ionization fronts sculpt a towering lower-left dust ridge and a suspended dark stalactite Bok globule against deep infrared voids; 100.00% valid 700×700 crop cleanly excluding all detector edges, notches, and IR blobs.",
+    "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 13038)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13038_11_wfc3_ir_f128n_ibya11_drz.fits"
   }
 ]

@@ -24945,5 +24945,24 @@
     "size": "1200×1200",
     "img": "assets/roman/roman-carina-1059-160m57x32y52-s2-1313.jpg",
     "thumb": "assets/roman/roman-carina-1059-160m57x32y52-s2-1313_thumb.jpg"
+  },
+  {
+    "plate": "R-1314",
+    "slug": "roman-carina-1059-160m57x56y31-s1-1314",
+    "name": "Carina Amber Beacon & Silver Triad",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x56y31)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-26",
+    "exposure": "3-band coadd · peak 4,566 (F158) · zero-pinhole HDR",
+    "note": "Full-frame zero-pinhole Carina sweep centered on a crisp amber-ruby 12-spike beacon framed by three silver-white 12-spike stars and a gold companion over an obsidian field.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005002_160m57x56y31_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "assets/roman/roman-carina-1059-160m57x56y31-s1-1314.jpg",
+    "thumb": "assets/roman/roman-carina-1059-160m57x56y31-s1-1314_thumb.jpg"
   }
 ]

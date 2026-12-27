@@ -1940,8 +1940,8 @@
     "thumb": "thumbs/anomalies/anom_044_1061_054m53x62y41_crimson_dropout_knot_1079_4043_1200.jpg"
   },
   {
-    "plate": "A-038",
-    "slug": "a-038-pid1061-054m53x61y38-ultra_red_dropout",
+    "plate": "A-045",
+    "slug": "a-045-pid1061-054m53x61y38-ultra_red_dropout",
     "name": "Abell 3128 Hooked-Tail Buried Quasar (W1−W2 = +1.48 Exact Match · z_phot ~ 2.0)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -1986,8 +1986,8 @@
     "thumb": "thumbs/anomalies/anom_038_1061_054m53x61y38_hooked_agn_w1w2_148_4746_233_1200.jpg"
   },
   {
-    "plate": "A-039",
-    "slug": "a-039-pid1061-054m53x61y38-ultra_red_dropout",
+    "plate": "A-046",
+    "slug": "a-046-pid1061-054m53x61y38-ultra_red_dropout",
     "name": "Abell 3128 Fiery Ringed Starburst (Spitzer 8µm SNR 8.3 · 7-Mag g−Y Cliff)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -2032,8 +2032,8 @@
     "thumb": "thumbs/anomalies/anom_039_1061_054m53x61y38_7mag_spitzer_spiral_2229_2329_1200.jpg"
   },
   {
-    "plate": "A-040",
-    "slug": "a-040-pid1061-054m53x61y38-ultra_red_dropout",
+    "plate": "A-047",
+    "slug": "a-047-pid1061-054m53x61y38-ultra_red_dropout",
     "name": "Abell 3128 Grand-Design Golden ULIRG Spiral (Record W2−W3 = +5.07!)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -2078,8 +2078,8 @@
     "thumb": "thumbs/anomalies/anom_040_1061_054m53x61y38_5mag_ulirg_spiral_1547_1789_1200.jpg"
   },
   {
-    "plate": "A-041",
-    "slug": "a-041-pid1061-054m53x61y38-ultra_red_dropout",
+    "plate": "A-048",
+    "slug": "a-048-pid1061-054m53x61y38-ultra_red_dropout",
     "name": "Abell 3128 Edge-On Dusty Starburst Needle (Spitzer 0.07\" · unWISE W1−W2 = +1.51)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -2124,8 +2124,8 @@
     "thumb": "thumbs/anomalies/anom_041_1061_054m53x61y38_spitzer_needle_agn_3733_1817_1200.jpg"
   },
   {
-    "plate": "A-042",
-    "slug": "a-042-pid1061-054m53x61y38-ultra_red_dropout",
+    "plate": "A-049",
+    "slug": "a-049-pid1061-054m53x61y38-ultra_red_dropout",
     "name": "Abell 3128 Kissing Ruby-Gold Merger Pair (5-Catalog Lock · W2−W3 = +4.40)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -2170,8 +2170,8 @@
     "thumb": "thumbs/anomalies/anom_042_1061_054m53x61y38_kissing_ruby_pair_1860_4674_1200.jpg"
   },
   {
-    "plate": "A-043",
-    "slug": "a-043-pid1061-054m53x61y38-ultra_red_dropout",
+    "plate": "A-050",
+    "slug": "a-050-pid1061-054m53x61y38-ultra_red_dropout",
     "name": "Abell 3128 Uncataloged 182σ F146-Peak Amber Dot (Cool Dwarf / Compact Nugget)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",

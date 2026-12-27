@@ -2032,5 +2032,23 @@
     "note": "Rare WFC3/UVIS 3-band narrowband HDR portrait of Hen 3-1357 — the Stingray Nebula, the youngest known planetary nebula and famously caught fading rapidly in real time (observed 2016-01-22). A luminous aquamarine [O III] inner ring encircles the crisp central white-hot progenitor star, cradled inside translucent emerald Hα lobes and copper-amber [N II] bipolar wings; 100.00% valid 220×220 core crop in pure velvet obsidian sky with zero artifacts.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14126)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14126_01_wfc3_uvis_f502n_icxh01_drc.fits"
+  },
+  {
+    "plate": "H-114",
+    "slug": "hubble_114_ngc7635_pillars",
+    "name": "NGC 7635 (Bubble Nebula Golden Pillars)",
+    "category": "Ionization Pillars & H II Cavity",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-14471",
+    "constellation": "Cassiopeia",
+    "distance": "~7,100 ly",
+    "wavelengths": "F502N ([O III]) · F656N (Hα) · F658N ([N II])",
+    "exposure": "7,050 s total (1950 / 1500 / 3600 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_114_ngc7635_pillars.jpg?v=20261226ha114",
+    "thumb": "thumbs/hubble/hubble_114_ngc7635_pillars.jpg?v=20261226ha114",
+    "note": "Deep WFC3/UVIS 3-band narrowband close-up of the sculpted southern ionization pillars inside NGC 7635, the Bubble Nebula (observed 2016-02-26). Towering molten-amber [N II] and golden-emerald Hα dust ridges rise into a midnight sapphire [O III] cavity carved by winds from the massive central star, flanked by dark Bok globule silhouettes; 100.00% valid 2200×2200 sub-field with zero chip gaps, wedges, or trails.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14471)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14471_04_wfc3_uvis_f658n_id3b04_drc.fits"
   }
 ]

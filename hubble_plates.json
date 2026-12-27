@@ -1960,5 +1960,23 @@
     "note": "Deep LEGUS WFC3/UVIS 3-band portrait of the inner bulge of NGC 6744 in Pavo, often called the Milky Way's closest structural twin (observed 2014-07-11). A radiant pearl-gold core is draped in delicate copper dust filaments and flanked by razor-spiked foreground stars against velvet obsidian sky; 99.531% valid 2400×2400 crop with zero chip gaps or wedges.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 13364)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13364_83_wfc3_uvis_f555w_icdm83_drc.fits"
+  },
+  {
+    "plate": "H-110",
+    "slug": "hubble_110_sbw1",
+    "name": "SBW1 (SN 1987A Twin Ring Nebula)",
+    "category": "Blue Supergiant Ring Nebula",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-11637",
+    "constellation": "Carina",
+    "distance": "~23,000 ly",
+    "wavelengths": "F502N ([O III]) · F658N ([N II]) · F656N (Hα)",
+    "exposure": "2,220 s total (420 / 960 / 840 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_110_sbw1.jpg?v=20261226ha110",
+    "thumb": "thumbs/hubble/hubble_110_sbw1.jpg?v=20261226ha110",
+    "note": "Ultra-rare WFC3/UVIS 3-band narrowband portrait of the circumstellar ring nebula SBW1 around a massive B-type blue supergiant in Carina — the closest known pre-explosion twin of SN 1987A (observed 2009-12-08). A clumpy molten-amber equatorial ring and faint bipolar outer shells glow around the diffraction-spiked central star against deep velvet obsidian sky; 100.00% valid 800×800 centered crop with zero chip gaps, wedges, or trails.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 11637)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11637_01_wfc3_uvis_f656n_ib4i01_drc.fits"
   }
 ]

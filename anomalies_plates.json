@@ -406,5 +406,141 @@
     "size": "280.2 KB",
     "img": "images/anomalies/anom_012_1061_054m53x65y38_blue_elg_doublet_1709_690_1200.jpg",
     "thumb": "thumbs/anomalies/anom_012_1061_054m53x65y38_blue_elg_doublet_1709_690_1200.jpg"
+  },
+  {
+    "plate": "A-013",
+    "slug": "a-013-pid1061-054m53x66y38-ultra_red_dropout",
+    "name": "Abell 3128 Double-Band F062+F106 Dropout Ember (SNR 1.6 / 3.8 → 36.3)",
+    "category": "Ultra-Red Dropout",
+    "anomaly_class": "ULTRA_RED_DROPOUT",
+    "anomaly_score": 26.19,
+    "area_px": 15,
+    "elongation": 1.25,
+    "skycell": "054m53x66y38",
+    "skycell_xy": [
+      4321,
+      1845
+    ],
+    "snr_5band": {
+      "F062": 1.6,
+      "F106": 3.8,
+      "F146": 36.3,
+      "F158": 33.5,
+      "F213": 21.0
+    },
+    "status": "CANDIDATE",
+    "instrument": "Roman WFI",
+    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-27",
+    "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
+    "note": "Textbook dual-band dropout (15 px, 1.25:1) invisible in F062 (SNR 1.6) and marginal in F106 (SNR 3.8) before emerging sharply across F146 (36.3), F158 (33.5), and F213 (21.0). Full 100%-coverage crop verified by anomaly_scan v1.3.",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "262.3 KB",
+    "img": "images/anomalies/anom_013_1061_054m53x66y38_double_dropout_4321_1845_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_013_1061_054m53x66y38_double_dropout_4321_1845_1200.jpg"
+  },
+  {
+    "plate": "A-014",
+    "slug": "a-014-pid1061-054m53x66y38-extended_arc_or_ring",
+    "name": "Abell 3128 8:1 Vertical Electric-Sapphire Cosmic Needle Disk",
+    "category": "Extreme Morphology",
+    "anomaly_class": "EXTENDED_ARC_OR_RING",
+    "anomaly_score": 8.05,
+    "area_px": 186,
+    "elongation": 8.05,
+    "skycell": "054m53x66y38",
+    "skycell_xy": [
+      2997,
+      4421
+    ],
+    "snr_5band": {
+      "F062": 13.4,
+      "F106": 8.4,
+      "F146": 12.9,
+      "F158": 8.3,
+      "F213": 2.7
+    },
+    "status": "CANDIDATE",
+    "instrument": "Roman WFI",
+    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-27",
+    "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
+    "note": "Extreme 8.05:1 axis-ratio razor-thin sapphire edge-on disk (186 px) suspended vertically in dark sky beside a grand tilted blue spiral galaxy, confirmed in all five WFI bands (SNR 13.4/8.4/12.9/8.3/2.7).",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "334.0 KB",
+    "img": "images/anomalies/anom_014_1061_054m53x66y38_sapphire_needle_8to1_2997_4421_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_014_1061_054m53x66y38_sapphire_needle_8to1_2997_4421_1200.jpg"
+  },
+  {
+    "plate": "A-015",
+    "slug": "a-015-pid1061-054m53x66y38-extended_arc_or_ring",
+    "name": "Abell 3128 Golden Core Wrapped by Sapphire Arclet & 12-Spike Beacon",
+    "category": "Lens / Tidal Arc",
+    "anomaly_class": "EXTENDED_ARC_OR_RING",
+    "anomaly_score": 6.77,
+    "area_px": 383,
+    "elongation": 6.77,
+    "skycell": "054m53x66y38",
+    "skycell_xy": [
+      3364,
+      3354
+    ],
+    "snr_5band": {
+      "F062": 9.4,
+      "F106": 12.5,
+      "F146": 23.0,
+      "F158": 17.0,
+      "F213": 7.0
+    },
+    "status": "CANDIDATE",
+    "instrument": "Roman WFI",
+    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-27",
+    "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
+    "note": "High-elongation (6.77:1, 383 px) curved blue-white arclet/interaction wrapping around a warm golden galaxy core, confirmed across all 5 bands (SNR 9.4–23.0) with a sapphire 12-spike star left and edge-on needle + face-on blue spiral right.",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "311.4 KB",
+    "img": "images/anomalies/anom_015_1061_054m53x66y38_golden_wrap_arc_3364_3354_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_015_1061_054m53x66y38_golden_wrap_arc_3364_3354_1200.jpg"
+  },
+  {
+    "plate": "A-016",
+    "slug": "a-016-pid1061-054m53x66y38-blue_transient_or_elg",
+    "name": "Abell 3128 Blue Crescent ELG / Starburst Knot Above Twin Gold Beacons",
+    "category": "Blue Transient / ELG",
+    "anomaly_class": "BLUE_TRANSIENT_OR_ELG",
+    "anomaly_score": 24.53,
+    "area_px": 14,
+    "elongation": 1.2,
+    "skycell": "054m53x66y38",
+    "skycell_xy": [
+      2255,
+      2854
+    ],
+    "snr_5band": {
+      "F062": 21.0,
+      "F106": 12.0,
+      "F146": 23.2,
+      "F158": 19.3,
+      "F213": 3.1
+    },
+    "status": "CANDIDATE",
+    "instrument": "Roman WFI",
+    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-27",
+    "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
+    "note": "Extended 14-px V-shaped electric-sapphire starburst knot / ELG fading cleanly from F062 (SNR 21.0) and F146 (23.2) down to F213 (SNR 3.1), framed above a dramatic pair of giant golden 12-spike foreground beacons.",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "296.1 KB",
+    "img": "images/anomalies/anom_016_1061_054m53x66y38_blue_crescent_elg_2255_2854_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_016_1061_054m53x66y38_blue_crescent_elg_2255_2854_1200.jpg"
   }
 ]

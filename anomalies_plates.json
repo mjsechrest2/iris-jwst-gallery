@@ -2596,18 +2596,30 @@
       "F158": 63.0,
       "F213": 50.4
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y39)",
+    "coords": "RA 52.686484°, Dec -52.412799° (054m53x63y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Prominent 55-px golden-amber extended dropout climbing from F062 (SNR 3.0) through F106 (15.6) to F146 (66.1), F158 (63.0), and F213 (50.4) in a spotless dark field.",
+    "note": "SOLVED (0.110\" Spitzer SSTSL2 F3.6=23.1, F4.5=24.5 uJy, 5.8SNR=10.3; 0.488\" unWISE W1-W2=+1.065 Vega; 0.750\" CatWISE W1-W2=+1.042). ZERO DES DR2 detection (<3.5\"). F062=3.0 -> F146=66.1 -> F158=63.0 -> F213=50.4. Classic dust-obscured Stern-cut AGN.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "248.6 KB",
     "img": "images/anomalies/anom_057_1061_054m53x63y39_haloed_amber_dropout_55px_2849_3893_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_057_1061_054m53x63y39_haloed_amber_dropout_55px_2849_3893_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_057_1061_054m53x63y39_haloed_amber_dropout_55px_2849_3893_1200.jpg",
+    "ra": 52.686484,
+    "dec": -52.412799,
+    "physical_verdict": "DES-undetected buried AGN / obscured quasar (Spitzer 0.11\", W1-W2=+1.04/+1.07 Vega)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": "SSTSL2",
+      "allwise": null,
+      "catwise": "J033044.77-522446.7",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-058",
@@ -2630,18 +2642,30 @@
       "F158": 50.0,
       "F213": 44.6
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y39)",
+    "coords": "RA 52.685307°, Dec -52.429389° (054m53x63y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Unusually large 110-px diffuse amber-gold spheroid/merger dropout rising sharply from F062 (4.3) to F146 (52.1), F158 (50.0), and F213 (44.6) with zero diffraction spikes.",
+    "note": "SOLVED (0.077\" Spitzer F3.6=30.8, F4.5=36.0, F5.8=32.7 uJy; 0.251\" DES g=26.17->Y=23.58; 0.542\" CatWISE W1-W2=+0.411; 0.580\" unWISE +0.510 Vega; 0.603\" AllWISE W2-W3=+4.682, W3-W4=+3.716). Classic hyper-dusty infrared starburst / ULIRG.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "264.6 KB",
     "img": "images/anomalies/anom_058_1061_054m53x63y39_extended_110px_dusty_dropout_2822_2806_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_058_1061_054m53x63y39_extended_110px_dusty_dropout_2822_2806_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_058_1061_054m53x63y39_extended_110px_dusty_dropout_2822_2806_1200.jpg",
+    "ra": 52.685307,
+    "dec": -52.429389,
+    "physical_verdict": "5-catalog locked dusty ULIRG (Spitzer 0.08\", AllWISE W2-W3=+4.68, W3-W4=+3.72)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033044.47-522546.0",
+      "spitzer": "SSTSL2",
+      "allwise": "J033044.46-522546.4",
+      "catwise": "J033044.41-522546.0",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-059",
@@ -2664,18 +2688,30 @@
       "F158": 209.4,
       "F213": 100.3
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y39)",
+    "coords": "RA 52.679114°, Dec -52.426235° (054m53x63y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "High-SNR 2:1 elongated fiery-orange disk (F146 195.4, F158 209.4, F213 100.3 vs F062 35.6) showing a faint northwest tidal plume next to a sapphire companion.",
+    "note": "DEEPENED (0.226\" Spitzer F3.6=29.6, F4.5=23.7 uJy, 5.8SNR=9.7; 0.296\" DES g=25.03->Y=24.24; 0.534\" VHS Ks=18.67). Adjacent 2.53\" WISEA J033042.82-522532.4 shows AllWISE W1-W2=+0.933, W2-W3=+4.022, W3-W4=+3.754 (CatWISE 2.66\" +0.417, unWISE 2.71\" +0.515). Likely blended dusty starburst pair.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "284.1 KB",
     "img": "images/anomalies/anom_059_1061_054m53x63y39_fiery_2to1_starburst_disk_2571_3008_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_059_1061_054m53x63y39_fiery_2to1_starburst_disk_2571_3008_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_059_1061_054m53x63y39_fiery_2to1_starburst_disk_2571_3008_1200.jpg",
+    "ra": 52.679114,
+    "dec": -52.426235,
+    "physical_verdict": "Bright F158=209s starburst beside WISEA J033042.82-522532.4 (AllWISE W2-W3=+4.02)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": "WISEA J033042.82-522532.4",
+      "des_dr2": "DES J033042.95-522534.2",
+      "spitzer": "SSTSL2",
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-060",
@@ -2698,18 +2734,30 @@
       "F158": 8.5,
       "F213": 1.8
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y39)",
+    "coords": "RA 52.691065°, Dec -52.407015° (054m53x63y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Textbook extreme blue emitter / transient candidate: 21-px electric-sapphire knot blazing at F062 (SNR 53.8) and vanishing into the noise floor at F213 (SNR 1.8).",
+    "note": "DEEPENED (exact 0.0000\" GWCS solved). F062=53.8 -> F106=8.3 -> F146=10.2 -> F158=8.5 -> F213=1.8 (extreme blue slope). Nearest DES 2.162\" (offset) and NED SSTSL2 J033046.26-522423.0 >4\" away — likely compact uncataloged starburst / emission-line galaxy or foreground transient.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "237.4 KB",
     "img": "images/anomalies/anom_060_1061_054m53x63y39_electric_sapphire_elg_53_3025_4275_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_060_1061_054m53x63y39_electric_sapphire_elg_53_3025_4275_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_060_1061_054m53x63y39_electric_sapphire_elg_53_3025_4275_1200.jpg",
+    "ra": 52.691065,
+    "dec": -52.407015,
+    "physical_verdict": "Extreme F062-excess blue galaxy / ELG (F062=53.8s, F062/F213=29.9x)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": "SSTSL2 J033046.26-522423.0",
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-061",
@@ -2732,18 +2780,30 @@
       "F158": 26.3,
       "F213": 11.1
     },
-    "status": "CANDIDATE",
+    "status": "FOLLOW_UP",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y39)",
+    "coords": "RA 52.630661°, Dec -52.441556° (054m53x63y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Razor-sharp 418-px electric-blue edge-on disk (elongation 6.3:1, F062 26.4 / F146 32.5 / F213 11.1) floating cleanly across a dark zero-spike field.",
+    "note": "DEEPENED (0.109\" DES DR2 J033031.36-522629.5: g=24.33, r=23.27, i=23.11, z=23.07, Y=23.06). Zero Spitzer/WISE/X-ray/Gaia detections. Flat blue-white morphology (F062=26.4 -> F146=32.5 -> F213=11.1).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "271.1 KB",
     "img": "images/anomalies/anom_061_1061_054m53x63y39_sapphire_needle_6to1_656_1969_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_061_1061_054m53x63y39_sapphire_needle_6to1_656_1969_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_061_1061_054m53x63y39_sapphire_needle_6to1_656_1969_1200.jpg",
+    "ra": 52.630661,
+    "dec": -52.441556,
+    "physical_verdict": "Cataloged blue-white extended galaxy (DES 0.11\", g-Y=+1.27)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033031.36-522629.5",
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-062",
@@ -2766,18 +2826,30 @@
       "F158": 102.1,
       "F213": 50.6
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y40)",
+    "coords": "RA 52.841158°, Dec -52.411434° (054m53x63y40)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Clean 51-px golden-ruby dropout surging from F062 (SNR 3.0) to F146 (101.7), F158 (102.1), and F213 (50.6) in an isolated field.",
+    "note": "PURE ROMAN DISCOVERY. ZERO counterparts in ALL 11 queried catalogs (NED, DES, VHS, Spitzer, AllWISE, CatWISE, unWISE, Chandra, XMM, SUMSS, Gaia). Extreme 34x dropout (F062=3.0 -> F106=23.7 -> F146=101.7 -> F158=102.1 -> F213=50.6). Prime high-z / ultra-dusty JWST follow-up target.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y40_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "281.8 KB",
     "img": "images/anomalies/anom_062_1061_054m53x63y40_golden_ruby_dropout_51px_4224_4088_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_062_1061_054m53x63y40_golden_ruby_dropout_51px_4224_4088_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_062_1061_054m53x63y40_golden_ruby_dropout_51px_4224_4088_1200.jpg",
+    "ra": 52.841158,
+    "dec": -52.411434,
+    "physical_verdict": "100% uncataloged 34x F062-dropout (F062=3.0 -> F158=102.1, Roman-only)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-063",
@@ -2800,18 +2872,30 @@
       "F158": 21.6,
       "F213": 17.8
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y40)",
+    "coords": "RA 52.783075°, Dec -52.404681° (054m53x63y40)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Extended 32-px clumpy orange-amber dropout (F062 4.4 → F146 23.6, F213 17.8) paired dramatically northeast of a bright frothy electric-blue spiral galaxy.",
+    "note": "DEEPENED (0.259\" CatWISE J033107.92-522416.6 W1-W2=+0.611; 0.490\" unWISE W1-W2=+0.845 Vega). ZERO DES DR2 detection (<3.5\"). F062=4.4 -> F146=23.6 -> F158=21.6 -> F213=17.8. Dust-obscured AGN candidate.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y40_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "287.1 KB",
     "img": "images/anomalies/anom_063_1061_054m53x63y40_clumpy_orange_ring_dropout_1897_4492_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_063_1061_054m53x63y40_clumpy_orange_ring_dropout_1897_4492_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_063_1061_054m53x63y40_clumpy_orange_ring_dropout_1897_4492_1200.jpg",
+    "ra": 52.783075,
+    "dec": -52.404681,
+    "physical_verdict": "DES-undetected dusty core at Stern AGN cut (unWISE W1-W2=+0.845 Vega)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": "J033107.92-522416.6",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-064",
@@ -2834,18 +2918,30 @@
       "F158": 49.6,
       "F213": 34.8
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y40)",
+    "coords": "RA 52.812441°, Dec -52.458027° (054m53x63y40)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Compact amber dropout (F062 3.6 → F146 53.8, F158 49.6, F213 34.8) framed tightly next to a bright frost-white foreground elliptical galaxy.",
+    "note": "SOLVED (0.281\" DES DR2 J033115.01-522728.9: g=25.24->Y=22.12, 3.11-mag cliff; 0.972\" AllWISE W1-W2=+0.722, W2-W3=+4.275, W3-W4=+3.008; 1.004\" unWISE +0.868 Vega; 1.053\" CatWISE +0.848). Obscured AGN / dusty ULIRG.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y40_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "260.9 KB",
     "img": "images/anomalies/anom_064_1061_054m53x63y40_amber_dropout_white_elliptical_3128_1019_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_064_1061_054m53x63y40_amber_dropout_white_elliptical_3128_1019_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_064_1061_054m53x63y40_amber_dropout_white_elliptical_3128_1019_1200.jpg",
+    "ra": 52.812441,
+    "dec": -52.458027,
+    "physical_verdict": "4-catalog locked obscured AGN / ULIRG (DES g-Y=+3.11, W1-W2=+0.85/+0.87)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033115.01-522728.9",
+      "spitzer": null,
+      "allwise": "J033115.06-522728.2",
+      "catwise": "J033115.09-522728.6",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-065",
@@ -2868,18 +2964,30 @@
       "F158": 10.2,
       "F213": 6.1
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x63y40)",
+    "coords": "RA 52.847293°, Dec -52.434145° (054m53x63y40)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Curved 4.8:1 amber arclet / lensed knot (area 165 px, F146 11.1 / F158 10.2 / F213 6.1 vs F062 3.2) wrapping symmetrically beside a large sapphire elliptical halo.",
+    "note": "DEEPENED (exact 0.0000\" GWCS solved). ZERO DES/VHS/Spitzer/AllWISE/unWISE/X-ray/Gaia/NED counterparts; nearest CatWISE 2.533\" (offset, W1-W2=-0.265). Faint extended Roman-only red feature (F062=3.2 -> F106=4.7 -> F146=11.1 -> F158=10.2 -> F213=6.1).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y40_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "259.2 KB",
     "img": "images/anomalies/anom_065_1061_054m53x63y40_curved_amber_arclet_48_4493_2605_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_065_1061_054m53x63y40_curved_amber_arclet_48_4493_2605_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_065_1061_054m53x63y40_curved_amber_arclet_48_4493_2605_1200.jpg",
+    "ra": 52.847293,
+    "dec": -52.434145,
+    "physical_verdict": "Virtually uncataloged faint extended dropout (Roman-only, F062=3.2 -> F146=11.1)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-066",

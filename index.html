@@ -1569,6 +1569,109 @@
 }
 /* === CHANDRA X-RAY STUDIO CSS END === */
 
+
+  /* === IRIS Portal UI/UX Polish Pass === */
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
+  body { overflow-x: clip; }
+
+  /* Subtle ambient depth on dark canvas */
+  body {
+    background-image:
+      radial-gradient(ellipse 80% 38% at 50% -10%, rgba(56,189,248,0.06), transparent 60%),
+      radial-gradient(circle 640px at 8% 35%, rgba(192,132,252,0.035), transparent 70%),
+      radial-gradient(circle 600px at 92% 72%, rgba(52,211,153,0.03), transparent 72%);
+    background-attachment: fixed;
+  }
+
+  /* Refined portal cards & tabs */
+  .portal-card {
+    transition: transform 0.2s cubic-bezier(0.22,0.61,0.36,1), border-color 0.2s ease, box-shadow 0.2s ease;
+  }
+  .portal-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 36px rgba(0,0,0,0.48), 0 0 0 1px rgba(125,211,252,0.28);
+  }
+  .obs-tab {
+    transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.12s ease;
+  }
+  .obs-tab:active { transform: translateY(1px); }
+
+  /* Crisp gallery card elevation */
+  .roman-card, .plate-card {
+    transition: transform 0.18s cubic-bezier(0.22,0.61,0.36,1), border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .roman-card:hover, .plate-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.46);
+  }
+
+  /* Chandra Load More bar for smooth rendering */
+  .cx-load-more-wrap {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 8px 6px;
+  }
+  .cx-load-more-btn {
+    background: var(--surface-2);
+    color: var(--accent);
+    border: 1px solid rgba(125,211,252,0.4);
+    border-radius: 999px;
+    padding: 10px 22px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+  }
+  .cx-load-more-btn:hover {
+    background: rgba(125,211,252,0.14);
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+
+  /* Cleaner slider tracks in Chandra Studio */
+  .cx-slider-row input[type="range"] {
+    accent-color: #38bdf8;
+    cursor: pointer;
+  }
+
+  /* Better mobile ergonomics & zero horizontal overflow */
+  @media (max-width: 720px) {
+    header { padding: 10px 14px; gap: 8px; }
+    .top-actions { gap: 5px; width: 100%; }
+    .top-actions .btn, .top-actions select.ctrl-select {
+      padding: 6px 9px;
+      font-size: 11.5px;
+      min-height: 34px;
+    }
+    .obs-tabs-subbar {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 4px;
+    }
+    .obs-tabs-subbar::-webkit-scrollbar { display: none; }
+    .obs-tabs-subbar .obs-tab { flex-shrink: 0; }
+    .roman-filter-btns {
+      overflow-x: auto;
+      flex-wrap: nowrap;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 4px;
+    }
+    .roman-filter-btns::-webkit-scrollbar { display: none; }
+    .roman-filter-btns button { flex-shrink: 0; min-height: 34px; }
+    .pill { min-height: 32px; }
+    .cx-card-btn { min-height: 34px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .portal-card, .roman-card, .plate-card, .obs-tab { transition: none !important; }
+  }
+
 </style>
 </head>
 <body>
@@ -1580,6 +1683,7 @@
     <h1>JWST Level-3 Mosaic Archive <span class="badge-ver"><b id="totalCount">785</b> MAST Plates</span> <span class="badge-audit" id="globalAuditBadge">v2.2 · 3,415 Total · Audited 2026-12-25</span></h1>
   </div>
   <div class="top-actions">
+    <a class="btn btn-ghost" href="https://mjsechrest2.github.io/sky-peek/" target="_blank" rel="noopener noreferrer" title="Open Sky Peek live coordinate previewer">✦ Sky Peek ↗</a>
     <button class="btn btn-ghost" id="methodBtn" type="button">ⓘ Methodology &amp; Caveats</button>
     <select class="ctrl-select" id="sortSelect" aria-label="Sort plates">
       <option value="newest">Sort: Newest First</option>
@@ -1796,90 +1900,6 @@
   </div>
   <div class="roman-grid" id="violetGrid"></div>
 </section>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <!-- === CHANDRA X-RAY SECTION START === -->
 <section id="chandraSection" aria-label="Chandra X-Ray Observatory Interactive Overlay Studio &amp; Museum Plates">
@@ -4299,8 +4319,15 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
       catBar.appendChild(b);
     });
 
+    const CX_PAGE_SIZE = 72;
+    const renderKey = `${viewGrouping}|${activeCategory}|${q}`;
+    if (window.__cxRenderKey !== renderKey) {
+      window.__cxRenderKey = renderKey;
+      window.__cxRenderLimit = CX_PAGE_SIZE;
+    }
+    const visibleList = list.slice(0, window.__cxRenderLimit || CX_PAGE_SIZE);
     chandraGrid.innerHTML = "";
-    list.forEach((entry) => {
+    visibleList.forEach((entry) => {
       const item = isGrouped ? entry.cover : entry;
       const origIdx = isGrouped ? entry.coverIdx : CHANDRA_PLATES.indexOf(entry);
       const edCnt = isGrouped ? entry.indices.length : 1;
@@ -4354,9 +4381,24 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
       };
       chandraGrid.appendChild(card);
     });
+    if (list.length > visibleList.length) {
+      const moreWrap = document.createElement("div");
+      moreWrap.className = "cx-load-more-wrap";
+      const moreBtn = document.createElement("button");
+      moreBtn.type = "button";
+      moreBtn.className = "cx-load-more-btn";
+      const remaining = list.length - visibleList.length;
+      moreBtn.textContent = `Load more (${Math.min(remaining, CX_PAGE_SIZE)} of ${remaining} remaining)`;
+      moreBtn.onclick = () => {
+        window.__cxRenderLimit = (window.__cxRenderLimit || CX_PAGE_SIZE) + CX_PAGE_SIZE;
+        renderChandraGallery();
+      };
+      moreWrap.appendChild(moreBtn);
+      chandraGrid.appendChild(moreWrap);
+    }
     document.getElementById("cxGalleryNote").textContent = isGrouped
-      ? `Showing ${list.length} unique locations (${CHANDRA_PLATES.length} total archival plates) — click any location to switch between all its epochs & bands inside the Studio.`
-      : `Showing ${list.length} of ${CHANDRA_PLATES.length} individual Chandra editions.`;
+      ? `Showing ${visibleList.length} of ${list.length} unique locations (${CHANDRA_PLATES.length} total archival plates) — click any location to switch between its stacked editions.`
+      : `Showing ${visibleList.length} of ${list.length} individual Chandra editions.`;
   }
 
   renderChandraGallery();

@@ -2086,5 +2086,23 @@
     "note": "Ultra-deep WFC3/IR narrowband portrait of Herbig-Haro 46/47 in Vela (observed 2019-03-29). A luminous pearlescent-gold parabolic reflection cavity erupts from a dark Bok globule, trailing a twisting electric-turquoise [Fe II] helical plasma whip while an emerald-cyan counter-jet punches out the opposite throat; 100.00% valid 620×620 crop in pure velvet obsidian sky with zero blobs, wedges, spikes, or trails.",
     "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 15178)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15178_02_wfc3_ir_f164n_idgz02_drz.fits"
+  },
+  {
+    "plate": "H-117",
+    "slug": "hubble_117_hh34",
+    "name": "HH 34 (Beaded [Fe II] Shock Bullets)",
+    "category": "Herbig-Haro Protostellar Jet",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-15178",
+    "constellation": "Orion",
+    "distance": "~1,350 ly",
+    "wavelengths": "F126N ([Fe II] 1.26 μm) · F164N ([Fe II] 1.64 μm) · F167N (1.67 μm)",
+    "exposure": "5,876 s total (1959 / 1959 / 1959 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_117_hh34.jpg?v=20261227ha117",
+    "thumb": "thumbs/hubble/hubble_117_hh34.jpg?v=20261227ha117",
+    "note": "Ultra-deep WFC3/IR narrowband portrait of Herbig-Haro 34 in Orion (observed 2019-01-31), completing the GO-15178 [Fe II] protostellar jet trilogy alongside HH 111 and HH 46/47. A beaded chain of electric-turquoise supersonic plasma bullets erupts from a golden-white protostellar star through a pearlescent reflection arc toward a ghostly bow-shock cap; 100.00% valid 560×560 crop in pure velvet obsidian sky with zero blobs, wedges, or trails.",
+    "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 15178)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15178_01_wfc3_ir_f164n_idgz01_drz.fits"
   }
 ]

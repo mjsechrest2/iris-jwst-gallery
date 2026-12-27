@@ -14865,5 +14865,43 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "5,476s total (F140M 1,825s / F210M 1,825s / F300M 1,825s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 793,
+    "label": "Plate 793",
+    "name": "NGC 1380 — Fornax Lenticular Spindle & Globular Halo (PID 3055 · LW)",
+    "constellation": "Fornax",
+    "distance": "~55 Mly",
+    "category": "Galaxies",
+    "pid": "3055",
+    "filters": "F277W / F356W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_793.jpg",
+    "thumb": "thumbs/plate_793.jpg",
+    "size": "1400×1400",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "10,866s total (F277W 8,761s / F356W 2,104s)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 794,
+    "label": "Plate 794",
+    "name": "NGC 4636 — Giant Virgo Elliptical & Globular Halo (PID 3055 · LW)",
+    "constellation": "Virgo",
+    "distance": "~53 Mly",
+    "category": "Galaxies",
+    "pid": "3055",
+    "filters": "F277W / F356W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_794.jpg",
+    "thumb": "thumbs/plate_794.jpg",
+    "size": "1400×1400",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "7,086s total (F277W 5,841s / F356W 1,246s)",
+    "is_coord_only": false
   }
 ]

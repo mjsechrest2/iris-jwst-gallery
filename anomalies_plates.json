@@ -2882,8 +2882,8 @@
     "thumb": "thumbs/anomalies/anom_065_1061_054m53x63y40_curved_amber_arclet_48_4493_2605_1200.jpg"
   },
   {
-    "plate": "A-057",
-    "slug": "a-057-pid1061-054m53x64y38-ultra_red_dropout",
+    "plate": "A-066",
+    "slug": "a-066-pid1061-054m53x64y38-ultra_red_dropout",
     "name": "Abell 3128 Spitzer+MIPS 24µm Obscured Quasar (W1−W2 = +1.28 · 5.8µm SNR 12.6)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -2928,8 +2928,8 @@
     "thumb": "thumbs/anomalies/anom_057_1061_054m53x64y38_spitzer_agn_w1w2_128_3608_1035_1200.jpg"
   },
   {
-    "plate": "A-058",
-    "slug": "a-058-pid1061-054m53x64y38-ultra_red_dropout",
+    "plate": "A-067",
+    "slug": "a-067-pid1061-054m53x64y38-ultra_red_dropout",
     "name": "Abell 3128 0.075″-Locked Obscured AGN Core (W1−W2 = +1.39 · F146 = 162σ)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -2974,8 +2974,8 @@
     "thumb": "thumbs/anomalies/anom_058_1061_054m53x64y38_catwise075_agn_3679_2544_1200.jpg"
   },
   {
-    "plate": "A-059",
-    "slug": "a-059-pid1061-054m53x64y38-ultra_red_dropout",
+    "plate": "A-068",
+    "slug": "a-068-pid1061-054m53x64y38-ultra_red_dropout",
     "name": "Abell 3128 50× F062-Dropout Gold-Bulge Spiral (W1−W2 = +0.97 · Ring Neighbor)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -3020,8 +3020,8 @@
     "thumb": "thumbs/anomalies/anom_059_1061_054m53x64y38_50x_gold_spiral_2745_3804_1200.jpg"
   },
   {
-    "plate": "A-060",
-    "slug": "a-060-pid1061-054m53x64y38-ultra_red_dropout",
+    "plate": "A-069",
+    "slug": "a-069-pid1061-054m53x64y38-ultra_red_dropout",
     "name": "Abell 3128 Uncataloged 40× F062-Dropout Ember (score 71.2 · Zero Catalog Hits)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",
@@ -3066,8 +3066,8 @@
     "thumb": "thumbs/anomalies/anom_060_1061_054m53x64y38_uncat_40x_drop_4057_3827_1200.jpg"
   },
   {
-    "plate": "A-061",
-    "slug": "a-061-pid1061-054m53x64y38-ultra_red_dropout",
+    "plate": "A-070",
+    "slug": "a-070-pid1061-054m53x64y38-ultra_red_dropout",
     "name": "Abell 3128 Dusty Amber Core & Blue Face-On Spiral Pair (W2−W3 = +4.75)",
     "category": "Ultra-Red Dropout",
     "anomaly_class": "ULTRA_RED_DROPOUT",

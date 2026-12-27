@@ -15226,5 +15226,43 @@
     "instrument": "NIRCam (SW+LW)",
     "exposure": "1,546s total (F150W 773s / F356W 773s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 812,
+    "label": "Plate 812",
+    "name": "Cas A Light Echo 'Chloe' — Sweeping Molten-Ember Dust Wave & Sapphire Stars (PID 8527)",
+    "constellation": "Cassiopeia",
+    "distance": "~11,000 ly",
+    "category": "Protostars & Supernovae",
+    "pid": "8527",
+    "filters": "F200W / F444W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_812.jpg",
+    "thumb": "thumbs/plate_812.jpg",
+    "size": "1600×1600",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "3,350s total (F200W 1,675s / F444W 1,675s)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 813,
+    "label": "Plate 813",
+    "name": "NGC 4351 — Resolved Star-Field Spiral & Ruby Background Galaxies (PID 7763)",
+    "constellation": "Virgo",
+    "distance": "~55 Mly",
+    "category": "Galaxies",
+    "pid": "7763",
+    "filters": "F150W / F277W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_813.jpg",
+    "thumb": "thumbs/plate_813.jpg",
+    "size": "1600×1600",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "4,810s total (F150W 1,460s / F277W 3,350s)",
+    "is_coord_only": false
   }
 ]

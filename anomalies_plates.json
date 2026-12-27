@@ -236,5 +236,39 @@
     "size": "249.2 KB",
     "img": "images/anomalies/anom_007_1061_054m53x61y41_ember_blade_dropout_1227_4400_1200.jpg",
     "thumb": "thumbs/anomalies/anom_007_1061_054m53x61y41_ember_blade_dropout_1227_4400_1200.jpg"
+  },
+  {
+    "plate": "A-008",
+    "slug": "a-008-pid1061-054m53x61y42-ultra_red_dropout",
+    "name": "Abell 3128 Isolated Gold F062-Dropout Amid Twin 12-Spike Beacons (SNR 2.3 → 77.3)",
+    "category": "Ultra-Red Dropout",
+    "anomaly_class": "ULTRA_RED_DROPOUT",
+    "anomaly_score": 45.42,
+    "area_px": 25,
+    "elongation": 1.2,
+    "skycell": "054m53x61y42",
+    "skycell_xy": [
+      682,
+      3652
+    ],
+    "snr_5band": {
+      "F062": 2.3,
+      "F106": 13.6,
+      "F146": 77.3,
+      "F158": 67.9,
+      "F213": 36.3
+    },
+    "status": "CANDIDATE",
+    "instrument": "Roman WFI",
+    "coords": "Horologium / Abell 3128 (054m53x61y42)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-26",
+    "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.2 · visual red-team verified",
+    "note": "Compact 25-px fiery-amber dropout invisible at significance in F062 (SNR 2.3) rising cleanly to SNR 77.3 in F146, 67.9 in F158, and 36.3 in F213. Full-coverage framing flanked by a golden 12-spike foreground star (upper left) and twin electric-blue/gold beacons (lower right). First plate captured with anomaly_scan v1.2 (which auto-rejected 880 CR/hot-pixel blobs and 59 bright-star spike hits in this skycell).",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y42_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "272.8 KB",
+    "img": "images/anomalies/anom_008_1061_054m53x61y42_f062_dropout_682_3652_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_008_1061_054m53x61y42_f062_dropout_682_3652_1200.jpg"
   }
 ]

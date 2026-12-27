@@ -1,13 +1,21 @@
 #!/usr/bin/env python3
 """
-OURANOS IRIS — Quantitative Multi-Band Anomaly Scanner v1.1
+OURANOS IRIS — Quantitative Multi-Band Anomaly Scanner v1.2
 Scans real 5-band Roman WFI L3 coadds (F062/F106/F146/F158/F213) for:
   1. ULTRA_RED_DROPOUT      - Extended F213-bright source vanishing in F062 (LRD / high-z dropout)
   2. BLUE_TRANSIENT_OR_ELG  - Extended F062-bright source vanishing in F213 (transient / ELG)
   3. SINGLE_BAND_ORPHAN     - Extended strong peak in F106 absent from flanking bands
   4. EXTENDED_ARC_OR_RING   - High-aspect-ratio curved filament / gravitational-lens arc candidate
 
-v1.1: enforces area >= 12 px on all classes to automatically reject 2-pixel cosmic-ray / hot-pixel hits.
+v1.1: enforces area >= 12 px on all classes to reject 2-pixel cosmic-ray / hot-pixel hits.
+v1.2:
+  - Wide-band F146 SED consistency gate: rejects physically impossible stationary-source
+    outliers where SNR(F106 or F158) > 2.86 * SNR(F146) (kills unmasked CRs / hot pixels
+    overlapping faint sources, such as Wave 2 #5/#6/#8).
+  - Distance-based bright-star diffraction-spike exclusion: rejects candidates within
+    180 px of hyper-bright cores (F146 > 400 sigma) or 100 px of bright cores (> 200 sigma)
+    to eliminate 12-spike rays (Wave 2 #7).
+  - Logs explicit per-scan QC rejection counts in stdout and meta.json.
 """
 import argparse, json, os, sys, time
 from concurrent.futures import ThreadPoolExecutor
@@ -59,19 +67,48 @@ def build_rgb_crop(subs, sigmas, x0, y0, size=1200):
     return v4.master_rgb_v4(crop, sigmas, "ipac_5band")[0]
 
 
+def sed_consistent(b_snr):
+    """Wide F146 (0.93-2.00 um) spans F106 and F158. Reject impossible ratios."""
+    f146 = b_snr["F146"]
+    mx_in = max(b_snr["F106"], b_snr["F158"])
+    if mx_in >= 10.0 and f146 < 0.35 * mx_in:
+        return False
+    return True
+
+
+def build_star_exclusion(snr_f146):
+    """Returns a boolean mask True where diffraction spikes are likely."""
+    hyper = snr_f146 > 400.0
+    bright = snr_f146 > 200.0
+    mask = np.zeros_like(hyper, dtype=bool)
+    if np.any(hyper):
+        mask |= (ndimage.distance_transform_edt(~hyper) <= 180.0)
+    if np.any(bright):
+        mask |= (ndimage.distance_transform_edt(~bright) <= 100.0)
+    return mask
+
+
 def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
     H, W = subs["F146"].shape
     snr = {b: subs[b] / max(sigmas[b], 1e-6) for b in ["F062", "F106", "F146", "F158", "F213"]}
 
-    bright_star = ndimage.binary_dilation(snr["F146"] > 220.0, iterations=26)
+    star_excl = build_star_exclusion(snr["F146"])
     edge_bad = ~ndimage.binary_erosion(valid_all, iterations=18)
-    ok_mask = (~bright_star) & (~edge_bad)
-    ok_mask[:margin, :] = False; ok_mask[-margin:, :] = False
-    ok_mask[:, :margin] = False; ok_mask[:, -margin:] = False
+    ok_base = ~edge_bad
+    ok_base[:margin, :] = False; ok_base[-margin:, :] = False
+    ok_base[:, :margin] = False; ok_base[:, -margin:] = False
+    ok_mask = ok_base & (~star_excl)
 
-    def pick_peaks(score_map, label, thresh, min_dist=260):
+    qc = {
+        "rejected_sed_mismatch": 0,
+        "rejected_near_bright_star": 0,
+        "rejected_area_lt_12": 0,
+        "rejected_low_f146": 0,
+    }
+
+    def pick_peaks(score_map, label, thresh, min_dist=260, min_f146=0.0):
         candidates = []
-        sm = np.where(ok_mask, score_map, 0.0)
+        sm = np.where(ok_base, score_map, 0.0)
         lbl, n = ndimage.label(sm >= thresh)
         if n == 0:
             return []
@@ -82,12 +119,18 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
                 continue
             ys, xs = np.where(lbl[sl] == idx)
             area = len(ys)
-            if area < 12 or area > 4000:
+            if area < 12:
+                qc["rejected_area_lt_12"] += 1
+                continue
+            if area > 4000:
                 continue
             vals = sm[sl][ys, xs]
             bi = int(np.argmax(vals))
             cy = int(sl[0].start + ys[bi])
             cx = int(sl[1].start + xs[bi])
+            if star_excl[cy, cx]:
+                qc["rejected_near_bright_star"] += 1
+                continue
             peak = float(vals[bi])
             h = sl[0].stop - sl[0].start
             w = sl[1].stop - sl[1].start
@@ -95,6 +138,12 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
             py0, py1 = max(0, cy-4), min(H, cy+5)
             px0, px1 = max(0, cx-4), min(W, cx+5)
             b_snr = {b: float(np.max(snr[b][py0:py1, px0:px1])) for b in snr}
+            if b_snr["F146"] < min_f146:
+                qc["rejected_low_f146"] += 1
+                continue
+            if not sed_consistent(b_snr):
+                qc["rejected_sed_mismatch"] += 1
+                continue
             objs.append({
                 "class": label,
                 "cx": cx,
@@ -114,15 +163,15 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
 
     red_map = np.where((snr["F213"] >= 14) & (snr["F158"] >= 8) & (snr["F062"] < 2.2),
                        snr["F213"] / np.maximum(snr["F062"], 0.8), 0.0)
-    c_red = pick_peaks(red_map, "ULTRA_RED_DROPOUT", thresh=10.0)
+    c_red = pick_peaks(red_map, "ULTRA_RED_DROPOUT", thresh=10.0, min_f146=8.0)
 
     blue_map = np.where((snr["F062"] >= 14) & (snr["F213"] < 2.5),
                         snr["F062"] / np.maximum(snr["F213"], 0.8), 0.0)
-    c_blue = pick_peaks(blue_map, "BLUE_TRANSIENT_OR_ELG", thresh=10.0)
+    c_blue = pick_peaks(blue_map, "BLUE_TRANSIENT_OR_ELG", thresh=10.0, min_f146=6.0)
 
-    f106_orph = np.where((snr["F106"] >= 18) & (snr["F062"] < 3.0) & (snr["F213"] < 3.0),
+    f106_orph = np.where((snr["F106"] >= 20) & (snr["F062"] < 3.0) & (snr["F213"] < 3.0),
                          snr["F106"] / np.maximum(np.maximum(snr["F062"], snr["F213"]), 1.0), 0.0)
-    c_orph = pick_peaks(f106_orph, "SINGLE_BAND_ORPHAN", thresh=9.0)
+    c_orph = pick_peaks(f106_orph, "SINGLE_BAND_ORPHAN", thresh=9.0, min_f146=5.0)
 
     arc_mask = (snr["F146"] >= 6.0) & ok_mask
     lbl, n = ndimage.label(arc_mask)
@@ -150,6 +199,9 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
             py0, py1 = max(0, cy-6), min(H, cy+7)
             px0, px1 = max(0, cx-6), min(W, cx+7)
             b_snr = {b: float(np.max(snr[b][py0:py1, px0:px1])) for b in snr}
+            if not sed_consistent(b_snr):
+                qc["rejected_sed_mismatch"] += 1
+                continue
             raw_arcs.append({
                 "class": "EXTENDED_ARC_OR_RING",
                 "cx": cx,
@@ -166,7 +218,7 @@ def scan_anomalies(subs, sigmas, valid_all, margin=220, max_per_class=4):
                 if len(c_arcs) >= max_per_class:
                     break
 
-    return c_red + c_blue + c_orph + c_arcs
+    return c_red + c_blue + c_orph + c_arcs, qc
 
 
 def main():
@@ -180,7 +232,7 @@ def main():
     out_dir = args.out or f"/tmp/anom_scan_{args.pid}_{args.skycell}"
     os.makedirs(out_dir, exist_ok=True)
     t0 = time.time()
-    print(f"=== ANOMALY SCAN v1.1 | PID {args.pid} | {args.skycell} ===")
+    print(f"=== ANOMALY SCAN v1.2 | PID {args.pid} | {args.skycell} ===")
     raw, keys = load_5band(args.pid, args.skycell)
     subs, sigmas = {}, {}
     valid_all = None
@@ -190,8 +242,9 @@ def main():
         valid_all = v if valid_all is None else (valid_all & v)
         print(f"  [calib] {b}: sigma={sg:.5f} valid={100.0*v.mean():.1f}%")
 
-    cands = scan_anomalies(subs, sigmas, valid_all, max_per_class=args.max_per_class)
-    print(f"  [scan] Found {len(cands)} candidate anomalies")
+    cands, qc = scan_anomalies(subs, sigmas, valid_all, max_per_class=args.max_per_class)
+    print(f"  [QC] rejected: sed_mismatch={qc['rejected_sed_mismatch']} near_bright_star={qc['rejected_near_bright_star']} area<12={qc['rejected_area_lt_12']} low_f146={qc['rejected_low_f146']}")
+    print(f"  [scan] Found {len(cands)} clean candidate anomalies")
     H, W = subs["F146"].shape
     saved = []
     panels = []
@@ -239,7 +292,7 @@ def main():
         print(f"=== DONE in {time.time()-t0:.1f}s | 0 candidates ===")
 
     with open(os.path.join(out_dir, "meta.json"), "w") as f:
-        json.dump({"pid": args.pid, "skycell": args.skycell, "keys": keys, "candidates": saved}, f, indent=2)
+        json.dump({"scanner_version": "1.2", "pid": args.pid, "skycell": args.skycell, "keys": keys, "qc": qc, "candidates": saved}, f, indent=2)
 
 
 if __name__ == "__main__":

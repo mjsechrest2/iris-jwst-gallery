@@ -14903,5 +14903,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "7,086s total (F277W 5,841s / F356W 1,246s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 795,
+    "label": "Plate 795",
+    "name": "NGC 4531 — Resolved Virgo Spiral & Translucent Background Galaxies (PID 7763)",
+    "constellation": "Virgo",
+    "distance": "~50 Mly",
+    "category": "Galaxies",
+    "pid": "7763",
+    "filters": "F150W / F277W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_795.jpg",
+    "thumb": "thumbs/plate_795.jpg",
+    "size": "1600×1600",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "4,810s total (F150W 1,460s / F277W 3,350s)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 796,
+    "label": "Plate 796",
+    "name": "NGC 4571 — Face-On Virgo Spiral Resolved into Individual Stars (PID 7763)",
+    "constellation": "Coma Berenices / Virgo Cluster",
+    "distance": "~55 Mly",
+    "category": "Galaxies",
+    "pid": "7763",
+    "filters": "F150W / F277W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_796.jpg",
+    "thumb": "thumbs/plate_796.jpg",
+    "size": "1600×1600",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "4,810s total (F150W 1,460s / F277W 3,350s)",
+    "is_coord_only": false
   }
 ]

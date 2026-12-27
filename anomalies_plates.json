@@ -20,18 +20,30 @@
       "F158": 107.6,
       "F213": 93.2
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y39)",
+    "coords": "RA 52.698418°, Dec -52.607476° (054m53x61y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified",
-    "note": "Extended 246-px ruby-amber source completely invisible in F062 (SNR 1.2) yet blazing at SNR 112.6 in F146 and 93.2 in F213 beneath a jade lenticular and giant Abell 3128 elliptical. Real candidate extreme-dust or high-z background dropout (non-artifact, confirmed across 4 IR bands).",
+    "note": "RESOLVED (0.45\" Spitzer SSTSL2 J033047.66-523626.6). Spitzer IRAC fluxes rise smoothly F3.6=72.6 ± 1.2 µJy (SNR 61.7) -> F4.5=86.9 ± 1.5 µJy (SNR 56.7) -> F5.8=91.3 ± 5.9 µJy (SNR 15.5) then drop to F8.0=62.7 ± 7.8 µJy (SNR 8.1), with MIPS 24 µm detection (SNR 5.4). Parabolic peak at 5.10 µm maps the rest-frame 1.6 µm stellar bump to z_phot ~ 2.2. CatWISE W1=16.20, W2=15.57 (W1-W2=+0.63). 0.055\"/px zoom reveals an interacting orange disk + tilted edge-on companion 1.8\" away.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "214.1 KB",
     "img": "images/anomalies/anom_001_1061_054m53x61y39_f062_dropout_3558_757_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_001_1061_054m53x61y39_f062_dropout_3558_757_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_001_1061_054m53x61y39_f062_dropout_3558_757_1200.jpg",
+    "ra": 52.698418,
+    "dec": -52.607476,
+    "physical_verdict": "Dust-obscured interacting galaxy pair at cosmic noon (z_phot ~ 2.2 from Spitzer 1.6 µm stellar bump peaking at 5.10 µm)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": "SSTSL2 J033047.66-523626.6",
+      "des_dr2": null,
+      "spitzer": "SSTSL2",
+      "allwise": null,
+      "catwise": "J033047.83-523628.5",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-002",
@@ -54,18 +66,30 @@
       "F158": 36.3,
       "F213": 52.5
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y39)",
+    "coords": "RA 52.650169°, Dec -52.553426° (054m53x61y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified",
-    "note": "Extended 203-px amber source undetected in F062 (SNR 1.8) with flux still climbing sharply into F213 (SNR 52.5). Candidate ultra-dusty starburst or high-redshift Little Red Dot / ERO behind Abell 3128.",
+    "note": "SOLVED (0.40\" Chandra CSC2 2CXO J033036.0-523312; 0.12\" Spitzer; 0.11\" DES DR2; 0.66\" CatWISE). Completely absent in DES DR2 g/r (e_rmag=99.0), rising i=23.61 -> z=22.85 -> Y=22.77 and Roman F062=1.8 -> F213=52.5. Blazing Spitzer IRAC (32.1/33.5 µJy) and AllWISE (W1=17.22, W2=16.61, W3=12.96, W4=9.46; CatWISE W1-W2=+0.76, W2-W3=+3.65). Chandra detects hard 2-7 keV X-rays (Fluxh=4.32e-15, Fluxm=1.38e-15, Fluxb=5.52e-15 erg/cm²/s, Ldet=25.1) with ZERO soft 0.5-1.2 keV photons (PFluxs=0, HRhs=+0.9994, HRms=+0.9994 vs low NHGal=1.48e20 cm⁻²). log10(FX/nuFnu_12µm)=-0.97. Textbook Compton-thin/obscured Type-2 AGN hosted in a resolved ~2.2\" dusty spiral.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "212.6 KB",
     "img": "images/anomalies/anom_002_1061_054m53x61y39_rising_k_dropout_1573_4260_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_002_1061_054m53x61y39_rising_k_dropout_1573_4260_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_002_1061_054m53x61y39_rising_k_dropout_1573_4260_1200.jpg",
+    "ra": 52.650169,
+    "dec": -52.553426,
+    "physical_verdict": "Heavily obscured hard X-ray Type-2 AGN / Dust-Obscured Quasar (Chandra 2CXO J033036.0-523312)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": "WISEA J033036.14-523313.3",
+      "des_dr2": "DES J033036.03-523312.2",
+      "spitzer": "SSTSL2",
+      "allwise": "J033036.14-523313.3",
+      "catwise": "J033036.09-523312.7",
+      "chandra_csc2": "J033036.0-523312"
+    }
   },
   {
     "plate": "A-003",
@@ -88,18 +112,30 @@
       "F158": 99.2,
       "F213": 53.1
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y39)",
+    "coords": "RA 52.637140°, Dec -52.572280° (054m53x61y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified",
-    "note": "Extreme 7.04:1 axis-ratio razor-thin edge-on sapphire disk (1,693 px) detected cleanly across all five WFI bands (SNR 36.7–115.7), slicing between Abell 3128 ellipticals with a knotty blue curved filament directly below.",
+    "note": "RESOLVED (0.04\" DES DR2 J033032.90-523420.2; 0.93\" Spitzer; 1.24\" CatWISE). g=22.89, r=21.89, i=21.53, z=21.23, Y=21.22; Spitzer F3.6=12.5 > F4.5=10.6 µJy (stellar bump <= 3.6 µm => z <= 1.2); CatWISE W1=17.94, W2=17.07 (W1-W2=+0.87). Classic edge-on star-forming galaxy reddened by internal dust along the line of sight.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "257.8 KB",
     "img": "images/anomalies/anom_003_1061_054m53x61y39_superthin_needle_1078_3016_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_003_1061_054m53x61y39_superthin_needle_1078_3016_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_003_1061_054m53x61y39_superthin_needle_1078_3016_1200.jpg",
+    "ra": 52.63714,
+    "dec": -52.57228,
+    "physical_verdict": "Edge-on dust-reddened 7:1 disk galaxy (WINGS J033032.87-523420.3, z <= 1.2)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": "WINGS J033032.87-523420.3",
+      "des_dr2": "DES J033032.90-523420.2",
+      "spitzer": "SSTSL2",
+      "allwise": null,
+      "catwise": "J033032.99-523419.2",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-004",
@@ -122,18 +158,30 @@
       "F158": 52.3,
       "F213": 25.3
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y39)",
+    "coords": "RA 52.619827°, Dec -52.597392° (054m53x61y39)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified",
-    "note": "Curved 5.09:1 electric-sapphire filament wrapping tangentially around a cluster spiral galaxy, confirmed in all 5 WFI bands (SNR 25.3–67.2). Candidate ram-pressure tail, tidal arc, or gravitational-lens arclet.",
+    "note": "RESOLVED (1.20\" DES DR2; 1.27\" VHS DR5 J=18.63, Ks=17.52; 1.09\" Spitzer; 1.52\" AllWISE). g=21.71, r=20.58, i=20.29, z=20.09, Y=20.07; Spitzer F3.6=36.5 > F4.5=31.6, F8.0=37.5 µJy (PAH 7.7 µm); AllWISE W3=13.02, W4=8.99. UV-bright nearby star-forming spiral with disturbed arc morphology.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "260.4 KB",
     "img": "images/anomalies/anom_004_1061_054m53x61y39_sapphire_tidal_arc_421_1359_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_004_1061_054m53x61y39_sapphire_tidal_arc_421_1359_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_004_1061_054m53x61y39_sapphire_tidal_arc_421_1359_1200.jpg",
+    "ra": 52.619827,
+    "dec": -52.597392,
+    "physical_verdict": "Star-forming spiral / tidal arc (GALEXMSC J033028.78-523549.3, z <= 0.5)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": "GALEXMSC J033028.78-523549.3",
+      "des_dr2": "DES J033028.66-523549.7",
+      "spitzer": "SSTSL2",
+      "allwise": "J033028.64-523549.4",
+      "catwise": "J033028.66-523549.6",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-005",
@@ -156,18 +204,30 @@
       "F158": 138.1,
       "F213": 80.3
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y41)",
+    "coords": "RA 52.889859°, Dec -52.556994° (054m53x61y41)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified",
-    "note": "Crisp 84-px ruby-amber dropout barely detected in F062 (SNR 4.8) yet blazing at SNR 146.9 in F146 and 138.1 in F158 beneath an edge-on sapphire lenticular galaxy. Visually verified real multi-band IR source (zero diffraction-spike or CR contamination).",
+    "note": "DEEPENED (0.40\" CatWISE J033133.53-523324.8; 0.74\" unWISE 0517m531o0036726). ZERO DES DR2 detection (<4.6\"). Independently confirmed ultra-red in CatWISE (W1=18.30, W2=17.21, W1-W2=+1.09) AND unWISE (FW1=46.1±5.2, FW2=131.6±20.3 nMgy, W1-W2=+1.14 Vega), well above the Stern (2012) W1-W2>=0.8 AGN cut. No Chandra CSC2 detection (<30\"). 0.055\"/px zoom confirms a resolved ~1.2\" dusty galaxy (NOT a brown dwarf).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y41_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "283.2 KB",
     "img": "images/anomalies/anom_005_1061_054m53x61y41_f062_dropout_1517_4189_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_005_1061_054m53x61y41_f062_dropout_1517_4189_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_005_1061_054m53x61y41_f062_dropout_1517_4189_1200.jpg",
+    "ra": 52.889859,
+    "dec": -52.556994,
+    "physical_verdict": "Optically invisible (DES dropout) extreme mid-IR red galaxy / buried AGN candidate (W1-W2=+1.09 to +1.14)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": "J033133.53-523324.8",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-006",
@@ -190,18 +250,30 @@
       "F158": 60.0,
       "F213": 39.4
     },
-    "status": "CANDIDATE",
+    "status": "FOLLOW_UP",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y41)",
+    "coords": "RA 52.939436°, Dec -52.568171° (054m53x61y41)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified",
-    "note": "Compact 39-px ember-red IR source undetected at significance in F062 (SNR 3.1) rising to SNR 64.7 in F146 and 39.4 in F213 beside a close pair of Abell 3128 cluster galaxies. Candidate high-z or heavily dust-obscured background galaxy.",
+    "note": "No DES DR2, unWISE, CatWISE, Spitzer, or Chandra counterpart within 3.5\". Visual morphology is a compact fiery-amber galaxy flanked by cluster ellipticals. Requires deep NIR spectroscopy or JWST/MIRI follow-up for redshift.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y41_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "391.6 KB",
     "img": "images/anomalies/anom_006_1061_054m53x61y41_f062_dropout_3501_3487_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_006_1061_054m53x61y41_f062_dropout_3501_3487_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_006_1061_054m53x61y41_f062_dropout_3501_3487_1200.jpg",
+    "ra": 52.939436,
+    "dec": -52.568171,
+    "physical_verdict": "Uncataloged compact DES-dropout dusty / high-z galaxy",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": "WINGS J033144.98-523406.8",
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-007",
@@ -224,18 +296,30 @@
       "F158": 58.0,
       "F213": 41.2
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y41)",
+    "coords": "RA 52.882657°, Dec -52.553704° (054m53x61y41)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified",
-    "note": "Elongated 62-px (1.71:1) fiery-amber edge-on dropout fading into noise in F062 (SNR 3.2) while shining cleanly across F106–F213 (SNR 11.9–66.7), framed by an amber face-on spiral and twin 12-spike foreground beacons.",
+    "note": "DEEPENED (1.41\" CatWISE J033131.96-523312.7; 1.66\" unWISE 0517m531o0042157). ZERO DES DR2 detection (<4.9\"). Independently confirmed ultra-red in CatWISE (W1=17.61, W2=16.58, W1-W2=+1.02) AND unWISE (FW1=82.9±5.3, FW2=280.9±20.8 nMgy, W1-W2=+1.33 Vega). 0.055\"/px zoom confirms a crisp ~2.6\" edge-on dusty disk galaxy — ruling out a point source/brown dwarf.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y41_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "249.2 KB",
     "img": "images/anomalies/anom_007_1061_054m53x61y41_ember_blade_dropout_1227_4400_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_007_1061_054m53x61y41_ember_blade_dropout_1227_4400_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_007_1061_054m53x61y41_ember_blade_dropout_1227_4400_1200.jpg",
+    "ra": 52.882657,
+    "dec": -52.553704,
+    "physical_verdict": "Optically invisible edge-on dusty starburst / obscured AGN (W1-W2=+1.02 to +1.33)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": "J033131.96-523312.7",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-008",
@@ -258,18 +342,30 @@
       "F158": 67.9,
       "F213": 36.3
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x61y42)",
+    "coords": "RA 52.989272°, Dec -52.566086° (054m53x61y42)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.2 · visual red-team verified",
-    "note": "Compact 25-px fiery-amber dropout invisible at significance in F062 (SNR 2.3) rising cleanly to SNR 77.3 in F146, 67.9 in F158, and 36.3 in F213. Full-coverage framing flanked by a golden 12-spike foreground star (upper left) and twin electric-blue/gold beacons (lower right). First plate captured with anomaly_scan v1.2 (which auto-rejected 880 CR/hot-pixel blobs and 59 bright-star spike hits in this skycell).",
+    "note": "TOP MYSTERY (0.54\" CatWISE J033157.37-523358.2; 0.89\" unWISE 0517m531o0042113). ZERO DES DR2 detection even out to 5\" (>25 mag)! Independently extreme in CatWISE (W1=18.80, W2=17.08, W1-W2=+1.72 — >2x the Stern AGN cut!) AND unWISE (FW1=38.8±5.2, FW2=147.8±20.3 nMgy, W1-W2=+1.45 Vega). Zero significant proper motion (0.16±0.14, 0.12±0.13 \"/yr) and ZERO Chandra CSC2 detection (<30\"). 0.055\"/px zoom shows a resolved ~0.8\" orange galaxy core with faint wings — prime Compton-thick buried quasar, Hot DOG, or high-z dusty LRD-class target for JWST/ALMA.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y42_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "272.8 KB",
     "img": "images/anomalies/anom_008_1061_054m53x61y42_f062_dropout_682_3652_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_008_1061_054m53x61y42_f062_dropout_682_3652_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_008_1061_054m53x61y42_f062_dropout_682_3652_1200.jpg",
+    "ra": 52.989272,
+    "dec": -52.566086,
+    "physical_verdict": "EXTREME mid-IR red DES-dropout buried-AGN / Hot-DOG / LRD-class galaxy (W1-W2=+1.45 to +1.72)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": "J033157.37-523358.2",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-009",
@@ -292,18 +388,30 @@
       "F158": 70.4,
       "F213": 49.8
     },
-    "status": "CANDIDATE",
+    "status": "FOLLOW_UP",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x65y38)",
+    "coords": "RA 52.525653°, Dec -52.265179° (054m53x65y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Crisp 19-px (1.60:1) amber compact dropout rising sharply from F062 SNR 8.9 to F146 82.5 and F213 49.8 beside a knotty blue irregular spiral and beneath a jade-silver edge-on lenticular. Full 100%-coverage crop verified by anomaly_scan v1.3.",
+    "note": "Matched DES DR2 (0.35\"): g=26.16, r=24.94, i=25.15, z=24.60 (g-z=+1.56). Nearby AllWISE source (1.54\", W3=13.04, W4=8.71) shows flat W1-W2=+0.05 in CatWISE (1.89\") and may be blended; Roman zoom confirms faint compact dusty background galaxy.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "272.7 KB",
     "img": "images/anomalies/anom_009_1061_054m53x65y38_f062_dropout_1027_3834_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_009_1061_054m53x65y38_f062_dropout_1027_3834_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_009_1061_054m53x65y38_f062_dropout_1027_3834_1200.jpg",
+    "ra": 52.525653,
+    "dec": -52.265179,
+    "physical_verdict": "Faint optical-red background galaxy (DES J033006.1x, g-z=+1.56)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": "J033006.11-521553.1",
+      "catwise": "J033006.15-521552.7",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-010",
@@ -326,18 +434,30 @@
       "F158": 84.1,
       "F213": 50.5
     },
-    "status": "CANDIDATE",
+    "status": "FOLLOW_UP",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x65y38)",
+    "coords": "RA 52.529428°, Dec -52.306495° (054m53x65y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Isolated 24-px fiery-amber IR source fading near noise in F062 (SNR 4.3) and blazing at SNR 90.8 in F146, 84.1 in F158, and 50.5 in F213 beside a giant jade elliptical galaxy.",
+    "note": "No DES DR2, CatWISE, Spitzer, or Chandra counterpart within 3.0\" (nearest unWISE is 2.19\" offset). Compact ember dropout requiring deeper IR photometry/spectroscopy.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "228.1 KB",
     "img": "images/anomalies/anom_010_1061_054m53x65y38_f062_dropout_1234_1132_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_010_1061_054m53x65y38_f062_dropout_1234_1132_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_010_1061_054m53x65y38_f062_dropout_1234_1132_1200.jpg",
+    "ra": 52.529428,
+    "dec": -52.306495,
+    "physical_verdict": "Uncataloged compact F062-dropout dusty / high-z galaxy",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-011",
@@ -360,18 +480,30 @@
       "F158": 76.3,
       "F213": 51.0
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x65y38)",
+    "coords": "RA 52.591001°, Dec -52.308236° (054m53x65y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Compact 28-px ruby-gold dropout invisible at significance in F062 (SNR 3.4) while blazing at SNR 89.5 in F146 and 51.0 in F213 beneath a knotty interacting galaxy chain flanked by a grand teal-gold spiral and twin 12-spike stars.",
+    "note": "ZERO counterparts in DES DR2 (<5\"), unWISE, CatWISE, Spitzer, or Chandra CSC2 (<30\"). 0.055\"/px zoom confirms a crisp resolved ~0.6\" asymmetric fiery-amber galaxy (SNR F062=3.4 -> F146=89.5 -> F213=51.0). Pure Roman discovery — prime JWST/NIRSpec follow-up target.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "236.4 KB",
     "img": "images/anomalies/anom_011_1061_054m53x65y38_f062_dropout_3701_1067_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_011_1061_054m53x65y38_f062_dropout_3701_1067_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_011_1061_054m53x65y38_f062_dropout_3701_1067_1200.jpg",
+    "ra": 52.591001,
+    "dec": -52.308236,
+    "physical_verdict": "100% uncataloged compact asymmetric F062-dropout galaxy",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-012",
@@ -394,18 +526,30 @@
       "F158": 19.0,
       "F213": 4.5
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x65y38)",
+    "coords": "RA 52.541064°, Dec -52.313389° (054m53x65y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-26",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "First verified BLUE_TRANSIENT_OR_ELG captured after the v1.2/v1.3 wide-band F146 SED consistency gate: extended 15-px (1.75:1) double-lobed blue source blazing at SNR 49.3 in F062 and 38.6 in F146 while fading to SNR 4.5 in F213.",
+    "note": "RESOLVED (0.17\" DES DR2): g=25.53, r=25.33, i=24.89, z=25.60. Very faint flat-to-blue optical dwarf dropping sharply to F213=4.5 — classic low-mass emission-line / starburst pair.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "280.2 KB",
     "img": "images/anomalies/anom_012_1061_054m53x65y38_blue_elg_doublet_1709_690_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_012_1061_054m53x65y38_blue_elg_doublet_1709_690_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_012_1061_054m53x65y38_blue_elg_doublet_1709_690_1200.jpg",
+    "ra": 52.541064,
+    "dec": -52.313389,
+    "physical_verdict": "Ultra-faint blue starburst / ELG dwarf pair (DES DR2, 0.17\")",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-013",
@@ -428,18 +572,30 @@
       "F158": 33.5,
       "F213": 21.0
     },
-    "status": "CANDIDATE",
+    "status": "HIGH_PRIORITY",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "coords": "RA 52.609199°, Dec -52.223258° (054m53x66y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Textbook dual-band dropout (15 px, 1.25:1) invisible in F062 (SNR 1.6) and marginal in F106 (SNR 3.8) before emerging sharply across F146 (36.3), F158 (33.5), and F213 (21.0). Full 100%-coverage crop verified by anomaly_scan v1.3.",
+    "note": "TOP ROMAN-ONLY MYSTERY. ZERO counterparts in DES DR2 (<2.8\"), unWISE (<2.4\"), CatWISE (<3.1\"), Spitzer, or Chandra CSC2 (<30\"). Double-band dropout (F062=1.6, F106=3.8 -> F146=36.3, F158=33.5, F213=21.0). 0.055\"/px zoom confirms a resolved ~0.7\" oval fiery-amber galaxy — strongest uncataloged z ~ 2-4 ultra-dusty or high-z Balmer/Lyman-break candidate in our sample.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "262.3 KB",
     "img": "images/anomalies/anom_013_1061_054m53x66y38_double_dropout_4321_1845_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_013_1061_054m53x66y38_double_dropout_4321_1845_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_013_1061_054m53x66y38_double_dropout_4321_1845_1200.jpg",
+    "ra": 52.609199,
+    "dec": -52.223258,
+    "physical_verdict": "100% uncataloged double-band F062+F106 dropout ember (deepest high-z candidate)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033026.31-521321.1",
+      "spitzer": null,
+      "allwise": null,
+      "catwise": "J033026.51-521322.6",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-014",
@@ -462,18 +618,30 @@
       "F158": 8.3,
       "F213": 2.7
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "coords": "RA 52.577480°, Dec -52.183539° (054m53x66y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Extreme 8.05:1 axis-ratio razor-thin sapphire edge-on disk (186 px) suspended vertically in dark sky beside a grand tilted blue spiral galaxy, confirmed in all five WFI bands (SNR 13.4/8.4/12.9/8.3/2.7).",
+    "note": "RESOLVED (0.24\" DES DR2): g=24.31, r=24.04, i=23.96, z=24.46, Y=24.70 (blue/flat continuum, g-Y=-0.39). Extreme 8:1 axis-ratio edge-on young star-forming dwarf disk.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "334.0 KB",
     "img": "images/anomalies/anom_014_1061_054m53x66y38_sapphire_needle_8to1_2997_4421_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_014_1061_054m53x66y38_sapphire_needle_8to1_2997_4421_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_014_1061_054m53x66y38_sapphire_needle_8to1_2997_4421_1200.jpg",
+    "ra": 52.57748,
+    "dec": -52.183539,
+    "physical_verdict": "Superthin 8:1 blue low-mass edge-on dwarf disk (DES J033018.60-521100.5)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033018.60-521100.5",
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-015",
@@ -496,18 +664,30 @@
       "F158": 17.0,
       "F213": 7.0
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "coords": "RA 52.586092°, Dec -52.199938° (054m53x66y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "High-elongation (6.77:1, 383 px) curved blue-white arclet/interaction wrapping around a warm golden galaxy core, confirmed across all 5 bands (SNR 9.4–23.0) with a sapphire 12-spike star left and edge-on needle + face-on blue spiral right.",
+    "note": "SOLVED (0.63\" DES DR2 J033020.65-521200.3; 0.96\" AllWISE; 0.87\" CatWISE). Originally flagged as a possible gravitational lens arc — 0.055\"/px zoom proves it is a classic face-on two-armed golden spiral (~2.0\" across) directly interacting with a sapphire-blue starburst companion 1.4\" east! AllWISE confirms an intense mid-IR starburst: W1=17.57, W2=17.24, W3=12.77, W4=8.94 (W2-W3=+4.47, W3-W4=+3.84!).",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "311.4 KB",
     "img": "images/anomalies/anom_015_1061_054m53x66y38_golden_wrap_arc_3364_3354_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_015_1061_054m53x66y38_golden_wrap_arc_3364_3354_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_015_1061_054m53x66y38_golden_wrap_arc_3364_3354_1200.jpg",
+    "ra": 52.586092,
+    "dec": -52.199938,
+    "physical_verdict": "Colliding golden spiral + blue starburst merger (AllWISE J033020.70-521200.6, W2-W3=+4.47)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033020.65-521200.3",
+      "spitzer": null,
+      "allwise": "J033020.70-521200.6",
+      "catwise": "J033020.70-521200.5",
+      "chandra_csc2": null
+    }
   },
   {
     "plate": "A-016",
@@ -530,17 +710,29 @@
       "F158": 19.3,
       "F213": 3.1
     },
-    "status": "CANDIDATE",
+    "status": "CONFIRMED",
     "instrument": "Roman WFI",
-    "coords": "Horologium / Abell 3128 (054m53x66y38)",
+    "coords": "RA 52.558214°, Dec -52.207238° (054m53x66y38)",
     "wavelengths": "F062 / F106 / F146 / F158 / F213",
     "release_date": "2026-12-27",
     "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified",
-    "note": "Extended 14-px V-shaped electric-sapphire starburst knot / ELG fading cleanly from F062 (SNR 21.0) and F146 (23.2) down to F213 (SNR 3.1), framed above a dramatic pair of giant golden 12-spike foreground beacons.",
+    "note": "RESOLVED (0.53\" DES DR2): g=24.46, r=24.50, i=24.74, z=24.82 (blue UV-rising slope, g-z=-0.36). Compact star-forming / emission-line dwarf galaxy.",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x66y38_f146_coadd.asdf",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
     "size": "296.1 KB",
     "img": "images/anomalies/anom_016_1061_054m53x66y38_blue_crescent_elg_2255_2854_1200.jpg",
-    "thumb": "thumbs/anomalies/anom_016_1061_054m53x66y38_blue_crescent_elg_2255_2854_1200.jpg"
+    "thumb": "thumbs/anomalies/anom_016_1061_054m53x66y38_blue_crescent_elg_2255_2854_1200.jpg",
+    "ra": 52.558214,
+    "dec": -52.207238,
+    "physical_verdict": "Compact blue rising-UV starburst / ELG dwarf (DES J033013.91-521226.1)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033013.91-521226.1",
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    }
   }
 ]

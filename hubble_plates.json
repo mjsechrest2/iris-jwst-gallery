@@ -2068,5 +2068,23 @@
     "note": "Ultra-deep WFC3/IR narrowband portrait of Herbig-Haro 111 in Orion (observed 2019-03-28). Razor-straight supersonic [Fe II] plasma jets glow electric sapphire-cyan as they erupt in opposite directions from a golden edge-on protostellar cavity buried inside a warm dusty molecular cloud; 100.00% valid 640×640 crop cleanly excluding all detector border wedges and WFC3/IR blobs.",
     "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 15178)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15178_04_wfc3_ir_f164n_idgz04_drz.fits"
+  },
+  {
+    "plate": "H-116",
+    "slug": "hubble_116_hh46",
+    "name": "HH 46/47 (Helical [Fe II] Protostellar Whip)",
+    "category": "Herbig-Haro Protostellar Jet",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-15178",
+    "constellation": "Vela",
+    "distance": "~1,470 ly",
+    "wavelengths": "F126N ([Fe II] 1.26 μm) · F164N ([Fe II] 1.64 μm) · F167N (1.67 μm)",
+    "exposure": "5,876 s total (1959 / 1959 / 1959 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_116_hh46.jpg?v=20261227ha116",
+    "thumb": "thumbs/hubble/hubble_116_hh46.jpg?v=20261227ha116",
+    "note": "Ultra-deep WFC3/IR narrowband portrait of Herbig-Haro 46/47 in Vela (observed 2019-03-29). A luminous pearlescent-gold parabolic reflection cavity erupts from a dark Bok globule, trailing a twisting electric-turquoise [Fe II] helical plasma whip while an emerald-cyan counter-jet punches out the opposite throat; 100.00% valid 620×620 crop in pure velvet obsidian sky with zero blobs, wedges, spikes, or trails.",
+    "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 15178)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15178_02_wfc3_ir_f164n_idgz02_drz.fits"
   }
 ]

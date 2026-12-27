@@ -2122,5 +2122,23 @@
     "note": "Deep ACS/WFC narrowband-anchored close-up of the brightest oxygen-rich supernova remnant in the Large Magellanic Cloud, N132D (observed 2004-01-22). A shattered blood-ruby F658N Hα horseshoe shock arch and lacy crimson ejecta knots slice through a crisp diamond-dust LMC starfield over faint sapphire wisps; 100.00% valid 1600×1600 crop in pure velvet obsidian sky with zero chip gaps, wedges, or trails.",
     "credit": "NASA / ESA / STScI · ACS/WFC DRC (PID 12001)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12001_01_acs_wfc_f658n_j8r801_drc.fits"
+  },
+  {
+    "plate": "H-119",
+    "slug": "hubble_119_ngc346",
+    "name": "NGC 346 (Crimson Starburst Dome)",
+    "category": "Giant H II Starburst Region",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-10248",
+    "constellation": "Tucana (SMC)",
+    "distance": "~200,000 ly",
+    "wavelengths": "F555W (V) · F814W (I) · F658N (Hα+[N II])",
+    "exposure": "2,302 s total (380 / 380 / 1542 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_119_ngc346.jpg?v=20261227ha119",
+    "thumb": "thumbs/hubble/hubble_119_ngc346.jpg?v=20261227ha119",
+    "note": "Deep ACS/WFC portrait of the giant starburst nursery NGC 346 inside the Small Magellanic Cloud (observed 2004-07-15). A velvet blood-crimson F658N Hα shock dome and ink-dark dust lanes arch above a dense diamond-white cluster of massive newborn OB stars; 99.997% valid 1680×1680 single-chip crop cleanly clear of the central ACS chip gap and border wedges.",
+    "credit": "NASA / ESA / STScI · ACS/WFC DRC (PID 10248)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_10248_a3_acs_wfc_f658n_j92fa3_drc.fits"
   }
 ]

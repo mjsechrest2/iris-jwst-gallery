@@ -2104,5 +2104,23 @@
     "note": "Ultra-deep WFC3/IR narrowband portrait of Herbig-Haro 34 in Orion (observed 2019-01-31), completing the GO-15178 [Fe II] protostellar jet trilogy alongside HH 111 and HH 46/47. A beaded chain of electric-turquoise supersonic plasma bullets erupts from a golden-white protostellar star through a pearlescent reflection arc toward a ghostly bow-shock cap; 100.00% valid 560×560 crop in pure velvet obsidian sky with zero blobs, wedges, or trails.",
     "credit": "NASA / ESA / STScI · WFC3/IR DRZ (PID 15178)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15178_01_wfc3_ir_f164n_idgz01_drz.fits"
+  },
+  {
+    "plate": "H-118",
+    "slug": "hubble_118_n132d",
+    "name": "N132D (Crimson Horseshoe Supernova Remnant)",
+    "category": "Oxygen-Rich Supernova Remnant",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-12001",
+    "constellation": "Dorado (LMC)",
+    "distance": "~163,000 ly",
+    "wavelengths": "F475W (g) · F550M (y) · F658N (Hα+[N II])",
+    "exposure": "4,760 s total (1520 / 1800 / 1440 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_118_n132d.jpg?v=20261227ha118",
+    "thumb": "thumbs/hubble/hubble_118_n132d.jpg?v=20261227ha118",
+    "note": "Deep ACS/WFC narrowband-anchored close-up of the brightest oxygen-rich supernova remnant in the Large Magellanic Cloud, N132D (observed 2004-01-22). A shattered blood-ruby F658N Hα horseshoe shock arch and lacy crimson ejecta knots slice through a crisp diamond-dust LMC starfield over faint sapphire wisps; 100.00% valid 1600×1600 crop in pure velvet obsidian sky with zero chip gaps, wedges, or trails.",
+    "credit": "NASA / ESA / STScI · ACS/WFC DRC (PID 12001)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12001_01_acs_wfc_f658n_j8r801_drc.fits"
   }
 ]

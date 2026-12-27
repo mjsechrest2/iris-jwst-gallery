@@ -14827,5 +14827,43 @@
     "instrument": "NIRCam (LW)",
     "exposure": "13,743s total (F277W 7,731s / F356W 6,013s)",
     "is_coord_only": false
+  },
+  {
+    "plate": 791,
+    "label": "Plate 791",
+    "name": "Jupiter — Polar Aurorae & Great Red Spot (PID 1373 · Simultaneous)",
+    "constellation": "Pisces (ecliptic, Jul 2022)",
+    "distance": "~660 million km (~4.4 AU)",
+    "category": "Solar System",
+    "pid": "1373",
+    "filters": "F212N / F335M",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_791.jpg",
+    "thumb": "thumbs/plate_791.jpg",
+    "size": "1400×1400",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "322s total (F212N 161s / F335M 161s · simultaneous Δt=0.06s)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 792,
+    "label": "Plate 792",
+    "name": "Neptune — Ghostly Rings & Polar Vortex (PID 2739 · 3-Band)",
+    "constellation": "Aquarius (ecliptic, Jul 2022)",
+    "distance": "~4.4 billion km (~29.4 AU)",
+    "category": "Solar System",
+    "pid": "2739",
+    "filters": "F140M / F210M / F300M",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_792.jpg",
+    "thumb": "thumbs/plate_792.jpg",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "5,476s total (F140M 1,825s / F210M 1,825s / F300M 1,825s)",
+    "is_coord_only": false
   }
 ]

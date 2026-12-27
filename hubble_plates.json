@@ -1996,5 +1996,23 @@
     "note": "Deep narrowband-anchored WFC3/UVIS portrait of the giant starburst nursery NGC 3603 in Carina (observed 2009-08-27). Towering ruby-crimson F656N Hα gas walls and shock pillars carve a cavern around one of the Milky Way's densest young super-star clusters, complete with an isolated crimson Bok globule suspended beneath the core; 99.997% valid 3000×3000 crop with zero chip gaps or border wedges.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 11360)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11360_a1_wfc3_uvis_f656n_ib6wa1_drc.fits"
+  },
+  {
+    "plate": "H-112",
+    "slug": "hubble_112_n103b",
+    "name": "N103B (Type Ia Supernova Remnant)",
+    "category": "Supernova Remnant",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-14359",
+    "constellation": "Dorado (LMC)",
+    "distance": "~163,000 ly",
+    "wavelengths": "F502N ([O III]) · F657N (Hα+[N II]) · F673N ([S II])",
+    "exposure": "7,012 s total (2,051 / 2,979 / 1,982 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_112_n103b.jpg?v=20261226ha112",
+    "thumb": "thumbs/hubble/hubble_112_n103b.jpg?v=20261226ha112",
+    "note": "Ultra-deep WFC3/UVIS 3-band narrowband portrait of the young Type Ia supernova remnant N103B in the Large Magellanic Cloud (observed 2017-01-03). Fiery crimson Hα bow shocks, molten amber-gold [S II] dense knots, and sapphire-white [O III] highlights trace an asymmetric blast shell expanding into dense circumstellar material; 100.00% valid 1100×1100 crop in velvet obsidian sky with zero chip gaps, border wedges, or trails.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14359)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14359_01_wfc3_uvis_f657n_id2101_drc.fits"
   }
 ]

@@ -734,5 +734,143 @@
       "catwise": null,
       "chandra_csc2": null
     }
+  },
+  {
+    "plate": "A-017",
+    "slug": "a-017-pid1061-054m53x63y38-blue_transient_or_elg",
+    "name": "Abell 3128 Extreme 3-Mag r−Y Drop Sapphire Starburst / ELG (DES J033025.62-522623.4)",
+    "category": "Blue Transient / ELG",
+    "anomaly_class": "BLUE_TRANSIENT_OR_ELG",
+    "anomaly_score": 31.21,
+    "area_px": 13,
+    "elongation": 1.0,
+    "skycell": "054m53x63y38",
+    "skycell_xy": [
+      4502,
+      2059
+    ],
+    "ra": 52.606807,
+    "dec": -52.439903,
+    "snr_5band": {
+      "F062": 27.2,
+      "F106": 13.7,
+      "F146": 19.0,
+      "F158": 14.7,
+      "F213": 5.2
+    },
+    "status": "HIGH_PRIORITY",
+    "physical_verdict": "Extreme emission-line / starburst dwarf candidate with 3-magnitude r-to-Y cliff drop (r-Y=-2.97)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033025.62-522623.4",
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    },
+    "instrument": "Roman WFI",
+    "coords": "RA 52.606807°, Dec -52.439903° (054m53x63y38)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-27",
+    "exposure": "5-band L3 coadd (2,396s F146) · PID 1061 · anomaly_scan v1.3 · GWCS + 11-catalog verified",
+    "note": "DEEPENED (0.20\" DES DR2 J033025.62-522623.4). DES photometry shows an extraordinary steep red-side drop: g=24.53, r=23.95, i=24.43, z=25.99, Y=26.92 (r-z=-2.04, r-Y=-2.97!), mirrored in Roman WFI (F062=27.2 -> F213=5.2). 0.055\"/px zoom reveals an elongated clumpy sapphire starburst galaxy — prime extreme [O III]/H-alpha emitter (Green Pea / ELG analog) or blue transient candidate. No Spitzer/WISE/Chandra match.",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y38_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "275.2 KB",
+    "img": "images/anomalies/anom_017_1061_054m53x63y38_blue_elg_3mag_drop_4502_2059_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_017_1061_054m53x63y38_blue_elg_3mag_drop_4502_2059_1200.jpg"
+  },
+  {
+    "plate": "A-018",
+    "slug": "a-018-pid1061-054m53x63y38-blue_transient_or_elg",
+    "name": "Abell 3128 Electric-Sapphire Tadpole Starburst Knot (DES J033010.54-522755.5)",
+    "category": "Blue Transient / ELG",
+    "anomaly_class": "BLUE_TRANSIENT_OR_ELG",
+    "anomaly_score": 29.39,
+    "area_px": 15,
+    "elongation": 1.75,
+    "skycell": "054m53x63y38",
+    "skycell_xy": [
+      2033,
+      336
+    ],
+    "ra": 52.544083,
+    "dec": -52.465468,
+    "snr_5band": {
+      "F062": 41.9,
+      "F106": 20.4,
+      "F146": 25.1,
+      "F158": 15.9,
+      "F213": 5.9
+    },
+    "status": "CONFIRMED",
+    "physical_verdict": "Compact head-tail blue starburst / ELG dwarf (F062 41.9 -> F213 5.9)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": "DES J033010.54-522755.5",
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    },
+    "instrument": "Roman WFI",
+    "coords": "RA 52.544083°, Dec -52.465468° (054m53x63y38)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-27",
+    "exposure": "5-band L3 coadd (2,396s F146) · PID 1061 · anomaly_scan v1.3 · GWCS + 11-catalog verified",
+    "note": "RESOLVED (0.33\" DES DR2 J033010.54-522755.5). g=25.42, r=24.22, i=24.05, z=24.48, Y=23.83; Roman SNR drops strongly from F062=41.9 to F213=5.9. 0.055\"/px zoom reveals a bright electric-blue tadpole/head-tail starburst knot ~2\" south of a spiral galaxy. Faint diffraction spike from an off-field star crosses the distant upper-left edge of the wide cutout, well clear of the target.",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y38_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "294.4 KB",
+    "img": "images/anomalies/anom_018_1061_054m53x63y38_blue_tadpole_elg_2033_336_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_018_1061_054m53x63y38_blue_tadpole_elg_2033_336_1200.jpg"
+  },
+  {
+    "plate": "A-019",
+    "slug": "a-019-pid1061-054m53x63y38-blue_transient_or_elg",
+    "name": "Abell 3128 Uncataloged Compact Sapphire ELG / Starburst (Zero Catalog Hits)",
+    "category": "Blue Transient / ELG",
+    "anomaly_class": "BLUE_TRANSIENT_OR_ELG",
+    "anomaly_score": 24.04,
+    "area_px": 12,
+    "elongation": 1.5,
+    "skycell": "054m53x63y38",
+    "skycell_xy": [
+      2861,
+      4436
+    ],
+    "ra": 52.566899,
+    "dec": -52.403119,
+    "snr_5band": {
+      "F062": 22.7,
+      "F106": 9.6,
+      "F146": 12.5,
+      "F158": 7.7,
+      "F213": 2.3
+    },
+    "status": "HIGH_PRIORITY",
+    "physical_verdict": "100% uncataloged compact blue ELG / starburst candidate (Roman-only detection)",
+    "investigation_date": "2026-12-27",
+    "counterparts": {
+      "ned": null,
+      "des_dr2": null,
+      "spitzer": null,
+      "allwise": null,
+      "catwise": null,
+      "chandra_csc2": null
+    },
+    "instrument": "Roman WFI",
+    "coords": "RA 52.566899°, Dec -52.403119° (054m53x63y38)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-27",
+    "exposure": "5-band L3 coadd (2,396s F146) · PID 1061 · anomaly_scan v1.3 · GWCS + 11-catalog verified",
+    "note": "PURE ROMAN DISCOVERY. ZERO counterparts within 3\" in ALL 11 queried catalogs (DES DR2 nearest 3.27\", VHS, Spitzer, AllWISE, CatWISE, unWISE, Chandra CSC2, 4XMM, SUMSS, Gaia DR3, NED). F062=22.7 -> F106=9.6 -> F146=12.5 -> F158=7.7 -> F213=2.3. Spotless 1200px field with golden spiral, pearl elliptical, and merging companion.",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x63y38_f146_coadd.asdf",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies",
+    "size": "293.2 KB",
+    "img": "images/anomalies/anom_019_1061_054m53x63y38_uncat_blue_elg_2861_4436_1200.jpg",
+    "thumb": "thumbs/anomalies/anom_019_1061_054m53x63y38_uncat_blue_elg_2861_4436_1200.jpg"
   }
 ]

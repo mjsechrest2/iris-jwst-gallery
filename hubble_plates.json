@@ -2014,5 +2014,23 @@
     "note": "Ultra-deep WFC3/UVIS 3-band narrowband portrait of the young Type Ia supernova remnant N103B in the Large Magellanic Cloud (observed 2017-01-03). Fiery crimson Hα bow shocks, molten amber-gold [S II] dense knots, and sapphire-white [O III] highlights trace an asymmetric blast shell expanding into dense circumstellar material; 100.00% valid 1100×1100 crop in velvet obsidian sky with zero chip gaps, border wedges, or trails.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14359)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14359_01_wfc3_uvis_f657n_id2101_drc.fits"
+  },
+  {
+    "plate": "H-113",
+    "slug": "hubble_113_stingray",
+    "name": "Hen 3-1357 (Stingray Nebula)",
+    "category": "Young Planetary Nebula",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-14126",
+    "constellation": "Ara",
+    "distance": "~18,000 ly",
+    "wavelengths": "F502N ([O III]) · F656N (Hα) · F658N ([N II])",
+    "exposure": "1,642 s total (660 / 382 / 600 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_113_stingray.jpg?v=20261226ha113",
+    "thumb": "thumbs/hubble/hubble_113_stingray.jpg?v=20261226ha113",
+    "note": "Rare WFC3/UVIS 3-band narrowband HDR portrait of Hen 3-1357 — the Stingray Nebula, the youngest known planetary nebula and famously caught fading rapidly in real time (observed 2016-01-22). A luminous aquamarine [O III] inner ring encircles the crisp central white-hot progenitor star, cradled inside translucent emerald Hα lobes and copper-amber [N II] bipolar wings; 100.00% valid 220×220 core crop in pure velvet obsidian sky with zero artifacts.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 14126)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14126_01_wfc3_uvis_f502n_icxh01_drc.fits"
   }
 ]

@@ -35224,5 +35224,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1059_160m57x26y51_crimson_ruby_sapphire_gemfield_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_160m57x26y51_crimson_ruby_sapphire_gemfield_1200.jpg"
+  },
+  {
+    "plate": "R-1855",
+    "slug": "087m06x60y26_j11",
+    "name": "Orion East Twin Galaxy Pair & Rainbow 12-Spike Beacon",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Neighbor Tile 087m06)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "First spotless discovery from neighboring PID 1083 tile 087m06 (cell 087m06x60y26): a luminous elliptical and edge-on lenticular galaxy pair aligned directly above a sapphire-white star and a razor-sharp rainbow 12-spike foreground beacon on velvet obsidian skies. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (80 KB)",
+    "img": "roman/images/087m06x60y26_j11_hero.jpg",
+    "thumb": "roman/images/087m06x60y26_j11_thumb.jpg"
+  },
+  {
+    "plate": "R-1856",
+    "slug": "087m06x59y27_j11",
+    "name": "Orion East Golden Elliptical & Rainbow 12-Spike Sentinel",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Neighbor Tile 087m06)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Spotless obsidian deep field from PID 1083 tile 087m06 (cell 087m06x59y27, shifted rescue crop), pairing a glowing golden elliptical galaxy and miniature edge-on companion with a brilliant rainbow 12-spike sentinel star and distant amber background knots. Native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (49 KB)",
+    "img": "roman/images/087m06x59y27_j11_hero.jpg",
+    "thumb": "roman/images/087m06x59y27_j11_thumb.jpg"
   }
 ]

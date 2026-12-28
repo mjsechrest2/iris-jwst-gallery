@@ -2536,5 +2536,41 @@
     "note": "Spotless 3-band pixel-registered HST HAP skycell p2443x16y19 close-up of the colliding edge-on galaxy pair NGC 6670 (1700×1700→1200×1200 crop; noisy 400s F673N excluded so the sky remains velvety obsidian with zero edge wedges). Amber dust lanes twist through both swept spiral disks toward a blazing sapphire-white starburst tip.",
     "credit": "NASA / ESA / STScI · MAST ACS/WFC + WFC3/UVIS HAP (GO-10592/13007)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2210592%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-142",
+    "slug": "hubble_am0702_601_spiral",
+    "name": "AM 0702-601",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-10592",
+    "constellation": "Carina",
+    "distance": "~400 Mly",
+    "wavelengths": "F435W / F814W",
+    "exposure": "2,000 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_am0702_601_spiral.jpg?v=20261228h6",
+    "thumb": "thumbs/hubble/hubble_am0702_601_spiral.jpg?v=20261228h6",
+    "note": "Primary spiral galaxy of the interacting AM 0702-601 luminous infrared pair. High-resolution ACS/WFC imaging resolves tightly wound amber-gold inner spiral arms and starburst knots encased inside a sapphire-blue outer halo crowned by a crisp foreground diffraction star.",
+    "credit": "NASA/ESA/STScI · MAST Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22105.8694%20-60.2790%22%7D"
+  },
+  {
+    "plate": "H-143",
+    "slug": "hubble_eso069_ig006_tidal",
+    "name": "ESO 069-IG006",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-10592",
+    "constellation": "Triangulum Australe",
+    "distance": "~600 Mly",
+    "wavelengths": "F435W / F814W",
+    "exposure": "2,000 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_eso069_ig006_tidal.jpg?v=20261228h6",
+    "thumb": "thumbs/hubble/hubble_eso069_ig006_tidal.jpg?v=20261228h6",
+    "note": "Dramatic tidal-plume merger system exhibiting a towering curved streamer arching northward and a luminous gravitational bridge linking toward its companion galaxy to the lower right. Native unrotated ACS/WFC frames resolve fine star-forming dust lanes and jewel-like foreground stars.",
+    "credit": "NASA/ESA/STScI · MAST Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22249.5498%20-68.4356%22%7D"
   }
 ]

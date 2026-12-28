@@ -35661,5 +35661,43 @@
     "size": "1200×1200",
     "img": "images/roman/orion-083m06x30y60-hero1.jpg",
     "thumb": "thumbs/roman/orion-083m06x30y60-hero1.jpg"
+  },
+  {
+    "plate": "R-1878",
+    "slug": "orion-083m06x32y51-full",
+    "name": "Orion Sapphire & Golden Prism 12-Spike Supergiants with Galaxy Field",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "4.0′ × 4.0′",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (Orion Cloud) + background galaxies",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd",
+    "note": "Trimmed 4400×4400 interior of Orion PID 1083 skycell 083m06x32y51 featuring an electric sapphire 12-spike supergiant (lower left), a golden-white prism supergiant (upper right), and dozens of resolved golden background spirals and edge-on galaxies. Mastered with strict enclosed-core healing (lum > 0.68, area <= 220).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1600×1600",
+    "img": "images/roman/orion-083m06x32y51-full.jpg",
+    "thumb": "thumbs/roman/orion-083m06x32y51-full.jpg"
+  },
+  {
+    "plate": "R-1879",
+    "slug": "orion-083m06x32y51-hero1",
+    "name": "Electric Sapphire 12-Spike Supergiant & Resolved Face-On Spiral",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "2.3′ × 2.3′",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (Orion Cloud) + background galaxies",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd",
+    "note": "High-detail crop of Orion PID 1083 skycell 083m06x32y51 centering an electric sapphire 12-spike supergiant flanked by golden diffraction beacons and a crisp resolved face-on spiral galaxy to the right alongside multiple background edge-on systems.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/orion-083m06x32y51-hero1.jpg",
+    "thumb": "thumbs/roman/orion-083m06x32y51-hero1.jpg"
   }
 ]

@@ -32127,5 +32127,53 @@
     "size": "1600×1600",
     "img": "images/roman/roman_asdf_1059_160m57x52y37_full_1600.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_160m57x52y37_full_1600.jpg"
+  },
+  {
+    "plate": "R-1692",
+    "title": "Orion Sapphire-Bronze Rift & Jade Knot",
+    "target": "Orion Nebula (M42) · 083m06x40y52",
+    "category": "Nebulae",
+    "instrument": "Roman WFI",
+    "wavelengths": "F062 / F106 / F158",
+    "program": "PID 1083",
+    "size": "1200×1200",
+    "hero": "images/roman/r-1692_hero.jpg",
+    "thumb": "images/roman/r-1692_thumb.jpg",
+    "description": "Diagonal cobalt-sapphire and warm bronze dust rift in the Orion Nebula anchored by a razor-sharp golden 12-spike star, scattered amber young stellar objects, and a delicate jade-green emission knot.",
+    "source": "STScI Roman L3 Coadd (083m06x40y52)",
+    "peak_sigma": 1301.3,
+    "notes": "Orion Wave 3 · F062/F106/F158 obsidian HDR · spotless full-res QC"
+  },
+  {
+    "plate": "R-1693",
+    "title": "Orion Gold-Ruby Twin Beacons & Spiral Ghosts",
+    "target": "Orion Nebula (M42) · 083m06x43y55",
+    "category": "Nebulae",
+    "instrument": "Roman WFI",
+    "wavelengths": "F062 / F106 / F158",
+    "program": "PID 1083",
+    "size": "1200×1200",
+    "hero": "images/roman/r-1693_hero.jpg",
+    "thumb": "images/roman/r-1693_thumb.jpg",
+    "description": "Twin razor-sharp golden and ruby-amber 12-spike stars above a jade-teal Orion ionization veil, revealing two crimson-amber background spiral galaxies shining straight through the translucent dust.",
+    "source": "STScI Roman L3 Coadd (083m06x43y55)",
+    "peak_sigma": 3792.8,
+    "notes": "Orion Wave 3 · F062/F106/F158 obsidian HDR · spotless full-res QC"
+  },
+  {
+    "plate": "R-1694",
+    "title": "Orion Twin Golden Beacons in Copper-Midnight Veil",
+    "target": "Orion Nebula (M42) · 083m06x42y57",
+    "category": "Nebulae",
+    "instrument": "Roman WFI",
+    "wavelengths": "F062 / F106 / F158",
+    "program": "PID 1083",
+    "size": "1200×1200",
+    "hero": "images/roman/r-1694_hero.jpg",
+    "thumb": "images/roman/r-1694_thumb.jpg",
+    "description": "Two matched golden 12-spike beacons suspended along a diagonal boundary between deep obsidian sky and smoky copper-rose and midnight-teal Orion dust veils dotted with amber protostars.",
+    "source": "STScI Roman L3 Coadd (083m06x42y57)",
+    "peak_sigma": 4086.0,
+    "notes": "Orion Wave 3 · F062/F106/F158 obsidian HDR · spotless full-res QC"
   }
 ]

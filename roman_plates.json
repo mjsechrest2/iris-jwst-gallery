@@ -35300,5 +35300,24 @@
     "size": "1200×1200",
     "img": "images/roman/r-1858-orion-083m03x30y57-sapphire-beacon-spiral-hero.jpg",
     "thumb": "thumbs/roman/r-1858-orion-083m03x30y57-sapphire-beacon-spiral-hero.jpg"
+  },
+  {
+    "plate": "R-1859",
+    "slug": "r-1859-orion-083m03x30y56-twin-beacons-spiral-pair-hero",
+    "name": "Golden-Diamond 12-Spike Twins & Spiral Galaxy Pair",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "1.2′ × 1.2′ (2000×2000 crop)",
+    "coords": "RA 83.077°, Dec −2.940° ref",
+    "distance": "~1,344 ly (foreground Orion) / background",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 1200×1200 interior hero crop from Roman WFI PID 1083 outer-Orion tile 083m03x30y56, framing diagonal golden and sapphire-white 12-spike diffraction stars alongside two resolved face-on spiral galaxies and an edge-on spindle disk.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/r-1859-orion-083m03x30y56-twin-beacons-spiral-pair-hero.jpg",
+    "thumb": "thumbs/roman/r-1859-orion-083m03x30y56-twin-beacons-spiral-pair-hero.jpg"
   }
 ]

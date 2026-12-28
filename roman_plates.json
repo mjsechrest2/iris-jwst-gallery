@@ -35490,5 +35490,24 @@
     "size": "1200×1200",
     "img": "images/roman/r-1868-orion-083m06x43y63-gold-twins-sapphire-hero.jpg",
     "thumb": "thumbs/roman/r-1868-orion-083m06x43y63-gold-twins-sapphire-hero.jpg"
+  },
+  {
+    "plate": "R-1869",
+    "slug": "083m06x42y46_j15",
+    "name": "Orion South Deep Window Galaxy Group & Twin Foreground Stars",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 South Outer Ridge)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Outer-ridge Orion window (PID 1083, tile 083m06x42y46, shifted rescue crop) revealing a rich background galaxy group anchored by a luminous tilted lenticular/spiral galaxy at left alongside twin crisp sapphire-white and warm-amber foreground stars and scattered blue and golden spirals. Native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (334 KB)",
+    "img": "roman/images/083m06x42y46_j15_hero.jpg",
+    "thumb": "roman/images/083m06x42y46_j15_thumb.jpg"
   }
 ]

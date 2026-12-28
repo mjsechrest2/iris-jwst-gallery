@@ -35319,5 +35319,43 @@
     "size": "1200×1200",
     "img": "images/roman/r-1859-orion-083m03x30y56-twin-beacons-spiral-pair-hero.jpg",
     "thumb": "thumbs/roman/r-1859-orion-083m03x30y56-twin-beacons-spiral-pair-hero.jpg"
+  },
+  {
+    "plate": "R-1860",
+    "slug": "087m06x74y62_j13",
+    "name": "Orion East Deep Window Spiral Field & Twin 12-Spike Beacons",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Neighbor Tile 087m06)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Deep obsidian window closing out PID 1083 tile 087m06 (cell 087m06x74y62): twin razor-sharp rainbow 12-spike foreground stars framing a resolved golden spiral galaxy at right, an edge-on spindle and miniature blue spiral at lower left, and a field of faint distant galaxies. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (178 KB)",
+    "img": "roman/images/087m06x74y62_j13_hero.jpg",
+    "thumb": "roman/images/087m06x74y62_j13_thumb.jpg"
+  },
+  {
+    "plate": "R-1861",
+    "slug": "087m06x74y61_j13",
+    "name": "Orion East Twin Chromatic Stars & Golden Inclined Spiral",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Neighbor Tile 087m06)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Velvet obsidian deep field from PID 1083 tile 087m06 (cell 087m06x74y61), anchored by twin razor-sharp rainbow 12-spike foreground beacons along the lower frame beneath a crisp golden inclined spiral galaxy at top center and a faint edge-on spindle. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (28 KB)",
+    "img": "roman/images/087m06x74y61_j13_hero.jpg",
+    "thumb": "roman/images/087m06x74y61_j13_thumb.jpg"
   }
 ]

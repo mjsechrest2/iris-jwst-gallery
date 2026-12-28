@@ -35870,5 +35870,43 @@
     "size": "1200×1200",
     "img": "images/roman/mw-280m09x69y42-hero1.jpg",
     "thumb": "thumbs/roman/mw-280m09x69y42-hero1.jpg"
+  },
+  {
+    "plate": "R-1889",
+    "slug": "mw-280m09x70y44-hero1",
+    "name": "Milky Way Scutum–Centaurus Jewel Box (280m09x70y44 Core Crop)",
+    "category": "Milky Way PID 1053",
+    "instrument": "Roman WFI",
+    "fov": "2.4′ × 2.4′",
+    "coords": "l ≈ 280.9°, b ≈ −9.0° (skycell 280m09x70y44, hero crop 2200×2200)",
+    "distance": "Milky Way disk (Scutum–Centaurus / Aquila)",
+    "wavelengths": "F062 / F129 / F184",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd",
+    "note": "Spotless, unlabeled 2200×2200 core crop from Roman WFI PID 1053 (F062/F129/F184) featuring a dense rainbow jewel-box field of ruby, copper, amber, sapphire, and diamond-white 12-spike stars over pure obsidian sky. Boosted per-band enclosed saturation-core healing applied (0 corner vignettes, 0 core artifacts).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/mw-280m09x70y44-hero1.jpg",
+    "thumb": "thumbs/roman/mw-280m09x70y44-hero1.jpg"
+  },
+  {
+    "plate": "R-1890",
+    "slug": "mw-280m12x64y64-hero1",
+    "name": "Milky Way Scutum–Centaurus Gold & Sapphire Field (280m12x64y64 Core Crop)",
+    "category": "Milky Way PID 1053",
+    "instrument": "Roman WFI",
+    "fov": "2.4′ × 2.4′",
+    "coords": "l ≈ 281.2°, b ≈ −12.0° (skycell 280m12x64y64, hero crop 2200×2200)",
+    "distance": "Milky Way disk (Scutum–Centaurus / Aquila)",
+    "wavelengths": "F062 / F129 / F184",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd",
+    "note": "Spotless, unlabeled 2200×2200 core crop from Roman WFI PID 1053 (F062/F129/F184) showcasing razor-sharp golden-amber, sapphire, and diamond-white 12-spike stars across an obsidian background. Full frame held due to bottom-right diagonal wedge; hero crop is completely clean.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/mw-280m12x64y64-hero1.jpg",
+    "thumb": "thumbs/roman/mw-280m12x64y64-hero1.jpg"
   }
 ]

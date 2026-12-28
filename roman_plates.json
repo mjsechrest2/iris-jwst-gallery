@@ -35376,5 +35376,43 @@
     "size": "1200×1200 (128 KB)",
     "img": "roman/images/083m06x34y51_j14_hero.jpg",
     "thumb": "roman/images/083m06x34y51_j14_thumb.jpg"
+  },
+  {
+    "plate": "R-1863",
+    "slug": "r-1863-orion-083m03x44y30-twin-gold-spindle-hero",
+    "name": "Twin Golden 12-Spike Stars & Edge-On Spindle Galaxy",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "1.2′ × 1.2′ (2000×2000 crop)",
+    "coords": "RA 83.077°, Dec −2.940° ref",
+    "distance": "~1,344 ly (foreground Orion) / background",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 1200×1200 interior hero crop from Roman WFI PID 1083 outer-Orion tile 083m03x44y30 (bad_frac 0.000), framing a horizontal pair of golden 12-spike diffraction stars beneath a tilted background spindle galaxy and scattered deep-field galaxies.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/r-1863-orion-083m03x44y30-twin-gold-spindle-hero.jpg",
+    "thumb": "thumbs/roman/r-1863-orion-083m03x44y30-twin-gold-spindle-hero.jpg"
+  },
+  {
+    "plate": "R-1864",
+    "slug": "r-1864-orion-083m03x42y30-diamond-beacon-binary-hero",
+    "name": "Diamond-Gold 12-Spike Beacon & Starfield Arc",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "1.2′ × 1.2′ (2000×2000 crop)",
+    "coords": "RA 83.077°, Dec −2.940° ref",
+    "distance": "~1,344 ly (Orion complex)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 1200×1200 interior hero crop from Roman WFI PID 1083 outer-Orion tile 083m03x42y30, anchored by a crisp upper-right diamond-gold 12-spike star and a clean diagonal arc of field stars and golden binary pair against obsidian sky.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/r-1864-orion-083m03x42y30-diamond-beacon-binary-hero.jpg",
+    "thumb": "thumbs/roman/r-1864-orion-083m03x42y30-diamond-beacon-binary-hero.jpg"
   }
 ]

@@ -2716,5 +2716,41 @@
     "note": "Zero-press-release archival HST WFC3/UVIS observation (2022-06-15, Cycle 29) of a Compton-thick Seyfert 2 lenticular galaxy in Ara at full native 0.0376″/px. Continuum-subtracted [S II] (F673N − F763M) exposes a dramatic molten-amber biconical AGN ionization plume tearing through the platinum-gold disk beside twin foreground diffraction-spike stars.",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.5 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22248.80879%20-58.08003%22%7D"
+  },
+  {
+    "plate": "H-152",
+    "slug": "hubble_ngc3372_go18206_cliff",
+    "name": "NGC 3372 Outer Ridge & Protostellar Fjord (2026)",
+    "category": "Emission Nebula",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-18206",
+    "constellation": "Carina",
+    "distance": "~8,500 ly",
+    "wavelengths": "F475W / F502N / F657N / F673N / F814W",
+    "exposure": "3,950 s",
+    "size": "1600×874",
+    "img": "images/hubble/hubble_ngc3372_go18206_cliff.jpg",
+    "thumb": "thumbs/hubble/hubble_ngc3372_go18206_cliff.jpg",
+    "note": "Brand-new 2026-01-21 Cycle 32/33 archival HST WFC3/UVIS 5-band narrowband mosaic (zero press release) capturing a sweeping outer Carina ionization ridge curling around an abyssal dark dust fjord and luminous embedded protostellar cocoon at native 0.0376 arcsec/px. Cleaned with v6.6 nebula-safe multi-band cosmic-ray annihilation (116,417 CR ticks healed).",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22161.50346%20-60.10797%22%7D"
+  },
+  {
+    "plate": "H-153",
+    "slug": "hubble_ngc5135_oiii_spiral",
+    "name": "NGC 5135 (Seyfert 2 [O III] Starburst Spiral)",
+    "category": "Active Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-16246",
+    "constellation": "Hydra",
+    "distance": "~195 Mly",
+    "wavelengths": "FQ508N / F547M",
+    "exposure": "2,107 s",
+    "size": "1400×1400",
+    "img": "images/hubble/hubble_ngc5135_oiii_spiral.jpg",
+    "thumb": "thumbs/hubble/hubble_ngc5135_oiii_spiral.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS narrowband survey observation (GO-16246) of the barred Seyfert 2 starburst galaxy NGC 5135 in Hydra. Continuum-subtracted redshifted [O III] (FQ508N − 0.14×F547M) lights up the coiled inner nuclear starburst spiral in electric aquamarine against a silver-platinum dust-threaded disk and faint companion dwarf.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2216246%22%5D%7D%5D%7D"
   }
 ]

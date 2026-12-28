@@ -35509,5 +35509,24 @@
     "size": "1200×1200 (334 KB)",
     "img": "roman/images/083m06x42y46_j15_hero.jpg",
     "thumb": "roman/images/083m06x42y46_j15_thumb.jpg"
+  },
+  {
+    "plate": "R-1870",
+    "slug": "083m06x40y44_j16",
+    "name": "Orion Sapphire-Violet Bow Shock & Golden 12-Spike Crown",
+    "category": "Nebula & Star Formation",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 South Molecular Ridge)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Museum-grade trophy discovery along the southern Orion ridge (PID 1083, tile 083m06x40y44): an electric sapphire-violet bow-shock / Herbig-Haro jet knot with glowing white-gold shock cusps drifting diagonally across pure obsidian space beneath a razor-sharp golden-amber 12-spike crown star and faint embedded ruby protostars. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (89 KB)",
+    "img": "roman/images/083m06x40y44_j16_hero.jpg",
+    "thumb": "roman/images/083m06x40y44_j16_thumb.jpg"
   }
 ]

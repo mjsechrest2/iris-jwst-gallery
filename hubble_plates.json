@@ -2698,5 +2698,23 @@
     "note": "Confirmed zero-press-release archival HST observation of a compact ultra-luminous infrared merger in Pyxis. Features a sapphire-blue starburst core wrapped in warm copper-amber dust with a dramatic arching tidal hook looping right and downward.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22136.05575%20-36.45084%22%7D"
+  },
+  {
+    "plate": "H-151",
+    "slug": "hubble_eso137_g034_sii_hero",
+    "name": "ESO 137-G034 (Seyfert 2 [S II] Ionization Plume)",
+    "category": "Active Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-16841",
+    "constellation": "Ara",
+    "distance": "~126 Mly",
+    "wavelengths": "FQ387N / F547M / F673N / F763M",
+    "exposure": "4,516 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_eso137_g034_sii_hero.jpg",
+    "thumb": "thumbs/hubble/hubble_eso137_g034_sii_hero.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS observation (2022-06-15, Cycle 29) of a Compton-thick Seyfert 2 lenticular galaxy in Ara at full native 0.0376″/px. Continuum-subtracted [S II] (F673N − F763M) exposes a dramatic molten-amber biconical AGN ionization plume tearing through the platinum-gold disk beside twin foreground diffraction-spike stars.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.5 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22248.80879%20-58.08003%22%7D"
   }
 ]

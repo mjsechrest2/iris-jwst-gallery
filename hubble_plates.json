@@ -2212,5 +2212,23 @@
     "note": "Near-infrared WFC3/IR portrait of Mayall's Object (Arp 148 / MCG+07-23-019) in Ursa Major, observed 2015-02-21. A blazing golden-white cigar galaxy punches directly through its companion spiral, driving an expanding shockwave ring lit with rose-magenta starburst knots. Mastered from a 100.00% valid 360\u00d7360 core crop excluding the rotated dither border, WFC3/IR Death Star blob, and faint lower persistence glow.",
     "credit": "NASA / ESA / STScI \u00b7 WFC3/IR DRZ (PID 13690)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13690_09_wfc3_ir_f110w_icom09_drz.fits"
+  },
+  {
+    "plate": "H-124",
+    "slug": "hubble_124_n44",
+    "name": "N44 (Emerald Paschen-\u03b2 Cavern)",
+    "category": "Emission Nebula",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-12581",
+    "constellation": "Dorado (LMC)",
+    "distance": "~170,000 ly",
+    "wavelengths": "F110W (B) \u00b7 F128N (Pa\u03b2, G) \u00b7 F160W (R)",
+    "exposure": "3,935 s total (1,312 / 756 / 1,868 s)",
+    "size": "1200\u00d71200",
+    "img": "images/hubble/hubble_124_n44.jpg?v=20261227ha124",
+    "thumb": "thumbs/hubble/hubble_124_n44.jpg?v=20261227ha124",
+    "note": "Near-infrared WFC3/IR portrait of the N44 superbubble complex in the Large Magellanic Cloud, observed 2012-06-21. Sculpted Paschen-\u03b2 (F128N) emerald-jade ionized gas cradles a blazing sapphire-white binary star, sweeping down into a velvet-obsidian dark dust bay studded with crisp amber and ruby protostars. Mastered from a 99.99% valid 560\u00d7560 crop (y=[410:970], x=[460:1020]) excluding the rotated border and WFC3/IR Death Star blob.",
+    "credit": "NASA / ESA / STScI \u00b7 WFC3/IR DRZ (PID 12581)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12581_06_wfc3_ir_f128n_ibp506_drz.fits"
   }
 ]

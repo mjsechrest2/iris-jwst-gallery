@@ -2878,5 +2878,23 @@
     "note": "Confirmed zero-press-release archival HST WFC3/IR observation in Aries combining near-infrared continuum with SNR-gated continuum-subtracted Paschen-β (F132N−F130N). Resolves a symmetrical inclined spiral galaxy wrapping two delicate dusty arms around a compact rosy-gold starburst bar.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2241.66304%2021.58622%22%7D"
+  },
+  {
+    "plate": "H-161",
+    "slug": "hubble_arp90_ngc5929_pair",
+    "name": "Arp 90 (NGC 5929 & NGC 5930 Twin [S II] AGN Cores)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-15350",
+    "constellation": "Boötes",
+    "distance": "~125 Mly",
+    "wavelengths": "FQ387N / F645N / F673N",
+    "exposure": "2,208 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_arp90_ngc5929_pair.jpg",
+    "thumb": "thumbs/hubble/hubble_arp90_ngc5929_pair.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS narrowband portrait (2018-08-18) of the interacting galaxy pair Arp 90 (NGC 5929 Seyfert 2 + NGC 5930 starburst spiral) in Boötes at native 0.0376 arcsec/px. Continuum-subtracted [S II] (F673N − F645N) and [Ne III] (FQ387N − F645N) reveal twin glowing ruby-ember & pearl-cyan double-nucleus shock rings.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2215350%22%5D%7D%5D%7D"
   }
 ]

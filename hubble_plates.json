@@ -2482,5 +2482,41 @@
     "note": "Spotless 4-band pixel-registered HST HAP skycell p2108x05y15 portrait of the colliding ring-starburst system Arp 143 (NGC 2445 & elliptical companion NGC 2444, 1,113 single-band cosmic-ray spikes healed). A dramatic wave of rose-crimson Hα starburst knots and young sapphire clusters arcs alongside the golden inner core of NGC 2445 above the luminous elliptical intruder.",
     "credit": "NASA / ESA / STScI · MAST ACS/WFC + WFC3/UVIS HAP (GO-15446/16435)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2216435%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-139",
+    "slug": "hubble_ngc5331_pair",
+    "name": "NGC 5331",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC + WFC3/IR",
+    "pid": "GO-10592 / 13690 / HAP",
+    "constellation": "Virgo",
+    "distance": "~450 Mly",
+    "wavelengths": "F435W / F814W / F132N Pa-β",
+    "exposure": "3,178 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_ngc5331_pair.jpg?v=20261228h5",
+    "thumb": "thumbs/hubble/hubble_ngc5331_pair.jpg?v=20261228h5",
+    "note": "Interacting luminous infrared galaxy pair locked in an S-shaped gravitational dance. Sapphire-blue spiral arms wrap tightly around warm copper-amber dust lanes and WFC3/IR F132N Pa-β starburst cores, flanked by tidal debris plumes and background disk galaxies.",
+    "credit": "NASA/ESA/STScI · MAST HAP Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22208.0675%202.1030%22%7D"
+  },
+  {
+    "plate": "H-140",
+    "slug": "hubble_arp193_ic883",
+    "name": "Arp 193 (IC 883)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC + WFC3/IR",
+    "pid": "GO-10592 / 13690",
+    "constellation": "Canes Venatici",
+    "distance": "~315 Mly",
+    "wavelengths": "F435W / F814W / F132N Pa-β",
+    "exposure": "3,228 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_arp193_ic883.jpg?v=20261228h5",
+    "thumb": "thumbs/hubble/hubble_arp193_ic883.jpg?v=20261228h5",
+    "note": "Late-stage galaxy merger remnant flinging two sweeping, V-shaped tidal tails outward from a compact, dust-enshrouded starburst core. Combines ACS/WFC optical continuum with WFC3/IR F132N Pa-β emission highlighting the incandescent golden nuclear starburst.",
+    "credit": "NASA/ESA/STScI · MAST Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22200.1472%2034.1394%22%7D"
   }
 ]

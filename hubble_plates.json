@@ -2860,5 +2860,23 @@
     "note": "Confirmed zero-press-release archival HST WFC3/IR observation in Auriga combining 4 near-infrared filters with continuum-subtracted Paschen-β (F132N−F130N). Reveals a luminous starburst core crowded with rosy-coral ionized super star clusters wrapped inside a misty sapphire-blue tidal halo extending north and south.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2279.23317%2051.53247%22%7D"
+  },
+  {
+    "plate": "H-160",
+    "slug": "hubble_iras02437_zpr_spiral",
+    "name": "IRAS F02437+2122 (GO-13690 Pa-β Spiral)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Aries",
+    "distance": "Luminous IR Spiral (GO-13690)",
+    "wavelengths": "F110W / F130N / F132N (Pa-β)",
+    "exposure": "2,510 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_iras02437_zpr_spiral.jpg?v=20261228h11zpr",
+    "thumb": "thumbs/hubble/hubble_iras02437_zpr_spiral.jpg?v=20261228h11zpr",
+    "note": "Confirmed zero-press-release archival HST WFC3/IR observation in Aries combining near-infrared continuum with SNR-gated continuum-subtracted Paschen-β (F132N−F130N). Resolves a symmetrical inclined spiral galaxy wrapping two delicate dusty arms around a compact rosy-gold starburst bar.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2241.66304%2021.58622%22%7D"
   }
 ]

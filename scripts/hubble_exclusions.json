@@ -1,6 +1,6 @@
 {
-  "version": "1.0",
-  "description": "Persistent Hubble Archive rejection/exclusion ledger \u2014 prevents re-querying or re-downloading known flawed, duplicate, or low-contrast visits.",
+  "version": "1.1",
+  "description": "Persistent Hubble Archive rejection/exclusion ledger — prevents re-querying or re-downloading known flawed, duplicate, low-contrast, or press-released (heic0810 59-galaxy atlas, potw1318a, heic2201a) targets.",
   "updated": "2026-12-28",
   "exclusions": [
     {
@@ -104,6 +104,348 @@
       "pid": "HAP p2380x03y19",
       "visit": "hst_skycell-p2380x03y19",
       "reason": "Multi-epoch HAP F550M WCS mis-registration (~60 deg rotation offset vs F435W/F814W) and diagonal hot-pixel cosmic-ray band"
+    },
+    {
+      "target": "Arp 148",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "UGC 9618",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "Arp 256",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 6670",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 6240",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 593-8",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 454",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "UGC 8335",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 6786",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 17",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 77-14",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "Arp 272",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 520",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 3256",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "Arp 299",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 5257 / NGC 5258",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IC 883",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 99-4",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 1614",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 6090",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IC 5298",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "Markarian 231",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IC 1623",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 239-IG002",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 6621 / NGC 6622",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "2MASX J09133888-1019196",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "Arp 220",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "CGCG 436-030",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 148-2",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 507-70",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IC 2545",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "II Zw 96",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 69-6",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 5256",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 5331",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 7674",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "UGC 4881",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "UGC 5101",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "VV 283",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 5754 / NGC 5752",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "AM 1316-241",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "AM 0500-620",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "VV 705",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IRAS 18090+0130",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "UGC 12812",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IRAS 20351+2521",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 255-7",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 7469 / IC 5283",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IC 2810",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IRAS 21101+5810",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "AM 0702-601",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "IRAS F10566+2448",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "NGC 695",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 286-19",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "ESO 550-IG02",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_heic0810 (ESA/Hubble 2008-04-24 18th anniversary 59 interacting galaxies collection)"
+    },
+    {
+      "target": "2MASX J05210136-2521450",
+      "pid": "10592",
+      "visit": "",
+      "reason": "press_release_potw1318a (ESA/Hubble 2013-05-06 Hidden Treasures / NASA feature)"
+    },
+    {
+      "target": "Arp 143",
+      "pid": "15446",
+      "visit": "",
+      "reason": "press_release_heic2201a (ESA/Hubble 2022-02-22 Arp 143 / NGC 2445 & 2444)"
     }
   ]
 }

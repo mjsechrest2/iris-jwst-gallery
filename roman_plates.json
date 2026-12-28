@@ -35414,5 +35414,43 @@
     "size": "1200×1200",
     "img": "images/roman/r-1864-orion-083m03x42y30-diamond-beacon-binary-hero.jpg",
     "thumb": "thumbs/roman/r-1864-orion-083m03x42y30-diamond-beacon-binary-hero.jpg"
+  },
+  {
+    "plate": "R-1865",
+    "slug": "r-1865-orion-083m06x43y61-prism-quartet-galaxy-pair-hero",
+    "name": "Golden-Diamond 12-Spike Quartet & Interacting Galaxy Pair",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "1.2′ × 1.2′ (2000×2000 crop)",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (foreground Orion) / background",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 1200×1200 interior hero crop from Roman WFI PID 1083 Orion tile 083m06x43y61 (bad_frac 0.00015), framing a blazing golden-diamond 12-spike prism star, an amber-white companion quartet, and a resolved interacting galaxy pair against obsidian sky.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/r-1865-orion-083m06x43y61-prism-quartet-galaxy-pair-hero.jpg",
+    "thumb": "thumbs/roman/r-1865-orion-083m06x43y61-prism-quartet-galaxy-pair-hero.jpg"
+  },
+  {
+    "plate": "R-1866",
+    "slug": "r-1866-orion-083m06x44y62-centered-beacon-dust-veil-hero",
+    "name": "Centered 12-Spike Prism Beacon, Amber Companion & Dust Veil",
+    "category": "Nebulae & Star Forming",
+    "instrument": "Roman WFI",
+    "fov": "1.2′ × 1.2′ (2000×2000 crop)",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (Orion complex)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 1200×1200 interior hero crop from Roman WFI PID 1083 Orion tile 083m06x44y62 (bad_frac 0.00012), centered on a crisp 12-spike prismatic star cradling an amber-gold companion directly beneath its vertical diffraction rays with a faint dust veil along the left edge.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/r-1866-orion-083m06x44y62-centered-beacon-dust-veil-hero.jpg",
+    "thumb": "thumbs/roman/r-1866-orion-083m06x44y62-centered-beacon-dust-veil-hero.jpg"
   }
 ]

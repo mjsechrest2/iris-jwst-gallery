@@ -34958,5 +34958,24 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1061_054m53x59y58_jade_edgeon_lenticular_sapphire_star_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x59y58_jade_edgeon_lenticular_sapphire_star_1200.jpg"
+  },
+  {
+    "plate": "R-1841",
+    "slug": "083m06x34y55_j9",
+    "name": "Orion Outer-Veil Twin Beacons & Golden Elliptical Trio",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Far-West Deep Window)",
+    "distance": "~1,344 light-years (M42)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Far-west outer window through Orion (PID 1083, tile 083m06x34y55, shifted rescue crop) pairing twin razor-sharp rainbow 12-spike foreground stars with a luminous golden elliptical galaxy at lower left and an inclined amber spiral beside a dusty companion near upper left. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (246 KB)",
+    "img": "roman/images/083m06x34y55_j9_hero.jpg",
+    "thumb": "roman/images/083m06x34y55_j9_thumb.jpg"
   }
 ]

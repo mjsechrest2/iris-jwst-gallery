@@ -1790,7 +1790,7 @@
       Chandra X-Ray <span class="tab-pill" id="chandraTabCount">1,276 Plates</span>
     </button>
     <button class="obs-tab" id="tabHubble" type="button" aria-pressed="false">
-      Hubble Archive <span class="tab-pill" id="hubbleTabCount">124 Plates</span>
+      Hubble Archive <span class="tab-pill" id="hubbleTabCount">127 Plates</span>
     </button>
     <button class="obs-tab obs-tab-anomalies" id="tabAnomalies" type="button" aria-pressed="false">
       Anomalies <span class="tab-pill" id="anomaliesTabCount">12 Plates</span>
@@ -1849,7 +1849,7 @@
       <p>Museum-grade Obsidian HDR plates freshly calibrated from public STScI/MAST Level-3 WFC3/UVIS and ACS/WFC <code>_drc.fits</code> / <code>_drz.fits</code> data — revealing narrowband emission shells, tidal mergers, and strong-lensing arcs at wavelengths infrared telescopes cannot see.</p>
     </div>
     <div class="roman-stats">
-      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="hubbleStatCount">124 HST</div></div>
+      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="hubbleStatCount">127 HST</div></div>
       <div class="roman-stat"><div class="rs-k">Instruments</div><div class="rs-v">WFC3 · ACS · WFPC2</div></div>
       <div class="roman-stat"><div class="rs-k">Spectrum</div><div class="rs-v">UV &amp; Optical</div></div>
       <div class="roman-stat"><div class="rs-k">Source</div><div class="rs-v">STScI MAST</div></div>
@@ -5035,6 +5035,24 @@ const HUBBLE_PLATES = [
     "note": "Unseen Cycle 30 WFC3/IR narrowband portrait of the chaotic LIRG merger II Zw 96 (GO-17285, observed 2023-06-13) in Delphinus. Continuum-subtracted Paschen-β excess (F132N − F130N) is SNR-gated onto a silky F110W/F160W broadband base, isolating blazing coral-rose starburst shock knots along the off-nuclear collision bridge between two disrupted silver-blue spirals. Tightly framed to exclude the detector IR blob and ragged edges.",
     "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-17285)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22if3d03010%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-127",
+    "slug": "hubble_127_macs1720",
+    "name": "MACS J1720.2+3536 (CLASH Strong-Lensing Treasure Field)",
+    "category": "Gravitational Lens",
+    "instrument": "HST ACS/WFC",
+    "pid": "CLASH (GO-12065+)",
+    "constellation": "Hercules",
+    "distance": "z = 0.39 (~4.2 Gly)",
+    "wavelengths": "F435W+F475W (B) · F606W (G) · F814W (R)",
+    "exposure": "CLASH 4-band HLSP 65 mas mosaic",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_127_macs1720.jpg?v=20261227ha127",
+    "thumb": "thumbs/hubble/hubble_127_macs1720.jpg?v=20261227ha127",
+    "note": "Unseen deep-sky treasure field from the CLASH strong-lensing treasury (MACS J1720.2+3536, z=0.39, Hercules). Centered on the golden brightest cluster galaxy surrounded by razor-sharp giant lensing arcs, twin copper-gold grand-design spirals above the core, and hundreds of distant ruby and sapphire background galaxies. Mastered with Hubble Pipeline v4.1 sky-chroma gating over pitch-black obsidian sky to mute the diagonal ACS chip-gap seam.",
+    "credit": "NASA / ESA / STScI · CLASH HLSP (65 mas)",
+    "source_url": "https://archive.stsci.edu/pub/hlsp/clash/macs1720/data/hst/scale_65mas/"
   }
 ];
 const tabHubble = document.getElementById("tabHubble");

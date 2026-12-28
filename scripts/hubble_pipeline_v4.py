@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-OURANOS IRIS — Hubble Archive Pipeline v4.0 (Final Edition)
+OURANOS IRIS — Hubble Archive Pipeline v4.1 (Unseen-Gem & Sky-Gate Edition)
 
 Complete, zero-waste end-to-end Hubble curation & mastering pipeline:
   1. Persistent exclusion ledger (scripts/hubble_exclusions.json) — never re-pulls known rejects.
@@ -480,7 +480,10 @@ def auto_master_rgb(
             hi_q = mid_q
 
     lum = 0.2126 * rgb_best[..., 0] + 0.7152 * rgb_best[..., 1] + 0.0722 * rgb_best[..., 2]
-    sat_mask = np.clip((lum - 0.04) * 3.0, 0.0, 1.0) * (1.0 - np.clip((lum - 0.80) / 0.20, 0.0, 1.0))
+    # v4.1 sky-chroma gate: desaturate faintest sky/chip-gap noise while keeping arcs & galaxies vivid
+    sky_gate = np.clip((lum - 0.040) / 0.060, 0.0, 1.0)
+    rgb_best = lum[..., None] + (rgb_best - lum[..., None]) * sky_gate[..., None]
+    sat_mask = np.clip((lum - 0.06) * 3.0, 0.0, 1.0) * (1.0 - np.clip((lum - 0.80) / 0.20, 0.0, 1.0))
     rgb_best = lum[..., None] + (rgb_best - lum[..., None]) * (1.0 + 0.26 * sat_mask[..., None])
     return np.clip(rgb_best, 0.0, 1.0)
 
@@ -499,11 +502,13 @@ def evaluate_image_qc(rgb_uint8) -> Dict:
     corners = [arr[:c, :c].mean(), arr[:c, -c:].mean(), arr[-c:, :c].mean(), arr[-c:, -c:].mean()]
     min_corner = float(min(corners))
     # Reject flat dead/black frames or heavily clipped washouts
+    max_corner = float(max(corners))
     checks = {
         "has_signal": mean_lum >= 8.0,
         "not_overexposed": mean_lum <= 95.0,
         "low_clipping": pct_clipped <= 3.5,
         "dynamic_range_ok": (p99 - p50) >= 85.0,
+        "no_black_corner_wedge": not (min_corner < 0.35 and max_corner > 4.0),
     }
     passed = all(checks.values())
     return {

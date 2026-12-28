@@ -2986,5 +2986,41 @@
     "note": "Unpublished treasure discovered tucked against the detector edge of a parallel HST ACS/WFC field (2015-08-26, GO-13710) in the disk of Andromeda (RA 10.86550°, Dec +41.30888°). Continuum-subtracted Hα/[N II] (F658N − F625W) exposes a blazing neon-rose winged crescent nebula flanked by electric-aquamarine [O III] knots embedded in an ocean of resolved M31 stars.",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%2210.86550%2041.30888%22%7D"
+  },
+  {
+    "plate": "H-167",
+    "slug": "hubble_ngc1358_oiii_crescent",
+    "name": "NGC 1358 (Compton-Thick Seyfert 2 [O III] Crescent)",
+    "category": "Active Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-16246",
+    "constellation": "Eridanus",
+    "distance": "~190 Mly",
+    "wavelengths": "FQ508N / F547M",
+    "exposure": "2,089 s",
+    "size": "1400×1400",
+    "img": "images/hubble/hubble_ngc1358_oiii_crescent.jpg",
+    "thumb": "thumbs/hubble/hubble_ngc1358_oiii_crescent.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS narrowband survey observation (GO-16246) of the barred Compton-thick Seyfert 2 galaxy NGC 1358 in Eridanus (z ≈ 0.0134). Continuum-subtracted redshifted [O III] (FQ508N − 0.15×F547M) lights up an electric-aquamarine crescent shock shell around the central engine above a faint background spiral.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2216246%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-168",
+    "slug": "hubble_ngc788_oiii_plume",
+    "name": "NGC 788 (Obscured Seyfert 1 [O III] Plume)",
+    "category": "Active Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-16246",
+    "constellation": "Cetus",
+    "distance": "~189 Mly",
+    "wavelengths": "FQ508N / F547M",
+    "exposure": "2,089 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_ngc788_oiii_plume.jpg",
+    "thumb": "thumbs/hubble/hubble_ngc788_oiii_plume.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS narrowband survey observation (GO-16246) of the lenticular active galaxy NGC 788 in Cetus (z ≈ 0.0136, obscured Seyfert 1 core). Continuum-subtracted [O III] (FQ508N − 0.15×F547M) reveals a luminous turquoise teardrop ionization plume sweeping outward from the pearl-silver nucleus.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2216246%22%5D%7D%5D%7D"
   }
 ]

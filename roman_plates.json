@@ -35547,5 +35547,43 @@
     "size": "1200×1200",
     "img": "images/roman/r-1871-orion-083m06x43y62-binary-spiral-jewelbox-hero.jpg",
     "thumb": "thumbs/roman/r-1871-orion-083m06x43y62-binary-spiral-jewelbox-hero.jpg"
+  },
+  {
+    "plate": "R-1872",
+    "slug": "orion-083m06x46y63-full",
+    "name": "Orion Golden Trio, Sapphire 12-Spike Supergiants & Spiral Galaxy Field",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "1600×1600 · full skycell",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "1,344 ly (Orion Complex)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 5-band Roman WFI full skycell 083m06x46y63 featuring golden, sapphire, and white 12-spike diffraction stars, a tight golden trio cluster, and a crisp face-on background spiral galaxy.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1600×1600",
+    "img": "images/roman/orion-083m06x46y63-full.jpg",
+    "thumb": "thumbs/roman/orion-083m06x46y63-full.jpg"
+  },
+  {
+    "plate": "R-1873",
+    "slug": "orion-083m06x46y63-hero1",
+    "name": "Golden Trio Cluster, Diamond 12-Spike Beacon & Edge-On Galaxies",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "2000×2000 native crop",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "1,344 ly (Orion Complex)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Tight spotless hero crop of skycell 083m06x46y63 highlighting the lower-right golden trio cluster, left golden 12-spike star, upper-right diamond 12-spike beacon, and background edge-on galaxies.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/orion-083m06x46y63-hero1.jpg",
+    "thumb": "thumbs/roman/orion-083m06x46y63-hero1.jpg"
   }
 ]

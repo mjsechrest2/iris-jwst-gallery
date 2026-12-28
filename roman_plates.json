@@ -33384,6 +33384,120 @@
   },
   {
     "plate": "R-1758",
+    "slug": "roman_asdf_1083_083m06x36y57_gold_crown_spiral_veil_1200",
+    "name": "Orion Gold Crown, Jade-Rose Veil & Spiral Pair (Hero · PID 1083)",
+    "category": "Nebulae & Star Forming",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 083m06x36y57 crop (1200×1200 @ 0.055\"/px)",
+    "coords": "Orion (RA 83.077°, Dec −5.887° ref)",
+    "distance": "~1,344 ly (Orion Nebula)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd · PID 1083 · Pipeline v2.1 shifted rescue · spotless full-res QC (peak 3372σ)",
+    "note": "Razor-sharp golden 12-spike beacon crowned by three companion stars above a smoky jade-rose Orion dust veil revealing a glowing golden spiral galaxy and amber elliptical shining through the cloud.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1083_083m06x36y57_gold_crown_spiral_veil_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x36y57_gold_crown_spiral_veil_1200.jpg"
+  },
+  {
+    "plate": "R-1759",
+    "slug": "roman_asdf_1083_083m06x44y50_golden_spiral_companions_1200",
+    "name": "Orion Golden Spiral Galaxy & Distant Companions (Hero · PID 1083)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 083m06x44y50 crop (1200×1200 @ 0.055\"/px)",
+    "coords": "Orion (RA 83.077°, Dec −5.887° ref)",
+    "distance": "~1,344 ly (Orion Nebula)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd · PID 1083 · Pipeline v2.1 shifted rescue · spotless full-res QC (peak 1951σ)",
+    "note": "Resolved inclined golden-amber spiral galaxy with bright nucleus peeking through the outer Orion dust field alongside a faint edge-on spindle, distant companion galaxies, and an upper-right golden 12-spike star.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1083_083m06x44y50_golden_spiral_companions_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x44y50_golden_spiral_companions_1200.jpg"
+  },
+  {
+    "plate": "R-1760",
+    "slug": "roman_asdf_1083_083m06x39y65_full_1600",
+    "name": "Orion 12-Spike Prism Lattice Cathedral (Full Skycell · PID 1083)",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 083m06x39y65 (5000×5000 @ 0.055\"/px)",
+    "coords": "Orion (RA 83.077°, Dec −5.887° ref)",
+    "distance": "~1,344 ly (Orion field)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless zero-seam 5-band Orion skycell crisscrossed by a cathedral lattice of razor-sharp diffraction rays from more than twenty golden, amber, and diamond-white 12-spike prism stars over faint blue cirrus.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1600×1600",
+    "img": "images/roman/roman_asdf_1083_083m06x39y65_full_1600.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x39y65_full_1600.jpg"
+  },
+  {
+    "plate": "R-1761",
+    "slug": "roman_asdf_1083_083m06x39y65_prism_quartet_galaxy_1200",
+    "name": "Chromatic 12-Spike Prism Quartet & Golden Elliptical (Hero · PID 1083)",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 083m06x39y65 crop (1200×1200 @ 0.055\"/px)",
+    "coords": "Orion (RA 83.077°, Dec −5.887° ref)",
+    "distance": "~1,344 ly foreground (background galaxy beyond)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Pinpoint native crop featuring four crystalline 12-spike prism stars—zero core pinholes—whose interlocking rainbow-fringed spikes frame a glowing golden background elliptical galaxy.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1083_083m06x39y65_prism_quartet_galaxy_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x39y65_prism_quartet_galaxy_1200.jpg"
+  },
+  {
+    "plate": "R-1762",
+    "slug": "roman_asdf_1083_083m06x38y64_full_1600",
+    "name": "Orion Rainbow Diffraction Beams & Galaxy Window (Full Skycell · PID 1083)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 083m06x38y64 (5000×5000 @ 0.055\"/px)",
+    "coords": "Orion (RA 83.077°, Dec −5.887° ref)",
+    "distance": "~1,344 ly foreground (background galaxies far beyond)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Immaculate zero-seam 5-band Orion field sliced by sweeping crimson-cyan-gold prism diffraction rays from an off-frame supergiant, revealing dozens of resolved golden background galaxies and wisps of sapphire cirrus.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1600×1600",
+    "img": "images/roman/roman_asdf_1083_083m06x38y64_full_1600.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x38y64_full_1600.jpg"
+  },
+  {
+    "plate": "R-1763",
+    "slug": "roman_asdf_1083_083m06x38y64_crimson_cyan_rays_galaxy_1200",
+    "name": "Crimson-Cyan Prism Rays, Golden Star & Background Elliptical (Hero · PID 1083)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Skycell 083m06x38y64 crop (1200×1200 @ 0.055\"/px)",
+    "coords": "Orion (RA 83.077°, Dec −5.887° ref)",
+    "distance": "Extragalactic (seen through Orion window)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Close-up of intensely dispersed crimson, cyan, and gold diffraction rays piercing a golden 12-spike star directly above a crisp golden elliptical galaxy and distant spiral field.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1083_083m06x38y64_crimson_cyan_rays_galaxy_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x38y64_crimson_cyan_rays_galaxy_1200.jpg"
+  },
+  {
+    "plate": "R-1764",
     "slug": "roman_asdf_1061_054m53x62y57_spiral_elliptical_bridge_1200",
     "name": "Abell 3128 4.72-Hour Colliding Spiral & Elliptical Tidal Bridge (5-Band)",
     "category": "Galaxies",
@@ -33402,7 +33516,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y57_spiral_elliptical_bridge_1200.jpg"
   },
   {
-    "plate": "R-1759",
+    "plate": "R-1765",
     "slug": "roman_asdf_1061_054m53x62y57_twin_grand_spirals_1200",
     "name": "Abell 3128 4.72-Hour Twin Face-On Grand Spirals & Gold Beacon (5-Band)",
     "category": "Galaxies",
@@ -33421,7 +33535,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y57_twin_grand_spirals_1200.jpg"
   },
   {
-    "plate": "R-1760",
+    "plate": "R-1766",
     "slug": "roman_asdf_1061_054m53x62y57_full_1600",
     "name": "Abell 3128 4.72-Hour Tidal Bridge & Twin Spirals Masterfield (Full Skycell · 5-Band)",
     "category": "Galaxies",
@@ -33440,7 +33554,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y57_full_1600.jpg"
   },
   {
-    "plate": "R-1761",
+    "plate": "R-1767",
     "slug": "roman_asdf_1061_054m53x63y58_sapphire_spiral_merger_1200",
     "name": "Abell 3128 4.80-Hour Electric-Sapphire Spiral Merger & Gold Beacon (5-Band)",
     "category": "Galaxies",
@@ -33459,7 +33573,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x63y58_sapphire_spiral_merger_1200.jpg"
   },
   {
-    "plate": "R-1762",
+    "plate": "R-1768",
     "slug": "roman_asdf_1061_054m53x63y58_pearl_bcg_ringed_spiral_1200",
     "name": "Abell 3128 4.80-Hour Pearl BCG Elliptical & Aquamarine Ringed Spiral (5-Band)",
     "category": "Galaxies",
@@ -33478,7 +33592,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x63y58_pearl_bcg_ringed_spiral_1200.jpg"
   },
   {
-    "plate": "R-1763",
+    "plate": "R-1769",
     "slug": "roman_asdf_1061_054m53x63y58_twin_colliding_ellipticals_1200",
     "name": "Abell 3128 4.80-Hour Twin Colliding Mint Ellipticals & Sapphire Star (5-Band)",
     "category": "Galaxies",
@@ -33497,7 +33611,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x63y58_twin_colliding_ellipticals_1200.jpg"
   },
   {
-    "plate": "R-1764",
+    "plate": "R-1770",
     "slug": "roman_asdf_1061_054m53x60y38_sapphire_spiral_irregular_pair_1200",
     "name": "Abell 3128 4.45-Hour Electric-Sapphire Starburst Spiral & Irregular Pair (5-Band)",
     "category": "Galaxies",
@@ -33516,7 +33630,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x60y38_sapphire_spiral_irregular_pair_1200.jpg"
   },
   {
-    "plate": "R-1765",
+    "plate": "R-1771",
     "slug": "roman_asdf_1061_054m53x62y40_phantom_emerald_grand_spiral_1200",
     "name": "Abell 3128 4.58-Hour Emerald-Aquamarine Phantom Grand Spiral (5-Band)",
     "category": "Galaxies",
@@ -33535,7 +33649,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y40_phantom_emerald_grand_spiral_1200.jpg"
   },
   {
-    "plate": "R-1766",
+    "plate": "R-1772",
     "slug": "roman_asdf_1061_054m53x62y40_stacked_sapphire_gold_beacons_1200",
     "name": "Abell 3128 4.58-Hour Stacked Sapphire & Champagne-Gold Beacons (5-Band)",
     "category": "Star Clusters",
@@ -33554,7 +33668,7 @@
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y40_stacked_sapphire_gold_beacons_1200.jpg"
   },
   {
-    "plate": "R-1767",
+    "plate": "R-1773",
     "slug": "roman_asdf_1061_054m53x62y40_full_1600",
     "name": "Abell 3128 4.58-Hour Phantom Spiral & Stacked Beacons Masterfield (Full Skycell · 5-Band)",
     "category": "Galaxies",

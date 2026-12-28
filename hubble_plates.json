@@ -2518,5 +2518,23 @@
     "note": "Late-stage galaxy merger remnant flinging two sweeping, V-shaped tidal tails outward from a compact, dust-enshrouded starburst core. Combines ACS/WFC optical continuum with WFC3/IR F132N Pa-β emission highlighting the incandescent golden nuclear starburst.",
     "credit": "NASA/ESA/STScI · MAST Archive",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22200.1472%2034.1394%22%7D"
+  },
+  {
+    "plate": "H-141",
+    "slug": "hubble_141_ngc6670_twin_spiral_bow",
+    "name": "NGC 6670 (Edge-On Twin-Spiral Collision Bow)",
+    "category": "Galaxies",
+    "instrument": "HST ACS/WFC + WFC3/UVIS",
+    "pid": "GO-10592 / 13007",
+    "constellation": "Draco",
+    "distance": "~400 Mly",
+    "wavelengths": "F225W / F435W / F814W",
+    "exposure": "3,655 s total (F225W 1,400s · F435W 1,425s · F814W 830s · HAP skycell p2443x16y19)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_141_ngc6670_twin_spiral_bow.jpg",
+    "thumb": "thumbs/hubble/hubble_141_ngc6670_twin_spiral_bow.jpg",
+    "note": "Spotless 3-band pixel-registered HST HAP skycell p2443x16y19 close-up of the colliding edge-on galaxy pair NGC 6670 (1700×1700→1200×1200 crop; noisy 400s F673N excluded so the sky remains velvety obsidian with zero edge wedges). Amber dust lanes twist through both swept spiral disks toward a blazing sapphire-white starburst tip.",
+    "credit": "NASA / ESA / STScI · MAST ACS/WFC + WFC3/UVIS HAP (GO-10592/13007)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2210592%22%5D%7D%5D%7D"
   }
 ]

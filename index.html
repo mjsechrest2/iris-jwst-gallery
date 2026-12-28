@@ -1898,6 +1898,64 @@
   }
 }
 
+
+/* Shared Roman/Hubble/Anomalies Modal Navigation */
+.rm-inner { position: relative; }
+.rm-nav {
+  position: absolute;
+  top: 42%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 52px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(2, 6, 23, 0.72);
+  color: #f8fafc;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.rm-nav:hover { background: rgba(14, 165, 233, 0.28); border-color: rgba(56, 189, 248, 0.75); }
+.rm-nav:focus-visible { outline: 2px solid #38bdf8; outline-offset: 2px; }
+.rm-nav[hidden] { display: none; }
+.rm-prev { left: 10px; }
+.rm-next { right: 10px; }
+.rm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+}
+.rm-pos {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #bae6fd;
+  background: rgba(14, 165, 233, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+.rm-copy-btn {
+  appearance: none;
+  border: 1px solid rgba(148, 163, 184, 0.32);
+  background: rgba(15, 23, 42, 0.75);
+  color: #cbd5e1;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+.rm-copy-btn:hover { background: rgba(30, 41, 59, 0.95); border-color: rgba(148, 163, 184, 0.65); color: #f8fafc; }
+
 </style>
 </head>
 <body>
@@ -2374,16 +2432,22 @@
 <div id="cxToast" role="status" aria-live="polite"></div>
 <!-- === CHANDRA X-RAY SECTION END === -->
 
-<div id="romanModal" role="dialog" aria-modal="true" aria-label="Roman plate inspector">
+<div id="romanModal" role="dialog" aria-modal="true" aria-label="Plate inspector">
   <div class="rm-inner">
     <button class="rm-close" id="rmClose" type="button" aria-label="Close">×</button>
-    <img class="rm-img" id="rmImg" alt="Roman Space Telescope image" />
+    <button class="rm-nav rm-prev" id="rmPrev" type="button" aria-label="Previous plate" hidden>‹</button>
+    <button class="rm-nav rm-next" id="rmNext" type="button" aria-label="Next plate" hidden>›</button>
+    <img class="rm-img" id="rmImg" alt="Observatory plate image" />
     <div class="rm-details">
       <h3 id="rmTitle"></h3>
       <div class="rm-meta-line" id="rmMeta"></div>
       <p id="rmNote" style="margin:0 0 6px;font-size:13.5px;line-height:1.5;color:#cbd5e1;"></p>
       <div id="rmCredit" style="font-size:11.5px;color:#8f9bb0;"></div>
-      <a class="rm-link" id="rmSource" href="#" target="_blank" rel="noopener noreferrer">View Official Caltech/IPAC Release ↗</a>
+      <div class="rm-actions">
+        <a class="rm-link" id="rmSource" href="#" target="_blank" rel="noopener noreferrer">View Official Source ↗</a>
+        <button class="rm-copy-btn" id="rmCopyLink" type="button">Copy Link</button>
+        <span class="rm-pos" id="rmPos" hidden></span>
+      </div>
     </div>
   </div>
 </div>
@@ -3027,6 +3091,8 @@ window.addEventListener("keydown", (e) => {
   if (rmOpen) {
     trapFocus(romanModal, e);
     if (e.key === "Escape") { closeRomanModal(); }
+    else if (!isTyping && e.key === "ArrowLeft") { e.preventDefault(); stepRomanModal(-1); }
+    else if (!isTyping && e.key === "ArrowRight") { e.preventDefault(); stepRomanModal(1); }
     return;
   }
   if (mmOpen) {
@@ -5602,7 +5668,7 @@ function setObsView(which, scrollToView = false) {
   if (rubySection) rubySection.classList.toggle("active", isRuby);
   if (violetSection) violetSection.classList.toggle("active", isViolet);
   if (typeof anomaliesSection !== "undefined" && anomaliesSection) anomaliesSection.classList.toggle("active", isAnomalies);
-  ["telemetry", "gridView", "pager", "carouselView"].forEach(id => {
+  ["telemetry", "jwstLocToolbar", "jwstLocGrid", "gridView", "pager", "carouselView"].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.style.display = isJwst ? "" : "none";
   });
@@ -5654,7 +5720,62 @@ if (portalJwst) portalJwst.onclick = () => setObsView("jwst", true);
 if (portalRoman) portalRoman.onclick = () => setObsView("roman", true);
 if (portalHubble) portalHubble.onclick = () => setObsView("hubble", true);
 
-function openHubbleModal(item) {
+
+window.__rmCtx = { list: [], idx: -1, opener: null, plate: "" };
+function syncRmNav(list, item, opener) {
+  const prevBtn = document.getElementById("rmPrev");
+  const nextBtn = document.getElementById("rmNext");
+  const posEl = document.getElementById("rmPos");
+  const arr = Array.isArray(list) ? list : [];
+  const idx = item ? arr.findIndex(x => x && x.plate === item.plate) : -1;
+  window.__rmCtx = { list: arr, idx, opener, plate: item ? String(item.plate || "") : "" };
+  const canStep = arr.length > 1 && idx >= 0;
+  if (prevBtn) prevBtn.hidden = !canStep;
+  if (nextBtn) nextBtn.hidden = !canStep;
+  if (posEl) {
+    if (canStep) { posEl.hidden = false; posEl.textContent = `${idx + 1} / ${arr.length} · ←/→`; }
+    else { posEl.hidden = true; posEl.textContent = ""; }
+  }
+  if (item && item.plate && typeof activeObs !== "undefined") {
+    const params = new URLSearchParams();
+    params.set("obs", activeObs);
+    if (activeObs === "roman" && typeof romanState !== "undefined" && romanState.loc) params.set("loc", romanState.loc);
+    if (activeObs === "hubble" && typeof hubbleActiveLoc !== "undefined" && hubbleActiveLoc) params.set("loc", hubbleActiveLoc);
+    params.set("plate", item.plate);
+    history.replaceState(null, "", "#" + params.toString());
+  }
+}
+function stepRomanModal(delta) {
+  const ctx = window.__rmCtx;
+  if (!ctx || !ctx.list || ctx.list.length < 2 || ctx.idx < 0 || !ctx.opener) return;
+  const nextIdx = (ctx.idx + delta + ctx.list.length) % ctx.list.length;
+  ctx.opener(ctx.list[nextIdx], ctx.list);
+}
+(function wireRmNav() {
+  const p = document.getElementById("rmPrev");
+  const n = document.getElementById("rmNext");
+  const c = document.getElementById("rmCopyLink");
+  if (p) p.onclick = (e) => { e.stopPropagation(); stepRomanModal(-1); };
+  if (n) n.onclick = (e) => { e.stopPropagation(); stepRomanModal(1); };
+  if (c) c.onclick = () => {
+    const url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(() => {
+        c.textContent = "Copied ✓";
+        setTimeout(() => { c.textContent = "Copy Link"; }, 1400);
+      }).catch(() => {});
+    }
+  };
+})();
+function updateObsLocHash(obs, loc) {
+  const params = new URLSearchParams();
+  if (obs && obs !== "jwst") params.set("obs", obs);
+  if (loc) params.set("loc", loc);
+  const h = params.toString();
+  history.replaceState(null, "", location.pathname + location.search + (h ? "#" + h : ""));
+}
+
+function openHubbleModal(item, navList) {
   lastFocusEl = document.activeElement;
   const rmImg = document.getElementById("rmImg");
   rmImg.style.opacity = "0.25";
@@ -5673,9 +5794,11 @@ function openHubbleModal(item) {
   rmSource.textContent = "View STScI / MAST Program ↗";
   document.body.style.overflow = "hidden";
   romanModal.classList.add("open");
+  syncRmNav(navList || (typeof hubbleLastList !== "undefined" ? hubbleLastList : []), item, openHubbleModal);
   if (rmClose) rmClose.focus();
 }
 
+let hubbleLastList = [];
 const plateNumOf = p => {
   const m = String(p || "").match(/\d+/);
   return m ? Number(m[0]) : 0;
@@ -5732,6 +5855,7 @@ function renderHubbleView() {
   const list = (hubbleBrowseMode === "location" && hubbleActiveLoc)
     ? sorted.filter(it => normalizeLocLabel(it.constellation) === hubbleActiveLoc)
     : sorted;
+  hubbleLastList = list;
   hubbleGrid.innerHTML = "";
   const hFrag = document.createDocumentFragment();
   list.forEach(item => {
@@ -5752,9 +5876,9 @@ function renderHubbleView() {
       `</div>`;
     const hImg = card.querySelector("img");
     hImg.onerror = () => { if (!hImg.dataset.fb) { hImg.dataset.fb = "1"; hImg.src = bustUrl(item.img); } };
-    card.onclick = () => openHubbleModal(item);
+    card.onclick = () => openHubbleModal(item, list);
     card.onkeydown = (e) => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openHubbleModal(item); }
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openHubbleModal(item, list); }
     };
     hFrag.appendChild(card);
   });
@@ -5930,13 +6054,17 @@ function closeRomanModal() {
   if (!romanModal) return;
   romanModal.classList.remove("open");
   document.body.style.overflow = "";
+  if (location.hash.includes("plate=")) {
+    const loc = (activeObs === "roman" && typeof romanState !== "undefined") ? romanState.loc : (activeObs === "hubble" ? hubbleActiveLoc : null);
+    updateObsLocHash(activeObs, loc);
+  }
   const fEl = lastFocusEl; lastFocusEl = null;
   if (fEl && typeof fEl.focus === "function") {
     try { fEl.focus({ preventScroll: true }); } catch (_) { fEl.focus(); }
   }
 }
 
-function openRomanModal(item) {
+function openRomanModal(item, navList) {
   lastFocusEl = document.activeElement;
   const rmImg = document.getElementById("rmImg");
   rmImg.style.opacity = "0.25";
@@ -5958,6 +6086,7 @@ function openRomanModal(item) {
     : "View MAST S3 L3 Listing ↗";
   document.body.style.overflow = "hidden";
   romanModal.classList.add("open");
+  syncRmNav(navList || (romanState.lastEffectiveList || romanState.lastList || []), item, openRomanModal);
   if (rmClose) rmClose.focus();
 }
 
@@ -6044,7 +6173,8 @@ function renderRomanGrid(mode, opts) {
     } else if (romanState.view === "location" && !romanState.query.trim() && romanState.target === "all") {
       const info = document.createElement("span");
       info.className = "loc-summary";
-      info.textContent = `${rGroups.length.toLocaleString()} sky regions · click a card to view plates`;
+      const scopeLbl = isMuseum ? "Museum Grade 1200px+" : "All Archival";
+      info.textContent = `${rGroups.length.toLocaleString()} sky regions (${scopeLbl}) · click a card to view plates`;
       rBar.appendChild(info);
     }
   }
@@ -6066,6 +6196,7 @@ function renderRomanGrid(mode, opts) {
   const effectiveList = (romanState.view === "location" && romanState.loc)
     ? list.filter(it => romanRegionOf(it) === romanState.loc)
     : list;
+  romanState.lastEffectiveList = effectiveList;
   const effVisible = effectiveList.slice(0, romanState.shown);
   if (rfNote && romanState.view === "location" && romanState.loc) {
     rfNote.textContent = `Showing ${effVisible.length.toLocaleString()} of ${effectiveList.length.toLocaleString()} plates in ${romanState.loc}.`;
@@ -6090,9 +6221,9 @@ function renderRomanGrid(mode, opts) {
       `</div>`;
     const rImg = card.querySelector("img");
     rImg.onerror = () => { if (!rImg.dataset.fb) { rImg.dataset.fb = "1"; rImg.src = bustUrl(item.img); } };
-    card.onclick = () => openRomanModal(item);
+    card.onclick = () => openRomanModal(item, effectiveList);
     card.onkeydown = (e) => {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openRomanModal(item); }
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openRomanModal(item, effectiveList); }
     };
     romanFrag.appendChild(card);
   });
@@ -7450,7 +7581,7 @@ const anomaliesGrid = document.getElementById("anomaliesGrid");
 window.__ANOMALIES_PLATES = [{"plate": "A-001", "slug": "a-001-pid1061-054m53x61y39-ultra_red_dropout", "name": "Abell 3128 F062-Dropout Ruby Galaxy (SNR 1.2 → 112.6)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 116.08, "area_px": 246, "elongation": 1.86, "skycell": "054m53x61y39", "skycell_xy": [3558, 757], "snr_5band": {"F062": 1.2, "F106": 20.5, "F146": 112.6, "F158": 107.6, "F213": 93.2}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y39)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified", "note": "Extended 246-px ruby-amber source completely invisible in F062 (SNR 1.2) yet blazing at SNR 112.6 in F146 and 93.2 in F213 beneath a jade lenticular and giant Abell 3128 elliptical. Real candidate extreme-dust or high-z background dropout (non-artifact, confirmed across 4 IR bands).", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "214.1 KB", "img": "images/anomalies/anom_001_1061_054m53x61y39_f062_dropout_3558_757_1200.jpg", "thumb": "thumbs/anomalies/anom_001_1061_054m53x61y39_f062_dropout_3558_757_1200.jpg"}, {"plate": "A-002", "slug": "a-002-pid1061-054m53x61y39-ultra_red_dropout", "name": "Abell 3128 Rising-2.13µm F062-Dropout Galaxy (SNR 1.8 → 52.5)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 65.65, "area_px": 203, "elongation": 1.64, "skycell": "054m53x61y39", "skycell_xy": [1573, 4260], "snr_5band": {"F062": 1.8, "F106": 9.2, "F146": 40.7, "F158": 36.3, "F213": 52.5}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y39)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified", "note": "Extended 203-px amber source undetected in F062 (SNR 1.8) with flux still climbing sharply into F213 (SNR 52.5). Candidate ultra-dusty starburst or high-redshift Little Red Dot / ERO behind Abell 3128.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "212.6 KB", "img": "images/anomalies/anom_002_1061_054m53x61y39_rising_k_dropout_1573_4260_1200.jpg", "thumb": "thumbs/anomalies/anom_002_1061_054m53x61y39_rising_k_dropout_1573_4260_1200.jpg"}, {"plate": "A-003", "slug": "a-003-pid1061-054m53x61y39-extended_arc_or_ring", "name": "Abell 3128 7:1 Super-Thin Sapphire Needle Disk & Blue Arc", "category": "Extreme Morphology", "anomaly_class": "EXTENDED_ARC_OR_RING", "anomaly_score": 7.04, "area_px": 1693, "elongation": 7.04, "skycell": "054m53x61y39", "skycell_xy": [1078, 3016], "snr_5band": {"F062": 36.7, "F106": 62.1, "F146": 115.7, "F158": 99.2, "F213": 53.1}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y39)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified", "note": "Extreme 7.04:1 axis-ratio razor-thin edge-on sapphire disk (1,693 px) detected cleanly across all five WFI bands (SNR 36.7–115.7), slicing between Abell 3128 ellipticals with a knotty blue curved filament directly below.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "257.8 KB", "img": "images/anomalies/anom_003_1061_054m53x61y39_superthin_needle_1078_3016_1200.jpg", "thumb": "thumbs/anomalies/anom_003_1061_054m53x61y39_superthin_needle_1078_3016_1200.jpg"}, {"plate": "A-004", "slug": "a-004-pid1061-054m53x61y39-extended_arc_or_ring", "name": "Abell 3128 Curved Sapphire Tidal-Arc Spiral & Twin Beacons", "category": "Lens / Tidal Arc", "anomaly_class": "EXTENDED_ARC_OR_RING", "anomaly_score": 5.09, "area_px": 157, "elongation": 5.09, "skycell": "054m53x61y39", "skycell_xy": [421, 1359], "snr_5band": {"F062": 53.8, "F106": 45.4, "F146": 67.2, "F158": 52.3, "F213": 25.3}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y39)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified", "note": "Curved 5.09:1 electric-sapphire filament wrapping tangentially around a cluster spiral galaxy, confirmed in all 5 WFI bands (SNR 25.3–67.2). Candidate ram-pressure tail, tidal arc, or gravitational-lens arclet.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y39_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "260.4 KB", "img": "images/anomalies/anom_004_1061_054m53x61y39_sapphire_tidal_arc_421_1359_1200.jpg", "thumb": "thumbs/anomalies/anom_004_1061_054m53x61y39_sapphire_tidal_arc_421_1359_1200.jpg"}, {"plate": "A-005", "slug": "a-005-pid1061-054m53x61y41-ultra_red_dropout", "name": "Abell 3128 Compact Amber F062-Dropout & Sapphire Lenticular (SNR 4.8 → 146.9)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 59.32, "area_px": 84, "elongation": 1.18, "skycell": "054m53x61y41", "skycell_xy": [1517, 4189], "snr_5band": {"F062": 4.8, "F106": 20.6, "F146": 146.9, "F158": 138.1, "F213": 80.3}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y41)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified", "note": "Crisp 84-px ruby-amber dropout barely detected in F062 (SNR 4.8) yet blazing at SNR 146.9 in F146 and 138.1 in F158 beneath an edge-on sapphire lenticular galaxy. Visually verified real multi-band IR source (zero diffraction-spike or CR contamination).", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y41_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "283.2 KB", "img": "images/anomalies/anom_005_1061_054m53x61y41_f062_dropout_1517_4189_1200.jpg", "thumb": "thumbs/anomalies/anom_005_1061_054m53x61y41_f062_dropout_1517_4189_1200.jpg"}, {"plate": "A-006", "slug": "a-006-pid1061-054m53x61y41-ultra_red_dropout", "name": "Abell 3128 Fiery-Amber F062-Dropout Pair-Flanked Core (SNR 3.1 → 64.7)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 49.27, "area_px": 39, "elongation": 1.14, "skycell": "054m53x61y41", "skycell_xy": [3501, 3487], "snr_5band": {"F062": 3.1, "F106": 7.9, "F146": 64.7, "F158": 60.0, "F213": 39.4}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y41)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified", "note": "Compact 39-px ember-red IR source undetected at significance in F062 (SNR 3.1) rising to SNR 64.7 in F146 and 39.4 in F213 beside a close pair of Abell 3128 cluster galaxies. Candidate high-z or heavily dust-obscured background galaxy.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y41_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "391.6 KB", "img": "images/anomalies/anom_006_1061_054m53x61y41_f062_dropout_3501_3487_1200.jpg", "thumb": "thumbs/anomalies/anom_006_1061_054m53x61y41_f062_dropout_3501_3487_1200.jpg"}, {"plate": "A-007", "slug": "a-007-pid1061-054m53x61y41-ultra_red_dropout", "name": "Abell 3128 Edge-On Ember-Blade F062-Dropout (SNR 3.2 → 66.7)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 47.16, "area_px": 62, "elongation": 1.71, "skycell": "054m53x61y41", "skycell_xy": [1227, 4400], "snr_5band": {"F062": 3.2, "F106": 11.9, "F146": 66.7, "F158": 58.0, "F213": 41.2}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y41)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.1 · visual red-team verified", "note": "Elongated 62-px (1.71:1) fiery-amber edge-on dropout fading into noise in F062 (SNR 3.2) while shining cleanly across F106–F213 (SNR 11.9–66.7), framed by an amber face-on spiral and twin 12-spike foreground beacons.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y41_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "249.2 KB", "img": "images/anomalies/anom_007_1061_054m53x61y41_ember_blade_dropout_1227_4400_1200.jpg", "thumb": "thumbs/anomalies/anom_007_1061_054m53x61y41_ember_blade_dropout_1227_4400_1200.jpg"}, {"plate": "A-008", "slug": "a-008-pid1061-054m53x61y42-ultra_red_dropout", "name": "Abell 3128 Isolated Gold F062-Dropout Amid Twin 12-Spike Beacons (SNR 2.3 → 77.3)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 45.42, "area_px": 25, "elongation": 1.2, "skycell": "054m53x61y42", "skycell_xy": [682, 3652], "snr_5band": {"F062": 2.3, "F106": 13.6, "F146": 77.3, "F158": 67.9, "F213": 36.3}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x61y42)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.2 · visual red-team verified", "note": "Compact 25-px fiery-amber dropout invisible at significance in F062 (SNR 2.3) rising cleanly to SNR 77.3 in F146, 67.9 in F158, and 36.3 in F213. Full-coverage framing flanked by a golden 12-spike foreground star (upper left) and twin electric-blue/gold beacons (lower right). First plate captured with anomaly_scan v1.2 (which auto-rejected 880 CR/hot-pixel blobs and 59 bright-star spike hits in this skycell).", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x61y42_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "272.8 KB", "img": "images/anomalies/anom_008_1061_054m53x61y42_f062_dropout_682_3652_1200.jpg", "thumb": "thumbs/anomalies/anom_008_1061_054m53x61y42_f062_dropout_682_3652_1200.jpg"}, {"plate": "A-009", "slug": "a-009-pid1061-054m53x65y38-ultra_red_dropout", "name": "Abell 3128 Compact Amber F062-Dropout & Knotty Sapphire Spiral (SNR 8.9 → 82.5)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 48.56, "area_px": 19, "elongation": 1.6, "skycell": "054m53x65y38", "skycell_xy": [1027, 3834], "snr_5band": {"F062": 8.9, "F106": 20.4, "F146": 82.5, "F158": 70.4, "F213": 49.8}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x65y38)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified", "note": "Crisp 19-px (1.60:1) amber compact dropout rising sharply from F062 SNR 8.9 to F146 82.5 and F213 49.8 beside a knotty blue irregular spiral and beneath a jade-silver edge-on lenticular. Full 100%-coverage crop verified by anomaly_scan v1.3.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "272.7 KB", "img": "images/anomalies/anom_009_1061_054m53x65y38_f062_dropout_1027_3834_1200.jpg", "thumb": "thumbs/anomalies/anom_009_1061_054m53x65y38_f062_dropout_1027_3834_1200.jpg"}, {"plate": "A-010", "slug": "a-010-pid1061-054m53x65y38-ultra_red_dropout", "name": "Abell 3128 Fiery-Ember Compact Dropout Beside Giant Elliptical (SNR 4.3 → 90.8)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 43.26, "area_px": 24, "elongation": 1.17, "skycell": "054m53x65y38", "skycell_xy": [1234, 1132], "snr_5band": {"F062": 4.3, "F106": 11.8, "F146": 90.8, "F158": 84.1, "F213": 50.5}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x65y38)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified", "note": "Isolated 24-px fiery-amber IR source fading near noise in F062 (SNR 4.3) and blazing at SNR 90.8 in F146, 84.1 in F158, and 50.5 in F213 beside a giant jade elliptical galaxy.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "228.1 KB", "img": "images/anomalies/anom_010_1061_054m53x65y38_f062_dropout_1234_1132_1200.jpg", "thumb": "thumbs/anomalies/anom_010_1061_054m53x65y38_f062_dropout_1234_1132_1200.jpg"}, {"plate": "A-011", "slug": "a-011-pid1061-054m53x65y38-ultra_red_dropout", "name": "Abell 3128 Ruby-Gold Dropout Below Interacting Cluster Chain (SNR 3.4 → 89.5)", "category": "Ultra-Red Dropout", "anomaly_class": "ULTRA_RED_DROPOUT", "anomaly_score": 31.71, "area_px": 28, "elongation": 1.0, "skycell": "054m53x65y38", "skycell_xy": [3701, 1067], "snr_5band": {"F062": 3.4, "F106": 10.9, "F146": 89.5, "F158": 76.3, "F213": 51.0}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x65y38)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified", "note": "Compact 28-px ruby-gold dropout invisible at significance in F062 (SNR 3.4) while blazing at SNR 89.5 in F146 and 51.0 in F213 beneath a knotty interacting galaxy chain flanked by a grand teal-gold spiral and twin 12-spike stars.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "236.4 KB", "img": "images/anomalies/anom_011_1061_054m53x65y38_f062_dropout_3701_1067_1200.jpg", "thumb": "thumbs/anomalies/anom_011_1061_054m53x65y38_f062_dropout_3701_1067_1200.jpg"}, {"plate": "A-012", "slug": "a-012-pid1061-054m53x65y38-blue_transient_or_elg", "name": "Abell 3128 Electric-Sapphire Double-Lobed ELG / Starburst Pair (F062 49.3 → F213 4.5)", "category": "Blue Transient / ELG", "anomaly_class": "BLUE_TRANSIENT_OR_ELG", "anomaly_score": 37.12, "area_px": 15, "elongation": 1.75, "skycell": "054m53x65y38", "skycell_xy": [1709, 690], "snr_5band": {"F062": 49.3, "F106": 20.2, "F146": 38.6, "F158": 19.0, "F213": 4.5}, "status": "CANDIDATE", "instrument": "Roman WFI", "coords": "Horologium / Abell 3128 (054m53x65y38)", "wavelengths": "F062 / F106 / F146 / F158 / F213", "release_date": "2026-12-26", "exposure": "5-band L3 coadd · PID 1061 · anomaly_scan v1.3 · visual red-team verified", "note": "First verified BLUE_TRANSIENT_OR_ELG captured after the v1.2/v1.3 wide-band F146 SED consistency gate: extended 15-px (1.75:1) double-lobed blue source blazing at SNR 49.3 in F062 and 38.6 in F146 while fading to SNR 4.5 in F213.", "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/054m53x65y38_f146_coadd.asdf", "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS Anomalies", "size": "280.2 KB", "img": "images/anomalies/anom_012_1061_054m53x65y38_blue_elg_doublet_1709_690_1200.jpg", "thumb": "thumbs/anomalies/anom_012_1061_054m53x65y38_blue_elg_doublet_1709_690_1200.jpg"}];
 let activeAnomCat = "ALL";
 
-function openAnomaliesModal(item) {
+function openAnomaliesModal(item, navList) {
   lastFocusEl = document.activeElement;
   const rmImg = document.getElementById("rmImg");
   rmImg.style.opacity = "0.25";
@@ -7470,8 +7601,11 @@ function openAnomaliesModal(item) {
   if (rmSource) rmSource.href = item.source_url || "#";
   const rmDownload = document.getElementById("rmDownload");
   if (rmDownload) { rmDownload.href = item.img; rmDownload.download = (item.slug || item.plate) + ".jpg"; }
+  document.body.style.overflow = "hidden";
   const rmModal = document.getElementById("romanModal");
   if (rmModal) { rmModal.classList.add("open"); rmModal.setAttribute("aria-hidden", "false"); }
+  syncRmNav(navList || (window.__ANOMALIES_PLATES || []), item, openAnomaliesModal);
+  if (rmClose) rmClose.focus();
 }
 
 function renderAnomalies(list) {
@@ -7507,8 +7641,8 @@ function renderAnomalies(list) {
         <div class="rc-meta">${item.category} · score ${item.anomaly_score} · ${item.area_px} px · ${item.skycell}</div>
         <div class="anom-snr">SNR ${snrStr}</div>
       </div>`;
-    card.onclick = () => openAnomaliesModal(item);
-    card.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openAnomaliesModal(item); } };
+    card.onclick = () => openAnomaliesModal(item, shown);
+    card.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openAnomaliesModal(item, shown); } };
     anomaliesGrid.appendChild(card);
   });
 }
@@ -7538,6 +7672,39 @@ fetch("anomalies_plates.json", { cache: "no-store" })
 </script>
 
 <button type="button" id="irisTopBtn" class="iris-top-btn" aria-label="Scroll back to top" title="Back to top">↑</button>
-<script>(function(){const b=document.getElementById("irisTopBtn");if(!b)return;window.addEventListener("scroll",()=>{b.classList.toggle("show",window.scrollY>450);},{passive:true});b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});})();</script>
+<script>(function(){const b=document.getElementById("irisTopBtn");if(!b)return;window.addEventListener("scroll",()=>{b.classList.toggle("show",window.scrollY>450);},{passive:true});b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});})();
+(function restoreDeepLink() {
+  if (!location.hash || location.hash.length < 2) return;
+  const raw = location.hash.slice(1);
+  if (!raw.includes("=")) return;
+  const params = new URLSearchParams(raw);
+  const obs = (params.get("obs") || "").toLowerCase();
+  const loc = params.get("loc") || "";
+  const plate = (params.get("plate") || "").trim();
+  if (obs && typeof setObsView === "function" && ["jwst","roman","hubble","chandra","emerald","sapphire","amber","ruby","violet","anomalies"].includes(obs)) {
+    setObsView(obs, false);
+  }
+  if (obs === "roman" && loc && typeof romanState !== "undefined") {
+    romanState.view = "location"; romanState.loc = loc; renderRomanGrid();
+  } else if (obs === "hubble" && loc && typeof hubbleActiveLoc !== "undefined") {
+    hubbleBrowseMode = "location"; hubbleActiveLoc = loc; renderHubbleView();
+  } else if (obs === "jwst" && loc && typeof jwstActiveLoc !== "undefined") {
+    jwstBrowseMode = "location"; jwstActiveLoc = loc; render();
+  }
+  if (plate) {
+    if (/^R-/i.test(plate)) {
+      const hit = ROMAN_PLATES.find(x => String(x.plate).toUpperCase() === plate.toUpperCase());
+      if (hit) { setObsView("roman", false); openRomanModal(hit, romanState.lastEffectiveList || ROMAN_PLATES); }
+    } else if (/^H-/i.test(plate)) {
+      const hit = HUBBLE_PLATES.find(x => String(x.plate).toUpperCase() === plate.toUpperCase());
+      if (hit) { setObsView("hubble", false); openHubbleModal(hit, hubbleLastList.length ? hubbleLastList : HUBBLE_PLATES); }
+    } else if (/^A-/i.test(plate) && Array.isArray(window.__ANOMALIES_PLATES)) {
+      const hit = window.__ANOMALIES_PLATES.find(x => String(x.plate).toUpperCase() === plate.toUpperCase());
+      if (hit) { setObsView("anomalies", false); openAnomaliesModal(hit, window.__ANOMALIES_PLATES); }
+    }
+  }
+})();
+
+</script>
 </body>
 </html>

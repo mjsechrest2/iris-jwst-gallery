@@ -2572,5 +2572,41 @@
     "note": "Dramatic tidal-plume merger system exhibiting a towering curved streamer arching northward and a luminous gravitational bridge linking toward its companion galaxy to the lower right. Native unrotated ACS/WFC frames resolve fine star-forming dust lanes and jewel-like foreground stars.",
     "credit": "NASA/ESA/STScI · MAST Archive",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22249.5498%20-68.4356%22%7D"
+  },
+  {
+    "plate": "H-144",
+    "slug": "hubble_j0913_triple_merger",
+    "name": "2MASX J09133888-1019196",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-10592",
+    "constellation": "Hydra",
+    "distance": "~700 Mly",
+    "wavelengths": "F435W / F814W",
+    "exposure": "2,000 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_j0913_triple_merger.jpg?v=20261228h7",
+    "thumb": "thumbs/hubble/hubble_j0913_triple_merger.jpg?v=20261228h7",
+    "note": "Dramatic triple-component luminous infrared merger field featuring a central sapphire-blue spiral actively swallowing two compact companion galaxies along its western flank, accompanied by a warm golden-amber barred spiral to the upper right and an interacting pair along the eastern edge.",
+    "credit": "NASA/ESA/STScI · MAST Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22138.4116%20-10.3221%22%7D"
+  },
+  {
+    "plate": "H-145",
+    "slug": "hubble_j0521_shell_merger",
+    "name": "2MASX J05210136-2521450",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-10592",
+    "constellation": "Lepus",
+    "distance": "~580 Mly",
+    "wavelengths": "F435W / F814W",
+    "exposure": "2,000 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_j0521_shell_merger.jpg?v=20261228h7",
+    "thumb": "thumbs/hubble/hubble_j0521_shell_merger.jpg?v=20261228h7",
+    "note": "Post-merger luminous infrared galaxy displaying a bright pearlescent core encircled by asymmetric tidal loops, internal dust arcs, and an enveloping copper-amber stellar halo shaped by recent gravitational infall.",
+    "credit": "NASA/ESA/STScI · MAST Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%2280.2563%20-25.3629%22%7D"
   }
 ]

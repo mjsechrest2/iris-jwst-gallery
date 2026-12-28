@@ -2356,5 +2356,23 @@
     "note": "Unseen 4-band WFC3/IR narrowband portrait of NGC 6786 (UGC 11414, GO-13690, observed 2015-02-07) in Draco. Mastered with Hubble Pipeline v5.0 dual-scale SNR-gated Paschen-β blending and sky-chroma gating, isolating coral-rose starburst knots along sweeping sapphire-and-porcelain spiral arms against silky obsidian sky.",
     "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom23010%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-132",
+    "slug": "hubble_132_ngc2899_v6",
+    "name": "NGC 2899 (Vela Butterfly — 6-Band [O III] & Hα/[N II] Bipolar Shell)",
+    "category": "Planetary Nebula",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-17855",
+    "constellation": "Vela",
+    "distance": "~6,500 ly",
+    "wavelengths": "F438W / F502N [O III] / F555W / F656N Hα / F658N [N II] / F814W",
+    "exposure": "6,060 s total (F656N 2,700s · F502N 1,800s · F658N 1,200s · B/V/I 360s)",
+    "size": "1600×1600",
+    "img": "images/hubble/hubble_132_ngc2899_v6.jpg",
+    "thumb": "thumbs/hubble/hubble_132_ngc2899_v6.jpg",
+    "note": "First light of Hubble HDR Pipeline v6.1 from pure calibrated MAST HAP-SVM WFC3/UVIS _drc.fits science data (GO-17855, observed 2025-01-08, 0.0376″/px native — zero press release). Adaptive star-calibrated continuum subtraction (F656N−0.16×F555W, F502N−0.20×F555W, F658N−0.55×F555W) with dual-scale SNR gating and low-WHT chip-gap seam healing isolates glowing turquoise-aquamarine [O III] inner shock curtains framed by coral-ruby Hα/[N II] bipolar wings.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/UVIS HAP-SVM (GO-17855)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2217855%22%5D%7D%5D%7D"
   }
 ]

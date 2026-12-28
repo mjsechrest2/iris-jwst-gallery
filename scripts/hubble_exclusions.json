@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "description": "Persistent Hubble Archive rejection/exclusion ledger — prevents re-querying or re-downloading known flawed, duplicate, or low-contrast visits.",
+  "updated": "2026-12-27",
+  "exclusions": [
+    {"target": "NGC 3324", "pid": "9857", "visit": "j8rh03", "reason": "chromatic_collapse (F658N/F660N 2nm) + ACS chip gap + vertical blue bleed columns"},
+    {"target": "SNR 0509-67.5", "pid": "12326", "visit": "ibkx01", "reason": "broadband_only_emission_target (F475W/F555W/F814W lacks narrowband Ha)"},
+    {"target": "1E 0102.2-7219", "pid": "13378", "visit": "", "reason": "off_center_border_wedge (~15% right-edge black non-overlapping border)"},
+    {"target": "AG Carinae", "pid": "", "visit": "iehh02", "reason": "vertical_saturation_bleed"},
+    {"target": "HH 1/2", "pid": "13484", "visit": "ic9c03", "reason": "duplicate (H-037 already covers HH 2)"},
+    {"target": "ESO 338-IG04", "pid": "", "visit": "", "reason": "cr_chip_gap_band"},
+    {"target": "MCG+12-02-001", "pid": "", "visit": "", "reason": "cr_chip_gap_band"},
+    {"target": "IC 4687", "pid": "", "visit": "", "reason": "cr_chip_gap_band"},
+    {"target": "ESO 185-IG13", "pid": "", "visit": "", "reason": "cr_chip_gap_band"},
+    {"target": "NGC 4258-1", "pid": "", "visit": "", "reason": "artifact_qc_reject"},
+    {"target": "NGC 4248", "pid": "", "visit": "", "reason": "artifact_qc_reject"},
+    {"target": "UGC 695", "pid": "", "visit": "", "reason": "artifact_qc_reject"},
+    {"target": "IC 559", "pid": "", "visit": "", "reason": "artifact_qc_reject"},
+    {"target": "NGC 2500", "pid": "", "visit": "", "reason": "artifact_qc_reject"},
+    {"target": "NGC 4395-2", "pid": "", "visit": "", "reason": "artifact_qc_reject"},
+    {"target": "NGC 5949", "pid": "", "visit": "", "reason": "artifact_qc_reject"}
+  ]
+}

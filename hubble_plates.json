@@ -2284,5 +2284,41 @@
     "note": "Unseen deep-sky treasure field from the CLASH strong-lensing treasury (MACS J1720.2+3536, z=0.39, Hercules). Centered on the golden brightest cluster galaxy surrounded by razor-sharp giant lensing arcs, twin copper-gold grand-design spirals above the core, and hundreds of distant ruby and sapphire background galaxies. Mastered with Hubble Pipeline v4.1 sky-chroma gating over pitch-black obsidian sky to mute the diagonal ACS chip-gap seam.",
     "credit": "NASA / ESA / STScI · CLASH HLSP (65 mas)",
     "source_url": "https://archive.stsci.edu/pub/hlsp/clash/macs1720/data/hst/scale_65mas/"
+  },
+  {
+    "plate": "H-128",
+    "slug": "hubble_128_ngc6090",
+    "name": "NGC 6090 (Double-Heart Pa-β Starburst Merger)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Draco",
+    "distance": "~400 Mly",
+    "wavelengths": "F110W (B) · F110W+F160W (G) · F160W + [F132N−F130N] Pa-β (R)",
+    "exposure": "2,597 s total (73 / 1,198 / 1,198 / 129 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_128_ngc6090.jpg?v=20261228ha128",
+    "thumb": "thumbs/hubble/hubble_128_ngc6090.jpg?v=20261228ha128",
+    "note": "Unseen WFC3/IR narrowband portrait of the colliding double-nucleus merger NGC 6090 (GO-13690, observed 2015-02-03) in Draco. Continuum-subtracted Paschen-β excess (F132N − F130N) is SNR-gated onto a silky F110W/F160W base via Hubble Pipeline v4.1, revealing a blazing coral-crimson starburst bridge uniting two silver-blue spiral hearts.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom19010%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-129",
+    "slug": "hubble_129_vv340",
+    "name": "VV 340 (Arp 302 — The Exclamation Mark Galaxy)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Boötes",
+    "distance": "~450 Mly",
+    "wavelengths": "F110W (B/G) · F110W + [F132N−F130N] Pa-β (R)",
+    "exposure": "2,510 s total (114 / 1,198 / 1,198 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_129_vv340.jpg?v=20261228ha129",
+    "thumb": "thumbs/hubble/hubble_129_vv340.jpg?v=20261228ha129",
+    "note": "Unseen WFC3/IR narrowband portrait of the interacting pair VV 340 (Arp 302 / UGC 9618, GO-13690, observed 2015-06-14) in Boötes. Framed wide to capture both the edge-on northern spiral — split by molten coral-rose Paschen-β starburst knots — and its colliding face-on companion directly south.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom17010%22%5D%7D%5D%7D"
   }
 ]

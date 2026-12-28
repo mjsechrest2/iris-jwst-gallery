@@ -35357,5 +35357,24 @@
     "size": "1200×1200 (28 KB)",
     "img": "roman/images/087m06x74y61_j13_hero.jpg",
     "thumb": "roman/images/087m06x74y61_j13_thumb.jpg"
+  },
+  {
+    "plate": "R-1862",
+    "slug": "083m06x34y51_j14",
+    "name": "Orion Sapphire Deep Field, Spiral Pair & Rainbow 12-Spike Star",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Far-West Outer Field)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Deep sapphire outer Orion window (PID 1083, tile 083m06x34y51) pairing a razor-sharp rainbow 12-spike foreground star and lower golden beacon with an inclined amber spiral at upper right, a barred dusty spiral directly beneath the bright star, and a ringed golden knot near top center. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (128 KB)",
+    "img": "roman/images/083m06x34y51_j14_hero.jpg",
+    "thumb": "roman/images/083m06x34y51_j14_thumb.jpg"
   }
 ]

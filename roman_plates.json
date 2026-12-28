@@ -35775,5 +35775,24 @@
     "size": "1200×1200",
     "img": "images/roman/orion-083m06x26y61-hero1.jpg",
     "thumb": "thumbs/roman/orion-083m06x26y61-hero1.jpg"
+  },
+  {
+    "plate": "R-1884",
+    "slug": "mw-280m03x41y57-jewelbox",
+    "name": "Milky Way Jewel Box — Scutum-Aquila Chromatic 12-Spike Starfield",
+    "category": "Milky Way PID 1053",
+    "instrument": "Roman WFI",
+    "fov": "1.8′ × 1.8′",
+    "coords": "RA 280° (18h40m), Dec −3° ref (280m03x41y57)",
+    "distance": "Milky Way disk (Scutum–Centaurus / Aquila)",
+    "wavelengths": "F062 / F129 / F184",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd",
+    "note": "First Milky Way plane jewel-box plate from Roman PID 1053 skycell 280m03x41y57 (zero press releases). Spotless 2000×2000 interior crop mastered with per-band enclosed saturation-core healing (5,054 px healed across F062/F129/F184), revealing sapphire, ruby-crimson, amber, emerald-gold, and diamond-white 12-spike stars over pure obsidian.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/mw-280m03x41y57-jewelbox.jpg",
+    "thumb": "thumbs/roman/mw-280m03x41y57-jewelbox.jpg"
   }
 ]

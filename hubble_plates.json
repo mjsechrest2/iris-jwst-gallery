@@ -2914,5 +2914,41 @@
     "note": "Zero-press-release archival HST WFC3/UVIS+IR 4-band composite (2016-01-12) of the colliding luminous infrared galaxy merger NGC 7592 in Aquarius. Sweeping champagne-gold & pearl tidal plumes wrap twin galactic nuclei speckled with fiery coral-ruby [S II] and Pa-β starburst knots plus scattered sapphire OB associations (43,535 single-band CR ticks healed by v6.6).",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22349.59246%20-4.41692%22%7D"
+  },
+  {
+    "plate": "H-163",
+    "slug": "hubble_ic214_zpr_pabeta",
+    "name": "IC 214 (Mrk 1027 · GO-13690 Pa-β Merger)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Cetus",
+    "distance": "Luminous IR Merger (GO-13690)",
+    "wavelengths": "F110W / F130N / F132N (Pa-β)",
+    "exposure": "2,510 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_ic214_zpr_pabeta.jpg?v=20261228h12zpr",
+    "thumb": "thumbs/hubble/hubble_ic214_zpr_pabeta.jpg?v=20261228h12zpr",
+    "note": "Confirmed zero-press-release archival HST WFC3/IR observation of the interacting double galaxy IC 214 (Mrk 1027 / UGC 1720) in Cetus. Continuum-subtracted Paschen-β (F132N−F130N) lights up a blazing vertical wall of coral-rose starburst knots launching two dramatic sweeping sapphire-blue tidal arms across an obsidian sky.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2233.52362%205.17507%22%7D"
+  },
+  {
+    "plate": "H-164",
+    "slug": "hubble_iras13120_zpr_ulirg",
+    "name": "IRAS 13120-5453 (GO-13690 ULIRG Post-Merger)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Centaurus",
+    "distance": "z = 0.0311 (~430 Mly)",
+    "wavelengths": "F110W / F130N / F132N (Pa-β)",
+    "exposure": "2,764 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_iras13120_zpr_ulirg.jpg?v=20261228h12zpr",
+    "thumb": "thumbs/hubble/hubble_iras13120_zpr_ulirg.jpg?v=20261228h12zpr",
+    "note": "Confirmed zero-press-release archival HST WFC3/IR observation of the extreme single-nucleus ultraluminous infrared galaxy (ULIRG) IRAS 13120-5453 in Centaurus (~1.2 supernovae/yr). Framed by crisp Milky Way foreground stars, the luminous core shows tightly wound nuclear structure and a faint northern tidal plume.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22198.77646%20-55.15631%22%7D"
   }
 ]

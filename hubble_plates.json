@@ -2662,5 +2662,41 @@
     "note": "Confirmed zero-press-release archival HST observation of a distant ultra-luminous infrared galaxy (ULIRG) post-merger. Features a compact amber-gold nucleus nestled inside a blue-violet spiral halo flanked by inclined background companion galaxies and crisp foreground diffraction stars.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22220.2458%20-37.0752%22%7D"
+  },
+  {
+    "plate": "H-149",
+    "slug": "hubble_eso203_ig001_zpr_merger",
+    "name": "ESO 203-IG001 (IRAS F04454-4838)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-10592",
+    "constellation": "Caelum",
+    "distance": "~765 Mly",
+    "wavelengths": "F435W / F814W",
+    "exposure": "2,130 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_eso203_ig001_zpr_merger.jpg?v=20261228h9zpr",
+    "thumb": "thumbs/hubble/hubble_eso203_ig001_zpr_merger.jpg?v=20261228h9zpr",
+    "note": "Confirmed zero-press-release archival HST observation of a luminous infrared interacting merger pair in Caelum. Resolves dual sapphire and golden-white core knots embedded inside sweeping copper-amber tidal wings and extended debris plumes.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2271.70624%20-48.55867%22%7D"
+  },
+  {
+    "plate": "H-150",
+    "slug": "hubble_j0904_zpr_merger",
+    "name": "2MASX J09041268-3627007 (IRAS 09022-3615)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-10592",
+    "constellation": "Pyxis",
+    "distance": "~890 Mly",
+    "wavelengths": "F435W / F814W",
+    "exposure": "2,055 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_j0904_zpr_merger.jpg?v=20261228h9zpr",
+    "thumb": "thumbs/hubble/hubble_j0904_zpr_merger.jpg?v=20261228h9zpr",
+    "note": "Confirmed zero-press-release archival HST observation of a compact ultra-luminous infrared merger in Pyxis. Features a sapphire-blue starburst core wrapped in warm copper-amber dust with a dramatic arching tidal hook looping right and downward.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22136.05575%20-36.45084%22%7D"
   }
 ]

@@ -3112,5 +3112,41 @@
     "note": "Deep 6-band WFC3/UVIS second-epoch archival mosaic of the historic Type Ia supernova remnant SN 1604 (GO-12885, PI Ravi Sankrit, observed 2013-07-01, pure calibrated STScI MAST HAP-SVM _drc.fits at native 0.0376″/px — zero standalone Hubble press release for GO-12885 WFC3). Mastered with Hubble HDR Pipeline v6.6 (continuum-subtracted F656N−0.05×F547M & F658N−0.09×F547M, 17,250 cosmic-ray ticks healed across 6 bands), rotated +39.44° into a 100%-valid zero-wedge square showcasing the incandescent lava-orange [N II] and magenta-rose Hα blast-wave bow tearing across golden Galactic bulge stars.",
     "credit": "NASA / ESA / STScI · MAST WFC3/UVIS HAP-SVM (GO-12885)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2212885%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-174",
+    "slug": "hubble_png263_pb2_zpr_pn",
+    "name": "PN G263.0-05.5 (PB 2 · Milky Way Nested-Shell PN)",
+    "category": "Planetary Nebulae",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-11657",
+    "constellation": "Vela",
+    "distance": "Milky Way disk (GO-11657)",
+    "wavelengths": "F502N ([O III]) / F200LP / F350LP",
+    "exposure": "666 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_png263_pb2_zpr_pn.jpg?v=20261228h13mwzpr",
+    "thumb": "thumbs/hubble/hubble_png263_pb2_zpr_pn.jpg?v=20261228h13mwzpr",
+    "note": "Confirmed zero-press-release archival HST WFC3/UVIS Milky Way planetary nebula (PB 2) in Vela from the Stanghellini et al. snapshot survey. Sub-pixel FFT-registered across an 8.5-px WCS offset to resolve nested sapphire-blue [O III] ionization shells encircling a glowing coral-gold central star on pure obsidian.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22125.16745%20-46.38301%22%7D"
+  },
+  {
+    "plate": "H-175",
+    "slug": "hubble_png104_zpr_pn",
+    "name": "PN G104.1+01.0 (Milky Way Ring PN)",
+    "category": "Planetary Nebulae",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-11657",
+    "constellation": "Cepheus",
+    "distance": "Milky Way plane (GO-11657)",
+    "wavelengths": "F502N ([O III]) / F200LP / F350LP",
+    "exposure": "690 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_png104_zpr_pn.jpg?v=20261228h13mwzpr",
+    "thumb": "thumbs/hubble/hubble_png104_zpr_pn.jpg?v=20261228h13mwzpr",
+    "note": "Confirmed zero-press-release archival HST WFC3/UVIS Milky Way planetary nebula in Cepheus from the Stanghellini et al. snapshot survey. Sub-pixel FFT-registered across a 6.9-px WCS offset to reveal a delicate lavender-silver [O III] shell around a rose-tinted central white dwarf star.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22335.06932%2058.23794%22%7D"
   }
 ]

@@ -3076,5 +3076,23 @@
     "note": "Zero-press-release archival HST WFC3/UVIS narrowband portrait (2018-02-03) of the changing-look barred Seyfert 1 galaxy NGC 3516 in Ursa Major (z ≈ 0.0088) at native 0.0376 arcsec/px. Continuum-subtracted [S II] (F673N − F645N) and [Ne III] (FQ387N − F645N) unveil sweeping ruby-crimson S-shaped ionization filaments erupting from a blazing amethyst-sapphire active core.",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2215350%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-172",
+    "slug": "hubble_ugc01395_oiii_spiral",
+    "name": "UGC 1395 (Double-Barred Seyfert [O III] Spiral)",
+    "category": "Active Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-16246",
+    "constellation": "Pisces",
+    "distance": "~240 Mly",
+    "wavelengths": "FQ508N / F547M",
+    "exposure": "2,089 s",
+    "size": "1400×1400",
+    "img": "images/hubble/hubble_ugc01395_oiii_spiral.jpg",
+    "thumb": "thumbs/hubble/hubble_ugc01395_oiii_spiral.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS narrowband survey observation (GO-16246) of the double-barred Seyfert 1.9/2 spiral galaxy UGC 1395 (PGC 7164) in Pisces (z ≈ 0.0174). Continuum-subtracted redshifted [O III] (FQ508N − 0.14×F547M) lights up an electric-aquamarine ionization halo capping the pearl-silver nucleus and delicate spiral arms.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2216246%22%5D%7D%5D%7D"
   }
 ]

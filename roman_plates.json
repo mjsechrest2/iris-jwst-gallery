@@ -35262,5 +35262,24 @@
     "size": "1200×1200 (49 KB)",
     "img": "roman/images/087m06x59y27_j11_hero.jpg",
     "thumb": "roman/images/087m06x59y27_j11_thumb.jpg"
+  },
+  {
+    "plate": "R-1857",
+    "slug": "087m06x71y61_j12",
+    "name": "Orion East Golden Halo Galaxy & Rainbow 12-Spike Trio",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Neighbor Tile 087m06)",
+    "distance": "~1,344 light-years (M42 field)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Velvet obsidian deep field from PID 1083 tile 087m06 (cell 087m06x71y61), pairing a crisp golden-amber haloed spiral galaxy at upper right with a razor-sharp rainbow 12-spike foreground star, sapphire-white companion stars, and faint background spiral knots. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (105 KB)",
+    "img": "roman/images/087m06x71y61_j12_hero.jpg",
+    "thumb": "roman/images/087m06x71y61_j12_thumb.jpg"
   }
 ]

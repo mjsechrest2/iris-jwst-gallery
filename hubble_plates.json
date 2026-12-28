@@ -2374,5 +2374,23 @@
     "note": "First light of Hubble HDR Pipeline v6.1 from pure calibrated MAST HAP-SVM WFC3/UVIS _drc.fits science data (GO-17855, observed 2025-01-08, 0.0376″/px native — zero press release). Adaptive star-calibrated continuum subtraction (F656N−0.16×F555W, F502N−0.20×F555W, F658N−0.55×F555W) with dual-scale SNR gating and low-WHT chip-gap seam healing isolates glowing turquoise-aquamarine [O III] inner shock curtains framed by coral-ruby Hα/[N II] bipolar wings.",
     "credit": "NASA / ESA / STScI · MAST WFC3/UVIS HAP-SVM (GO-17855)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2217855%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-133",
+    "slug": "hubble_133_hh399_trifid_pillar_v6",
+    "name": "HH 399 (Trifid Nebula Pillar, Evaporating Globule & Shock Jet — 2026 Cycle 33)",
+    "category": "Nebulae & Star Forming",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-18209",
+    "constellation": "Sagittarius",
+    "distance": "~4,100 ly",
+    "wavelengths": "F475W / F502N [O III] / F656N Hα / F673N [S II]",
+    "exposure": "1,990 s WFC3/UVIS primary (F673N 800s · F502N 600s · F656N 500s · F475W 90s)",
+    "size": "1600×920",
+    "img": "images/hubble/hubble_133_hh399_trifid_pillar_v6.jpg",
+    "thumb": "thumbs/hubble/hubble_133_hh399_trifid_pillar_v6.jpg",
+    "note": "Brand-new 2026 Cycle 33 archival science mosaic (GO-18209, observed 2026-02-21, pure calibrated MAST HAP-SVM _drc.fits at 0.0376″/px — zero press release). Mastered with Hubble HDR Pipeline v6.3 (auto-dropping off-field ACS/WFC parallel F658N, annihilating 355k+ single-exposure cosmic-ray pixels, and star-calibrated continuum subtraction F673N−0.08×F475W, F502N−0.06×F475W, F656N−0.19×F475W), exposing the fiery coral-amber Hα/[S II] ionization ridge, dark evaporating globule, collimated protostellar jet, and floating bow shock against glowing aquamarine [O III] gas.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/UVIS HAP-SVM (GO-18209)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2218209%22%5D%7D%5D%7D"
   }
 ]

@@ -34768,5 +34768,43 @@
     "size": "1600×1600",
     "img": "images/roman/roman_asdf_1059_160m57x26y50_full_1600.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_160m57x26y50_full_1600.jpg"
+  },
+  {
+    "plate": "R-1831",
+    "slug": "083m06x35y51_j8",
+    "name": "Orion Grand-Design Spiral & Twin Chromatic 12-Spike Stars",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 Outer Dust Window)",
+    "distance": "~1,344 light-years (M42)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Spectacular face-on grand-design spiral galaxy peeking through an obsidian dust window in outer Orion (PID 1083, tile 083m06x35y51) with luminous tightly wound blue-white arms and a golden nucleus, framed by twin razor-sharp 12-spike chromatic foreground stars. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (76 KB)",
+    "img": "roman/images/083m06x35y51_j8_hero.jpg",
+    "thumb": "roman/images/083m06x35y51_j8_thumb.jpg"
+  },
+  {
+    "plate": "R-1832",
+    "slug": "083m06x46y51_j8",
+    "name": "Orion Sapphire-Violet Smoke Plume & Diamond 12-Spike Beacon",
+    "category": "Nebula & Star Formation",
+    "instrument": "Roman WFI (F062 · F106 · F158)",
+    "fov": "2.2′ × 2.2′ (1200×1200 native)",
+    "coords": "05h 35m · -05° 23′ (M42 East Outer Veil)",
+    "distance": "~1,344 light-years (M42)",
+    "wavelengths": "0.62 / 1.06 / 1.58 µm",
+    "release_date": "2026-12-28",
+    "exposure": "PID 1083 L3 coadd (Pipeline v2.1)",
+    "note": "Ethereal sapphire-violet molecular smoke rising across deep obsidian skies (PID 1083, tile 083m06x46y51), crowned by a razor-sharp rainbow 12-spike diamond star in the upper left with faint amber background galaxies peeking through the haze. Spotless native 1200×1200 F062/F106/F158 composite.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1083)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/",
+    "size": "1200×1200 (283 KB)",
+    "img": "roman/images/083m06x46y51_j8_hero.jpg",
+    "thumb": "roman/images/083m06x46y51_j8_thumb.jpg"
   }
 ]

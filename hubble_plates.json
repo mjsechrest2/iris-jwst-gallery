@@ -2196,21 +2196,21 @@
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11653_80_wfc3_uvis_f657n_ib7i80_drz.fits"
   },
   {
-    "plate": "H-122",
+    "plate": "H-123",
     "slug": "hubble_123_mayall",
-    "name": "Mayall's Object (Arp 148)",
-    "category": "Galaxy",
-    "instrument": "WFC3/IR",
-    "pid": "GO-11653",
+    "name": "Mayall's Object (Arp 148 \u2014 Colliding Ring Galaxy)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
     "constellation": "Ursa Major",
     "distance": "~450 Mly",
-    "wavelengths": "F438W (B) \u00b7 F555W (V) \u00b7 F657N (H\u03b1+[N II])",
-    "exposure": "2,584 s",
+    "wavelengths": "F110W (B) \u00b7 F130N (G) \u00b7 F132N (R)",
+    "exposure": "2,584 s total (189 / 1198 / 1198 s)",
     "size": "1200\u00d71200",
-    "img": "images/hubble/hubble_123_mayall.jpg",
-    "thumb": "thumbs/hubble/hubble_123_mayall.jpg",
-    "note": "WFC3/UVIS narrowband-anchored portrait of SN 1987A in the Large Magellanic Cloud \u2014 paired directly with its pre-explosion twin SBW1 (H-110), observed 2009-12-13. Individually resolved blazing ruby-orange shock pearls ignite the equatorial ring around the asymmetric inner keyhole ejecta, flanked by faint outer hourglass rings and crisp sapphire companion stars; 100.00% valid 220\u00d7220 core crop in pure velvet obsidian sky.",
-    "credit": "NASA / ESA / STScI \u00b7 WFC3/UVIS DRZ (PID 11653)",
+    "img": "images/hubble/hubble_123_mayall.jpg?v=20261227ha123",
+    "thumb": "thumbs/hubble/hubble_123_mayall.jpg?v=20261227ha123",
+    "note": "Near-infrared WFC3/IR portrait of Mayall's Object (Arp 148 / MCG+07-23-019) in Ursa Major, observed 2015-02-21. A blazing golden-white cigar galaxy punches directly through its companion spiral, driving an expanding shockwave ring lit with rose-magenta starburst knots. Mastered from a 100.00% valid 360\u00d7360 core crop excluding the rotated dither border, WFC3/IR Death Star blob, and faint lower persistence glow.",
+    "credit": "NASA / ESA / STScI \u00b7 WFC3/IR DRZ (PID 13690)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13690_09_wfc3_ir_f110w_icom09_drz.fits"
   }
 ]

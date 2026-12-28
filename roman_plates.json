@@ -27225,5 +27225,24 @@
     "size": "1600×1600",
     "img": "images/roman/roman_asdf_1059_160m57x54y34_prism7_velvet_full_1600.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_160m57x54y34_prism7_velvet_full_1600.jpg"
+  },
+  {
+    "plate": "R-1434",
+    "slug": "roman-carina-1059-160m57x50y36-s2-1434",
+    "name": "Carina Chromatic Cluster & Gold Cascade",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x50y36)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-27",
+    "exposure": "3-band coadd · peak 1,182 (F158) · zero-pinhole HDR",
+    "note": "Rich outer-ring Carina jewelbox featuring a dramatic upper-left pair of diamond-sapphire 12-spike stars bracketing a fiery ruby-amber beacon, cascading diagonally through gold doubles toward a lower-right sapphire jewel on obsidian skies.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005001_160m57x50y36_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman-carina-1059-160m57x50y36-s2-1434.jpg",
+    "thumb": "images/roman/thumbs/roman-carina-1059-160m57x50y36-s2-1434.jpg"
   }
 ]

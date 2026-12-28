@@ -2176,5 +2176,23 @@
     "note": "Ultra-deep WFC3/UVIS 3-band narrowband study of the turbulent ionization fronts deep inside M8, the Lagoon Nebula (observed 2018-02-14). Billowing sapphire-azure [O III] gas waves collide against molten copper and burnt-sienna [N II] dust ridges along a razor-sharp shock crest; 100.00% valid 2200×2200 interior frame with zero chip gaps, wedges, spikes, or trails.",
     "credit": "NASA / ESA / STScI · WFC3/UVIS DRC (PID 15449)",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_15449_13_wfc3_uvis_f502n_idry13_drc.fits"
+  },
+  {
+    "plate": "H-122",
+    "slug": "hubble_122_sn1987a",
+    "name": "SN 1987A (Pearl-Necklace Shock Ring)",
+    "category": "Supernova Remnant",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-11653",
+    "constellation": "Dorado (LMC)",
+    "distance": "~168,000 ly",
+    "wavelengths": "F438W (B) · F555W (V) · F657N (Hα+[N II])",
+    "exposure": "2,800 s total (800 / 400 / 1600 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_122_sn1987a.jpg?v=20261227ha122",
+    "thumb": "thumbs/hubble/hubble_122_sn1987a.jpg?v=20261227ha122",
+    "note": "WFC3/UVIS narrowband-anchored portrait of SN 1987A in the Large Magellanic Cloud — paired directly with its pre-explosion twin SBW1 (H-110), observed 2009-12-13. Individually resolved blazing ruby-orange shock pearls ignite the equatorial ring around the asymmetric inner keyhole ejecta, flanked by faint outer hourglass rings and crisp sapphire companion stars; 100.00% valid 220×220 core crop in pure velvet obsidian sky.",
+    "credit": "NASA / ESA / STScI · WFC3/UVIS DRZ (PID 11653)",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11653_80_wfc3_uvis_f657n_ib7i80_drz.fits"
   }
 ]

@@ -2968,5 +2968,23 @@
     "note": "Zero-press-release archival HST WFC3/UVIS 6-band UV+narrowband portrait (2024-04-20) of SDSS J0944-0038 in Sextans (z ≈ 0.0049) — an ultra-metal-poor (<10% solar) dwarf galaxy hosting a candidate active intermediate-mass black hole ([Fe X] coronal line). Shows a diagonal necklace of glowing aquamarine [O III] and amethyst-violet UV/[O II] starburst knots in pure obsidian space.",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22146.00780%20-0.64227%22%7D"
+  },
+  {
+    "plate": "H-166",
+    "slug": "hubble_m31_hidden_crescent",
+    "name": "M31 Hidden H II Crescent & [O III] Knots (ACS Parallel)",
+    "category": "Emission Nebula",
+    "instrument": "HST ACS/WFC",
+    "pid": "GO-13710",
+    "constellation": "Andromeda",
+    "distance": "~2.54 Mly",
+    "wavelengths": "F502N / F550M / F625W / F658N",
+    "exposure": "8,652 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_m31_hidden_crescent.jpg",
+    "thumb": "thumbs/hubble/hubble_m31_hidden_crescent.jpg",
+    "note": "Unpublished treasure discovered tucked against the detector edge of a parallel HST ACS/WFC field (2015-08-26, GO-13710) in the disk of Andromeda (RA 10.86550°, Dec +41.30888°). Continuum-subtracted Hα/[N II] (F658N − F625W) exposes a blazing neon-rose winged crescent nebula flanked by electric-aquamarine [O III] knots embedded in an ocean of resolved M31 stars.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%2210.86550%2041.30888%22%7D"
   }
 ]

@@ -35452,5 +35452,43 @@
     "size": "1200×1200",
     "img": "images/roman/r-1866-orion-083m06x44y62-centered-beacon-dust-veil-hero.jpg",
     "thumb": "thumbs/roman/r-1866-orion-083m06x44y62-centered-beacon-dust-veil-hero.jpg"
+  },
+  {
+    "plate": "R-1867",
+    "slug": "r-1867-orion-083m06x43y63-sapphire-gold-lattice-masterfield",
+    "name": "Orion Twin Sapphire Beacons & Golden Binary Masterfield",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "3.0′ × 3.0′ (5000×5000 native)",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (Orion complex)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 1600×1600 masterfield from Roman WFI PID 1083 Orion tile 083m06x43y63, contrasting twin electric-sapphire 12-spike beacons against an interlocking upper-left golden binary pair and amber diffraction stars across obsidian sky.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1600×1600",
+    "img": "images/roman/r-1867-orion-083m06x43y63-sapphire-gold-lattice-masterfield.jpg",
+    "thumb": "thumbs/roman/r-1867-orion-083m06x43y63-sapphire-gold-lattice-masterfield.jpg"
+  },
+  {
+    "plate": "R-1868",
+    "slug": "r-1868-orion-083m06x43y63-gold-twins-sapphire-hero",
+    "name": "Interlocking Golden Twins & Sapphire 12-Spike Supergiant",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "1.2′ × 1.2′ (2000×2000 crop)",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (Orion complex)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1083 v03005001 · 5000×5000 native",
+    "note": "Spotless 1200×1200 interior hero crop from Roman WFI PID 1083 Orion tile 083m06x43y63 (bad_frac 0.00019), pairing an interlocking golden-white 12-spike double star above a blazing lower electric-sapphire 12-spike star and its warm companion.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/r-1868-orion-083m06x43y63-gold-twins-sapphire-hero.jpg",
+    "thumb": "thumbs/roman/r-1868-orion-083m06x43y63-gold-twins-sapphire-hero.jpg"
   }
 ]

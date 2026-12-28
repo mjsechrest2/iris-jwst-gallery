@@ -2464,5 +2464,23 @@
     "note": "Luminous infrared galaxy merger where a dust-enshrouded eastern nucleus slams into a gas-rich western companion teeming with young blue super star clusters. Continuum-subtracted F665N reveals the incandescent Hα starburst shock bridge blazing along the collision interface.",
     "credit": "NASA/ESA/STScI · MAST HAP Archive",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%2216.9467%20-17.5070%22%7D"
+  },
+  {
+    "plate": "H-138",
+    "slug": "hubble_138_arp143_shock_curtain",
+    "name": "Arp 143 / NGC 2445 & 2444 (Hα Shockwave Curtain & Elliptical Intruder)",
+    "category": "Galaxies",
+    "instrument": "HST ACS/WFC + WFC3/UVIS",
+    "pid": "GO-15446 / 16435",
+    "constellation": "Lynx",
+    "distance": "~190 Mly",
+    "wavelengths": "F475W / F606W / F665N Hα / F814W",
+    "exposure": "4-band HAP skycell p2108x05y15 coadd (ACS/WFC broadband + WFC3/UVIS F665N Hα)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_138_arp143_shock_curtain.jpg",
+    "thumb": "thumbs/hubble/hubble_138_arp143_shock_curtain.jpg",
+    "note": "Spotless 4-band pixel-registered HST HAP skycell p2108x05y15 portrait of the colliding ring-starburst system Arp 143 (NGC 2445 & elliptical companion NGC 2444, 1,113 single-band cosmic-ray spikes healed). A dramatic wave of rose-crimson Hα starburst knots and young sapphire clusters arcs alongside the golden inner core of NGC 2445 above the luminous elliptical intruder.",
+    "credit": "NASA / ESA / STScI · MAST ACS/WFC + WFC3/UVIS HAP (GO-15446/16435)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2216435%22%5D%7D%5D%7D"
   }
 ]

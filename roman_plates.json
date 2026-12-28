@@ -31975,5 +31975,24 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1062_057m50x54y58_edfs_triple_amber_crown_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1062_057m50x54y58_edfs_triple_amber_crown_1200.jpg"
+  },
+  {
+    "plate": "R-1684",
+    "slug": "roman-orion-1083-083m06x43y54-j2-1684",
+    "name": "Orion Emerald-Gold Beacon & Sapphire Ionization Veil",
+    "category": "Nebulae",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Orion Nebula M42 (083m06 · 083m06x43y54)",
+    "distance": "~1,344 ly (Orion Nebula ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-28",
+    "exposure": "3-band coadd · peak 3,825 (F158) · zero-pinhole HDR",
+    "note": "Razor-sharp golden-emerald-crimson 12-spike star piercing obsidian space beneath an ethereal emerald-to-sapphire Orion ionization cloud crowned by a fiery amber embedded young star and ruby YSO pinpoints. Zero core pinholes, zero crossing rays, zero edge clips.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1083) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1083/L3/r01083_p_v03005001004007_083m06x43y54_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman-orion-1083-083m06x43y54-j2-1684.jpg",
+    "thumb": "images/roman/thumbs/roman-orion-1083-083m06x43y54-j2-1684.jpg"
   }
 ]

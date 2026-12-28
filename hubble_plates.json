@@ -2428,5 +2428,41 @@
     "note": "Ultra-obscure deep narrowband portrait of the young bipolar planetary nebula WRAY 16-147 (GO-15677, observed 2019-03-11, pure calibrated MAST HAP-SVM _drc.fits at 0.0376″/px — zero press release). Native 680×680→1200×1200 close-up processed with Hubble HDR Pipeline v6.4 multi-band cosmic-ray annihilation (767 single-band CR pixels healed), revealing a symmetrical aquamarine [O III] figure-8 shell, concentric ruby Hα ripple rings, a tiny crimson bubble on the upper shoulder, and an intense central Hα jet/diffraction cross.",
     "credit": "NASA / ESA / STScI · MAST WFC3/UVIS HAP-SVM (GO-15677)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2215677%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-136",
+    "slug": "hubble_oh231_calabash",
+    "name": "OH 231.8+4.2 (Calabash Nebula)",
+    "category": "Pre-Planetary Nebula",
+    "instrument": "HST ACS/WFC + WFC3/IR",
+    "pid": "GO-11580",
+    "constellation": "Puppis",
+    "distance": "~4,200 ly",
+    "wavelengths": "F606W / F658N Hα+[N II] / F160W",
+    "exposure": "3,634 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_oh231_calabash.jpg?v=20261228h4",
+    "thumb": "thumbs/hubble/hubble_oh231_calabash.jpg?v=20261228h4",
+    "note": "Bipolar pre-planetary outflow erupting from an obscured Mira variable (QX Pup). Continuum-subtracted F658N isolates the fiery Hα/[N II] bow-shock cap crowning the northern sapphire reflection cone, while F160W reveals the amber-gold equatorial dust torus pinching the outflow waist.",
+    "credit": "NASA/ESA/STScI · MAST Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22115.5704%20-14.7146%22%7D"
+  },
+  {
+    "plate": "H-137",
+    "slug": "hubble_vv114e_merger",
+    "name": "VV 114E (IC 1623)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST ACS/WFC + WFC3/UVIS",
+    "pid": "GO-10592 / 15649 / HAP",
+    "constellation": "Cetus",
+    "distance": "~275 Mly",
+    "wavelengths": "F435W / F555W / F665N Hα / F814W",
+    "exposure": "4,740 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_vv114e_merger.jpg?v=20261228h4",
+    "thumb": "thumbs/hubble/hubble_vv114e_merger.jpg?v=20261228h4",
+    "note": "Luminous infrared galaxy merger where a dust-enshrouded eastern nucleus slams into a gas-rich western companion teeming with young blue super star clusters. Continuum-subtracted F665N reveals the incandescent Hα starburst shock bridge blazing along the collision interface.",
+    "credit": "NASA/ESA/STScI · MAST HAP Archive",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%2216.9467%20-17.5070%22%7D"
   }
 ]

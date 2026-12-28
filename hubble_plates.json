@@ -2896,5 +2896,23 @@
     "note": "Zero-press-release archival HST WFC3/UVIS narrowband portrait (2018-08-18) of the interacting galaxy pair Arp 90 (NGC 5929 Seyfert 2 + NGC 5930 starburst spiral) in Boötes at native 0.0376 arcsec/px. Continuum-subtracted [S II] (F673N − F645N) and [Ne III] (FQ387N − F645N) reveal twin glowing ruby-ember & pearl-cyan double-nucleus shock rings.",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22proposal_id%22%2C%22niceName%22%3A%22proposal_id%22%2C%22values%22%3A%5B%2215350%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-162",
+    "slug": "hubble_ngc7592_lirg_merger",
+    "name": "NGC 7592 (Colliding LIRG Twin-Spiral Merger)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/UVIS+IR",
+    "pid": "GO-14095",
+    "constellation": "Aquarius",
+    "distance": "~303 Mly",
+    "wavelengths": "F625W / F673N / F110W / F132N",
+    "exposure": "1,721 s",
+    "size": "906×1200",
+    "img": "images/hubble/hubble_ngc7592_lirg_merger.jpg",
+    "thumb": "thumbs/hubble/hubble_ngc7592_lirg_merger.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS+IR 4-band composite (2016-01-12) of the colliding luminous infrared galaxy merger NGC 7592 in Aquarius. Sweeping champagne-gold & pearl tidal plumes wrap twin galactic nuclei speckled with fiery coral-ruby [S II] and Pa-β starburst knots plus scattered sapphire OB associations (43,535 single-band CR ticks healed by v6.6).",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22349.59246%20-4.41692%22%7D"
   }
 ]

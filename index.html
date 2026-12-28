@@ -1790,7 +1790,7 @@
       Chandra X-Ray <span class="tab-pill" id="chandraTabCount">1,276 Plates</span>
     </button>
     <button class="obs-tab" id="tabHubble" type="button" aria-pressed="false">
-      Hubble Archive <span class="tab-pill" id="hubbleTabCount">127 Plates</span>
+      Hubble Archive <span class="tab-pill" id="hubbleTabCount">129 Plates</span>
     </button>
     <button class="obs-tab obs-tab-anomalies" id="tabAnomalies" type="button" aria-pressed="false">
       Anomalies <span class="tab-pill" id="anomaliesTabCount">12 Plates</span>
@@ -1849,7 +1849,7 @@
       <p>Museum-grade Obsidian HDR plates freshly calibrated from public STScI/MAST Level-3 WFC3/UVIS and ACS/WFC <code>_drc.fits</code> / <code>_drz.fits</code> data — revealing narrowband emission shells, tidal mergers, and strong-lensing arcs at wavelengths infrared telescopes cannot see.</p>
     </div>
     <div class="roman-stats">
-      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="hubbleStatCount">127 HST</div></div>
+      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="hubbleStatCount">129 HST</div></div>
       <div class="roman-stat"><div class="rs-k">Instruments</div><div class="rs-v">WFC3 · ACS · WFPC2</div></div>
       <div class="roman-stat"><div class="rs-k">Spectrum</div><div class="rs-v">UV &amp; Optical</div></div>
       <div class="roman-stat"><div class="rs-k">Source</div><div class="rs-v">STScI MAST</div></div>
@@ -5053,6 +5053,42 @@ const HUBBLE_PLATES = [
     "note": "Unseen deep-sky treasure field from the CLASH strong-lensing treasury (MACS J1720.2+3536, z=0.39, Hercules). Centered on the golden brightest cluster galaxy surrounded by razor-sharp giant lensing arcs, twin copper-gold grand-design spirals above the core, and hundreds of distant ruby and sapphire background galaxies. Mastered with Hubble Pipeline v4.1 sky-chroma gating over pitch-black obsidian sky to mute the diagonal ACS chip-gap seam.",
     "credit": "NASA / ESA / STScI · CLASH HLSP (65 mas)",
     "source_url": "https://archive.stsci.edu/pub/hlsp/clash/macs1720/data/hst/scale_65mas/"
+  },
+  {
+    "plate": "H-128",
+    "slug": "hubble_128_arp238",
+    "name": "UGC 8335 (Arp 238 — Winged Bridge Pa-β Merger)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Ursa Major",
+    "distance": "~400 Mly",
+    "wavelengths": "F110W (B/G) · F110W + [F132N−F130N] Pa-β (R)",
+    "exposure": "2,779 s total (384 / 1,198 / 1,198 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_128_arp238.jpg?v=20261228ha128",
+    "thumb": "thumbs/hubble/hubble_128_arp238.jpg?v=20261228ha128",
+    "note": "Unseen WFC3/IR narrowband portrait of UGC 8335 (Arp 238, GO-13690, observed 2015-10-31) in Ursa Major. Centered on the twin colliding spirals linked by a broad silver tidal bridge, with continuum-subtracted Paschen-β excess (F132N − F130N) illuminating molten coral-rose starburst cores in both nuclei.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom12010%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-129",
+    "slug": "hubble_129_arp256",
+    "name": "Arp 256 (Twin Spiral Pa-β Starburst Pair)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Cetus",
+    "distance": "~350 Mly",
+    "wavelengths": "F110W (B/G) · F110W + [F132N−F130N] Pa-β (R)",
+    "exposure": "2,510 s total (114 / 1,198 / 1,198 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_129_arp256.jpg?v=20261228ha129",
+    "thumb": "thumbs/hubble/hubble_129_arp256.jpg?v=20261228ha129",
+    "note": "Unseen WFC3/IR narrowband portrait of the early-stage merger Arp 256 (GO-13690, observed 2014-11-24) in Cetus. Continuum-subtracted Paschen-β excess (F132N − F130N) traces vivid coral-crimson starburst shock knots strung along the sweeping S-curved spiral ribbon and across its companion galaxy's blazing core.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom01010%22%5D%7D%5D%7D"
   }
 ];
 const tabHubble = document.getElementById("tabHubble");

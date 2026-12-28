@@ -26807,5 +26807,24 @@
     "size": "1400×1400",
     "img": "images/roman/roman_asdf_1059_160m57x53y38_gold_sapphire_pair_prism7_1400.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_160m57x53y38_gold_sapphire_pair_prism7_1400.jpg"
+  },
+  {
+    "plate": "R-1412",
+    "slug": "roman-carina-1059-160m57x57y30-s1-1412",
+    "name": "Carina Twin Amber Beacons & Sapphire Ring",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x57y30)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-27",
+    "exposure": "3-band coadd · peak 1,371 (F158) · zero-pinhole HDR",
+    "note": "Dual warm crimson-amber 12-spike central beacons—one paired with a lime-gold companion—symmetrically ringed by crisp sapphire-white 12-spike jewels across obsidian skies. Zero core pinholes, zero stray diffraction rays.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005002_160m57x57y30_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman-carina-1059-160m57x57y30-s1-1412.jpg",
+    "thumb": "images/roman/thumbs/roman-carina-1059-160m57x57y30-s1-1412.jpg"
   }
 ]

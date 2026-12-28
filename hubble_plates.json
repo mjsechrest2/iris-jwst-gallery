@@ -2320,5 +2320,41 @@
     "note": "Unseen WFC3/IR narrowband portrait of the early-stage merger Arp 256 (GO-13690, observed 2014-11-24) in Cetus. Continuum-subtracted Paschen-β excess (F132N − F130N) traces vivid coral-crimson starburst shock knots strung along the sweeping S-curved spiral ribbon and across its companion galaxy's blazing core.",
     "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom01010%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-130",
+    "slug": "hubble_130_ngc5256",
+    "name": "NGC 5256 (Mrk 266 — Dual-AGN Pa-β Merger)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Ursa Major",
+    "distance": "~380 Mly",
+    "wavelengths": "F110W (B/G) · F110W + [F132N−F130N] Pa-β (R)",
+    "exposure": "2,644 s total (249 / 1,198 / 1,198 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_130_ngc5256.jpg?v=20261228ha130",
+    "thumb": "thumbs/hubble/hubble_130_ngc5256.jpg?v=20261228ha130",
+    "note": "Unseen WFC3/IR narrowband portrait of the dual-AGN galaxy merger NGC 5256 (Mrk 266, GO-13690, observed 2014-11-02) in Ursa Major. Mastered end-to-end with Hubble Pipeline v5.0: extended-object crop solver locks onto both colliding galactic cores enveloped in a luminous tidal cocoon streaked with coral-crimson Paschen-β shock emission.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom14010%22%5D%7D%5D%7D"
+  },
+  {
+    "plate": "H-131",
+    "slug": "hubble_131_ngc6786",
+    "name": "NGC 6786 (Draco Sapphire Spiral — Pa-β Beads)",
+    "category": "Spiral Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Draco",
+    "distance": "~350 Mly",
+    "wavelengths": "F110W (B) · F110W+F160W (G) · F160W + [F132N−F130N] Pa-β (R)",
+    "exposure": "2,777 s total (223 / 1,198 / 1,198 / 159 s)",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_131_ngc6786.jpg?v=20261228ha131",
+    "thumb": "thumbs/hubble/hubble_131_ngc6786.jpg?v=20261228ha131",
+    "note": "Unseen 4-band WFC3/IR narrowband portrait of NGC 6786 (UGC 11414, GO-13690, observed 2015-02-07) in Draco. Mastered with Hubble Pipeline v5.0 dual-scale SNR-gated Paschen-β blending and sky-chroma gating, isolating coral-rose starburst knots along sweeping sapphire-and-porcelain spiral arms against silky obsidian sky.",
+    "credit": "NASA / ESA / STScI · MAST WFC3/IR (GO-13690)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMFILTERED%22%2C%22inputText%22%3A%5B%7B%22paramName%22%3A%22obs_id%22%2C%22niceName%22%3A%22obs_id%22%2C%22values%22%3A%5B%22icom23010%22%5D%7D%5D%7D"
   }
 ]

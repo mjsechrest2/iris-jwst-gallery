@@ -2806,5 +2806,23 @@
     "note": "Zero-press-release archival HST WFC3/UVIS 5-band observation (2016-04-30) of the giant jet-powered, collisionally ionized ULX bubble NGC 5585 X-1 in Ursa Major. Shows the hollow crimson-rose Hα/[S II] shocked bubble directly beneath a razor-sharp edge-on background spiral galaxy amidst sapphire-white OB star clusters.",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22214.91417%2056.69381%22%7D"
+  },
+  {
+    "plate": "H-157",
+    "slug": "hubble_j1016_3754_uv_jewel",
+    "name": "SDSS J1016+3754 (Metal-Poor UV Starburst Dwarf)",
+    "category": "Starburst Galaxy",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "GO-17430",
+    "constellation": "Leo Minor",
+    "distance": "~57 Mly",
+    "wavelengths": "F275W / F373N / F487N / F502N / F645N / F665N",
+    "exposure": "4,272 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_j1016_3754_uv_jewel.jpg",
+    "thumb": "thumbs/hubble/hubble_j1016_3754_uv_jewel.jpg",
+    "note": "Zero-press-release archival HST WFC3/UVIS 6-band narrowband+UV observation (2024-10-12) of an extremely metal-poor blue compact dwarf galaxy in Leo Minor (z ≈ 0.004). Exposes sculpted electric-aquamarine [O III] superbubble cavities enveloping a blazing amethyst-violet UV/[O II] starburst core.",
+    "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22154.10200%2037.91280%22%7D"
   }
 ]

@@ -35699,5 +35699,43 @@
     "size": "1200×1200",
     "img": "images/roman/orion-083m06x32y51-hero1.jpg",
     "thumb": "thumbs/roman/orion-083m06x32y51-hero1.jpg"
+  },
+  {
+    "plate": "R-1880",
+    "slug": "orion-083m06x57y54-full",
+    "name": "Orion Sapphire Nebula Veil, Polar-Ring Galaxy Group & 12-Spike Supergiant",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "4.0′ × 4.0′",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (Orion Cloud) + background galaxy group",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd",
+    "note": "Trimmed 4400×4400 interior of Orion PID 1083 skycell 083m06x57y54 (all 5 bands 0.9999 valid, bad_trim=0.00001). A cobalt-sapphire nebula veil sweeps across the eastern half against obsidian sky, paired with an electric sapphire 12-spike supergiant (lower left) and a resolved golden-olive galaxy group featuring a polar-ring/tilted-ring system and edge-on spiral companion (mid-left).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1600×1600",
+    "img": "images/roman/orion-083m06x57y54-full.jpg",
+    "thumb": "thumbs/roman/orion-083m06x57y54-full.jpg"
+  },
+  {
+    "plate": "R-1881",
+    "slug": "orion-083m06x57y54-hero1",
+    "name": "Golden Polar-Ring Galaxy Group & Electric Sapphire 12-Spike Beacon",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI",
+    "fov": "2.0′ × 2.0′",
+    "coords": "RA 83.077°, Dec −5.887° ref",
+    "distance": "~1,344 ly (Orion Cloud) + background galaxy group",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd",
+    "note": "High-detail 2200×2200 crop of Orion PID 1083 skycell 083m06x57y54 (bad_hero=0.00003) pairing a resolved golden polar-ring/tilted-ring galaxy and edge-on spiral companion above a blazing electric sapphire 12-spike supergiant and twin golden diffraction beacons.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/orion-083m06x57y54-hero1.jpg",
+    "thumb": "thumbs/roman/orion-083m06x57y54-hero1.jpg"
   }
 ]

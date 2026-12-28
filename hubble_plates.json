@@ -2824,5 +2824,41 @@
     "note": "Zero-press-release archival HST WFC3/UVIS 6-band narrowband+UV observation (2024-10-12) of an extremely metal-poor blue compact dwarf galaxy in Leo Minor (z ≈ 0.004). Exposes sculpted electric-aquamarine [O III] superbubble cavities enveloping a blazing amethyst-violet UV/[O II] starburst core.",
     "credit": "NASA/ESA/STScI · MAST HAP-SVM Archive (v6.6 HDR)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%22CAOMBYPOSITION%22%2C%22inputText%22%3A%22154.10200%2037.91280%22%7D"
+  },
+  {
+    "plate": "H-158",
+    "slug": "hubble_iras03582_zpr_pabeta",
+    "name": "IRAS 03582+6012 (GO-13690 Pa-β Merger)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Camelopardalis",
+    "distance": "Luminous IR Merger (GO-13690)",
+    "wavelengths": "F110W / F130N / F132N (Pa-β) / F160W",
+    "exposure": "2,691 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_iras03582_zpr_pabeta.jpg?v=20261228h10zpr",
+    "thumb": "thumbs/hubble/hubble_iras03582_zpr_pabeta.jpg?v=20261228h10zpr",
+    "note": "Confirmed zero-press-release archival HST WFC3/IR observation in Camelopardalis fusing 4 near-infrared filters with continuum-subtracted Paschen-β (F132N−F130N). Resolves a striking hammer-shaped colliding galaxy pair glowing with coral-rose ionized starburst knots bridged across a cool sapphire tidal envelope.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2260.63538%2060.34444%22%7D"
+  },
+  {
+    "plate": "H-159",
+    "slug": "hubble_iras05129_zpr_pabeta",
+    "name": "IRAS 05129+5128 (GO-13690 Pa-β Starburst)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFC3/IR",
+    "pid": "GO-13690",
+    "constellation": "Auriga",
+    "distance": "Luminous IR Starburst (GO-13690)",
+    "wavelengths": "F110W / F130N / F132N (Pa-β) / F160W",
+    "exposure": "2,597 s",
+    "size": "1200×1200",
+    "img": "images/hubble/hubble_iras05129_zpr_pabeta.jpg?v=20261228h10zpr",
+    "thumb": "thumbs/hubble/hubble_iras05129_zpr_pabeta.jpg?v=20261228h10zpr",
+    "note": "Confirmed zero-press-release archival HST WFC3/IR observation in Auriga combining 4 near-infrared filters with continuum-subtracted Paschen-β (F132N−F130N). Reveals a luminous starburst core crowded with rosy-coral ionized super star clusters wrapped inside a misty sapphire-blue tidal halo extending north and south.",
+    "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2279.23317%2051.53247%22%7D"
   }
 ]

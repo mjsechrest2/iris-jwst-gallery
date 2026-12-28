@@ -27415,5 +27415,24 @@
     "size": "1600×1600",
     "img": "images/roman/roman_asdf_1059_160m57x54y31_cliff_shoulder_full_prism7_1600.jpg",
     "thumb": "thumbs/roman/roman_asdf_1059_160m57x54y31_cliff_shoulder_full_prism7_1600.jpg"
+  },
+  {
+    "plate": "R-1444",
+    "slug": "roman-carina-1059-160m57x50y37-s1-1444",
+    "name": "Carina Emerald-Diamond Cascade",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI (3-Band Chromatic PSF HDR Master)",
+    "fov": "1200×1200 native px",
+    "coords": "Carina Nebula (160m57 · 160m57x50y37)",
+    "distance": "~7,500–8,500 ly (Carina Complex ref)",
+    "wavelengths": "F062 / F106 / F158",
+    "release_date": "2026-12-27",
+    "exposure": "3-band coadd · peak 2,998 (F158) · zero-pinhole HDR",
+    "note": "Prismatic emerald-diamond 12-spike central beacon anchoring a diagonal triad of sapphire-diamond stars across obsidian skies, balanced by a clean lower-right sapphire jewel. Shifted +130px down to clear a top-edge crimson star; zero pinholes, zero stray rays.",
+    "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1059) · Composite: IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001005001_160m57x50y37_f158_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman-carina-1059-160m57x50y37-s1-1444.jpg",
+    "thumb": "images/roman/thumbs/roman-carina-1059-160m57x50y37-s1-1444.jpg"
   }
 ]

@@ -36098,5 +36098,24 @@
     "size": "1200×1200",
     "img": "assets/roman/fornax-052m38x63y53-twin-12spike.jpg",
     "thumb": "assets/roman/thumbs/fornax-052m38x63y53-twin-12spike.jpg"
+  },
+  {
+    "plate": "R-1901",
+    "slug": "carina-160m57x37y43-sapphire-amber-cascade",
+    "name": "Sapphire-to-Amber 12-Spike Supergiant Cascade — Carina Field",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2'",
+    "coords": "160m57x37y43 (Carina / PID 1059)",
+    "distance": "Carina Nebula foreground / disk (Milky Way)",
+    "wavelengths": "F062 / F087 / F106",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd",
+    "note": "Obsidian-sky diagonal cascade of blazing sapphire-white 12-point supergiants plunging toward a fiery golden-amber 12-spike giant star in Carina (PID 1059).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1059/L3/",
+    "size": "1200×1200",
+    "img": "assets/roman/carina-160m57x37y43-sapphire-amber-cascade.jpg",
+    "thumb": "assets/roman/thumbs/carina-160m57x37y43-sapphire-amber-cascade.jpg"
   }
 ]

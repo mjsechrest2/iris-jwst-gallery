@@ -36079,5 +36079,24 @@
     "size": "1200×1200",
     "img": "images/roman/mw-277m09x27y33-hero1.jpg",
     "thumb": "thumbs/roman/mw-277m09x27y33-hero1.jpg"
+  },
+  {
+    "plate": "R-1900",
+    "slug": "fornax-052m38x63y53-twin-12spike",
+    "name": "Twin Prismatic 12-Spike Beacons — Fornax A Field",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2'",
+    "coords": "052m38x63y53 (Fornax A / PID 1060)",
+    "distance": "Foreground Milky Way stars over Fornax A deep field",
+    "wavelengths": "F062 / F146 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd",
+    "note": "Milestone R-1900: wide-baseline prismatic 12-point diffraction beacon pair — blazing sapphire-white lower-left star and golden-emerald upper-right companion over background galaxies.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1060/L3/",
+    "size": "1200×1200",
+    "img": "assets/roman/fornax-052m38x63y53-twin-12spike.jpg",
+    "thumb": "assets/roman/thumbs/fornax-052m38x63y53-twin-12spike.jpg"
   }
 ]

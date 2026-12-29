@@ -36231,5 +36231,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1061_054m53x56y37_blue_merger_cluster_chain_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x56y37_blue_merger_cluster_chain_thumb.jpg"
+  },
+  {
+    "plate": "R-1908",
+    "slug": "r-1908-abell-3128-054m53x55y41-dreamworld-masterfield",
+    "name": "Abell 3128 5-Band Dreamworld Masterfield (Pinhole-Healed Full Skycell · PID 1061)",
+    "category": "Clusters & Lenses",
+    "instrument": "Roman WFI",
+    "fov": "Full Skycell · 4096×4096 → 1600×1600",
+    "coords": "Horologium / Abell 3128 (054m53x55y41)",
+    "distance": "~0.9 billion ly (z ≈ 0.06)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1061 · Museum Gate PASS (score 183.5, valid 99.6%, clip 0.04%, SNR 128.6)",
+    "note": "Pinhole-healed 5-band Obsidian HDR masterfield of Abell 3128 skycell 054m53x55y41 (saturated red-core artifact in top sapphire star cleanly restored). Anchored by a dramatic tidal-loop merging galaxy pair cradled beneath a blazing golden-white 12-spike foreground beacon, framed by sapphire face-on spirals and honey-amber cluster ellipticals.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001007001_054m53x55y41_f146_coadd.asdf",
+    "size": "1600×1600",
+    "img": "images/roman/roman_asdf_1061_054m53x55y41_dreamworld_masterfield_1600.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x55y41_dreamworld_masterfield_thumb.jpg"
+  },
+  {
+    "plate": "R-1909",
+    "slug": "r-1909-abell-3128-054m53x55y41-crowned-tidal-loop-merger",
+    "name": "Abell 3128 Crowned Tidal-Loop Merger & 12-Spike Beacon (PID 1061)",
+    "category": "Extreme Morphology",
+    "instrument": "Roman WFI",
+    "fov": "Close-Up · Native 1200×1200 Stitch",
+    "coords": "Horologium / Abell 3128 (054m53x55y41)",
+    "distance": "~0.9 billion ly (z ≈ 0.06)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-28",
+    "exposure": "5-band L3 coadd · PID 1061 · Museum Gate PASS (score 182.0, valid 99.95%, clip 0.10%, SNR 114.0)",
+    "note": "Surreal dreamworld close-up stitched seamlessly across the 92 px overlap between the lower quadrants of Abell 3128 skycell 054m53x55y41 (raw clipped halves rejected). A luminous interacting galaxy pair linked by a ghostly curved tidal loop hangs directly beneath a blazing golden-white 12-spike foreground beacon over deep obsidian sky.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001007001_054m53x55y41_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1061_054m53x55y41_crowned_tidal_loop_merger_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x55y41_crowned_tidal_loop_merger_thumb.jpg"
   }
 ]

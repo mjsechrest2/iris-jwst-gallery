@@ -38375,5 +38375,43 @@
     "size": "1200×1200",
     "img": "images/roman/xmmlss-p1400-035m06x36y65-spike-curtain-ellipticals.jpg",
     "thumb": "thumbs/roman/xmmlss-p1400-035m06x36y65-spike-curtain-ellipticals.jpg"
+  },
+  {
+    "plate": "R-2020",
+    "slug": "xmmlss-p1400-035m06x35y67-spiral-elliptical-trio",
+    "name": "XMM-LSS Spiral & Elliptical Trio",
+    "category": "Galaxies",
+    "instrument": "WFI (F087 / F129 / F213)",
+    "fov": "99.0″ × 99.0″",
+    "coords": "02h 23m 00.0s, -04° 39′ 20″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.29 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "5,668 s (12-visit stack)",
+    "note": "Roman Program 1400 (HLWA / XMM-LSS) skycell 035m06x35y67, 12-visit F087/F129/F213 stack (5,668 s total). A crisp face-on spiral galaxy paired with a luminous golden-white elliptical, an edge-on disk below, and a cyan 12-point foreground star flanking the left edge. Native 900×900 px (1.33× scale to 1200×1200 display; 24 enclosed core px healed).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1200×1200",
+    "img": "images/roman/xmmlss-p1400-035m06x35y67-spiral-elliptical-trio.jpg?v=20261229p1400w5",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x35y67-spiral-elliptical-trio.jpg?v=20261229p1400w5"
+  },
+  {
+    "plate": "R-2021",
+    "slug": "xmmlss-p1400-035m06x35y67-twin-emerald-beacons",
+    "name": "XMM-LSS Twin Emerald Beacons",
+    "category": "Stars",
+    "instrument": "WFI (F087 / F129 / F213)",
+    "fov": "110.0″ × 110.0″",
+    "coords": "02h 22m 54.3s, -04° 39′ 45″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.29 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "5,668 s (12-visit stack)",
+    "note": "Roman Program 1400 (HLWA / XMM-LSS) skycell 035m06x35y67, 12-visit F087/F129/F213 stack (5,668 s total). Twin diagonal sapphire-emerald 12-point Roman WFI diffraction stars framing a soft blue low-surface-brightness dwarf galaxy lower left, amber ellipticals, and an edge-on spiral mid-left. Native 1000×1000 px (1.20× scale to 1200×1200 display; 5 enclosed core px healed).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1200×1200",
+    "img": "images/roman/xmmlss-p1400-035m06x35y67-twin-emerald-beacons.jpg?v=20261229p1400w5",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x35y67-twin-emerald-beacons.jpg?v=20261229p1400w5"
   }
 ]

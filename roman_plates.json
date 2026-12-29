@@ -36953,5 +36953,43 @@
     "size": "1200×1200",
     "img": "assets/roman/carina-160m57x35y44-sapphire-jewel-constellation.jpg",
     "thumb": "assets/roman/thumbs/carina-160m57x35y44-sapphire-jewel-constellation.jpg"
+  },
+  {
+    "plate": "R-1946",
+    "slug": "r-1946-abell-3128-054m53x59y41-opal-spiral-tadpole",
+    "name": "Abell 3128 Opal Spiral, Ringed Lenticular & S-Shaped Tadpole (PID 1061)",
+    "category": "Clusters & Lenses",
+    "instrument": "Roman WFI",
+    "fov": "Wedge-Free Crop · 4000×4000 → 1600×1600",
+    "coords": "Horologium / Abell 3128 (054m53x59y41)",
+    "distance": "~0.9 billion ly (z ≈ 0.06)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "5-band L3 coadd · PID 1061 · Museum Gate PASS (score 184.5, valid 100.0%, clip 0.000%, SNR 116.8)",
+    "note": "Wedge-free 5-band Obsidian HDR dreamworld crop of Abell 3128 skycell 054m53x59y41 (lower-right survey wedge excised cleanly, 5×5 + cross-band core heal, silky highlight shoulder roll-off). Frames a rose-pearl and ice-teal grand-design spiral studded with sapphire knots, a haloed ringed lenticular, a vertical edge-on spindle, a 12-spike amethyst-white beacon, and twin glowing elliptical eyes perched above a tiny S-shaped tadpole galaxy.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001007001_054m53x59y41_f146_coadd.asdf",
+    "size": "1600×1600",
+    "img": "images/roman/roman_asdf_1061_054m53x59y41_opal_spiral_tadpole_1600.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x59y41_opal_spiral_tadpole_thumb.jpg"
+  },
+  {
+    "plate": "R-1947",
+    "slug": "r-1947-abell-3128-054m53x59y41-pearl-spiral-sentinel",
+    "name": "Abell 3128 Rose-Pearl Grand Spiral & 12-Spike Sentinel (PID 1061)",
+    "category": "Clusters & Lenses",
+    "instrument": "Roman WFI",
+    "fov": "Close-Up · 2500×2500 → 1200×1200",
+    "coords": "Horologium / Abell 3128 (054m53x59y41)",
+    "distance": "~0.9 billion ly (z ≈ 0.06)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "5-band L3 coadd · PID 1061 · Museum Gate PASS (score 184.5, valid 100.0%, clip 0.000%, SNR 114.6)",
+    "note": "Upper-left native quadrant of Abell 3128 skycell 054m53x59y41 pairing a face-on rose-pearl and ice-teal grand-design spiral bursting with sapphire star-forming knots alongside a razor-sharp 12-spike sentinel star and tilted silver-pearl disk galaxy.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001007001_054m53x59y41_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1061_054m53x59y41_pearl_spiral_sentinel_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x59y41_pearl_spiral_sentinel_thumb.jpg"
   }
 ]

@@ -36174,5 +36174,24 @@
     "size": "1200×1200 (279 KB)",
     "img": "images/roman/roman_asdf_1061_054m53x56y39_elliptical_twin_beacons_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x56y39_elliptical_twin_beacons_thumb.jpg"
+  },
+  {
+    "plate": "R-1905",
+    "slug": "carina-160m57x36y43-prismatic-obsidian-beacon",
+    "name": "Prismatic Obsidian 12-Spike Supergiant — Carina Field",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2'",
+    "coords": "160m57x36y43 (Carina / PID 1059)",
+    "distance": "Carina Nebula foreground / disk (Milky Way)",
+    "wavelengths": "F062 / F087 / F129",
+    "release_date": "2026-12-28",
+    "exposure": "3-band L3 coadd",
+    "note": "Ultra-low-noise obsidian Carina field anchored by a blazing prismatic 12-point supergiant on the eastern flank, balanced by sapphire, ruby, and amber jewel stars.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1059/L3/",
+    "size": "1200×1200",
+    "img": "assets/roman/carina-160m57x36y43-prismatic-obsidian-beacon.jpg",
+    "thumb": "assets/roman/thumbs/carina-160m57x36y43-prismatic-obsidian-beacon.jpg"
   }
 ]

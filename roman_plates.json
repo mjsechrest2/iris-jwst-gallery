@@ -36725,5 +36725,43 @@
     "size": "1200×1200",
     "img": "images/roman/carina-160m57x35y45-sapphire-gold-diptych.jpg",
     "thumb": "thumbs/roman/carina-160m57x35y45-sapphire-gold-diptych.jpg"
+  },
+  {
+    "plate": "R-1934",
+    "slug": "r-1934-abell-3128-054m53x56y38-cluster-masterfield",
+    "name": "Abell 3128 5-Band Dreamworld Cluster Masterfield (Full Skycell · PID 1061)",
+    "category": "Clusters & Lenses",
+    "instrument": "Roman WFI",
+    "fov": "Full Skycell · 5000×5000 → 1600×1600",
+    "coords": "Horologium / Abell 3128 (054m53x56y38)",
+    "distance": "~0.9 billion ly (z ≈ 0.06)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "5-band L3 coadd · PID 1061 · Museum Gate PASS (score 184.2, valid 99.8%, clip 0.007%, SNR 60.0)",
+    "note": "99.99%-valid 5-band Obsidian HDR masterfield of Abell 3128 skycell 054m53x56y38 (cross-band saturated-core pinhole heal, masked-sky gradient flatten, silky highlight shoulder roll-off). Dense tapestry of sapphire spirals, twin luminous ellipticals, and contrasting electric-blue and honey-gold 12-spike beacons.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001007001_054m53x56y38_f146_coadd.asdf",
+    "size": "1600×1600",
+    "img": "images/roman/roman_asdf_1061_054m53x56y38_cluster_masterfield_1600.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x56y38_cluster_masterfield_thumb.jpg"
+  },
+  {
+    "plate": "R-1935",
+    "slug": "r-1935-abell-3128-054m53x56y38-sapphire-beacon-merger",
+    "name": "Abell 3128 White-Gold Elliptical Merger & Sapphire 12-Spike Beacon (PID 1061)",
+    "category": "Clusters & Lenses",
+    "instrument": "Roman WFI",
+    "fov": "Close-Up · 2500×2500 → 1200×1200",
+    "coords": "Horologium / Abell 3128 (054m53x56y38)",
+    "distance": "~0.9 billion ly (z ≈ 0.06)",
+    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "5-band L3 coadd · PID 1061 · Museum Gate PASS (score 165.6, valid 100.0%, clip 0.003%, SNR 44.3)",
+    "note": "Lower-left native quadrant of Abell 3128 skycell 054m53x56y38 framing an incandescent white-and-gold merging elliptical pair surrounded by honey-amber cluster members, an electric-sapphire 12-spike foreground beacon flanking a curved blue spiral, and a crisp diagonal edge-on needle galaxy.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001007001_054m53x56y38_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1061_054m53x56y38_sapphire_amber_merger_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x56y38_sapphire_amber_merger_thumb.jpg"
   }
 ]

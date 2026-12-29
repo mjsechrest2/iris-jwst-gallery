@@ -2084,10 +2084,10 @@
   </div>
   <div class="roman-filter-bar" role="region" aria-label="Roman image quality filter">
     <div class="roman-filter-btns">
-      <button type="button" class="rf-btn active" id="rfMuseum" aria-pressed="true">Museum Grade 1080px+ (1,420)</button>
+      <button type="button" class="rf-btn active" id="rfMuseum" aria-pressed="true">Museum Grade (1,394)</button>
       <button type="button" class="rf-btn" id="rfAll" aria-pressed="false">All Archival (2,001)</button>
     </div>
-    <div class="roman-filter-note" id="rfNote">Showing sharp ≥1080px mosaics &amp; deep fields first — click All Archival to browse smaller 600px close-ups.</div>
+    <div class="roman-filter-note" id="rfNote">Showing strict ≥1200px museum plates (plus ≥1080px Program 1400 &amp; extreme deep fields) — click All Archival to browse all plates.</div>
     <div class="roman-ux-controls">
       <input type="search" id="romanSearch" class="roman-search-input" placeholder="Search Roman plates (e.g. Orion, Carina, Fornax, R-1705)…" aria-label="Search Roman plates" autocomplete="off" />
       <div class="roman-target-chips" id="romanTargetChips" role="group" aria-label="Filter Roman by target">
@@ -2101,8 +2101,8 @@
   </div>
   <div class="loc-toolbar" id="romanLocToolbar" role="region" aria-label="Roman browse layout">
     <div class="loc-pills">
-      <button type="button" class="loc-pill active" id="romanViewLoc" aria-pressed="true">By Location</button>
-      <button type="button" class="loc-pill" id="romanViewAll" aria-pressed="false">All Plates</button>
+      <button type="button" class="loc-pill" id="romanViewLoc" aria-pressed="false">By Location</button>
+      <button type="button" class="loc-pill active" id="romanViewAll" aria-pressed="true">All Plates</button>
     </div>
     <div class="loc-drill-bar" id="romanLocBar"></div>
   </div>
@@ -2130,8 +2130,8 @@
   </div>
   <div class="loc-toolbar" id="hubbleLocToolbar" role="region" aria-label="Hubble browse layout">
     <div class="loc-pills">
-      <button type="button" class="loc-pill active" id="hubbleViewLoc" aria-pressed="true">By Location</button>
-      <button type="button" class="loc-pill" id="hubbleViewAll" aria-pressed="false">All Plates</button>
+      <button type="button" class="loc-pill" id="hubbleViewLoc" aria-pressed="false">By Location</button>
+      <button type="button" class="loc-pill active" id="hubbleViewAll" aria-pressed="true">All Plates</button>
     </div>
     <div class="loc-drill-bar" id="hubbleLocBar"></div>
   </div>
@@ -2382,8 +2382,8 @@
   <div class="chandra-cat-bar" role="region" aria-label="Chandra plate category filter">
     <div class="cx-filter-top">
       <div class="cx-view-toggle" role="group" aria-label="Gallery grouping mode">
-        <button type="button" class="cx-view-btn active" id="cxViewGrouped">Grouped by Location</button>
-        <button type="button" class="cx-view-btn" id="cxViewAll">All Plates</button>
+        <button type="button" class="cx-view-btn" id="cxViewGrouped" aria-pressed="false">Grouped by Location</button>
+        <button type="button" class="cx-view-btn active" id="cxViewAll" aria-pressed="true">All Plates</button>
       </div>
       <input type="search" class="cx-search" id="cxSearch" placeholder="Search object, constellation, ObsID, or CH-#…" aria-label="Search Chandra locations and plates" />
     </div>
@@ -2474,8 +2474,8 @@
 
 <div class="loc-toolbar" id="jwstLocToolbar" role="region" aria-label="JWST browse layout">
   <div class="loc-pills">
-    <button type="button" class="loc-pill active" id="jwstViewLoc" aria-pressed="true">By Location</button>
-    <button type="button" class="loc-pill" id="jwstViewAll" aria-pressed="false">All Plates</button>
+    <button type="button" class="loc-pill" id="jwstViewLoc" aria-pressed="false">By Location</button>
+    <button type="button" class="loc-pill active" id="jwstViewAll" aria-pressed="true">All Plates</button>
   </div>
   <div class="loc-drill-bar" id="jwstLocBar"></div>
 </div>
@@ -2562,7 +2562,7 @@ const BANDS = [
 ];
 
 let activeObs = "jwst";
-let activeCat = "No Clusters";
+let activeCat = "All";
 let activeBand = "All";
 let sortBy = "newest";
 let query = "";
@@ -2753,7 +2753,7 @@ function renderGrid(items) {
     btn.type = "button";
     btn.className = "btn";
     btn.textContent = "Reset all filters";
-    btn.onclick = () => { activeCat = "No Clusters"; activeBand = "All"; query = ""; sortBy = "newest"; searchEl.value = ""; sortSelect.value = "newest"; visibleCount = pageSize; idx = 0; render(); };
+    btn.onclick = () => { activeCat = "All"; activeBand = "All"; query = ""; sortBy = "newest"; searchEl.value = ""; sortSelect.value = "newest"; visibleCount = pageSize; idx = 0; render(); };
     empty.appendChild(btn);
     gridView.appendChild(empty);
     return;
@@ -2859,7 +2859,7 @@ const resetBtn = document.getElementById("resetBtn");
 function updateShowing(items) {
   const shown = mode === "grid" ? Math.min(visibleCount, items.length) : items.length;
   showingText.textContent = `Showing ${shown} of ${items.length} matching (${PLATES.length} total) · ${activeCat} · ${activeBand}`;
-  if (resetBtn) resetBtn.style.display = (activeCat !== "No Clusters" || activeBand !== "All" || query.trim() !== "" || sortBy !== "newest") ? "inline-flex" : "none";
+  if (resetBtn) resetBtn.style.display = (activeCat !== "All" || activeBand !== "All" || query.trim() !== "" || sortBy !== "newest") ? "inline-flex" : "none";
 }
 
 
@@ -2971,7 +2971,7 @@ function renderLocAtlas(container, groups, onSelect, labelSuffix) {
   container.appendChild(frag);
 }
 
-let jwstBrowseMode = "location";
+let jwstBrowseMode = "all";
 let jwstActiveLoc = null;
 
 function syncJwstLocUI(groups, locItems) {
@@ -3138,7 +3138,7 @@ if (exportCsvBtn) {
 }
 if (resetBtn) {
   resetBtn.onclick = () => {
-    activeCat = "No Clusters"; activeBand = "All"; query = ""; sortBy = "newest";
+    activeCat = "All"; activeBand = "All"; query = ""; sortBy = "newest";
     searchEl.value = ""; sortSelect.value = "newest"; visibleCount = pageSize; idx = 0; render();
   };
 }
@@ -3446,7 +3446,7 @@ const plateNumOf = p => {
   return m ? Number(m[0]) : 0;
 };
 
-let hubbleBrowseMode = "location";
+let hubbleBrowseMode = "all";
 let hubbleActiveLoc = null;
 
 function renderHubbleView() {
@@ -3735,11 +3735,15 @@ function openRomanModal(item, navList) {
 function isRomanMuseum(item) {
   const nums = String(item.size || "").match(/\d+/g);
   if (!nums) return false;
-  return Math.max(...nums.map(Number)) >= 1080;
+  const maxDim = Math.max(...nums.map(Number));
+  if (maxDim >= 1200) return true;
+  const blob = `${item.name || ""} ${item.slug || ""} ${item.fov || ""} ${item.note || ""} ${item.exposure || ""} ${item.source_url || ""} ${item.category || ""}`.toLowerCase();
+  const isProg1400OrExtremeDF = /\b(1400|hlwas|xmm[-_ ]?lss|deep[-_ ]?field|ultra[-_ ]?deep|hudf|udf|cosmos|jades|goods|uncover|nexus|ecdfs|edf[-_ ]?[ns]|1033|1042|1084)\b/.test(blob);
+  return isProg1400OrExtremeDF && maxDim >= 1080;
 }
 
 const ROMAN_PAGE_SIZE = 72;
-let romanState = { mode: "museum", target: "all", query: "", view: "location", loc: null, shown: ROMAN_PAGE_SIZE, lastList: [] };
+let romanState = { mode: "museum", target: "all", query: "", view: "all", loc: null, shown: ROMAN_PAGE_SIZE, lastList: [] };
 
 function matchRomanTarget(item, target) {
   if (target === "all") return true;
@@ -3783,10 +3787,10 @@ function renderRomanGrid(mode, opts) {
   const moreBtn = document.getElementById("romanLoadMoreBtn");
   const shownNote = document.getElementById("romanShownNote");
 
-  if (rfMuseum) { rfMuseum.classList.toggle("active", isMuseum); rfMuseum.setAttribute("aria-pressed", String(isMuseum)); rfMuseum.textContent = `Museum Grade 1080px+ (${ROMAN_PLATES.filter(isRomanMuseum).length.toLocaleString()})`; }
+  if (rfMuseum) { rfMuseum.classList.toggle("active", isMuseum); rfMuseum.setAttribute("aria-pressed", String(isMuseum)); rfMuseum.textContent = `Museum Grade (${ROMAN_PLATES.filter(isRomanMuseum).length.toLocaleString()})`; }
   if (rfAll) { rfAll.classList.toggle("active", !isMuseum); rfAll.setAttribute("aria-pressed", String(!isMuseum)); rfAll.textContent = `All Archival (${ROMAN_PLATES.length.toLocaleString()})`; }
   if (rfNote) {
-    const scope = isMuseum ? "sharp ≥1080px" : "all archival";
+    const scope = isMuseum ? "museum-grade (≥1200px strict, ≥1080px PID 1400 & deep fields)" : "all archival";
     rfNote.textContent = list.length
       ? `Showing ${visible.length.toLocaleString()} of ${list.length.toLocaleString()} ${scope} Roman WFI plates.`
       : `No Roman plates match your current filter.`;
@@ -3815,7 +3819,7 @@ function renderRomanGrid(mode, opts) {
     } else if (romanState.view === "location" && !romanState.query.trim() && romanState.target === "all") {
       const info = document.createElement("span");
       info.className = "loc-summary";
-      const scopeLbl = isMuseum ? "Museum Grade 1080px+" : "All Archival";
+      const scopeLbl = isMuseum ? "Museum Grade" : "All Archival";
       info.textContent = `${rGroups.length.toLocaleString()} sky regions (${scopeLbl}) · click a card to view plates`;
       rBar.appendChild(info);
     }
@@ -4061,7 +4065,7 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
   let pulseRaf = null;
   let pulseStart = performance.now();
   let activeCategory = "All";
-  let viewGrouping = "grouped"; // grouped (1 card per location) | all (every edition)
+  let viewGrouping = "all"; // all (default flat view) | grouped (alternate: 1 card per location)
   let searchQuery = "";
   let taintBlocked = false;
   let activePresetName = "";
@@ -5083,8 +5087,8 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
   const btnGrouped = document.getElementById("cxViewGrouped");
   const btnAll = document.getElementById("cxViewAll");
   const searchInput = document.getElementById("cxSearch");
-  if (btnGrouped) { btnGrouped.textContent = `By Location (${LOCATION_GROUPS.length})`; btnGrouped.setAttribute("aria-pressed", "true"); }
-  if (btnAll) { btnAll.textContent = `All Editions (${CHANDRA_PLATES.length})`; btnAll.setAttribute("aria-pressed", "false"); }
+  if (btnGrouped) { btnGrouped.textContent = `By Location (${LOCATION_GROUPS.length})`; btnGrouped.classList.remove("active"); btnGrouped.setAttribute("aria-pressed", "false"); }
+  if (btnAll) { btnAll.textContent = `All Editions (${CHANDRA_PLATES.length})`; btnAll.classList.add("active"); btnAll.setAttribute("aria-pressed", "true"); }
   if (btnGrouped) btnGrouped.onclick = () => { viewGrouping = "grouped"; btnGrouped.classList.add("active"); btnGrouped.setAttribute("aria-pressed", "true"); if (btnAll) { btnAll.classList.remove("active"); btnAll.setAttribute("aria-pressed", "false"); } renderChandraGallery(); };
   if (btnAll) btnAll.onclick = () => { viewGrouping = "all"; btnAll.classList.add("active"); btnAll.setAttribute("aria-pressed", "true"); if (btnGrouped) { btnGrouped.classList.remove("active"); btnGrouped.setAttribute("aria-pressed", "false"); } renderChandraGallery(); };
   if (searchInput) searchInput.addEventListener("input", () => { searchQuery = searchInput.value.trim().toLowerCase(); renderChandraGallery(); });

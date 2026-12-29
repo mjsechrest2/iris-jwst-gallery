@@ -3452,11 +3452,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "2,380 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_viizw031_zpr_spiral.jpg?v=20261228h20zpr",
-    "thumb": "thumbs/hubble/hubble_viizw031_zpr_spiral.jpg?v=20261228h20zpr",
+    "img": "images/hubble/hubble_viizw031_zpr_spiral.jpg?v=20261229rf5",
+    "thumb": "thumbs/hubble/hubble_viizw031_zpr_spiral.jpg?v=20261229rf5",
     "note": "Confirmed zero-press-release archival HST ACS/WFC luminous infrared galaxy in Camelopardalis from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W resolves tightly wound pearl-and-sapphire starburst spiral arms whipping around a blazing golden nucleus, paired with a compact amber background galaxy.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2279.18619%2079.67043%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2279.18619%2079.67043%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-192",
@@ -3470,11 +3473,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "2,255 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_wkk2031_zpr_spiral.jpg?v=20261228h20zpr",
-    "thumb": "thumbs/hubble/hubble_wkk2031_zpr_spiral.jpg?v=20261228h20zpr",
+    "img": "images/hubble/hubble_wkk2031_zpr_spiral.jpg?v=20261229rf5",
+    "thumb": "thumbs/hubble/hubble_wkk2031_zpr_spiral.jpg?v=20261229rf5",
     "note": "Confirmed zero-press-release archival HST ACS/WFC luminous infrared galaxy in Centaurus from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W captures an indigo-and-amber starburst spiral laced with rust dust veins and a sweeping ghostly blue tidal wing behind crisp Milky Way foreground stars.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22198.77861%20-55.15594%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22198.77861%20-55.15594%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-193",
@@ -3488,11 +3494,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "2,255 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_wkk0787_zpr_spiral.jpg?v=20261228h20zpr",
-    "thumb": "thumbs/hubble/hubble_wkk0787_zpr_spiral.jpg?v=20261228h20zpr",
+    "img": "images/hubble/hubble_wkk0787_zpr_spiral.jpg?v=20261229rf5",
+    "thumb": "thumbs/hubble/hubble_wkk0787_zpr_spiral.jpg?v=20261229rf5",
     "note": "Confirmed zero-press-release archival HST ACS/WFC luminous infrared galaxy in Crux from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W showcases a copper-dust face-on spiral bursting with bright pearl-white inner star-forming arcs and delicate sapphire outer rings.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22183.59262%20-56.54316%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22183.59262%20-56.54316%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-194",

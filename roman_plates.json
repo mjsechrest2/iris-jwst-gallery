@@ -36991,5 +36991,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1061_054m53x59y41_pearl_spiral_sentinel_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x59y41_pearl_spiral_sentinel_thumb.jpg"
+  },
+  {
+    "plate": "R-1948",
+    "slug": "carina-160m57x37y46-east-sapphire-arc",
+    "name": "Carina 160m57x37y46 — East Sapphire Arc",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2'",
+    "coords": "Carina skycell 160m57x37y46 (PID 1059)",
+    "distance": "Carina Nebula foreground / disk (Milky Way)",
+    "wavelengths": "F062 / F087 / F129",
+    "release_date": "2026-12-29",
+    "exposure": "3-band L3 coadd",
+    "note": "Unseen Roman WFI F062/F087/F129 3-band L3 coadd. A spotless arc of blazing sapphire and prismatic white giants lines the eastern and southern edges, sending crisp 12-point chromatic spikes across a velvet obsidian starfield.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1059/L3/",
+    "size": "1200×1200",
+    "img": "assets/roman/carina-160m57x37y46-east-sapphire-arc.jpg",
+    "thumb": "assets/roman/thumbs/carina-160m57x37y46-east-sapphire-arc.jpg"
+  },
+  {
+    "plate": "R-1949",
+    "slug": "carina-160m57x36y40-sapphire-amber-quad",
+    "name": "Carina 160m57x36y40 — Sapphire & Amber Quad",
+    "category": "Stars & Fields",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2'",
+    "coords": "Carina skycell 160m57x36y40 (PID 1059)",
+    "distance": "Carina Nebula foreground / disk (Milky Way)",
+    "wavelengths": "F062 / F087 / F129",
+    "release_date": "2026-12-29",
+    "exposure": "3-band L3 coadd",
+    "note": "Unseen Roman WFI F062/F087/F129 3-band L3 coadd. A bright western sapphire beacon and southern prismatic giant paired with a warm amber companion balance a crisp ruby northern star and northeast sapphire doublet on pitch-black obsidian sky.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1059/L3/",
+    "size": "1200×1200",
+    "img": "assets/roman/carina-160m57x36y40-sapphire-amber-quad.jpg",
+    "thumb": "assets/roman/thumbs/carina-160m57x36y40-sapphire-amber-quad.jpg"
   }
 ]

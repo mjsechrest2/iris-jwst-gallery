@@ -38554,5 +38554,43 @@
     "upscale_factor": 1.2,
     "img": "images/roman/xmmlss-p1400-035m06x36y67-interacting-pair-beacon.jpg?v=20261229p1400w7",
     "thumb": "thumbs/roman/xmmlss-p1400-035m06x36y67-interacting-pair-beacon.jpg?v=20261229p1400w7"
+  },
+  {
+    "plate": "R-2029",
+    "slug": "xmmlss-p1400-035m06x36y64-full-skycell-deep-field",
+    "name": "XMM-LSS Full Skycell Deep Field",
+    "category": "Deep Fields",
+    "instrument": "WFI (F087 / F106 / F129 / F146 / F213)",
+    "fov": "263.9″ × 263.9″ (4.4′)",
+    "coords": "02h 22m 34.9s, -04° 51′ 34″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.06 / 1.29 / 1.46 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "16,526 s (46-visit 5-band stack)",
+    "note": "Roman Program 1400 (HLWA / XMM-LSS) FULL skycell 035m06x36y64 master (4800×4800 px trimmed, linear area-averaged 3× down to 1600×1600 px; 46 visits across all 5 broadband filters F087/F106/F129/F146/F213, 16,526 s total, 99.94%–99.95% valid coverage). Built under ROMAN_P1400_RULES v1.0 to test full-cell downsampling vs zoomed crops: sky grain dropped 1.60× (σ=0.93 DN vs 1.49 DN) and sharpness jumped 1.89× (Laplacian 47.2 vs 25.0). Clip 0.0000%, crush 0.11%, confetti 0.0001%, sky (6,6,6), 16 enclosed star-core pinholes healed cleanly.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1600×1600",
+    "img": "images/roman/xmmlss-p1400-035m06x36y64-full-skycell-deep-field.jpg?v=20261229p1400full",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x36y64-full-skycell-deep-field.jpg?v=20261229p1400full"
+  },
+  {
+    "plate": "R-2030",
+    "slug": "xmmlss-p1400-035m06x36y64-sapphire-spiral-macro",
+    "name": "XMM-LSS Sapphire Spiral (035m06x36y64)",
+    "category": "Galaxies",
+    "instrument": "WFI (F087 / F106 / F129 / F146 / F213)",
+    "fov": "55.0″ × 55.0″",
+    "coords": "02h 22m 29.8s, -04° 53′ 13″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.06 / 1.29 / 1.46 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "16,526 s (46-visit 5-band stack)",
+    "note": "Roman Program 1400 (HLWA / XMM-LSS) skycell 035m06x36y64, full 5-band F087/F106/F129/F146/F213 stack (46 visits, 16,526 s total). Crisp wide-armed sapphire spiral galaxy with warm luminous core in the upper-right quadrant of the XMM-LSS full skycell master. Built under ROMAN_P1400_RULES v1.0: clip 0.0000%, crush 0.08%, confetti 0.0000%, sky (6,6,6), sky_σ 1.49 DN, Laplacian 25.0. Native 1000×1000 px (0.05497″/px, 1.20× to 1200×1200).",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1200×1200",
+    "img": "images/roman/xmmlss-p1400-035m06x36y64-sapphire-spiral-macro.jpg?v=20261229p1400full",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x36y64-sapphire-spiral-macro.jpg?v=20261229p1400full"
   }
 ]

@@ -15853,5 +15853,43 @@
     "instrument": "MIRI",
     "exposure": "ESA/Webb/NASA/CSA calibrated master",
     "is_coord_only": false
+  },
+  {
+    "plate": 853,
+    "label": "Plate 853",
+    "name": "LH-SBC3 Lensed Arc Cluster — Opalescent Sapphire Giant Arc (PID 7583)",
+    "constellation": "Leo",
+    "distance": "~12 Gly",
+    "category": "Clusters & Lenses",
+    "pid": "7583",
+    "filters": "F115W / F150W / F200W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_853.jpg",
+    "thumb": "thumbs/plate_853.jpg",
+    "size": "1080×1080",
+    "band": "SW",
+    "pure_band": true,
+    "instrument": "NIRCam (SW)",
+    "exposure": "Pure SW 3-band right-module clean crop (1,080×1,080)",
+    "is_coord_only": false
+  },
+  {
+    "plate": 854,
+    "label": "Plate 854",
+    "name": "SN Eos Deep Field LW — Sapphire Diffraction Stars & Spirals (PID 12299)",
+    "constellation": "Deep Field",
+    "distance": "—",
+    "category": "Deep Fields",
+    "pid": "12299",
+    "filters": "F277W / F356W / F444W",
+    "edition": "MAST L3 · Obsidian Remaster",
+    "img": "images/plate_854.jpg",
+    "thumb": "thumbs/plate_854.jpg",
+    "size": "1080×1080",
+    "band": "LW",
+    "pure_band": true,
+    "instrument": "NIRCam (LW)",
+    "exposure": "Pure LW 3-band clean interior crop (1,080×1,080)",
+    "is_coord_only": false
   }
 ]

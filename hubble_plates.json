@@ -3323,11 +3323,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "1,980 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_iras12112_zpr_tidalwave.jpg?v=20261228h18zpr",
-    "thumb": "thumbs/hubble/hubble_iras12112_zpr_tidalwave.jpg?v=20261228h18zpr",
+    "img": "images/hubble/hubble_iras12112_zpr_tidalwave.jpg?v=20261229rf1",
+    "thumb": "thumbs/hubble/hubble_iras12112_zpr_tidalwave.jpg?v=20261229rf1",
     "note": "Confirmed zero-press-release archival HST ACS/WFC ultraluminous infrared galaxy merger from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W reveals a colossal sapphire-and-copper tidal wave sweeping out around a blazing twin-core merger, with a razor-sharp blue tidal plume shooting eastward across deep obsidian.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22183.44096%202.81151%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22183.44096%202.81151%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-186",

@@ -3347,11 +3347,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "2,180 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_iras17132_zpr_collision.jpg?v=20261228h18zpr",
-    "thumb": "thumbs/hubble/hubble_iras17132_zpr_collision.jpg?v=20261228h18zpr",
+    "img": "images/hubble/hubble_iras17132_zpr_collision.jpg?v=20261229rf3",
+    "thumb": "thumbs/hubble/hubble_iras17132_zpr_collision.jpg?v=20261229rf3",
     "note": "Confirmed zero-press-release archival HST ACS/WFC interacting pair in Draco from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W frames a luminous sapphire-and-rose barred spiral directly beneath a glowing pearl-blue face-on ring spiral companion, bound together by warm copper tidal debris.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22258.58533%2053.17543%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22258.58533%2053.17543%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-187",
@@ -3365,11 +3368,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "1,980 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_iras03359_zpr_blade.jpg?v=20261228h18zpr",
-    "thumb": "thumbs/hubble/hubble_iras03359_zpr_blade.jpg?v=20261228h18zpr",
+    "img": "images/hubble/hubble_iras03359_zpr_blade.jpg?v=20261229rf3",
+    "thumb": "thumbs/hubble/hubble_iras03359_zpr_blade.jpg?v=20261229rf3",
     "note": "Confirmed zero-press-release archival HST ACS/WFC interacting galaxy pair in Taurus from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W captures an edge-on curved starburst blade blazing with violet-white cluster knots arcing directly above a golden-pearl companion core.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2254.69550%2015.54863%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2254.69550%2015.54863%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-188",

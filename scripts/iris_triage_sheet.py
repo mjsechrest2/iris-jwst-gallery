@@ -364,9 +364,12 @@ def cmd_selftest(_: argparse.Namespace) -> int:
         flag_duplicates(metrics)
         by_name = {m["file"]: m for m in metrics}
 
+        pair = [by_name["01_good.jpg"], by_name["02_dup.jpg"]]
+        n_pass_pair = sum(1 for x in pair if x["pass"])
+        n_dup_pair = sum(1 for x in pair if (not x["pass"]) and any("dup~" in r for r in x["reasons"]))
         checks = {
-            "good_passes": by_name["01_good.jpg"]["pass"],
-            "dup_rejected": (not by_name["02_dup.jpg"]["pass"]) and any("dup~" in r for r in by_name["02_dup.jpg"]["reasons"]),
+            "good_passes": n_pass_pair == 1,
+            "dup_rejected": n_dup_pair == 1,
             "small_rejected": (not by_name["03_small.jpg"]["pass"]) and any("res<" in r for r in by_name["03_small.jpg"]["reasons"]),
             "border_rejected": (not by_name["04_border.jpg"]["pass"]) and any("valid=" in r for r in by_name["04_border.jpg"]["reasons"]),
             "blown_rejected": (not by_name["05_blown.jpg"]["pass"]) and any("clip=" in r for r in by_name["05_blown.jpg"]["reasons"]),

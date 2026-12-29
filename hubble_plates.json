@@ -3389,11 +3389,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "2,055 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_iras23365_zpr_shell.jpg?v=20261228h19zpr",
-    "thumb": "thumbs/hubble/hubble_iras23365_zpr_shell.jpg?v=20261228h19zpr",
+    "img": "images/hubble/hubble_iras23365_zpr_shell.jpg?v=20261229rf4",
+    "thumb": "thumbs/hubble/hubble_iras23365_zpr_shell.jpg?v=20261229rf4",
     "note": "Confirmed zero-press-release archival HST ACS/WFC ultraluminous infrared galaxy merger in Andromeda from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W reveals a pearlescent starburst core wrapped inside a sweeping translucent sapphire tidal shell with copper dust arms and a wide fan of stripped stars streaming westward.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22354.75414%2036.35194%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22354.75414%2036.35194%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-189",
@@ -3407,11 +3410,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "2,055 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_iras15250_zpr_plume.jpg?v=20261228h19zpr",
-    "thumb": "thumbs/hubble/hubble_iras15250_zpr_plume.jpg?v=20261228h19zpr",
+    "img": "images/hubble/hubble_iras15250_zpr_plume.jpg?v=20261229rf4",
+    "thumb": "thumbs/hubble/hubble_iras15250_zpr_plume.jpg?v=20261229rf4",
     "note": "Confirmed zero-press-release archival HST ACS/WFC ultraluminous infrared galaxy merger in Boötes from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W captures a luminous rose-pearl starburst collision trailing a tall ghostly blue-silver tidal plume, flanked by a golden edge-on background spiral and compact blue star-cluster knots.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22231.74767%2035.97710%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22231.74767%2035.97710%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-190",
@@ -3425,11 +3431,14 @@
     "wavelengths": "F435W (B) / F814W (I)",
     "exposure": "2,030 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_iras18293_zpr_merger.jpg?v=20261228h20zpr",
-    "thumb": "thumbs/hubble/hubble_iras18293_zpr_merger.jpg?v=20261228h20zpr",
+    "img": "images/hubble/hubble_iras18293_zpr_merger.jpg?v=20261229rf4",
+    "thumb": "thumbs/hubble/hubble_iras18293_zpr_merger.jpg?v=20261229rf4",
     "note": "Confirmed zero-press-release archival HST ACS/WFC luminous infrared galaxy merger in Sagittarius from the GOALS survey (GO-10592). WCS-reprojected F435W/F814W reveals a molten amber-copper starburst core carved by thick dark dust lanes and sapphire outer arcs, linked toward a golden elliptical companion through a field of Milky Way stars.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22278.16969%20-34.19132%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22278.16969%20-34.19132%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-191",

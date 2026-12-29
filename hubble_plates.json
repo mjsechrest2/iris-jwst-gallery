@@ -3305,11 +3305,14 @@
     "wavelengths": "F336W (UV) / F435W (B) / F814W (I)",
     "exposure": "4,328 s",
     "size": "1200×1200",
-    "img": "images/hubble/hubble_iiizw035_zpr_merger.jpg?v=20261228h17zpr",
-    "thumb": "thumbs/hubble/hubble_iiizw035_zpr_merger.jpg?v=20261228h17zpr",
+    "img": "images/hubble/hubble_iiizw035_zpr_merger.jpg?v=20261229rf2",
+    "thumb": "thumbs/hubble/hubble_iiizw035_zpr_merger.jpg?v=20261229rf2",
     "note": "Confirmed zero-press-release 3-band archival HST collision (GO-10592 ACS/WFC F435W/F814W + GO-16914 WFC3/UVIS F336W, WCS-reprojected onto native ACS pixels). Reveals a blazing golden-amber OH-megamaser northern core carved by rust-brown dust lanes plunging directly into an electric-sapphire UV starburst southern companion laced with newborn star-cluster knots.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
-    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2226.12712%2017.10120%22%7D"
+    "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%2226.12712%2017.10120%22%7D",
+    "native_px": "960×960",
+    "upscale_factor": 1.25,
+    "fov_arcsec": "48.0×48.0"
   },
   {
     "plate": "H-185",

@@ -1,0 +1,80 @@
+name: IRIS QC Gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  qc:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python dependencies
+        run: python3 -m pip install --quiet numpy pillow
+
+      - name: Run triage gate selftest
+        run: python3 scripts/iris_triage_sheet.py selftest
+
+      - name: Audit catalog JSON files
+        run: |
+          python3 scripts/iris_triage_sheet.py audit-json roman_plates.json
+          python3 scripts/iris_triage_sheet.py audit-json hubble_plates.json
+
+      - name: Check inline JavaScript syntax & catalog parity
+        run: |
+          python3 - << 'EOF'
+          import json, os, re, subprocess, tempfile
+
+          html = open("index.html", "r", encoding="utf-8").read()
+
+          # 1. Verify every inline <script> block passes node --check
+          scripts = re.findall(r'<script(?:\s[^>]*)?>([\s\S]*?)</script>', html, re.I)
+          for idx, s in enumerate(scripts):
+              if not s.strip():
+                  continue
+              with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as tf:
+                  tf.write(s)
+                  tp = tf.name
+              try:
+                  r = subprocess.run(["node", "--check", tp], capture_output=True, text=True)
+                  if r.returncode != 0:
+                      raise SystemExit(f"node --check FAILED on script #{idx}:\n{r.stderr}")
+              finally:
+                  os.unlink(tp)
+          print(f"OK: {len([s for s in scripts if s.strip()])} inline script blocks passed node --check")
+
+          # 2. Verify catalog parity between index.html and JSON files
+          def extract_arr(name):
+              m = re.search(rf'(?:const|let|var|window\.)\s*{name}\s*=\s*(\[)', html)
+              if not m:
+                  raise SystemExit(f"Missing array {name} in index.html")
+              return json.JSONDecoder().raw_decode(html, m.start(1))[0]
+
+          r_html = extract_arr("ROMAN_PLATES")
+          r_json = json.load(open("roman_plates.json", "r", encoding="utf-8"))
+          h_html = extract_arr("HUBBLE_PLATES")
+          h_json = json.load(open("hubble_plates.json", "r", encoding="utf-8"))
+
+          errors = []
+          if len(r_html) != len(r_json):
+              errors.append(f"ROMAN parity mismatch: index.html={len(r_html)} vs roman_plates.json={len(r_json)}")
+          if len(h_html) != len(h_json):
+              errors.append(f"HUBBLE parity mismatch: index.html={len(h_html)} vs hubble_plates.json={len(h_json)}")
+          if errors:
+              raise SystemExit("\n".join(errors))
+          print(f"OK: parity synced (ROMAN={len(r_html)}, HUBBLE={len(h_html)})")
+          EOF

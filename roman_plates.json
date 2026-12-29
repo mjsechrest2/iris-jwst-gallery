@@ -36763,5 +36763,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_asdf_1061_054m53x56y38_sapphire_amber_merger_1200.jpg",
     "thumb": "thumbs/roman/roman_asdf_1061_054m53x56y38_sapphire_amber_merger_thumb.jpg"
+  },
+  {
+    "plate": "R-1936",
+    "slug": "r-1936-fornax-a-052m38x59y34-golden-tidal-shoreline",
+    "name": "Fornax A Golden Tidal Shoreline & 12-Spike Sentinel (Full Skycell · PID 1060)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Full Skycell · 5000×5000 → 1600×1600",
+    "coords": "Fornax / Fornax A (052m38x59y34)",
+    "distance": "65 million ly (outer halo)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "4-band L3 coadd · PID 1060 · Museum Gate PASS (score 128.4, valid 99.2%, clip 0.000%, SNR 13.6)",
+    "note": "Obsidian HDR 4-band masterfield of Fornax A skycell 052m38x59y34 (18th-percentile sky anchor preserving the real resolved tidal shell, cross-band pinhole core heal, velvet midtone calibration). Ink-black void rises into a dense shoreline of resolved golden stars crowned dead-center by a razor-sharp 12-spike sapphire beacon.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x59y34_f146_coadd.asdf",
+    "size": "1600×1600",
+    "img": "images/roman/roman_asdf_1060_052m38x59y34_golden_shoreline_1600.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x59y34_golden_shoreline_thumb.jpg"
+  },
+  {
+    "plate": "R-1937",
+    "slug": "r-1937-fornax-a-052m38x59y34-violet-spiral-shore",
+    "name": "Fornax A Violet Spiral, Edge-On Needle & Golden Halo Shore (PID 1060)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Close-Up · 2500×2500 → 1200×1200",
+    "coords": "Fornax / Fornax A (052m38x59y34)",
+    "distance": "65 million ly (outer halo)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "4-band L3 coadd · PID 1060 · Museum Gate PASS (score 127.5, valid 99.7%, clip 0.000%, SNR 12.6)",
+    "note": "Lower-left native quadrant of Fornax A skycell 052m38x59y34 pairing a luminous lavender-violet face-on spiral galaxy, a crisp blue-silver edge-on spindle, a glowing amber elliptical, and a 12-spike white-violet sentinel star right along the resolved golden tidal-shell edge.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x59y34_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1060_052m38x59y34_violet_spiral_shore_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x59y34_violet_spiral_shore_thumb.jpg"
   }
 ]

@@ -3622,5 +3622,26 @@
     "note": "Confirmed zero-press-release archival HST ACS/WFC interacting galaxy pair in Leo (GO-10592), framed wide under IRIS Framing Standard v1.0 (1100×1100 native, 55.0″×55.0″ FOV, 1.09×). Wider native framing reveals both the blazing starburst disk and its dramatic S-curved warped companion galaxy across velvety obsidian.",
     "credit": "NASA/ESA/STScI · MAST Raw Archive (Unpublished)",
     "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=%7B%22service%22%3A%20%22CAOMBYPOSITION%22%2C%20%22inputText%22%3A%20%22154.9996%208.2261%22%7D"
+  },
+  {
+    "plate": "H-200",
+    "slug": "macs-j0429-6-0253",
+    "name": "MACS J0429.6-0253",
+    "category": "Cluster Lens",
+    "instrument": "HST ACS/WFC (CLASH 6-band)",
+    "pid": "12788",
+    "constellation": "Eridanus",
+    "distance": "~4.3 billion ly (z = 0.399)",
+    "wavelengths": "F435W + F475W (blue) / F606W + F625W (green) / F775W + F814W (red)",
+    "exposure": "27,304 s (7.58 hr)",
+    "size": "1200x1200",
+    "native_px": 1200,
+    "upscale_factor": 1.0,
+    "fov_arcsec": 78.0,
+    "img": "images/hubble/macs-j0429-6-0253.jpg?v=20261229h200",
+    "thumb": "thumbs/hubble/macs-j0429-6-0253.jpg?v=20261229h200",
+    "note": "Milestone 200th Hubble Archive plate — an unpublished 6-band CLASH strong-lensing galaxy cluster in Eridanus (27,304 s total ACS/WFC exposure). A giant golden Brightest Cluster Galaxy anchors the core with a cyan-emerald star-forming feedback filament spiraling out of its nucleus and a sweeping golden tangential gravitational arc curving beneath it. Rendered at 1:1 native resolution (78.0\" x 78.0\" FOV, north up) under Framing Standard v1.0.",
+    "credit": "NASA/ESA Hubble Space Telescope / CLASH HLSP (PI: M. Postman, PID 12788); processed for OURANOS IRIS",
+    "source_url": "https://archive.stsci.edu/missions/hlsp/clash/macs0429/data/hst/scale_65mas/"
   }
 ]

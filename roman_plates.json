@@ -36877,5 +36877,43 @@
     "size": "1200×1200",
     "img": "assets/roman/carina-160m57x34y43-twin-sapphire-gold.jpg",
     "thumb": "assets/roman/thumbs/carina-160m57x34y43-twin-sapphire-gold.jpg"
+  },
+  {
+    "plate": "R-1942",
+    "slug": "r-1942-fornax-a-052m38x63y37-tidal-ribbon-twin-beacons",
+    "name": "Fornax A Golden Tidal Ribbon & Twin Sapphire Beacons (Full Skycell · PID 1060)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Full Skycell · 5000×5000 → 1600×1600",
+    "coords": "Fornax / Fornax A (052m38x63y37)",
+    "distance": "65 million ly (outer halo)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "4-band L3 coadd · PID 1060 · Museum Gate PASS (score 130.7, valid 99.5%, clip 0.006%, SNR 15.5)",
+    "note": "Obsidian HDR 4-band masterfield of Fornax A skycell 052m38x63y37 (18th-percentile sky anchor, 5×5 + cross-band core pinhole heal, silky highlight shoulder roll-off). A sweeping golden star-dust tidal ribbon drapes across the upper half over deep velvet sky, anchored on the left by twin electric-sapphire 12-spike sentinel beacons and a crystalline silver-blue grand-design spiral.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x63y37_f146_coadd.asdf",
+    "size": "1600×1600",
+    "img": "images/roman/roman_asdf_1060_052m38x63y37_tidal_ribbon_twin_beacons_1600.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x63y37_tidal_ribbon_twin_beacons_thumb.jpg"
+  },
+  {
+    "plate": "R-1943",
+    "slug": "r-1943-fornax-a-052m38x63y37-sapphire-beacon-spiral",
+    "name": "Fornax A 12-Spike Sapphire Beacon & Grand-Design Spiral (PID 1060)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "Close-Up · 2500×2500 → 1200×1200",
+    "coords": "Fornax / Fornax A (052m38x63y37)",
+    "distance": "65 million ly (outer halo)",
+    "wavelengths": "F062 / F146 / F158 / F213",
+    "release_date": "2026-12-29",
+    "exposure": "4-band L3 coadd · PID 1060 · Museum Gate PASS (score 148.8, valid 99.6%, clip 0.001%, SNR 30.4)",
+    "note": "Lower-left native quadrant of Fornax A skycell 052m38x63y37 pairing a pinhole-healed electric-sapphire 12-spike sentinel beacon with a razor-sharp inclined silver-blue grand-design spiral galaxy, a compact twin blue irregular pair, and trailing golden outer-halo star dust.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001004001_052m38x63y37_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_asdf_1060_052m38x63y37_sapphire_beacon_spiral_1200.jpg",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x63y37_sapphire_beacon_spiral_thumb.jpg"
   }
 ]

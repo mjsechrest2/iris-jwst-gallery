@@ -40684,5 +40684,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_wfi_1061_054m53x63y36_x0_y600_1200.jpg?v=20261230pierre50",
     "thumb": "thumbs/roman/roman_wfi_1061_054m53x63y36_x0_y600_1200.jpg?v=20261230pierre50"
+  },
+  {
+    "plate": "R-2278",
+    "slug": "r-2278-roman-wfi-1059-160m57x32y45-bowshock-ir-amber",
+    "name": "Carina Parabolic Bow-Shock Shell — IR Amber (PID 1059)",
+    "category": "Nebulae & Star Formation",
+    "instrument": "Roman WFI",
+    "fov": "Wide Close-Up · 1800×1800 → 1200×1200 (0.67×)",
+    "coords": "Carina / NGC 3324 (160m57x32y45 · crop 950,1850; base-tile RA 160.0000°, Dec -57.1650°)",
+    "distance": "~7,600 ly",
+    "wavelengths": "F106 / F158 / F213",
+    "release_date": "2026-12-30",
+    "exposure": "3-band L3 coadd · 4,706 s · PID 1059 · Museum Gate PASS (sky 10.81, cast 7.00, chroma 5.95, clip 0.000%)",
+    "note": "Sweeping parabolic cometary bow-shock dust shell carved by an embedded hot binary pair in Carina / NGC 3324 (PID 1059 skycell 160m57x32y45, crop 950,1850, 1800×1800 native downsampled to 1200×1200). Common-scale linear subtraction preserving true 8×–10× near-IR red excess (F213/F158/F106), smooth dead-pixel convolution only, zero masking, full-resolution visual QC passed.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001007002_160m57x32y45_f213_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_wfi_1059_160m57x32y45_bowshock_ir_amber.jpg?v=20261230carina_red_bowshock",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x32y45_bowshock_ir_amber_thumb.jpg?v=20261230carina_red_bowshock"
+  },
+  {
+    "plate": "R-2279",
+    "slug": "r-2279-roman-wfi-1059-160m57x32y45-bowshock-crimson",
+    "name": "Carina Parabolic Bow-Shock Shell — Crimson (PID 1059)",
+    "category": "Nebulae & Star Formation",
+    "instrument": "Roman WFI",
+    "fov": "Wide Close-Up · 1800×1800 → 1200×1200 (0.67×)",
+    "coords": "Carina / NGC 3324 (160m57x32y45 · crop 950,1850; base-tile RA 160.0000°, Dec -57.1650°)",
+    "distance": "~7,600 ly",
+    "wavelengths": "F062 / F106 / F213",
+    "release_date": "2026-12-30",
+    "exposure": "3-band L3 coadd · 4,706 s · PID 1059 · Museum Gate PASS (sky 13.11, cast 12.00, chroma 9.12, clip 0.000%)",
+    "note": "Optical-to-IR crimson view of the sweeping parabolic bow-shock dust shell in Carina / NGC 3324 (PID 1059 skycell 160m57x32y45, crop 950,1850, 1800×1800 native downsampled to 1200×1200). Common-scale linear subtraction preserving true F213/F106/F062 dust-reddening contrast without electric-blue sky blowout, smooth dead-pixel convolution only, zero masking, full-resolution visual QC passed.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/r01059_p_v01001001007002_160m57x32y45_f213_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_wfi_1059_160m57x32y45_bowshock_crimson.jpg?v=20261230carina_red_bowshock",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x32y45_bowshock_crimson_thumb.jpg?v=20261230carina_red_bowshock"
   }
 ]

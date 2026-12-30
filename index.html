@@ -1732,6 +1732,188 @@
   }
   .mosaic-tech b { color: #e2e8f0; }
 
+  /* === COMMUNITY COMMENTS BANNER (GISCUS / GITHUB DISCUSSIONS) === */
+  .iris-community-wrap {
+    max-width: 1200px;
+    margin: 28px auto 18px;
+    padding: 0 24px;
+    box-sizing: border-box;
+  }
+  .iris-community-card {
+    background: linear-gradient(180deg, rgba(16, 24, 38, 0.78), rgba(10, 14, 22, 0.92));
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: border-color 0.2s ease;
+  }
+  .iris-community-card:hover,
+  .iris-community-card.is-open {
+    border-color: var(--border-strong);
+  }
+  .iris-community-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 12px 18px;
+    flex-wrap: wrap;
+  }
+  .iris-community-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+    flex: 1 1 280px;
+  }
+  .iris-community-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: var(--accent-bg);
+    border: 1px solid rgba(125, 211, 252, 0.28);
+    color: var(--accent);
+  }
+  .iris-community-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .iris-community-title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .iris-community-title {
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: 0.01em;
+  }
+  .iris-community-pill {
+    font-family: var(--mono);
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-bg);
+    border: 1px solid rgba(125, 211, 252, 0.24);
+    border-radius: 999px;
+    padding: 1px 8px;
+    white-space: nowrap;
+  }
+  .iris-community-desc {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.4;
+  }
+  .iris-community-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .iris-community-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 11px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+  .iris-community-link:hover {
+    color: var(--text);
+    border-color: var(--border-strong);
+    background: var(--surface-2);
+  }
+  .iris-community-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: var(--sans);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid rgba(125, 211, 252, 0.34);
+    border-radius: 8px;
+    padding: 7px 13px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .iris-community-toggle:hover,
+  .iris-community-toggle:focus-visible {
+    background: var(--surface-3);
+    border-color: var(--border-hi);
+    outline: none;
+  }
+  .iris-community-chevron {
+    display: inline-block;
+    transition: transform 0.2s ease;
+  }
+  .iris-community-card.is-open .iris-community-chevron {
+    transform: rotate(180deg);
+  }
+  .iris-community-body {
+    display: none;
+    border-top: 1px solid var(--border);
+    padding: 18px;
+    background: rgba(4, 6, 10, 0.45);
+  }
+  .iris-community-card.is-open .iris-community-body {
+    display: block;
+  }
+  .iris-giscus-slot {
+    min-height: 120px;
+  }
+  .iris-community-note {
+    margin-top: 12px;
+    font-size: 11.5px;
+    color: var(--dim);
+    line-height: 1.5;
+    text-align: center;
+  }
+  .iris-community-note a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .iris-community-note a:hover {
+    text-decoration: underline;
+  }
+  @media (max-width: 680px) {
+    .iris-community-wrap {
+      margin: 20px auto 14px;
+      padding: 0 14px;
+    }
+    .iris-community-bar {
+      padding: 12px 14px;
+      align-items: flex-start;
+    }
+    .iris-community-actions {
+      width: 100%;
+    }
+    .iris-community-link,
+    .iris-community-toggle {
+      flex: 1 1 auto;
+      justify-content: center;
+    }
+    .iris-community-body {
+      padding: 14px 12px;
+    }
+  }
+
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.0/openseadragon.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <style id="irisMuseumUiV2">
@@ -2549,6 +2731,40 @@
 </div>
 
 <button id="backTopBtn" type="button" aria-label="Back to top">↑</button>
+<section id="irisCommunitySection" class="iris-community-wrap" aria-label="Community comments">
+  <div class="iris-community-card" id="irisCommunityCard">
+    <div class="iris-community-bar">
+      <div class="iris-community-meta">
+        <span class="iris-community-icon" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </span>
+        <div class="iris-community-text">
+          <div class="iris-community-title-row">
+            <span class="iris-community-title">Community Comments</span>
+            <span class="iris-community-pill">GitHub Discussions · General</span>
+          </div>
+          <span class="iris-community-desc">Share observations, favorite plates, or archive feedback — powered by Giscus and loaded on demand.</span>
+        </div>
+      </div>
+      <div class="iris-community-actions">
+        <a class="iris-community-link" href="https://github.com/mjsechrest2/iris-jwst-gallery/discussions/categories/general" target="_blank" rel="noopener noreferrer">Discussions ↗</a>
+        <button class="iris-community-toggle" id="irisCommentsToggle" type="button" aria-expanded="false" aria-controls="irisCommentsBody">
+          <span id="irisCommentsToggleLabel">Show Comments</span>
+          <span class="iris-community-chevron" aria-hidden="true">▾</span>
+        </button>
+      </div>
+    </div>
+    <div class="iris-community-body" id="irisCommentsBody" role="region" aria-label="Community discussion thread">
+      <div class="iris-giscus-slot" id="irisGiscusMount"></div>
+      <p class="iris-community-note">
+        Comments sync with <a href="https://github.com/mjsechrest2/iris-jwst-gallery/discussions/categories/general" target="_blank" rel="noopener noreferrer">GitHub Discussions (General)</a>. If the embedded thread doesn’t appear yet, open Discussions directly on GitHub above.
+      </p>
+    </div>
+  </div>
+</section>
+
 <footer>
   Sources: public <a href="https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html" target="_blank" rel="noopener noreferrer">STScI MAST</a> (JWST · Roman WFI · Hubble) &amp; <a href="https://chandra.harvard.edu/photo/" target="_blank" rel="noopener noreferrer">NASA/CXC Chandra X-Ray Observatory</a> · Visual composites (non-photometric)<br />
   <a href="plates.json" target="_blank" rel="noopener noreferrer">plates.json</a> · <a href="roman_plates.json" target="_blank" rel="noopener noreferrer">roman_plates.json</a> · <a href="chandra_plates.json" target="_blank" rel="noopener noreferrer">chandra_plates.json</a> · <a href="hubble_plates.json" target="_blank" rel="noopener noreferrer">hubble_plates.json</a> · <a href="hubble_emerald_plates.json" target="_blank" rel="noopener noreferrer">emerald</a> · <a href="hubble_sapphire_plates.json" target="_blank" rel="noopener noreferrer">sapphire</a> · <a href="hubble_amber_plates.json" target="_blank" rel="noopener noreferrer">amber</a> · <a href="hubble_ruby_plates.json" target="_blank" rel="noopener noreferrer">ruby</a> · <a href="hubble_violet_plates.json" target="_blank" rel="noopener noreferrer">violet</a> · <a href="audit_report.json" target="_blank" rel="noopener noreferrer">audit_report.json</a> · <a href="#" id="footerMethod">Methodology &amp; Caveats</a> · Schema v2.3 · Last audited 2026-12-29
@@ -5002,5 +5218,46 @@ window.syncIrisCounts();
   setTimeout(syncLiveCounts, 600);
 })();
 </script>
+
+<script>
+/* === COMMUNITY COMMENTS (LAZY-LOADED GISCUS) === */
+(function initIrisCommunityComments() {
+  var card = document.getElementById("irisCommunityCard");
+  var toggle = document.getElementById("irisCommentsToggle");
+  var label = document.getElementById("irisCommentsToggleLabel");
+  var mount = document.getElementById("irisGiscusMount");
+  if (!card || !toggle || !label || !mount) return;
+  var loaded = false;
+  function loadGiscus() {
+    if (loaded) return;
+    loaded = true;
+    var s = document.createElement("script");
+    s.src = "https://giscus.app/client.js";
+    s.setAttribute("data-repo", "mjsechrest2/iris-jwst-gallery");
+    s.setAttribute("data-repo-id", "R_kgDOWWyjVQ");
+    s.setAttribute("data-category", "General");
+    s.setAttribute("data-category-id", "DIC_kwDOWWyjVc4DOyBD");
+    s.setAttribute("data-mapping", "specific");
+    s.setAttribute("data-term", "OURANOS · IRIS Community Comments");
+    s.setAttribute("data-strict", "0");
+    s.setAttribute("data-reactions-enabled", "1");
+    s.setAttribute("data-emit-metadata", "0");
+    s.setAttribute("data-input-position", "top");
+    s.setAttribute("data-theme", "transparent_dark");
+    s.setAttribute("data-lang", "en");
+    s.setAttribute("data-loading", "lazy");
+    s.setAttribute("crossorigin", "anonymous");
+    s.async = true;
+    mount.appendChild(s);
+  }
+  toggle.addEventListener("click", function () {
+    var open = card.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    label.textContent = open ? "Hide Comments" : "Show Comments";
+    if (open) loadGiscus();
+  });
+})();
+</script>
+
 </body>
 </html>

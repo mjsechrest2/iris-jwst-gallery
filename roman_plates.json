@@ -38672,12 +38672,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Tri-color molecular ridge sweeping from ruby-crimson dust below through an electric emerald-jade band into luminous sapphire gas above. (Museum remaster: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Tri-color molecular ridge sweeping from ruby-crimson dust below through an electric emerald-jade band into luminous sapphire gas above. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=0.00, soft tanh highlight roll-off, per-channel clip=0.002% R / 0.000% G / 0.000% B, midtone extreme sat cut 66.3%→19.3%, 1080×1080, S3 L3 preview RGB, PID 1059).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x28y46_f062_f106_f213_1080.jpg?v=20261229wcretro",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x28y46_f062_f106_f213_1080.jpg?v=20261229wcretro"
+    "img": "images/roman/roman_wfi_1059_160m57x28y46_f062_f106_f213_1080.jpg?v=20261230r2090pierre",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x28y46_f062_f106_f213_1080.jpg?v=20261230r2090pierre"
   },
   {
     "plate": "R-2091",

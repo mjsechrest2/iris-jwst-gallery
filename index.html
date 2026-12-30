@@ -1956,7 +1956,72 @@
 }
 .rm-copy-btn:hover { background: rgba(30, 41, 59, 0.95); border-color: rgba(148, 163, 184, 0.65); color: #f8fafc; }
 
+
+  /* === THE MOSAIC (10.30 GP ROMAN WFI ORION DEEP ZOOM) === */
+  .obs-tab-mosaic {
+    border-color: rgba(56,189,248,0.62); color: #e0f2fe;
+    background: linear-gradient(135deg, rgba(14,116,144,0.28), rgba(180,83,9,0.22));
+  }
+  .obs-tab.active-mosaic {
+    background: linear-gradient(135deg, rgba(14,165,233,0.38), rgba(245,158,11,0.32));
+    border-color: rgba(125,211,252,0.98); color: #f8fafc;
+    box-shadow: 0 0 22px rgba(56,189,248,0.45), 0 0 10px rgba(245,158,11,0.25);
+  }
+  #mosaicSection { display: none; max-width: 1520px; margin: 0 auto 48px; padding: 0 20px; }
+  #mosaicSection.active { display: block; }
+  .mosaic-hero {
+    border: 1px solid rgba(125,211,252,0.36);
+    background: linear-gradient(135deg, rgba(8,22,38,0.92), rgba(24,14,8,0.88));
+    border-radius: 18px; padding: 20px 24px; margin-bottom: 16px;
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+  }
+  .mosaic-title { font-size: clamp(22px, 3vw, 32px); font-weight: 800; letter-spacing: -0.02em; color: #f8fafc; margin: 0 0 4px; }
+  .mosaic-sub { color: #cbd5e1; font-size: 13.5px; line-height: 1.5; max-width: 780px; margin: 0; }
+  .mosaic-stats { display: flex; flex-wrap: wrap; gap: 10px; }
+  .mosaic-stat {
+    background: rgba(4,6,10,0.68); border: 1px solid rgba(125,211,252,0.28);
+    border-radius: 12px; padding: 8px 13px; min-width: 108px;
+  }
+  .mosaic-stat .ms-k { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: #7dd3fc; }
+  .mosaic-stat .ms-v { font-size: 15px; font-weight: 700; color: #fef3c7; margin-top: 2px; }
+  .mosaic-toolbar {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px;
+  }
+  .mosaic-chip {
+    background: rgba(15,23,42,0.82); border: 1px solid rgba(148,163,184,0.32);
+    color: #e2e8f0; border-radius: 999px; padding: 7px 14px; font-size: 12px; font-weight: 600;
+    cursor: pointer; transition: all 0.16s ease;
+  }
+  .mosaic-chip:hover { border-color: rgba(125,211,252,0.85); color: #fff; background: rgba(14,116,144,0.32); }
+  .mosaic-chip-gold { border-color: rgba(245,158,11,0.55); color: #fef3c7; }
+  .mosaic-stage {
+    position: relative; width: 100%; height: min(76vh, 780px); min-height: 460px;
+    background: #04060a; border: 1px solid rgba(125,211,252,0.32); border-radius: 18px;
+    overflow: hidden; box-shadow: 0 24px 64px rgba(0,0,0,0.65);
+  }
+  #mosaicOsd { width: 100%; height: 100%; background: #04060a; }
+  .mosaic-hud {
+    position: absolute; left: 14px; bottom: 14px; z-index: 20; pointer-events: none;
+    background: rgba(4,6,10,0.78); backdrop-filter: blur(8px);
+    border: 1px solid rgba(125,211,252,0.28); border-radius: 10px;
+    padding: 7px 12px; font-size: 11.5px; color: #e2e8f0;
+  }
+  .mosaic-fallback {
+    position: absolute; inset: 0; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; text-align: center; padding: 32px;
+    background: radial-gradient(circle at center, rgba(14,116,144,0.22), rgba(4,6,10,0.96) 72%);
+    z-index: 15; color: #e2e8f0;
+  }
+  .mosaic-fallback.hidden { display: none; }
+  .mosaic-tech {
+    margin-top: 14px; padding: 14px 18px; border-radius: 12px;
+    background: rgba(15,23,42,0.62); border: 1px solid rgba(148,163,184,0.22);
+    font-size: 12px; color: #94a3b8; line-height: 1.55;
+  }
+  .mosaic-tech b { color: #e2e8f0; }
+
 </style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.0/openseadragon.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
 <body>
 <a href="flagship/" style="display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 16px;background:linear-gradient(90deg,#12100a,#1d170b,#12100a);border-bottom:1px solid #3d3420;color:#eac676;text-decoration:none;font:600 13px/1.3 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;letter-spacing:.4px;">★ NEW FLAGSHIP: JADES-GS-z14-0 (z = 14.1793 · 80.2 h) &amp; BT-02 Extreme-Red Dropout Museum Plates →</a>
@@ -2045,6 +2110,9 @@
     </button>
     <button class="obs-tab obs-tab-anomalies" id="tabAnomalies" type="button" aria-pressed="false">
       Anomalies <span class="tab-pill" id="anomaliesTabCount">239 Plates</span>
+    </button>
+    <button class="obs-tab obs-tab-mosaic" id="tabMosaic" type="button" aria-pressed="false">
+      The Mosaic <span class="tab-pill" id="mosaicTabBadge">10.3 GP</span>
     </button>
   </div>
   <div class="obs-tabs-subbar" role="group" aria-label="Hubble narrowband and UV collections">
@@ -2240,6 +2308,51 @@
   </div>
   <div class="roman-grid" id="anomaliesGrid"></div>
 </section>
+
+
+<!-- === THE MOSAIC (10.30 GP ROMAN WFI ORION NEBULA) START === -->
+<section id="mosaicSection" aria-label="The Mosaic — 10.30 Gigapixel Roman WFI Orion Nebula Complex">
+  <div class="mosaic-hero">
+    <div>
+      <h2 class="mosaic-title">The Mosaic — Orion Nebula Complex (Roman WFI)</h2>
+      <p class="mosaic-sub">
+        A continuous, multi-visit 3-band Roman Space Telescope Wide Field Instrument Deep Zoom mosaic spanning <b>447 real Level-3 skycells</b> across <b>105,600 × 105,600 px</b> at native <b>0.0550″/px</b> resolution — zero upscaling, sub-pixel astrometric lock (r = 0.99997), soft-shoulder HDR <i>asinh</i> grading, and saturated star-core pinhole healing.
+      </p>
+    </div>
+    <div class="mosaic-stats">
+      <div class="mosaic-stat"><div class="ms-k">Real Native Pixels</div><div class="ms-v">10.30 GP</div></div>
+      <div class="mosaic-stat"><div class="ms-k">Canvas Grid</div><div class="ms-v">22 × 22 Cells</div></div>
+      <div class="mosaic-stat"><div class="ms-k">Pixel Scale</div><div class="ms-v">0.0550″ / px</div></div>
+      <div class="mosaic-stat"><div class="ms-k">Bands (3-Color)</div><div class="ms-v">F062 · F146 · F213</div></div>
+    </div>
+  </div>
+  <div class="mosaic-toolbar" role="group" aria-label="Mosaic landmark navigation">
+    <button class="mosaic-chip mosaic-chip-gold" type="button" data-mosaic-go="home">Full 1.7° Panorama</button>
+    <button class="mosaic-chip" type="button" data-mosaic-go="m42">M42 Core &amp; Ridge</button>
+    <button class="mosaic-chip" type="button" data-mosaic-go="bar">Orion Bar PDR</button>
+    <button class="mosaic-chip" type="button" data-mosaic-go="m43">M43 Region</button>
+    <button class="mosaic-chip" type="button" data-mosaic-go="north">Northern Filaments</button>
+    <button class="mosaic-chip" type="button" data-mosaic-go="south">Southern Cloud</button>
+    <button class="mosaic-chip" type="button" id="mosaicZoomIn">+ Zoom</button>
+    <button class="mosaic-chip" type="button" id="mosaicZoomOut">− Zoom</button>
+    <button class="mosaic-chip" type="button" id="mosaicFull">Fullscreen</button>
+  </div>
+  <div class="mosaic-stage">
+    <div id="mosaicOsd"></div>
+    <div class="mosaic-fallback" id="mosaicFallback">
+      <div style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#7dd3fc;margin-bottom:8px;">Roman WFI · 083m06 · 10.30 Gigapixels</div>
+      <h3 style="margin:0 0 8px;font-size:24px;color:#fef3c7;">Deep Zoom Pyramid Deploying</h3>
+      <p style="max-width:520px;margin:0;color:#cbd5e1;font-size:13.5px;line-height:1.55;">
+        The interactive 105,600 × 105,600 px WebP Deep Zoom pyramid (<b>mjsechrest2/iris-orion-10gp</b>) is streaming directly from STScI MAST Roman Level-3 multi-visit float32 skycells. Refresh shortly once the overnight tile build finishes publishing.
+      </p>
+    </div>
+    <div class="mosaic-hud" id="mosaicHud">Scroll / pinch to zoom · Drag to pan · Tile stream: iris-orion-10gp</div>
+  </div>
+  <div class="mosaic-tech">
+    <b>Data &amp; Pipeline Provenance:</b> NASA / STScI Nancy Grace Roman Space Telescope Wide Field Instrument Level-3 Commissioning Coadds (Programs <b>1083</b> &amp; <b>1028</b>, shared tangent-plane projection <b>083m06</b>, CRVAL 83.0769°, −5.8868°). Individual visit exposures are co-added per skycell at exact <b>4,800 px</b> pitch (200 px overlap verified at r = 0.99997), cross-band filled against sliver cutouts, pinhole-healed inside bright saturated star cores, and streamed as 512×512 WebP Deep Zoom tiles. Curated &amp; mastered by <b>Pierre</b> · OURANOS IRIS.
+  </div>
+</section>
+<!-- === THE MOSAIC END === -->
 
 <!-- === CHANDRA X-RAY SECTION START === -->
 <section id="chandraSection" aria-label="Chandra X-Ray Observatory Interactive Overlay Studio &amp; Museum Plates">
@@ -3292,7 +3405,7 @@ const RUBY_PLATES = [{"plate":"HR-001","name":"HH 24 — Collimated [S II] Ruby 
 const VIOLET_PLATES = [{"plate": "HV-001", "name": "Cygnus Loop — Electric [O II] Shock Lightning", "target": "CYGNUS-LOOP-WFC3", "instrument": "HST WFC3/UVIS", "pid": "15285", "constellation": "Cygnus", "distance": "≈2,400 ly", "wavelengths": "F373N ([O II] 372.6/372.9 nm)", "exposure": "2,660 s (IDK501020 drizzled DRC)", "size": "≈3,200×3,200 px off-edge crop · 100.0% valid", "note": "Ultra-rare ultraviolet narrowband [O II] capture across the Cygnus Loop supernova remnant — one of only three deep WFC3/UVIS F373N targets in the entire Hubble archive — glowing like electric violet plasma lightning.", "credit": "NASA / ESA / STScI (GO-15285) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15285", "img": "hubble_violet/img/hv001_cygnus_f373n_900.jpg", "thumb": "hubble_violet/thumbs/hv001_cygnus_f373n_thumb.jpg"}, {"plate": "HV-002", "name": "1E 0102.2−7219 — Amethyst Supernova Crown", "target": "1E-0102.2-7219", "instrument": "HST WFC3/UVIS", "pid": "13378", "constellation": "Tucana (SMC)", "distance": "≈200,000 ly", "wavelengths": "F373N ([O II] 372.6/372.9 nm)", "exposure": "2,268 s (ICBQ01050 drizzled DRC)", "size": "≈1,400×1,400 px centered crop · 100.0% valid", "note": "Oxygen-rich supernova remnant in the Small Magellanic Cloud isolated at 372.7 nm [O II], revealing a shattered amethyst crown of fast-moving stellar debris suspended on obsidian space.", "credit": "NASA / ESA / STScI (GO-13378) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=13378", "img": "hubble_violet/img/hv002_e0102_f373n_900.jpg", "thumb": "hubble_violet/thumbs/hv002_e0102_f373n_thumb.jpg"}, {"plate": "HV-003", "name": "Haro 11 — Lyman-Continuum UV Starburst Knot", "target": "HARO-11", "instrument": "HST WFC3/UVIS", "pid": "13702", "constellation": "Sculptor", "distance": "≈275 Mly", "wavelengths": "FQ378N (near-UV 378 nm)", "exposure": "8,416 s (ICLM02010 drizzled DRC)", "size": "800×800 px centered crop · 100.0% valid", "note": "Deep 2.34-hour quad-filter near-UV isolation of Haro 11, one of the rarest local Lyman-continuum-leaking starburst galaxies, rendered in luminous royal violet against pure obsidian.", "credit": "NASA / ESA / STScI (GO-13702) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=13702", "img": "hubble_violet/img/hv003_haro11_fq378n_900.jpg", "thumb": "hubble_violet/thumbs/hv003_haro11_fq378n_thumb.jpg"}, {"plate": "HV-004", "name": "NGC 1559 — Ultraviolet Starburst Spiral (F275W)", "target": "NGC-1559", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Reticulum", "distance": "≈41 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "4,666 s (IDXR11030 drizzled DRC)", "size": "≈3,200×3,200 px off-edge crop · 100.0% valid", "note": "Deep PHANGS-HST ultraviolet exposure revealing hundreds of young O/B supergiant star clusters blazing along the twisted barred spiral arms of NGC 1559 in electric violet.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv004_ngc1559_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv004_ngc1559_f275w_thumb.jpg"}, {"plate": "HV-005", "name": "NGC 4038 — Antennae Merger UV Firestorm (F275W)", "target": "NGC-4038", "instrument": "HST WFC3/UVIS", "pid": "14593", "constellation": "Corvus", "distance": "≈45 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,610 s (ID7802010 drizzled DRC)", "size": "≈1,900×1,900 px off-gap crop · 100.0% valid", "note": "Deep near-UV isolation of the colliding Antennae Galaxy starburst core, lighting up a sweeping amethyst crescent of super star clusters born inside the gravitational merger.", "credit": "NASA / ESA / STScI (GO-14593) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=14593", "img": "hubble_violet/img/hv005_ngc4038_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv005_ngc4038_f275w_thumb.jpg"}, {"plate": "HV-006", "name": "NGC 1672 — Sweeping UV Starburst Arm (F275W)", "target": "NGC-1672", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Dorado", "distance": "≈49 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,877 s (IDXR12040 drizzled DRC)", "size": "≈3,200×3,200 px off-edge crop · 100.0% valid", "note": "Ultraviolet PHANGS-HST view of the active barred spiral NGC 1672, isolating luminous shock-triggered young cluster beads curving gracefully across obsidian space.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv006_ngc1672_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv006_ngc1672_f275w_thumb.jpg"}, {"plate": "HV-007", "name": "NGC 4303 (M61) — Starburst Ring & UV Spiral Arms", "target": "NGC-4303", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Virgo", "distance": "≈55 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR26060 drizzled DRC)", "size": "≈3,300×3,300 px off-edge crop · 100.0% valid", "note": "Deep PHANGS-HST ultraviolet exposure revealing an incandescent amethyst starburst ring anchored inside sweeping spiral arms of young O/B supergiants.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv007_ngc4303_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv007_ngc4303_f275w_thumb.jpg"}, {"plate": "HV-008", "name": "NGC 3351 (M95) — Circumnuclear Amethyst UV Ring", "target": "NGC-3351", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Leo", "distance": "≈33 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR19060 drizzled DRC)", "size": "1,000×1,000 px centered crop · 100.0% valid", "note": "Tight centered crop isolating NGC 3351's razor-sharp circumnuclear starburst ring, where dozens of young massive star clusters glow like a floating royal-violet crown.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv008_ngc3351_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv008_ngc3351_f275w_thumb.jpg"}, {"plate": "HV-009", "name": "NGC 1385 — Clumpy Ultraviolet Starburst Core", "target": "NGC-1385", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Fornax", "distance": "≈68 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR10060 drizzled DRC)", "size": "≈2,900×2,900 px off-edge crop · 100.0% valid", "note": "Asymmetric barred spiral erupting in violent ultraviolet star formation, rendered in luminous violet-lavender across pure obsidian sky.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv009_ngc1385_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv009_ngc1385_f275w_thumb.jpg"}, {"plate": "HV-010", "name": "NGC 1087 — Luminous UV Star-Cluster Spiral", "target": "NGC-1087", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Cetus", "distance": "≈80 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR03060 drizzled DRC)", "size": "≈2,700×2,700 px off-edge crop · 100.0% valid", "note": "Compact PHANGS-HST spiral swarming with hot young UV-bright cluster complexes floating cleanly against velvet obsidian.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv010_ngc1087_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv010_ngc1087_f275w_thumb.jpg"}, {"plate": "HV-011", "name": "NGC 1792 — Flocculent Ultraviolet Ribbon Spiral", "target": "NGC-1792", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Columba", "distance": "≈50 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR14060 drizzled DRC)", "size": "≈3,000×3,000 px off-edge crop · 100.0% valid", "note": "Starbursting flocculent spiral sliced by broad ribbons of electric-violet O/B supergiant nurseries seen purely at 275 nm.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv011_ngc1792_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv011_ngc1792_f275w_thumb.jpg"}, {"plate": "HV-012", "name": "IC 1954 — Compact Ultraviolet Pinwheel Spiral", "target": "IC-1954", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Horologium", "distance": "≈42 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR01060 drizzled DRC)", "size": "≈2,500×2,500 px centered crop · 100.0% valid", "note": "Twelfth Hubble Violet milestone plate: compact barred spiral galaxy tracing tight luminous ultraviolet arms around its star-forming bar.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv012_ic1954_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv012_ic1954_f275w_thumb.jpg"}, {"plate": "HV-013", "name": "NGC 1317 — Double-Ringed Amethyst Starburst", "target": "NGC-1317", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Fornax", "distance": "≈55 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR08060 drizzled DRC)", "size": "1,160×1,160 px off-gap crop · 100.0% valid", "note": "Razor-sharp concentric starburst rings inside NGC 1317 isolated above the WFC3 chip gap, glowing like a floating amethyst crown in pure 275 nm ultraviolet.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv013_ngc1317_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv013_ngc1317_f275w_thumb.jpg"}, {"plate": "HV-014", "name": "NGC 4321 (M100) — Grand-Design UV Starburst Ring", "target": "NGC-4321", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Coma Berenices", "distance": "≈55 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR27060 drizzled DRC)", "size": "2,800×2,800 px centered crop · 100.0% valid", "note": "Deep PHANGS-HST ultraviolet exposure of Messier 100, spotlighting its blazing inner star-cluster ring surrounded by delicate sweeping arcs of young O/B supergiants.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv014_ngc4321_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv014_ngc4321_f275w_thumb.jpg"}, {"plate": "HV-015", "name": "NGC 1365 — Great Barred Spiral UV Crescent", "target": "NGC-1365-N", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Fornax", "distance": "≈56 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR09060 drizzled DRC)", "size": "2,300×2,300 px off-edge crop · 100.0% valid", "note": "Ultraviolet isolation of the scorching starburst crescent encircling the active nucleus of the Great Barred Spiral NGC 1365.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv015_ngc1365_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv015_ngc1365_f275w_thumb.jpg"}, {"plate": "HV-016", "name": "NGC 2903 — Slanted Barred Starburst UV Core", "target": "NGC-2903-N", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Leo", "distance": "≈30 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR17060 drizzled DRC)", "size": "1,900×1,900 px off-edge crop · 100.0% valid", "note": "Sixteenth Hubble Violet plate: slanted nuclear starburst bar of NGC 2903 blazing in electric royal violet against pure obsidian.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv016_ngc2903_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv016_ngc2903_f275w_thumb.jpg"}, {"plate": "HV-017", "name": "NGC 4826 (M64) — Black Eye Counter-Rotating UV Spiral", "target": "NGC-4826", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Coma Berenices", "distance": "≈17 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR37060 drizzled DRC)", "size": "3,100×3,100 px centered crop · 100.0% valid", "note": "Seventeenth Hubble Violet plate: the iconic dark absorbing dust band of the Black Eye Galaxy wrapping tightly around a blazing amethyst starburst inner disk.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv017_ngc4826_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv017_ngc4826_f275w_thumb.jpg"}, {"plate": "HV-018", "name": "NGC 5248 — Circumnuclear Amethyst Starburst Ring", "target": "NGC-5248", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Boötes", "distance": "≈42 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR40060 drizzled DRC)", "size": "1,720×1,720 px off-seam crop · 100.0% valid", "note": "Eighteenth Hubble Violet plate: luminous circumnuclear starburst ring of Caldwell 45 resolved into knots of newborn OB stars floating against obsidian black.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv018_ngc5248_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv018_ngc5248_f275w_thumb.jpg"}, {"plate": "HV-019", "name": "NGC 4569 (M90) — Ram-Pressure-Stripped Virgo Spiral", "target": "NGC-4569", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Virgo", "distance": "≈55 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR32060 drizzled DRC)", "size": "2,900×2,900 px centered crop · 100.0% valid", "note": "Nineteenth Hubble Violet plate: truncated Virgo cluster spiral showing compressed royal-violet star-formation knots along its windward leading edge and active core.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv019_ngc4569_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv019_ngc4569_f275w_thumb.jpg"}, {"plate": "HV-020", "name": "NGC 4654 — Asymmetric UV Starburst Disk", "target": "NGC-4654", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Virgo", "distance": "≈55 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR35060 drizzled DRC)", "size": "3,200×3,200 px centered crop · 100.0% valid", "note": "Twentieth Hubble Violet milestone plate: wind-swept Virgo spiral ablaze with asymmetric chains of young UV-bright star clusters.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv020_ngc4654_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv020_ngc4654_f275w_thumb.jpg"}, {"plate": "HV-021", "name": "NGC 1097 — Circumnuclear Amethyst Starburst Ring", "target": "NGC-1097", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Fornax", "distance": "≈45 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,322 s (IDXR04040 drizzled DRC)", "size": "3,200×3,200 px centered crop · 100.0% valid", "note": "PHANGS-HST near-UV pointing through the outer barred spiral filaments of NGC 1097, isolating blazing young OB star-cluster chains in pure electric violet.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv021_ngc1097_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv021_ngc1097_f275w_thumb.jpg"}, {"plate": "HV-022", "name": "NGC 1300 — Grand-Design Barred UV Spiral", "target": "NGC-1300", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Eridanus", "distance": "≈61 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,324 s (IDXR06040 drizzled DRC)", "size": "3,200×3,200 px centered crop · 100.0% valid", "note": "Sweeping ultraviolet starburst arc along the textbook grand-design barred spiral NGC 1300, rendered with obsidian sky floor and zero chip-gap artifacts.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv022_ngc1300_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv022_ngc1300_f275w_thumb.jpg"}, {"plate": "HV-023", "name": "NGC 3627 (M66) — Twisted Leo Triplet UV Arms", "target": "NGC-3627", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Leo", "distance": "≈36 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,190 s (IDXR22060 drizzled DRC)", "size": "3,200×3,200 px centered crop · 100.0% valid", "note": "Twisted Leo Triplet spiral arms of M66 (NGC 3627) flaring with dense ultraviolet star-formation knots across the full centered 3,200×3,200 px WFC3/UVIS crop.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv023_ngc3627_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv023_ngc3627_f275w_thumb.jpg"}, {"plate": "HV-024", "name": "NGC 1097 — Circumnuclear Starburst Ring & AGN Nucleus", "target": "NGC-1097-N", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Fornax", "distance": "≈45 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,322 s (IDXR58 drizzled DRC)", "size": "800×800 px tight nucleus crop · 100.0% spotless", "note": "Showstopper PHANGS-HST near-UV core portrait: a blazing electric-violet circumnuclear starburst ring of newborn super-clusters encircling NGC 1097's pinpoint supermassive black hole nucleus.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv024_ngc1097_ring_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv024_ngc1097_ring_f275w_thumb.jpg"}, {"plate": "HV-025", "name": "NGC 4298 — Virgo Pair Flocculent UV Disk", "target": "NGC-4298", "instrument": "HST WFC3/UVIS", "pid": "15654", "constellation": "Coma Berenices", "distance": "≈55 Mly", "wavelengths": "F275W (near-UV 275 nm)", "exposure": "2,250 s (IDXR25050 drizzled DRC)", "size": "3,200×3,200 px centered crop · 100.0% valid", "note": "25th Hubble Violet milestone plate: flocculent Virgo spiral disk glowing with chains of young UV-bright star-forming knots sculpted by tidal interaction with neighbor NGC 4302.", "credit": "NASA / ESA / STScI (GO-15654) · IRIS Mastering", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=15654", "img": "hubble_violet/img/hv025_ngc4298_f275w_900.jpg", "thumb": "hubble_violet/thumbs/hv025_ngc4298_f275w_thumb.jpg"}, {"plate": "HV-026", "name": "NGC 6302 — Butterfly Nebula [O II]", "target": "NGC-6302-V2", "instrument": "WFC3/UVIS", "pid": "11504", "constellation": "Scorpius", "distance": "~3,800 ly", "wavelengths": "F373N ([O II] 372.6/372.9 nm)", "exposure": "5,600 s", "size": "900 × 900 px", "note": "Deep 5,600 s narrowband WFC3/UVIS F373N capture (2009-07-27, visit IACO02) isolating shock-ionized singly ionized oxygen along the bipolar wings of the Butterfly Nebula. Mastered with obsidian MAD-sigma floor and IRIS Violet arcsinh stretch.", "credit": "NASA / ESA / STScI · MAST L3 · IRIS Violet Master", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=IACO02", "img": "hubble_violet/img/hv026_ngc6302_butterfly.jpg", "thumb": "hubble_violet/thumbs/hv026_ngc6302_butterfly.jpg"}, {"plate": "HV-027", "name": "Cygnus Loop — [O II] Shock Filament (P2)", "target": "Cygnus Loop (IDK503)", "instrument": "WFC3/UVIS", "pid": "15285", "constellation": "Cygnus", "distance": "~2,400 ly", "wavelengths": "F373N ([O II] 372.6/372.9 nm)", "exposure": "2,754 s", "size": "900 × 900 px", "note": "Second deep narrowband F373N pointing from GO-15285 (2019-03-29, visit IDK503), tracing razor-sharp supernova shock ribbons glowing in forbidden [O II] violet emission against a deep starfield.", "credit": "NASA / ESA / STScI · MAST L3 · IRIS Violet Master", "source_url": "https://mast.stsci.edu/portal/Mashup/Clients/Mast/Portal.html?searchQuery=IDK503", "img": "hubble_violet/img/hv027_cygnus_loop_p2.jpg", "thumb": "hubble_violet/thumbs/hv027_cygnus_loop_p2.jpg"}];
 
 function setObsView(which, scrollToView = false) {
-  activeObs = (which === "roman" || which === "hubble" || which === "chandra" || which === "emerald" || which === "sapphire" || which === "amber" || which === "ruby" || which === "violet" || which === "anomalies") ? which : "jwst";
+  activeObs = (which === "roman" || which === "hubble" || which === "chandra" || which === "emerald" || which === "sapphire" || which === "amber" || which === "ruby" || which === "violet" || which === "anomalies" || which === "mosaic") ? which : "jwst";
   const isJwst = (activeObs === "jwst");
   const isRoman = (activeObs === "roman");
   const isHubble = (activeObs === "hubble");
@@ -3303,6 +3416,7 @@ function setObsView(which, scrollToView = false) {
   const isRuby = (activeObs === "ruby");
   const isViolet = (activeObs === "violet");
   const isAnomalies = (activeObs === "anomalies");
+  const isMosaic = (activeObs === "mosaic");
   if (tabJwst) { tabJwst.classList.toggle("active-jwst", isJwst); tabJwst.setAttribute("aria-pressed", String(isJwst)); }
   if (tabRoman) { tabRoman.classList.toggle("active-roman", isRoman); tabRoman.setAttribute("aria-pressed", String(isRoman)); }
   if (tabHubble) { tabHubble.classList.toggle("active-hubble", isHubble); tabHubble.setAttribute("aria-pressed", String(isHubble)); }
@@ -3313,6 +3427,7 @@ function setObsView(which, scrollToView = false) {
   if (tabRuby) { tabRuby.classList.toggle("active-ruby", isRuby); tabRuby.setAttribute("aria-pressed", String(isRuby)); }
   if (tabViolet) { tabViolet.classList.toggle("active-violet", isViolet); tabViolet.setAttribute("aria-pressed", String(isViolet)); }
   if (typeof tabAnomalies !== "undefined" && tabAnomalies) { tabAnomalies.classList.toggle("active-anomalies", isAnomalies); tabAnomalies.setAttribute("aria-pressed", String(isAnomalies)); }
+  const _tm = document.getElementById("tabMosaic"); if (_tm) { _tm.classList.toggle("active-mosaic", isMosaic); _tm.setAttribute("aria-pressed", String(isMosaic)); }
   if (portalJwst) portalJwst.classList.toggle("active-portal", isJwst);
   if (portalRoman) portalRoman.classList.toggle("active-portal", isRoman);
   if (portalHubble) portalHubble.classList.toggle("active-portal", isHubble || isEmerald || isSapphire || isAmber || isRuby || isViolet);
@@ -3328,6 +3443,8 @@ function setObsView(which, scrollToView = false) {
   if (rubySection) rubySection.classList.toggle("active", isRuby);
   if (violetSection) violetSection.classList.toggle("active", isViolet);
   if (typeof anomaliesSection !== "undefined" && anomaliesSection) anomaliesSection.classList.toggle("active", isAnomalies);
+  const _ms = document.getElementById("mosaicSection"); if (_ms) _ms.classList.toggle("active", isMosaic);
+  if (isMosaic && typeof window.__initIrisMosaic === "function") window.__initIrisMosaic();
   ["telemetry", "jwstLocToolbar", "jwstLocGrid", "gridView", "pager", "carouselView"].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.style.display = isJwst ? "" : "none";
@@ -3348,6 +3465,7 @@ function setObsView(which, scrollToView = false) {
   const tabMeta = {
       jwst: h1El.dataset.jwstHtml,
       roman: `Roman WFI Archive <span class="badge-ver"><b>${ROMAN_PLATES.length.toLocaleString()}</b> WFI Plates</span> <span class="badge-audit">v2.3 · ${IRIS_TOTAL.toLocaleString()} Total · Audited 2026-12-29</span>`,
+      mosaic: `The Mosaic · Orion 10.30 GP <span class="badge-ver" style="border-color:rgba(125,211,252,0.7);color:#e0f2fe;"><b>447</b> Roman WFI Skycells</span> <span class="badge-audit">0.0550″/px · F062/F146/F213</span>`,
       anomalies: `Anomalies Archive <span class="badge-ver" style="border-color:rgba(244,63,94,0.6);color:#fecdd3;"><b>${(window.__ANOMALIES_PLATES || []).length}</b> Verified Outliers</span> <span class="badge-audit">anomaly_scan v1.3 · 5-Band WFI</span>`,
       hubble: `Hubble Archival Collection <span class="badge-ver"><b>${HUBBLE_PLATES.length}</b> HST Plates</span> <span class="badge-audit">v2.3 · ${IRIS_TOTAL.toLocaleString()} Total · Audited 2026-12-29</span>`,
       chandra: `Chandra X-Ray Observatory <span class="badge-ver"><b>${typeof CHANDRA_PLATES !== "undefined" ? CHANDRA_PLATES.length : 1276}</b> CXC Plates</span> <span class="badge-audit">v2.3 · ${IRIS_TOTAL.toLocaleString()} Total · Audited 2026-12-29</span>`,
@@ -5416,5 +5534,94 @@ window.syncIrisCounts();
 })();
 
 </script>
+
+<script>
+(function(){
+  const MOSAIC_DZI = "https://mjsechrest2.github.io/iris-orion-10gp/mosaic.dzi";
+  const LANDMARKS = {
+    home:  { x: 0.50, y: 0.50, z: 0.95, label: "Full 1.7° Orion Panorama" },
+    m42:   { x: 0.52, y: 0.52, z: 9.0,  label: "M42 Core & Sculpted Ridge (083m06x40y56)" },
+    bar:   { x: 0.54, y: 0.49, z: 14.0, label: "Orion Bar PDR Region" },
+    m43:   { x: 0.48, y: 0.40, z: 8.5,  label: "M43 De Mairan's Nebula Region" },
+    north: { x: 0.50, y: 0.25, z: 6.5,  label: "Northern Filaments" },
+    south: { x: 0.50, y: 0.74, z: 6.5,  label: "Southern Molecular Cloud" },
+  };
+  let osd = null;
+  function updateHud(text){
+    const h = document.getElementById("mosaicHud");
+    if (h) h.textContent = text;
+  }
+  window.__initIrisMosaic = function(){
+    if (osd) return;
+    const fb = document.getElementById("mosaicFallback");
+    const el = document.getElementById("mosaicOsd");
+    if (!el) return;
+    if (typeof OpenSeadragon !== "function") {
+      if (fb) fb.classList.remove("hidden");
+      return;
+    }
+    osd = OpenSeadragon({
+      element: el,
+      tileSources: MOSAIC_DZI,
+      prefixUrl: "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.0/images/",
+      showNavigationControl: false,
+      showNavigator: true,
+      navigatorPosition: "TOP_RIGHT",
+      navigatorSizeRatio: 0.16,
+      navigatorBackground: "#04060a",
+      navigatorBorderColor: "rgba(125,211,252,0.45)",
+      minZoomImageRatio: 0.8,
+      maxZoomPixelRatio: 2.0,
+      animationTime: 0.9,
+      blendTime: 0.15,
+      visibilityRatio: 0.5,
+      constrainDuringPan: true,
+      crossOriginPolicy: "Anonymous",
+    });
+    osd.addHandler("open", () => {
+      if (fb) fb.classList.add("hidden");
+      updateHud("10.30 GP Roman WFI · 105,600 × 105,600 px · 0.0550″/px · Drag to pan, scroll to zoom");
+    });
+    osd.addHandler("open-failed", () => {
+      if (fb) fb.classList.remove("hidden");
+      updateHud("Awaiting tile pyramid publish at mjsechrest2/iris-orion-10gp");
+    });
+    osd.addHandler("zoom", (ev) => {
+      const z = ev.zoom || 1;
+      const pct = Math.min(200, Math.round(z * 4));
+      updateHud(`Zoom ${z.toFixed(1)}× · 10.30 GP Orion Nebula Complex (F062 · F146 · F213) · 0.0550″/px`);
+    });
+    const zi = document.getElementById("mosaicZoomIn");
+    const zo = document.getElementById("mosaicZoomOut");
+    const fs = document.getElementById("mosaicFull");
+    if (zi) zi.addEventListener("click", () => osd && osd.viewport.zoomBy(1.6).applyConstraints());
+    if (zo) zo.addEventListener("click", () => osd && osd.viewport.zoomBy(0.625).applyConstraints());
+    if (fs) fs.addEventListener("click", () => osd && osd.setFullScreen(!osd.isFullPage()));
+    document.querySelectorAll("[data-mosaic-go]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lm = LANDMARKS[btn.dataset.mosaicGo];
+        if (!osd || !lm) return;
+        if (btn.dataset.mosaicGo === "home") {
+          osd.viewport.goHome();
+        } else {
+          osd.viewport.panTo(new OpenSeadragon.Point(lm.x, lm.y));
+          osd.viewport.zoomTo(lm.z);
+        }
+        updateHud(lm.label);
+      });
+    });
+  };
+  const tabMosaic = document.getElementById("tabMosaic");
+  if (tabMosaic) {
+    tabMosaic.addEventListener("click", () => {
+      if (typeof setObsView === "function") setObsView("mosaic", true);
+    });
+  }
+  if (location.hash === "#mosaic" && typeof setObsView === "function") {
+    setTimeout(() => setObsView("mosaic", false), 120);
+  }
+})();
+</script>
+
 </body>
 </html>

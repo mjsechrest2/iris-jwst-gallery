@@ -31,12 +31,69 @@ from PIL import Image
 
 REPO_SLUG = "mjsechrest2/iris-jwst-gallery"
 BRANCH = "main"
-JWST_COUNT = len(json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'plates.json'))))
 STSCI_CUTOUT_COUNT = 6  # R-01..R-06 are official STScI cutouts
 
 
 def get_repo_root() -> str:
     return os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def get_collection_counts(repo: str) -> dict[str, int]:
+    """Read live plate counts across all 10 IRIS JSON catalogs (lazy, never import-time)."""
+    files = {
+        "JWST": "plates.json",
+        "ROMAN": "roman_plates.json",
+        "CHANDRA": "chandra_plates.json",
+        "HUBBLE": "hubble_plates.json",
+        "EMERALD": "hubble_emerald_plates.json",
+        "SAPPHIRE": "hubble_sapphire_plates.json",
+        "AMBER": "hubble_amber_plates.json",
+        "RUBY": "hubble_ruby_plates.json",
+        "VIOLET": "hubble_violet_plates.json",
+        "ANOMALY": "anomalies_plates.json",
+    }
+    out = {}
+    for k, fn in files.items():
+        p = os.path.join(repo, fn)
+        out[k] = len(json.load(open(p, "r", encoding="utf-8"))) if os.path.exists(p) else 0
+    return out
+
+
+def sync_html_all_counts(html: str, counts: dict[str, int], audit_date: str) -> str:
+    """Idempotently sync <title>, meta tags, badges, Roman/Hubble/Chandra pills & footer counts."""
+    tot = sum(counts.values())
+    tot_s = f"{tot:,}"
+    rm = counts["ROMAN"]
+    rm_s = f"{rm:,}"
+    rm_mast = max(0, rm - STSCI_CUTOUT_COUNT)
+    jw = counts["JWST"]
+    ch = counts["CHANDRA"]
+    hb = counts["HUBBLE"]
+    h6 = hb + counts["EMERALD"] + counts["SAPPHIRE"] + counts["AMBER"] + counts["RUBY"] + counts["VIOLET"]
+    an = counts["ANOMALY"]
+
+    subs = [
+        (r"(<title>OURANOS · IRIS — Multi-Observatory Archive \()[\d,]+( Plates\)</title>)", rf"\g<1>{tot_s}\g<2>"),
+        (r'(meta property="(?:og|twitter):title" content="[^"]*\()[\d,]+( Plates\)" />)', rf"\g<1>{tot_s}\g<2>"),
+        (r'(meta name="description" content="Independent visual archive of )[\d,]+( calibrated astronomy plates across 10 collections: )[^"]+',
+         rf"\g<1>{tot_s}\g<2>JWST ({jw:,}), Roman WFI ({rm_s}), Chandra ({ch:,}), Hubble Archive ({hb:,}), Emerald ({counts['EMERALD']}), Sapphire ({counts['SAPPHIRE']}), Amber ({counts['AMBER']}), Ruby ({counts['RUBY']}), Violet ({counts['VIOLET']}), and Anomalies ({an:,})."),
+        (r'(meta property="(?:og|twitter):description" content=")[\d,]+( calibrated plates across )[^"]+',
+         rf"\g<1>{tot_s}\g<2>JWST ({jw:,}), Roman WFI ({rm_s}), Chandra X-Ray ({ch:,}), 6 Hubble archives ({h6:,}), and Anomalies ({an:,})."),
+        (r'(id="globalAuditBadge">v[\d.]+ · )[\d,]+( Total · Audited )[\d-]+', rf"\g<1>{tot_s}\g<2>{audit_date}"),
+        (r'(id="portalRomanCount">)[\d,]+(?: Plates)?(</div>)', rf"\g<1>{rm_s}\g<2>"),
+        (r'(id="romanTabCount">)[\d,]+(</span>)', rf"\g<1>{rm_s}\g<2>"),
+        (r'(id="romanMasteredCount">)[\d,]+(</span>)', rf"\g<1>{rm_mast:,}\g<2>"),
+        (r'(composites \(R-07–R-)\d+(\)\.)', rf"\g<1>{rm}\g<2>"),
+        (r'(<div class="rs-v" id="romanStatCount">)[\d,]+(?: WFI)?(</div>)', rf"\g<1>{rm_s} WFI\g<2>"),
+        (r"(Schema <code>v[\d.]+</code> \(synced &amp; audited )[\d-]+(, )[\d,]+( live plates across 10 collections\)\.)",
+         rf"\g<1>{audit_date}\g<2>{tot_s}\g<3>"),
+        (r"(Machine-readable catalogs \()[\d,]+( live · )[\d,]+( in JSON)", rf"\g<1>{tot_s}\g<2>{tot_s}\g<3>"),
+        (r"(roman_plates\.json</a> \(Roman WFI, )[\d,]+(?: entries)?(\))", rf"\g<1>{rm_s}\g<2>"),
+        (r"(hubble_plates\.json</a> \(Hubble Archive, )[\d,]+(\))", rf"\g<1>{hb:,}\g<2>"),
+    ]
+    for pat, repl in subs:
+        html = re.sub(pat, repl, html)
+    return html
 
 
 def promote_from_manifest(repo: str, manifest_path: str) -> tuple[int, int, int]:
@@ -105,9 +162,12 @@ def promote_from_manifest(repo: str, manifest_path: str) -> tuple[int, int, int]
             "thumb": f"thumbs/roman/{fname}",
         })
 
+    counts = get_collection_counts(repo)
     new_total = len(rp)
+    counts["ROMAN"] = new_total
     new_iris = new_total - STSCI_CUTOUT_COUNT
-    new_combined = JWST_COUNT + new_total
+    new_combined = sum(counts.values())
+    audit_date = plates[0].get("release_date") or "2026-12-29"
 
     with open(rp_path, "w", encoding="utf-8") as f:
         json.dump(rp, f, indent=2, ensure_ascii=False)
@@ -116,9 +176,11 @@ def promote_from_manifest(repo: str, manifest_path: str) -> tuple[int, int, int]
     ar_path = os.path.join(repo, "audit_report.json")
     with open(ar_path, "r", encoding="utf-8") as f:
         ar = json.load(f)
-    ar["audit_date"] = plates[0].get("release_date", ar.get("audit_date"))
+    ar["audit_date"] = audit_date
+    ar["total_plates"] = counts["JWST"]
     ar["roman_total_plates"] = new_total
     ar["combined_observatory_plates"] = new_combined
+    ar["collections"] = {k: v for k, v in counts.items()}
     with open(ar_path, "w", encoding="utf-8") as f:
         json.dump(ar, f, indent=2, ensure_ascii=False)
         f.write("\n")
@@ -127,25 +189,7 @@ def promote_from_manifest(repo: str, manifest_path: str) -> tuple[int, int, int]
     with open(idx_path, "r", encoding="utf-8") as f:
         html = f.read()
 
-    html, n1 = re.subn(
-        r"plus \d+ IRIS-mastered public MAST S3 Level-3 skycell plates and multi-band HDR ASDF composites \(R-07–R-\d+\)\.",
-        f"plus {new_iris} IRIS-mastered public MAST S3 Level-3 skycell plates and multi-band HDR ASDF composites (R-07–R-{new_total}).",
-        html,
-        count=1,
-    )
-    html, n2 = re.subn(
-        r'<div class="rs-v" id="romanStatCount">\d+ WFI</div>',
-        f'<div class="rs-v" id="romanStatCount">{new_total} WFI</div>',
-        html,
-        count=1,
-    )
-    html, n3 = re.subn(
-        r"roman_plates\.json</a> \(Roman WFI, \d+ entries\)",
-        f"roman_plates.json</a> (Roman WFI, {new_total} entries)",
-        html,
-        count=1,
-    )
-    assert n1 == 1 and n2 == 1 and n3 == 1, f"index.html regex sync failed: ({n1}, {n2}, {n3})"
+    html = sync_html_all_counts(html, counts, audit_date)
 
     m = re.search(r"const ROMAN_PLATES = (\[.*?\]);", html, re.S)
     assert m, "ROMAN_PLATES inline array not found in index.html"
@@ -367,7 +411,8 @@ def main():
         return
 
     if args.verify_and_push or args.manifest:
-        msg = args.message or f"Roman WFI update: {total} Roman plates / {JWST_COUNT + total} total"
+        counts = get_collection_counts(repo)
+        msg = args.message or f"Roman WFI update: {total:,} Roman plates / {sum(counts.values()):,} total"
         atomic_push(repo, msg)
 
 

@@ -1,84 +1,65 @@
 {
-  "schema_version": "1.2",
-  "audit_date": "2026-12-23",
-  "total_plates": 700,
-  "unique_pids": 260,
-  "pure_same_band_pct": 89.9,
-  "lt3_explicit_filters_count": 8,
+  "schema_version": "2.3",
+  "audit_date": "2026-12-29",
+  "total_plates": 876,
+  "roman_total_plates": 2088,
+  "combined_observatory_plates": 4853,
+  "collections": {
+    "JWST": 876,
+    "ROMAN": 2088,
+    "CHANDRA": 1276,
+    "HUBBLE": 205,
+    "EMERALD": 75,
+    "SAPPHIRE": 20,
+    "AMBER": 20,
+    "RUBY": 27,
+    "VIOLET": 27,
+    "ANOMALY": 239
+  },
+  "unique_pids": 325,
+  "pure_same_band": 674,
+  "pure_same_band_pct": 76.9,
   "categories": {
-    "Clusters & Lenses": 128,
-    "Galaxies": 288,
-    "Nebulae & Star Forming": 149,
-    "Protostars & Supernovae": 102,
-    "Solar System": 4,
-    "Star Clusters": 29
+    "Clusters & Lenses": 147,
+    "Deep Fields": 4,
+    "Galactic Center & Bulge": 2,
+    "Galaxies": 359,
+    "Galaxies & Clusters": 6,
+    "Nebulae": 6,
+    "Nebulae & Dust": 9,
+    "Nebulae & Star Formation": 16,
+    "Nebulae & Star Forming": 173,
+    "Protostars & Supernovae": 115,
+    "Solar System": 7,
+    "Star Clusters": 32
+  },
+  "bands": {
+    "LW": 373,
+    "MIRI": 210,
+    "Mixed": 65,
+    "Multi-band": 4,
+    "NIRCam": 17,
+    "NIRCam SW/LW": 2,
+    "NIRCam SW/LW (1.5–4.4 µm)": 4,
+    "NIRCam SW/LW (ECC-Aligned)": 9,
+    "SW": 79,
+    "SW+LW": 88,
+    "Unspecified": 25
   },
   "metadata_hygiene": {
-    "ra_dec_coordinate_entries": 166,
-    "exposure_migrated_from_distance": 129,
-    "two_filter_legacy_plates": [
-      "Plate 015"
-    ],
-    "unspecified_lw_composite_plates": [
-      "Plate 233",
-      "Plate 234",
-      "Plate 235"
-    ],
-    "white_edge_legacy_plates_gt2pct": 54,
-    "raw_all_caps_target_names": 57
+    "jwst_missing_credit": 0,
+    "jwst_with_exposure": 536,
+    "jwst_ra_dec_coordinate_entries": 168,
+    "jwst_mixed_sw_lw_count": 153,
+    "jwst_unseen_hype_count": 0,
+    "chandra_parity_diffs_fixed": 4,
+    "jwst_pure3_mislabels_fixed": 55,
+    "anomaly_inline12_synced": true
   },
   "known_caveats": [
-    "Images are rendered from STScI MAST Level-3 calibrated JPEG preview mosaics (not raw uncalibrated Stage-1 FITS).",
-    "Composites use arcsinh stretching, RGB channel mapping, border cropping, and tonal contrast adjustments for visual inspection rather than quantitative photometry.",
-    "63 legacy plates combine SW+LW NIRCam filters and are explicitly tagged Mixed.",
-    "8 legacy plates list fewer than 3 explicit filter wavelengths: 4 labeled 'NIRCam Multi-band' (Plates 013, 017–019), 1 two-filter composite (Plate 015), and 3 unspecified LW composites (Plates 233–235).",
-    "129 legacy entries originally stored integration time (e.g., 1245s+) in the distance field; these are now split cleanly into the dedicated 'exposure' field.",
-    "136 legacy entries store equatorial RA/Dec coordinates instead of constellation names and are labeled 'Coordinates' in the UI.",
-    "Semicolon filter notation (e.g., F444W;F405N) indicates combined broadband + narrowband channels in STScI MAST preview products, not duplicate entries.",
-    "54 legacy mosaics show >2% white border/dither step pixels pending a dedicated edge-trimming pass.",
-    "Pairs (446, 461) and (450, 465) are visually similar because they compare broadband F444W vs. narrowband F444W;F405N (Brackett-alpha) on the same galaxies."
-  ],
-  "duplicate_audit": {
-    "exact_duplicate_titles": 0,
-    "confirmed_same_field_legacy_crops": [
-      {
-        "legacy_plate": "Plate 207",
-        "preferred_plate": "Plate 232",
-        "pid": "9258",
-        "gray_r": 0.911,
-        "note": "Same NGC 3521 / SN 2024aecx field; Plate 232 is higher resolution (917x936 vs 709x730)."
-      },
-      {
-        "legacy_plate": "Plate 202",
-        "preferred_plate": "Plate 359",
-        "pid": "1619",
-        "gray_r": 0.43,
-        "note": "Same Sextans A Pos 1 field; Plate 359 is higher resolution (1448x1475 vs 1360x1419)."
-      }
-    ],
-    "distinct_crops_disambiguated": [
-      [
-        "Plate 133",
-        "Plate 497"
-      ],
-      [
-        "Plate 222",
-        "Plate 525"
-      ]
-    ]
-  },
-  "no_clusters": 571,
-  "pure_same_band": 629,
-  "bands": {
-    "LW": 350,
-    "Mixed": 63,
-    "Multi-band": 4,
-    "SW": 78,
-    "MIRI": 205
-  },
-  "roman_total_plates": 909,
-  "combined_observatory_plates": 1632,
-  "is_coord_only_count": 168,
-  "exposure_ns_plus_count": 132,
-  "size_mismatches_fixed": 71
+    "Images are rendered from public STScI MAST Level-3 calibrated products (JWST, Roman WFI, Hubble) and NASA/CXC uncompressed archival releases (Chandra).",
+    "Composites use arcsinh stretching, RGB channel mapping, row-median destriping, border cropping, and tonal contrast grading for visual inspection rather than quantitative photometry.",
+    "Diffraction spikes, rays, and detector artifacts are optical/instrument features, not astrophysical jets.",
+    "All 10 collections are parity-checked in CI (.github/workflows/iris-qc.yml) via scripts/iris_triage_sheet.py audit-all --strict-counts --check-files."
+  ]
 }

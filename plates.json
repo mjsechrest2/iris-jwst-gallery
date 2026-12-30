@@ -17915,5 +17915,25 @@
     "exposure": "3,672s total (F150W2 1,836s / F322W2 1,836s)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI"
+  },
+  {
+    "plate": 1026,
+    "label": "LDN 694 · Cathedral Spire",
+    "name": "LDN 694 — Pre-Stellar Core Sapphire Diffraction Spire (PID 1187)",
+    "constellation": "Aquila",
+    "distance": "~800 ly (dark cloud)",
+    "category": "Stars & Fields",
+    "pid": "1187",
+    "filters": "F150W / F444W",
+    "edition": "IRIS Museum Master",
+    "img": "images/ldn694_cathedral_spire_nircam.jpg?v=20261230jwst_ldn694",
+    "thumb": "thumbs/ldn694_cathedral_spire_nircam.jpg?v=20261230jwst_ldn694",
+    "size": "1200×1200",
+    "band": "NIRCam (SW+LW)",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "3,092.2 s (F150W+F444W sub-pixel aligned)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI (PID 1187) · Composite: IRIS"
   }
 ]

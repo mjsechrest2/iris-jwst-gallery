@@ -39344,5 +39344,24 @@
     "upscale_factor": 1.2,
     "img": "images/roman/xmmlss-p1400-035m06x37y65-sapphire-elliptical-needle.jpg?v=20261229p1400w12",
     "thumb": "thumbs/roman/xmmlss-p1400-035m06x37y65-sapphire-elliptical-needle.jpg?v=20261229p1400w12"
+  },
+  {
+    "plate": "R-2063",
+    "slug": "xmmlss-p1400-035m06x36y68-full-skycell-deep-field",
+    "name": "XMM-LSS Full Skycell 36y68 Deep Field",
+    "category": "Deep Fields",
+    "instrument": "WFI (F087 / F106 / F129 / F146 / F213)",
+    "fov": "263.8″ × 263.8″ (4.4′)",
+    "coords": "02h 22m 34.8s, -04° 33′ 58.8″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.06 / 1.29 / 1.46 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "14,596.4 s (42-visit 5-band stack)",
+    "note": "Roman Program 1400 (HLWA / XMM-LSS) FULL skycell 035m06x36y68 master (4800×4800 px trimmed, linear area-averaged 3× down to 1600×1600 px; 42 visits across all 5 broadband filters F087:7 / F106:7 / F129:7 / F146:10 / F213:11, 14,596.4 s total, 99.99%–100.00% valid coverage). Features a razor-sharp sapphire edge-on needle galaxy near center-left, a warm golden galaxy cluster on the middle-left edge, and a brilliant diffraction star in the upper right. Built under ROMAN_P1400_RULES v1.0: sky grain σ=0.64 DN, Laplacian sharpness 61.8, clip 0.0451%, crush 0.15%, confetti 0.0000%, neutral obsidian sky (6,6,6), 136 spikes, 122 enclosed min_c star-core pinholes (1860 px) healed cleanly to neutral white.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1600×1600",
+    "img": "images/roman/xmmlss-p1400-035m06x36y68-full-skycell-deep-field.jpg?v=20261229p1400full3",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x36y68-full-skycell-deep-field.jpg?v=20261229p1400full3"
   }
 ]

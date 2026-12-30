@@ -40122,5 +40122,24 @@
     "size": "1080×1080",
     "img": "images/roman/roman_wfi_1059_160m57x29y44_f062_f106_f213_1080.jpg?v=20261229wc3",
     "thumb": "thumbs/roman/roman_wfi_1059_160m57x29y44_f062_f106_f213_1080.jpg?v=20261229wc3"
+  },
+  {
+    "plate": "R-2089",
+    "slug": "xmmlss-p1400-035m06x37y66-full-skycell-deep-field",
+    "name": "XMM-LSS Full Skycell 35y61 Deep Field",
+    "category": "Deep Fields",
+    "instrument": "WFI (F087 / F106 / F129 / F146 / F213)",
+    "fov": "263.9″ × 263.9″ (4.4′)",
+    "coords": "02h 22m 17.2s, -04° 42′ 46.9″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.06 / 1.29 / 1.46 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "10,001.1 s (24 visits)",
+    "note": "Full 5-band Roman P1400 skycell master (4800×4800 trimmed pad=100, linear INTER_AREA 3× → 1600×1600, 0.05497″/px, F087:4/F106:4/F129:4/F146:6/F213:6, zero press releases). Features a bright ringed blue face-on spiral galaxy studded with star-forming knots at upper left, an inclined blue spiral at middle right, and bright prismatic foreground diffraction stars over a deep galaxy field. QC: cov 99.98–99.99%, clip 0.0000%, crush 0.01%, confetti 0.0000%, sky (6,6,6) σ=0.57 DN, lap=62.5; 110 enclosed star-core pinholes (1,347 px) healed.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1600×1600",
+    "img": "images/roman/xmmlss-p1400-035m06x35y61-full-skycell-deep-field.jpg?v=20261229p1400full6",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x37y66-full-skycell-deep-field.jpg?v=20261229p1400full7"
   }
 ]

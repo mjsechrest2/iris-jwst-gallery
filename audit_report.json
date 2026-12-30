@@ -1,12 +1,12 @@
 {
   "schema_version": "2.3",
   "audit_date": "2026-12-29",
-  "total_plates": 884,
-  "roman_total_plates": 2100,
-  "combined_observatory_plates": 4873,
+  "total_plates": 885,
+  "roman_total_plates": 2121,
+  "combined_observatory_plates": 4895,
   "collections": {
-    "JWST": 884,
-    "ROMAN": 2100,
+    "JWST": 885,
+    "ROMAN": 2121,
     "CHANDRA": 1276,
     "HUBBLE": 205,
     "EMERALD": 75,
@@ -17,10 +17,10 @@
     "ANOMALY": 239
   },
   "unique_pids": 328,
-  "pure_same_band": 674,
-  "pure_same_band_pct": 76.2,
+  "pure_same_band": 675,
+  "pure_same_band_pct": 76.3,
   "categories": {
-    "Clusters & Lenses": 152,
+    "Clusters & Lenses": 153,
     "Deep Fields": 4,
     "Galactic Center & Bulge": 2,
     "Galaxies": 359,
@@ -34,7 +34,7 @@
     "Star Clusters": 32
   },
   "bands": {
-    "LW": 373,
+    "LW": 374,
     "MIRI": 210,
     "Mixed": 65,
     "Multi-band": 4,
@@ -48,8 +48,8 @@
   },
   "metadata_hygiene": {
     "jwst_missing_credit": 0,
-    "jwst_with_exposure": 545,
-    "jwst_ra_dec_coordinate_entries": 173,
+    "jwst_with_exposure": 546,
+    "jwst_ra_dec_coordinate_entries": 174,
     "jwst_mixed_sw_lw_count": 161,
     "jwst_unseen_hype_count": 0,
     "chandra_parity_diffs_fixed": 4,

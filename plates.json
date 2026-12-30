@@ -17935,5 +17935,25 @@
     "exposure": "3,092.2 s (F150W+F444W sub-pixel aligned)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI (PID 1187) · Composite: IRIS"
+  },
+  {
+    "plate": 1027,
+    "label": "LDN 663 · Bipolar Outflow Cone",
+    "name": "LDN 663 — Golden Bipolar Outflow Cone & 6-Spike Star (PID 1187)",
+    "constellation": "Aquila",
+    "distance": "~800 ly (dark cloud)",
+    "category": "Nebulae & Star Forming",
+    "pid": "1187",
+    "filters": "F150W / F444W",
+    "edition": "IRIS Museum Master",
+    "img": "images/ldn663_bipolar_cone_nircam.jpg?v=20261230jwst_ldn663",
+    "thumb": "thumbs/ldn663_bipolar_cone_nircam.jpg?v=20261230jwst_ldn663",
+    "size": "1200×1200",
+    "band": "NIRCam (SW+LW)",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "3,092.2 s (F150W+F444W sub-pixel aligned)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI (PID 1187) · Composite: IRIS"
   }
 ]

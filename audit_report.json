@@ -1,12 +1,12 @@
 {
   "schema_version": "2.3",
   "audit_date": "2026-12-29",
-  "total_plates": 883,
-  "roman_total_plates": 2094,
-  "combined_observatory_plates": 4866,
+  "total_plates": 884,
+  "roman_total_plates": 2100,
+  "combined_observatory_plates": 4873,
   "collections": {
-    "JWST": 883,
-    "ROMAN": 2094,
+    "JWST": 884,
+    "ROMAN": 2100,
     "CHANDRA": 1276,
     "HUBBLE": 205,
     "EMERALD": 75,
@@ -18,7 +18,7 @@
   },
   "unique_pids": 328,
   "pure_same_band": 674,
-  "pure_same_band_pct": 76.3,
+  "pure_same_band_pct": 76.2,
   "categories": {
     "Clusters & Lenses": 152,
     "Deep Fields": 4,
@@ -28,7 +28,7 @@
     "Nebulae": 6,
     "Nebulae & Dust": 9,
     "Nebulae & Star Formation": 16,
-    "Nebulae & Star Forming": 175,
+    "Nebulae & Star Forming": 176,
     "Protostars & Supernovae": 115,
     "Solar System": 7,
     "Star Clusters": 32
@@ -43,14 +43,14 @@
     "NIRCam SW/LW (1.5–4.4 µm)": 4,
     "NIRCam SW/LW (ECC-Aligned)": 9,
     "SW": 79,
-    "SW+LW": 95,
+    "SW+LW": 96,
     "Unspecified": 25
   },
   "metadata_hygiene": {
     "jwst_missing_credit": 0,
-    "jwst_with_exposure": 543,
+    "jwst_with_exposure": 545,
     "jwst_ra_dec_coordinate_entries": 173,
-    "jwst_mixed_sw_lw_count": 160,
+    "jwst_mixed_sw_lw_count": 161,
     "jwst_unseen_hype_count": 0,
     "chandra_parity_diffs_fixed": 4,
     "jwst_pure3_mislabels_fixed": 55,

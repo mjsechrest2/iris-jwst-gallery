@@ -2022,10 +2022,10 @@
   .mosaic-chip-gold { border-color: rgba(245,158,11,0.55); color: #fef3c7; }
   .mosaic-stage {
     position: relative; width: 100%; height: min(76vh, 780px); min-height: 460px;
-    background: #04060a; border: 1px solid rgba(125,211,252,0.32); border-radius: 18px;
+    background: #000000; border: 1px solid rgba(125,211,252,0.32); border-radius: 18px;
     overflow: hidden; box-shadow: 0 24px 64px rgba(0,0,0,0.65);
   }
-  #mosaicOsd { width: 100%; height: 100%; background: #04060a; }
+  #mosaicOsd { width: 100%; height: 100%; background: #000000; }
   .mosaic-hud {
     position: absolute; left: 14px; bottom: 14px; z-index: 20; pointer-events: none;
     background: rgba(4,6,10,0.78); backdrop-filter: blur(8px);
@@ -5776,10 +5776,13 @@ window.syncIrisCounts();
       navigatorBackground: "#04060a",
       navigatorBorderColor: "rgba(125,211,252,0.45)",
       minZoomImageRatio: 0.8,
-      maxZoomPixelRatio: 2.0,
-      animationTime: 0.9,
-      blendTime: 0.15,
-      visibilityRatio: 0.5,
+      maxZoomPixelRatio: 1.0,
+      smoothTileEdgesMinZoom: Infinity,
+      subpixelRoundingForTransparency: OpenSeadragon.SUBPIXEL_ROUNDING_OCCURRENCES.ALWAYS,
+      placeholderFillStyle: "#000000",
+      animationTime: 0.85,
+      blendTime: 0.12,
+      visibilityRatio: 0.55,
       constrainDuringPan: true,
       crossOriginPolicy: "Anonymous",
     });
@@ -5794,7 +5797,7 @@ window.syncIrisCounts();
     osd.addHandler("zoom", (ev) => {
       const z = ev.zoom || 1;
       const pct = Math.min(200, Math.round(z * 4));
-      updateHud(`Zoom ${z.toFixed(1)}× · 10.30 GP Orion Nebula Complex (F062 · F146 · F213) · 0.0550″/px`);
+      updateHud(`Zoom ${z.toFixed(1)}× (native 1:1 max) · 10.30 GP Orion Nebula Complex (F062 · F146 · F213) · 0.0550″/px`);
     });
     const zi = document.getElementById("mosaicZoomIn");
     const zo = document.getElementById("mosaicZoomOut");

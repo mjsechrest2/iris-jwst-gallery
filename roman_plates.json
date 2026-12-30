@@ -125,12 +125,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1047",
-    "note": "Unseen Roman WFI L3 skycell composite revealing a luminous ionized blue H II bubble nebula and young star cluster inside the dense LMC stellar bar. [Remastered 2026-12-29: pre-v2.0 highlight clip 0.27% → 0.0000%, blue sky pedestal neutralized, ratio-preserving highlight roll-off.]. (Museum remaster: F062/F129/F213 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1047).",
+    "note": "Unseen Roman WFI L3 skycell composite revealing a luminous ionized blue H II bubble nebula and young star cluster inside the dense LMC stellar bar. [Remastered 2026-12-29: pre-v2.0 highlight clip 0.27% → 0.0000%, blue sky pedestal neutralized, ratio-preserving highlight roll-off.]. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=0.0, soft tanh highlight roll-off, per-channel clip=0.007% (down from 1.170%), S3 L3 preview RGB).",
     "credit": "Data: NASA/STScI (MAST S3 PID 1047) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1047/L3/",
     "size": "1064×1030",
-    "img": "images/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg?v=20261229earlyretro"
+    "img": "images/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-08",
@@ -163,12 +163,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Unseen Roman WFI commissioning skycell looking deep into the crowded Milky Way galactic plane with vibrant hot-blue and cool-gold stars. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,52] → [8,8,10], GCAST -24.5 → -1.0), clipped star cores neutralized, clip 0.22% → 0.0000%.]. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Unseen Roman WFI commissioning skycell looking deep into the crowded Milky Way galactic plane with vibrant hot-blue and cool-gold stars. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,52] → [8,8,10], GCAST -24.5 → -1.0), clipped star cores neutralized, clip 0.22% → 0.0000%.]. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=2.0, soft tanh highlight roll-off, per-channel clip=0.007% (down from 1.504%), S3 L3 preview RGB).",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1069×1032",
-    "img": "images/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg?v=20261229earlyretro"
+    "img": "images/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-17",
@@ -182,12 +182,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Wide-band Roman WFI composite of a rich Sagittarius galactic disk starfield from public AWS S3 program 1053. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,66] → [8,8,11], GCAST -31.5 → -1.5), clipped star cores neutralized, clip 0.20% → 0.0000%.]. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Wide-band Roman WFI composite of a rich Sagittarius galactic disk starfield from public AWS S3 program 1053. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,66] → [8,8,11], GCAST -31.5 → -1.5), clipped star cores neutralized, clip 0.20% → 0.0000%.]. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=3.0, soft tanh highlight roll-off, per-channel clip=0.005% (down from 1.536%), S3 L3 preview RGB).",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1047×1039",
-    "img": "images/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261229earlyretro"
+    "img": "images/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-18",
@@ -258,12 +258,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Crowded Milky Way disk mosaic anchored by a brilliant golden diffraction-spiked foreground star in commissioning program 1053. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Crowded Milky Way disk mosaic anchored by a brilliant golden diffraction-spiked foreground star in commissioning program 1053. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=2.0, soft tanh highlight roll-off, per-channel clip=0.009% (down from 1.376%), S3 L3 preview RGB).",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1045×1044",
-    "img": "images/roman/roman_wfi_1053_280m09x66y39_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m09x66y39_f062_f129_f184.jpg?v=20261229earlyretro"
+    "img": "images/roman/roman_wfi_1053_280m09x66y39_f062_f129_f184.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m09x66y39_f062_f129_f184.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-26",
@@ -277,12 +277,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Ultra-clean multi-spectral Milky Way starfield forged from Roman WFI L3 skycell mosaics in Scutum (r=0.57). (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Ultra-clean multi-spectral Milky Way starfield forged from Roman WFI L3 skycell mosaics in Scutum (r=0.57). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.007% (down from 0.806%), S3 L3 preview RGB).",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1052×1045",
-    "img": "images/roman/roman_wfi_1053_280m03x49y45_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m03x49y45_f062_f129_f184.jpg?v=20261229earlyretro"
+    "img": "images/roman/roman_wfi_1053_280m03x49y45_f062_f129_f184.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m03x49y45_f062_f129_f184.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-27",
@@ -296,12 +296,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Spotless Sagittarius galactic disk field combining F062, F129, and F184 WFI channels (r=0.64 cross-filter alignment). (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Spotless Sagittarius galactic disk field combining F062, F129, and F184 WFI channels (r=0.64 cross-filter alignment). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=2.0, soft tanh highlight roll-off, per-channel clip=0.015% (down from 1.418%), S3 L3 preview RGB).",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1009×1043",
-    "img": "images/roman/roman_wfi_1053_280m12x68y68_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m12x68y68_f062_f129_f184.jpg?v=20261229earlyretro"
+    "img": "images/roman/roman_wfi_1053_280m12x68y68_f062_f129_f184.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m12x68y68_f062_f129_f184.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-28",
@@ -315,12 +315,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1047",
-    "note": "Sweeping electric-blue ionized H II ribbon threading diagonally through dense LMC red and amber giants from public S3 program 1047 (r=0.73). (Museum remaster: F062/F129/F213 wedge-trimmed background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1047).",
+    "note": "Sweeping electric-blue ionized H II ribbon threading diagonally through dense LMC red and amber giants from public S3 program 1047 (r=0.73). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.003% (down from 1.592%), S3 L3 preview RGB).",
     "credit": "Data: NASA/STScI (MAST S3 PID 1047) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1047/L3/",
     "size": "1046×841",
-    "img": "images/roman/roman_wfi_1047_082m68x63y37_f062_f146_f213.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1047_082m68x63y37_f062_f146_f213.jpg?v=20261229earlyretro"
+    "img": "images/roman/roman_wfi_1047_082m68x63y37_f062_f146_f213.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1047_082m68x63y37_f062_f146_f213.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-30",
@@ -39014,12 +39014,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Translucent cerulean emission curtain framed by twin radiant diamond diffraction-spike beacons. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Translucent cerulean emission curtain framed by twin radiant diamond diffraction-spike beacons. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.005% (down from 1.596%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x36y47_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x36y47_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x36y47_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x36y47_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2125",
@@ -39033,12 +39033,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Sculpted sapphire-cerulean corner filaments framing a deep obsidian cavity dotted with amber-red giants. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Sculpted sapphire-cerulean corner filaments framing a deep obsidian cavity dotted with amber-red giants. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.006% (down from 1.134%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x37y49_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x37y49_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x37y49_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x37y49_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2127",
@@ -39052,12 +39052,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Dramatic dark dust canyon slicing diagonally through a glowing cerulean-indigo ionization ridge. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Dramatic dark dust canyon slicing diagonally through a glowing cerulean-indigo ionization ridge. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=0.0, soft tanh highlight roll-off, per-channel clip=0.005% (down from 1.307%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x38y43_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x38y43_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x38y43_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x38y43_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2128",
@@ -39071,12 +39071,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Sweeping curved nebula arch cradling a bright cyan beacon above a vivid ruby-amber foreground giant. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Sweeping curved nebula arch cradling a bright cyan beacon above a vivid ruby-amber foreground giant. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.006% (down from 1.149%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x36y50_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x36y50_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x36y50_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x36y50_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2129",
@@ -39090,12 +39090,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Blazing champagne-gold diffraction giant perched right along a sharp vertical ionization cliff edge. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Blazing champagne-gold diffraction giant perched right along a sharp vertical ionization cliff edge. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.005% (down from 1.083%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x38y48_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x38y48_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x38y48_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x38y48_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2138",
@@ -39109,12 +39109,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Warm crimson-amber emission cloud rising along the lower edge beneath razor-sharp multi-color diffraction spikes. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Warm crimson-amber emission cloud rising along the lower edge beneath razor-sharp multi-color diffraction spikes. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=0.0, soft tanh highlight roll-off, per-channel clip=0.003% (down from 0.695%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x35y47_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x35y47_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x35y47_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x35y47_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2140",
@@ -39128,12 +39128,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Rare rose-magenta emission knot centered inside a cerulean-indigo ionized gas wall and dense starfield. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Rare rose-magenta emission knot centered inside a cerulean-indigo ionized gas wall and dense starfield. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.011% (down from 1.278%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x58y28_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x58y28_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x58y28_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x58y28_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2141",
@@ -39147,12 +39147,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-29",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Intricate dark molecular dust lanes veining the sharp western edge of a luminous ionization wall. (Museum remaster: background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Intricate dark molecular dust lanes veining the sharp western edge of a luminous ionization wall. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.010% (down from 1.593%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x52y24_f062_f106_f213_1080.jpg?v=20261229wc20w2m",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x52y24_f062_f106_f213_1080.jpg?v=20261229wc20w2m"
+    "img": "images/roman/roman_wfi_1059_160m57x52y24_f062_f106_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x52y24_f062_f106_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2142",
@@ -39481,12 +39481,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-30",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Razor-sharp golden-white 12-spike foreground supergiant anchored across a deep indigo dust corridor. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=292.6, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Razor-sharp golden-white 12-spike foreground supergiant anchored across a deep indigo dust corridor. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=292.6, clip=0.00%, S3 L3 preview RGB, PID 1059). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.002% (down from 0.482%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x25y46_f062_f129_f213_1080.jpg?v=20261229wc3museum",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x25y46_f062_f129_f213_1080.jpg?v=20261229wc3museum"
+    "img": "images/roman/roman_wfi_1059_160m57x25y46_f062_f129_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x25y46_f062_f129_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2158",
@@ -39500,12 +39500,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-30",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Rare emerald-teal ionized cloud perched atop a sharp sapphire cliff edge over dark obsidian dust. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=285.9, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Rare emerald-teal ionized cloud perched atop a sharp sapphire cliff edge over dark obsidian dust. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=285.9, clip=0.00%, S3 L3 preview RGB, PID 1059). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.004% (down from 0.994%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x27y52_f062_f129_f213_1080.jpg?v=20261229wc3museum",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x27y52_f062_f129_f213_1080.jpg?v=20261229wc3museum"
+    "img": "images/roman/roman_wfi_1059_160m57x27y52_f062_f129_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x27y52_f062_f129_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2159",
@@ -39519,12 +39519,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-30",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Sculpted cerulean ionization arch framed by blazing amber and sapphire foreground stars. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=266.1, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Sculpted cerulean ionization arch framed by blazing amber and sapphire foreground stars. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=266.1, clip=0.00%, S3 L3 preview RGB, PID 1059). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=0.0, soft tanh highlight roll-off, per-channel clip=0.008% (down from 1.888%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_160m57x47y26_f062_f129_f213_1080.jpg?v=20261229wc3museum",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x47y26_f062_f129_f213_1080.jpg?v=20261229wc3museum"
+    "img": "images/roman/roman_wfi_1059_160m57x47y26_f062_f129_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x47y26_f062_f129_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2160",
@@ -39538,12 +39538,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-30",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Diagonal cobalt-sapphire cloud ridge flanked by bright amber and blue-white diffraction beacons. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=255.9, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Diagonal cobalt-sapphire cloud ridge flanked by bright amber and blue-white diffraction beacons. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=255.9, clip=0.00%, S3 L3 preview RGB, PID 1059). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=0.0, soft tanh highlight roll-off, per-channel clip=0.005% (down from 1.277%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_158m61x75y70_f062_f129_f213_1080.jpg?v=20261229wc3museum",
-    "thumb": "thumbs/roman/roman_wfi_1059_158m61x75y70_f062_f129_f213_1080.jpg?v=20261229wc3museum"
+    "img": "images/roman/roman_wfi_1059_158m61x75y70_f062_f129_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_158m61x75y70_f062_f129_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2161",
@@ -39557,12 +39557,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-30",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Sharp western ionization front dissolving smoothly into a dense field of warm golden starlight. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=240.3, clip=0.00%, S3 L3 preview RGB, PID 1059).",
+    "note": "Sharp western ionization front dissolving smoothly into a dense field of warm golden starlight. (Museum master: F062/F129/F213 background-neutralized linked-luminance arcsinh, edge-to-edge 1080×1080, neb=240.3, clip=0.00%, S3 L3 preview RGB, PID 1059). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=0.0, soft tanh highlight roll-off, per-channel clip=0.010% (down from 1.815%), S3 L3 preview RGB).",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1059/L3/",
     "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1059_158m61x34y75_f062_f129_f213_1080.jpg?v=20261229wc3museum",
-    "thumb": "thumbs/roman/roman_wfi_1059_158m61x34y75_f062_f129_f213_1080.jpg?v=20261229wc3museum"
+    "img": "images/roman/roman_wfi_1059_158m61x34y75_f062_f129_f213_1080.jpg?v=20261230wc_early20",
+    "thumb": "thumbs/roman/roman_wfi_1059_158m61x34y75_f062_f129_f213_1080.jpg?v=20261230wc_early20"
   },
   {
     "plate": "R-2219",

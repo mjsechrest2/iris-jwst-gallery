@@ -7,10 +7,10 @@
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <title>OURANOS · IRIS — Multi-Observatory Archive (5,220 Plates)</title>
-<meta name="description" content="Independent visual archive of 5,220 calibrated astronomy plates across 11 collections: JWST (881), Roman WFI (2,041), Program 1400 (87), Chandra (1,276), Hubble Archive (351), Emerald (75), Sapphire (20), Amber (20), Ruby (27), Violet (27), and Anomalies (239)." />
+<meta name="description" content="Independent visual archive of 5,220 calibrated astronomy plates across 11 collections: JWST (881), Roman WFI (2,304), Program 1400 (87), Chandra (1,276), Hubble Archive (351), Emerald (75), Sapphire (20), Amber (20), Ruby (27), Violet (27), and Anomalies (239)." />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="OURANOS · IRIS — Multi-Observatory Archive (5,220 Plates)" />
-<meta property="og:description" content="5,220 calibrated plates across JWST (881), Roman WFI (2,041), Program 1400 XMM-LSS (87), Chandra X-Ray (1,276), 6 Hubble archives (520), and Anomalies (239)." />
+<meta property="og:description" content="5,220 calibrated plates across JWST (881), Roman WFI (2,304), Program 1400 XMM-LSS (87), Chandra X-Ray (1,276), 6 Hubble archives (520), and Anomalies (239)." />
 <meta property="og:url" content="https://mjsechrest2.github.io/iris-jwst-gallery/" />
 <link rel="canonical" href="https://mjsechrest2.github.io/iris-jwst-gallery/" />
 <meta property="og:image" content="https://mjsechrest2.github.io/iris-jwst-gallery/images/plate_263.jpg" />
@@ -21,6 +21,9 @@
 <meta name="twitter:image" content="https://mjsechrest2.github.io/iris-jwst-gallery/images/plate_263.jpg" />
 <meta name="twitter:image:alt" content="OURANOS IRIS JWST Level-3 mosaic preview plate" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2304060a'/%3E%3Cpolygon points='32,6 37,27 58,32 37,37 32,58 27,37 6,32 27,27' fill='%237dd3fc'/%3E%3Ccircle cx='32' cy='32' r='4.5' fill='%23ffffff'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #04060a;
@@ -1040,323 +1043,6 @@
   #chandraSection { padding-left: 14px; padding-right: 14px; }
 }
 
-/* Interactive X-Ray Overlay Studio */
-.cx-studio {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 360px;
-  gap: 18px;
-  margin: 0 0 24px 0;
-  padding: 16px;
-  max-width: 100%;
-  min-width: 0;
-  scroll-margin-top: 86px;
-  border-radius: 18px;
-  background:
-    radial-gradient(ellipse at 20% 0%, rgba(103,232,249,0.065), transparent 55%),
-    radial-gradient(ellipse at 90% 100%, rgba(167,139,250,0.075), transparent 55%),
-    rgba(6, 9, 16, 0.96);
-  border: 1px solid rgba(103,232,249,0.22);
-  box-shadow: 0 24px 64px rgba(0,0,0,0.65);
-  align-items: start;
-}
-@media (max-width: 1120px) {
-  .cx-studio { grid-template-columns: minmax(0, 1fr); }
-}
-@media (max-width: 640px) {
-  .cx-studio { padding: 12px; gap: 14px; border-radius: 14px; }
-  .cx-canvas-wrap.framed { padding: 14px 14px 72px !important; }
-  .cx-frame-plaque { left: 14px; right: 14px; bottom: 10px; }
-  .cx-frame-plaque strong { font-size: 12px; }
-  .cx-frame-plaque span { font-size: 9.5px; }
-  .cx-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
-  .cx-deck { padding: 12px; }
-  .cx-specs { font-size: 10.5px; }
-}
-
-.cx-stage-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
-.cx-toolbar {
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
-}
-.cx-mode-group, .cx-action-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.cx-pill {
-  appearance: none;
-  background: rgba(14, 20, 32, 0.9);
-  color: #e2e8f0;
-  border: 1px solid rgba(148,163,184,0.28);
-  padding: 6px 12px;
-  border-radius: 999px;
-  font-size: 12px; font-weight: 600;
-  cursor: pointer;
-  transition: all 0.16s ease;
-  font-family: var(--sans);
-  display: inline-flex; align-items: center; gap: 6px;
-}
-.cx-pill:hover { color: #fff; border-color: rgba(103,232,249,0.5); }
-.cx-pill.active {
-  background: linear-gradient(135deg, rgba(103,232,249,0.20), rgba(167,139,250,0.22));
-  color: #f0f9ff;
-  border-color: rgba(103,232,249,0.72);
-  box-shadow: 0 0 12px rgba(103,232,249,0.16);
-}
-.cx-btn-primary {
-  background: linear-gradient(135deg, #0ea5e9, #8b5cf6);
-  color: #fff;
-  border: 1px solid rgba(186,230,253,0.45);
-  box-shadow: 0 4px 16px rgba(56,189,248,0.25);
-}
-.cx-btn-primary:hover { filter: brightness(1.12); color: #fff; }
-.cx-btn-dl {
-  background: rgba(16, 185, 129, 0.14);
-  color: #a7f3d0;
-  border: 1px solid rgba(52, 211, 153, 0.42);
-}
-.cx-btn-dl:hover {
-  background: rgba(16, 185, 129, 0.24);
-  color: #ecfdf5;
-  border-color: rgba(110, 231, 183, 0.72);
-}
-.cx-pill[disabled] { opacity: 0.48; cursor: not-allowed; }
-
-.cx-canvas-wrap {
-  position: relative;
-  width: 100%;
-  min-height: 360px;
-  max-height: 76vh;
-  background: #020306;
-  border-radius: 14px;
-  border: 1px solid rgba(148,163,184,0.18);
-  display: flex; align-items: center; justify-content: center;
-  overflow: hidden;
-  padding: 0;
-  transition: padding 0.25s ease, background 0.25s ease, border-color 0.25s ease;
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: pan-y;
-}
-.cx-canvas-wrap.framed {
-  background: #07090e;
-  padding: 28px 28px 54px;
-  border-color: rgba(234,198,118,0.34);
-  box-shadow: inset 0 0 0 1px rgba(234,198,118,0.18), inset 0 0 40px rgba(0,0,0,0.85);
-}
-.cx-canvas-wrap canvas {
-  display: block;
-  max-width: 100%;
-  max-height: 74vh;
-  width: auto;
-  height: auto;
-  min-width: 0;
-  border-radius: 6px;
-  box-shadow: 0 16px 48px rgba(0,0,0,0.75);
-  cursor: zoom-in;
-}
-.cx-canvas-wrap.swipe-mode canvas { cursor: ew-resize; }
-.cx-canvas-wrap.framed canvas {
-  border: 1px solid rgba(234,198,118,0.42);
-  border-radius: 2px;
-  max-height: 62vh;
-}
-.cx-frame-plaque {
-  display: none;
-  position: absolute;
-  left: 28px; right: 28px; bottom: 12px;
-  text-align: center;
-  pointer-events: none;
-  font-family: Georgia, "Times New Roman", serif;
-  color: #e8e1cf;
-}
-.cx-canvas-wrap.framed .cx-frame-plaque { display: block; }
-.cx-frame-plaque strong {
-  font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #f6e7c1;
-}
-.cx-frame-plaque span {
-  display: block; font-family: var(--mono); font-size: 10px;
-  letter-spacing: 0.1em; color: #94a3b8; margin-top: 2px;
-}
-
-/* Swipe Curtain Handle */
-.cx-swipe-line {
-  position: absolute;
-  top: 0; bottom: 0;
-  width: 2px;
-  background: linear-gradient(180deg, rgba(103,232,249,0.2), #67e8f9 20%, #e0f2fe 50%, #c084fc 80%, rgba(192,132,252,0.2));
-  box-shadow: 0 0 14px rgba(103,232,249,0.85);
-  pointer-events: none;
-  display: none;
-  z-index: 6;
-}
-.cx-swipe-line.visible { display: block; }
-.cx-swipe-knob {
-  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-  width: 34px; height: 34px; border-radius: 50%;
-  background: rgba(5,9,18,0.92);
-  border: 1.5px solid #67e8f9;
-  color: #e0f2fe;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 13px; font-weight: 700;
-  box-shadow: 0 0 18px rgba(103,232,249,0.45);
-}
-.cx-swipe-badge {
-  position: absolute; top: 12px; z-index: 7;
-  background: rgba(4,7,14,0.82); backdrop-filter: blur(8px);
-  border: 1px solid rgba(148,163,184,0.26);
-  color: #e2e8f0;
-  padding: 4px 10px; border-radius: 999px;
-  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.08em; text-transform: uppercase;
-  pointer-events: none;
-  display: none;
-}
-.cx-swipe-badge.visible { display: block; }
-.cx-swipe-left { left: 12px; border-color: rgba(103,232,249,0.45); color: #a5f3fc; }
-.cx-swipe-right { right: 12px; border-color: rgba(251,191,36,0.42); color: #fde68a; }
-
-.cx-loading {
-  position: absolute; inset: 0;
-  background: rgba(3,5,10,0.68);
-  display: none; align-items: center; justify-content: center;
-  font-family: var(--mono); font-size: 12px; color: #a5f3fc;
-  letter-spacing: 0.12em; text-transform: uppercase; z-index: 10;
-  backdrop-filter: blur(4px);
-}
-.cx-loading.visible { display: flex; }
-
-/* Caption & provenance strip under canvas */
-.cx-meta-bar {
-  background: rgba(10,14,22,0.82);
-  border: 1px solid rgba(148,163,184,0.16);
-  border-radius: 12px;
-  padding: 12px 15px;
-  display: flex; flex-direction: column; gap: 6px;
-}
-.cx-meta-top {
-  display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px;
-}
-.cx-title {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 18px; font-weight: 700; color: #f8fafc; line-height: 1.25;
-}
-.cx-plate-tag {
-  font-family: var(--mono); font-size: 11px; color: #67e8f9;
-  letter-spacing: 0.08em; margin-right: 8px; font-weight: 700;
-  white-space: nowrap; flex-shrink: 0;
-}
-.cx-nav-pair { display: flex; gap: 6px; flex-shrink: 0; }
-.cx-specs {
-  font-family: var(--mono); font-size: 11px; color: #94a3b8;
-  display: flex; flex-wrap: wrap; gap: 4px 12px;
-}
-.cx-note { font-size: 12.5px; color: #cbd5e1; line-height: 1.5; }
-.cx-credit-row {
-  font-size: 11px; color: #7f8ea6;
-  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px;
-  border-top: 1px solid rgba(255,255,255,0.06); padding-top: 6px; margin-top: 2px;
-}
-.cx-credit-row a { color: #67e8f9; text-decoration: none; }
-.cx-credit-row a:hover { text-decoration: underline; }
-
-/* Right Control Deck */
-.cx-deck {
-  display: flex; flex-direction: column; gap: 14px;
-  min-width: 0; max-width: 100%;
-  background: rgba(10,14,22,0.88);
-  border: 1px solid rgba(148,163,184,0.16);
-  border-radius: 14px;
-  padding: 15px;
-}
-.cx-group { display: flex; flex-direction: column; gap: 8px; }
-.cx-group + .cx-group { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 12px; }
-.cx-g-lbl {
-  font-family: var(--mono); font-size: 10.5px; font-weight: 700;
-  letter-spacing: 0.14em; text-transform: uppercase; color: #8ea4be;
-  display: flex; align-items: center; justify-content: space-between;
-}
-.cx-presets { display: flex; flex-wrap: wrap; gap: 6px; }
-.cx-chip {
-  appearance: none;
-  background: rgba(15,23,36,0.9); color: #cbd5e1;
-  border: 1px solid rgba(148,163,184,0.22);
-  border-radius: 8px; padding: 5px 9px;
-  font-size: 11.5px; font-weight: 600; cursor: pointer;
-  transition: all 0.14s ease; font-family: var(--sans);
-}
-.cx-chip:hover { color: #fff; border-color: rgba(103,232,249,0.55); }
-.cx-chip.active {
-  background: rgba(103,232,249,0.16); color: #e0f2fe; border-color: rgba(103,232,249,0.68);
-}
-
-.cx-layer-row {
-  background: rgba(6,10,18,0.75);
-  border: 1px solid rgba(148,163,184,0.14);
-  border-radius: 10px;
-  padding: 8px 10px;
-  display: flex; flex-direction: column; gap: 6px;
-}
-.cx-layer-head {
-  display: flex; align-items: center; justify-content: space-between; gap: 6px; min-width: 0;
-}
-.cx-layer-meta-right {
-  display: flex; align-items: center; gap: 5px; flex-shrink: 0;
-}
-.cx-layer-dl {
-  appearance: none;
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 24px; height: 24px; padding: 0;
-  border-radius: 6px;
-  background: rgba(15, 23, 36, 0.92);
-  border: 1px solid rgba(103, 232, 249, 0.28);
-  color: #a5f3fc;
-  font-size: 12px; font-weight: 700; line-height: 1;
-  cursor: pointer; text-decoration: none;
-  transition: all 0.14s ease;
-}
-.cx-layer-dl:hover {
-  background: rgba(14, 165, 233, 0.24);
-  border-color: rgba(103, 232, 249, 0.72);
-  color: #fff;
-}
-.cx-layer-toggle {
-  display: flex; align-items: center; gap: 8px; cursor: pointer;
-  font-size: 12px; font-weight: 600; color: #e2e8f0; min-width: 0;
-}
-.cx-layer-toggle > span:last-child {
-  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
-}
-.cx-layer-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; box-shadow: 0 0 8px currentColor; }
-.cx-band-tag {
-  font-family: var(--mono); font-size: 10px; color: #94a3b8;
-  background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
-  padding: 1px 6px; border-radius: 999px;
-}
-.cx-slider-row {
-  display: flex; align-items: center; gap: 8px;
-  font-family: var(--mono); font-size: 10.5px; color: #94a3b8;
-}
-.cx-slider-row label { min-width: 82px; color: #a7b6ca; }
-.cx-slider-row input[type="range"] {
-  flex: 1; accent-color: #67e8f9; cursor: pointer; height: 4px;
-}
-.cx-slider-val { width: 34px; text-align: right; color: #e2e8f0; font-variant-numeric: tabular-nums; }
-
-.cx-swatches { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-.cx-swatch {
-  appearance: none;
-  background: rgba(15,23,36,0.92); color: #cbd5e1;
-  border: 1px solid rgba(148,163,184,0.22);
-  border-radius: 8px; padding: 6px 6px;
-  font-size: 11px; font-weight: 600; cursor: pointer;
-  display: flex; align-items: center; gap: 6px;
-  transition: all 0.14s ease;
-}
-.cx-swatch i { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; display: inline-block; }
-.cx-swatch:hover { color: #fff; border-color: rgba(103,232,249,0.55); }
-.cx-swatch.active { border-color: #67e8f9; background: rgba(103,232,249,0.16); color: #fff; }
-
-.cx-pulse-note {
-  font-size: 10.5px; color: #8ea4be; line-height: 1.4;
-  background: rgba(103,232,249,0.06); border: 1px solid rgba(103,232,249,0.16);
-  border-radius: 8px; padding: 7px 9px;
-}
-
 /* Active card highlight in gallery */
 .roman-card.cx-active {
   border-color: rgba(103,232,249,0.78) !important;
@@ -2048,6 +1734,194 @@
 
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.0/openseadragon.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<style id="irisMuseumUiV2">
+  :root {
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --display: "Space Grotesk", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --bg: #03050a;
+    --surface: #090d16;
+    --surface-2: #0f1623;
+    --border: rgba(255, 255, 255, 0.085);
+    --border-strong: rgba(255, 255, 255, 0.16);
+    --accent: #7dd3fc;
+    --accent-amber: #f4c971;
+  }
+
+  html { scroll-behavior: smooth; overflow-x: clip; }
+  body {
+    font-family: var(--sans);
+    background:
+      radial-gradient(1200px 560px at 14% -8%, rgba(56, 189, 248, 0.09), transparent 60%),
+      radial-gradient(900px 480px at 88% -4%, rgba(244, 201, 113, 0.06), transparent 58%),
+      radial-gradient(800px 420px at 50% 10%, rgba(129, 140, 248, 0.05), transparent 62%),
+      var(--bg);
+    color: var(--text);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Custom slim dark scrollbar */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: #04060b; }
+  ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.28); border-radius: 999px; border: 2px solid #04060b; }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(125, 211, 252, 0.45); }
+
+  /* Display typography & tabular numerals */
+  h1, h2, h3, .portal-title, .rc-title, .card-title { font-family: var(--display); letter-spacing: -0.02em; }
+  .eyebrow, .portal-eyebrow, .portal-count, .badge-ver, .badge-audit, .roman-stat .rs-v,
+  .chandra-badge, .rc-meta, .cx-lb-res, .roman-badge, .loc-count {
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Sticky obsidian glass header */
+  header {
+    background: rgba(5, 8, 15, 0.78) !important;
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.085) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.32);
+  }
+  header h1 { font-size: clamp(18px, 1.9vw, 23px); font-weight: 700; line-height: 1.25; }
+  header .eyebrow { font-size: 10.5px; letter-spacing: 0.2em; color: #7dd3fc; opacity: 0.9; }
+  .badge-ver {
+    background: rgba(125, 211, 252, 0.11);
+    border: 1px solid rgba(125, 211, 252, 0.26);
+    color: #bae6fd;
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-size: 11px;
+    font-weight: 600;
+    vertical-align: middle;
+  }
+  .badge-audit {
+    background: rgba(244, 201, 113, 0.09);
+    border: 1px solid rgba(244, 201, 113, 0.22);
+    color: #f3d58d;
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-size: 10.5px;
+    font-weight: 500;
+    vertical-align: middle;
+  }
+
+  /* Buttons & controls polish */
+  .btn, .ctrl-select {
+    font-family: var(--sans);
+    transition: transform 0.16s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+  }
+  .btn:hover, .ctrl-select:hover { border-color: rgba(125, 211, 252, 0.42); }
+  .btn:active { transform: translateY(1px); }
+  :focus-visible { outline: 2px solid #7dd3fc; outline-offset: 2px; border-radius: 8px; }
+
+  /* Portal showcase elevation & observatory-specific glow */
+  .portal-showcase { gap: 14px; }
+  .portal-card {
+    border-radius: 16px !important;
+    border: 1px solid rgba(255, 255, 255, 0.11) !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.24s ease, box-shadow 0.28s ease !important;
+    overflow: hidden;
+  }
+  .portal-card img { transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease; }
+  .portal-card:hover { transform: translateY(-3px); border-color: rgba(255, 255, 255, 0.26) !important; box-shadow: 0 18px 42px rgba(0, 0, 0, 0.58); }
+  .portal-card:hover img { transform: scale(1.045); }
+  .portal-overlay {
+    background: linear-gradient(180deg, rgba(4, 6, 12, 0.08) 0%, rgba(4, 6, 12, 0.52) 48%, rgba(4, 6, 12, 0.92) 100%) !important;
+  }
+  .portal-card.active-portal#portalJwst { border-color: rgba(244, 201, 113, 0.65) !important; box-shadow: 0 0 0 1px rgba(244, 201, 113, 0.3), 0 16px 38px rgba(244, 201, 113, 0.12); }
+  .portal-card.active-portal#portalRoman { border-color: rgba(56, 189, 248, 0.72) !important; box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.32), 0 16px 38px rgba(56, 189, 248, 0.14); }
+  .portal-card.active-portal#portalHubble { border-color: rgba(167, 139, 250, 0.72) !important; box-shadow: 0 0 0 1px rgba(167, 139, 250, 0.32), 0 16px 38px rgba(167, 139, 250, 0.14); }
+  .portal-card.active-portal#portalChandra { border-color: rgba(34, 211, 238, 0.72) !important; box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.32), 0 16px 38px rgba(34, 211, 238, 0.14); }
+  .portal-count {
+    background: rgba(4, 7, 14, 0.72);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 11px;
+    letter-spacing: 0.02em;
+  }
+
+  /* Standout Curated Top 100 active pill across all 4 tabs */
+  #rfTop100.active, #jwstTop100Btn.active, #hubbleTop100Btn.active, #cxViewTop100.active {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.24), rgba(167, 139, 250, 0.22)) !important;
+    border-color: rgba(125, 211, 252, 0.78) !important;
+    color: #f0f9ff !important;
+    box-shadow: 0 0 0 1px rgba(125, 211, 252, 0.26), 0 6px 20px rgba(56, 189, 248, 0.18);
+  }
+  #rfTop100, #jwstTop100Btn, #hubbleTop100Btn, #cxViewTop100 {
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+
+  /* Gallery cards crisp obsidian elevation */
+  .roman-card, .card {
+    border-radius: 14px !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    background: linear-gradient(180deg, rgba(13, 18, 30, 0.92), rgba(7, 10, 18, 0.98)) !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, box-shadow 0.24s ease !important;
+  }
+  .roman-card:hover, .card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(125, 211, 252, 0.36) !important;
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(125, 211, 252, 0.12);
+  }
+  .roman-card .rc-img-wrap img, .card .thumb img {
+    transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .roman-card:hover .rc-img-wrap img, .card:hover .thumb img {
+    transform: scale(1.035);
+  }
+  .roman-card .rc-title { font-weight: 600; line-height: 1.32; color: #f1f5f9; }
+  .roman-card .rc-meta { font-size: 11px; color: #94a3b8; }
+  .roman-card .rc-note { color: #9aa7ba; line-height: 1.48; }
+
+  /* Banners & section spacing */
+  .roman-banner {
+    border-radius: 16px !important;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+  }
+  .roman-stat {
+    background: rgba(5, 8, 16, 0.52);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 8px 12px;
+  }
+
+  /* Flagship announcement bar */
+  body > a[href="flagship/"] {
+    font-family: var(--sans) !important;
+    background: linear-gradient(90deg, #0b0906, #1a140a 50%, #0b0906) !important;
+    border-bottom: 1px solid rgba(244, 201, 113, 0.28) !important;
+    transition: color 0.18s ease, background 0.18s ease;
+  }
+  body > a[href="flagship/"]:hover { color: #fde68a !important; }
+
+  /* Mobile ergonomics <= 640px */
+  @media (max-width: 640px) {
+    header { padding: 10px 12px !important; }
+    header h1 { font-size: 16px !important; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .badge-ver, .badge-audit { font-size: 10px; padding: 2px 7px; }
+    .top-actions { gap: 6px !important; }
+    .portal-showcase { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 8px !important; padding: 10px 12px !important; }
+    .portal-card { min-height: 108px !important; border-radius: 12px !important; }
+    .portal-title { font-size: 13px !important; line-height: 1.2 !important; }
+    .portal-sub { display: none !important; }
+    .portal-count { font-size: 9.5px !important; padding: 2px 7px !important; }
+    .cx-filter-top { flex-direction: column; align-items: stretch !important; gap: 8px !important; }
+    .cx-search { width: 100% !important; }
+    .roman-filter-btns, .loc-pills, .cx-view-toggle { flex-wrap: wrap !important; gap: 6px !important; }
+    .rf-btn, .loc-pill, .cx-view-btn { font-size: 12px !important; padding: 7px 11px !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+</style>
 </head>
 <body>
 <a href="flagship/" style="display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 16px;background:linear-gradient(90deg,#12100a,#1d170b,#12100a);border-bottom:1px solid #3d3420;color:#eac676;text-decoration:none;font:600 13px/1.3 -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;letter-spacing:.4px;">★ NEW FLAGSHIP: JADES-GS-z14-0 (z = 14.1793 · 80.2 h) &amp; BT-02 Extreme-Red Dropout Museum Plates →</a>
@@ -2062,7 +1936,7 @@
     <button class="btn btn-ghost" id="methodBtn" type="button">ⓘ Methodology &amp; Caveats</button>
     <select class="ctrl-select" id="sortSelect" aria-label="Sort plates">
       <option value="newest">Sort: Newest First</option>
-      <option value="oldest" id="sortOldestOpt">Sort: Plate 001 → 787</option>
+      <option value="oldest" id="sortOldestOpt">Sort: Plate 001 → 881</option>
       <option value="pid">Sort: STScI PID</option>
       <option value="name">Sort: Name (A–Z)</option>
     </select>
@@ -2092,7 +1966,7 @@
         <div class="portal-title">Roman Space Telescope</div>
         <div class="portal-sub">Press-release mosaics &amp; 5-band HDR skycells</div>
       </div>
-      <div class="portal-count" id="portalRomanCount">2,041</div>
+      <div class="portal-count" id="portalRomanCount">2,304</div>
     </div>
   </button>
   <button class="portal-card" id="portalHubble" data-portal="hubble" type="button" aria-label="Open Hubble Space Telescope Archive">
@@ -2753,7 +2627,7 @@ let visibleCount = pageSize;
 let idx = 0;
 let lbIdx = 0;
 
-const ASSET_V = "20261230chandra_clean_gallery_v1"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
+const ASSET_V = "20261230museum_ui_v2"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
 const totalEl = document.getElementById("totalCount");
 const telemetryEl = document.getElementById("telemetry");
 const catPills = document.getElementById("catPills");

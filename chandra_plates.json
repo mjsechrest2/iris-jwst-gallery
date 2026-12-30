@@ -116832,5 +116832,3593 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-1409",
+    "id": "ch1409_ugc_408_11389",
+    "name": "UGC 408 — Chandra ACIS Raw-Photon Tri-Band (123 ks)",
+    "short_name": "UGC 408 · Black ",
+    "target": "UGC 408",
+    "location": "UGC 408",
+    "location_key": "ugc-408",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-235678 (Raw evt2 Stack)",
+    "obs_ids": "11389, 4053",
+    "exposure": "123.0 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 9.8° · Dec +3.3°",
+    "coords": "RA 00h 39m 18.6s · Dec +03° 19′ 53.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (11389, 4053; 123.0 ks (2 ObsIDs), 58,941 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2009-08-21 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=11389",
+    "img": "chandra/img/ch1409_ugc_408_11389.jpg",
+    "thumb": "chandra/thumbs/ch1409_ugc_408_11389_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1409_ugc_408_11389.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1410",
+    "id": "ch1410_ngc_499_10536",
+    "name": "NGC 499 — Chandra ACIS Raw-Photon Tri-Band (26 ks)",
+    "short_name": "NGC 499 · Galaxi",
+    "target": "NGC 499",
+    "location": "NGC 499",
+    "location_key": "ngc-499",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-23567 (Raw evt2 Stack)",
+    "obs_ids": "10536, 10866",
+    "exposure": "26.4 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 20.8° · Dec +33.5°",
+    "coords": "RA 01h 23m 11.5s · Dec +33° 27′ 38.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10536, 10866; 26.4 ks (2 ObsIDs), 28,684 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2009-02-12 with ACIS-23567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10536",
+    "img": "chandra/img/ch1410_ngc_499_10536.jpg",
+    "thumb": "chandra/thumbs/ch1410_ngc_499_10536_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1410_ngc_499_10536.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1411",
+    "id": "ch1411_emss_1054_5_0321_512",
+    "name": "EMSS 1054.5-0321 — Chandra ACIS Raw-Photon Tri-Band (89 ks)",
+    "short_name": "EMSS 1054.5-0321 · Cluste",
+    "target": "EMSS 1054.5-0321",
+    "location": "EMSS 1054.5-0321",
+    "location_key": "emss-1054-5-0321",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-123678 (Raw evt2)",
+    "obs_ids": "512",
+    "exposure": "89.2 ks",
+    "constellation": "J2000 RA 164.2° · Dec -3.6°",
+    "coords": "RA 10h 56m 58.0s · Dec −03° 37′ 37.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (512; 89.2 ks, 25,235 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2000-04-21 with ACIS-123678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=512",
+    "img": "chandra/img/ch1411_emss_1054_5_0321_512.jpg",
+    "thumb": "chandra/thumbs/ch1411_emss_1054_5_0321_512_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1411_emss_1054_5_0321_512.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1412",
+    "id": "ch1412_rxc_j1022_0p3830_6942",
+    "name": "RXC J1022.0+3830 — Chandra ACIS Raw-Photon Tri-Band (42 ks)",
+    "short_name": "RXC J1022.0+3830 · Cluste",
+    "target": "RXC J1022.0+3830",
+    "location": "RXC J1022.0+3830",
+    "location_key": "rxc-j1022-0-3830",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-23567 (Raw evt2)",
+    "obs_ids": "6942",
+    "exposure": "41.5 ks",
+    "constellation": "J2000 RA 155.5° · Dec +38.5°",
+    "coords": "RA 10h 22m 04.7s · Dec +38° 30′ 43.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (6942; 41.5 ks, 40,724 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2006-10-14 with ACIS-23567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=6942",
+    "img": "chandra/img/ch1412_rxc_j1022_0p3830_6942.jpg",
+    "thumb": "chandra/thumbs/ch1412_rxc_j1022_0p3830_6942_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1412_rxc_j1022_0p3830_6942.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1413",
+    "id": "ch1413_3c_444_15091",
+    "name": "3C 444 — Chandra ACIS Raw-Photon Tri-Band (164 ks)",
+    "short_name": "3C 444 · Cluste",
+    "target": "3C 444",
+    "location": "3C 444",
+    "location_key": "3c-444",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-23678 (Raw evt2)",
+    "obs_ids": "15091",
+    "exposure": "164.4 ks",
+    "constellation": "J2000 RA 333.6° · Dec -17.0°",
+    "coords": "RA 22h 14m 25.7s · Dec −17° 01′ 36.4″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15091; 164.4 ks, 85,359 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2013-04-12 with ACIS-23678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15091",
+    "img": "chandra/img/ch1413_3c_444_15091.jpg",
+    "thumb": "chandra/thumbs/ch1413_3c_444_15091_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1413_3c_444_15091.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1414",
+    "id": "ch1414_macs_j2243_3_0935_20129",
+    "name": "MACS J2243.3−0935 — Chandra ACIS Raw-Photon Tri-Band (99 ks)",
+    "short_name": "MACS J2243.3−0935 · Cluste",
+    "target": "MACS J2243.3−0935",
+    "location": "MACS J2243.3−0935",
+    "location_key": "macs-j2243-3-0935",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-0123 (Raw evt2 Stack)",
+    "obs_ids": "20129, 19749",
+    "exposure": "98.9 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 340.8° · Dec -9.6°",
+    "coords": "RA 22h 43m 20.3s · Dec −09° 35′ 28.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (20129, 19749; 98.9 ks (2 ObsIDs), 60,018 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2017-07-28 with ACIS-0123.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=20129",
+    "img": "chandra/img/ch1414_macs_j2243_3_0935_20129.jpg",
+    "thumb": "chandra/thumbs/ch1414_macs_j2243_3_0935_20129_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1414_macs_j2243_3_0935_20129.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1415",
+    "id": "ch1415_abell_1763_22130",
+    "name": "Abell 1763 — Chandra ACIS Raw-Photon Tri-Band (42 ks)",
+    "short_name": "Abell 1763 · Cluste",
+    "target": "Abell 1763",
+    "location": "Abell 1763",
+    "location_key": "abell-1763",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "22130, 20590",
+    "exposure": "42.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 203.8° · Dec +41.0°",
+    "coords": "RA 13h 35m 13.0s · Dec +40° 57′ 36.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (22130, 20590; 42.5 ks (2 ObsIDs), 40,244 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2019-03-16 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=22130",
+    "img": "chandra/img/ch1415_abell_1763_22130.jpg",
+    "thumb": "chandra/thumbs/ch1415_abell_1763_22130_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1415_abell_1763_22130.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1416",
+    "id": "ch1416_abell_2218_1666",
+    "name": "Abell 2218 — Chandra ACIS Raw-Photon Tri-Band (49 ks)",
+    "short_name": "Abell 2218 · Cluste",
+    "target": "Abell 2218",
+    "location": "Abell 2218",
+    "location_key": "abell-2218",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "1666",
+    "exposure": "48.6 ks",
+    "constellation": "J2000 RA 249.0° · Dec +66.2°",
+    "coords": "RA 16h 35m 52.8s · Dec +66° 12′ 50.4″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (1666; 48.6 ks, 77,406 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2001-08-30 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=1666",
+    "img": "chandra/img/ch1416_abell_2218_1666.jpg",
+    "thumb": "chandra/thumbs/ch1416_abell_2218_1666_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1416_abell_2218_1666.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1417",
+    "id": "ch1417_act_cl_j0256_5p0006_20531",
+    "name": "ACT-CL J0256.5+0006 — Chandra ACIS Raw-Photon Tri-Band (68 ks)",
+    "short_name": "ACT-CL J0256.5+0006 · Cluste",
+    "target": "ACT-CL J0256.5+0006",
+    "location": "ACT-CL J0256.5+0006",
+    "location_key": "act-cl-j0256-5-0006",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "20531, 20868",
+    "exposure": "68.3 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 44.1° · Dec +0.1°",
+    "coords": "RA 02h 56m 33.0s · Dec +00° 06′ 26.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "3.8′ × 3.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (20531, 20868; 68.3 ks (2 ObsIDs), 15,350 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 3.8′ × 3.8′ field framing. Observed 2017-11-30 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=20531",
+    "img": "chandra/img/ch1417_act_cl_j0256_5p0006_20531.jpg",
+    "thumb": "chandra/thumbs/ch1417_act_cl_j0256_5p0006_20531_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1417_act_cl_j0256_5p0006_20531.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1418",
+    "id": "ch1418_psz1_g171_96_40_64_15302",
+    "name": "PSZ1 G171.96−40.64 — Chandra ACIS Raw-Photon Tri-Band (27 ks)",
+    "short_name": "PSZ1 G171.96−40.64 · Cluste",
+    "target": "PSZ1 G171.96−40.64",
+    "location": "PSZ1 G171.96−40.64",
+    "location_key": "psz1-g171-96-40-64",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "15302",
+    "exposure": "26.7 ks",
+    "constellation": "J2000 RA 48.2° · Dec +8.4°",
+    "coords": "RA 03h 12m 58.1s · Dec +08° 22′ 15.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15302; 26.7 ks, 29,458 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2013-09-26 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15302",
+    "img": "chandra/img/ch1418_psz1_g171_96_40_64_15302.jpg",
+    "thumb": "chandra/thumbs/ch1418_psz1_g171_96_40_64_15302_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1418_psz1_g171_96_40_64_15302.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1419",
+    "id": "ch1419_abell_2566_19595",
+    "name": "Abell 2566 — Chandra ACIS Raw-Photon Tri-Band (20 ks)",
+    "short_name": "Abell 2566 · Cluste",
+    "target": "Abell 2566",
+    "location": "Abell 2566",
+    "location_key": "abell-2566",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-5678 (Raw evt2)",
+    "obs_ids": "19595",
+    "exposure": "19.8 ks",
+    "constellation": "J2000 RA 349.0° · Dec -20.5°",
+    "coords": "RA 23h 16m 05.1s · Dec −20° 27′ 50.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (19595; 19.8 ks, 22,816 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2016-09-30 with ACIS-5678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=19595",
+    "img": "chandra/img/ch1419_abell_2566_19595.jpg",
+    "thumb": "chandra/thumbs/ch1419_abell_2566_19595_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1419_abell_2566_19595.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1420",
+    "id": "ch1420_rxc_j0510_7_0801_14011",
+    "name": "RXC J0510.7−0801 — Chandra ACIS Raw-Photon Tri-Band (21 ks)",
+    "short_name": "RXC J0510.7−0801 · Cluste",
+    "target": "RXC J0510.7−0801",
+    "location": "RXC J0510.7−0801",
+    "location_key": "rxc-j0510-7-0801",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-012367 (Raw evt2)",
+    "obs_ids": "14011",
+    "exposure": "20.7 ks",
+    "constellation": "J2000 RA 77.7° · Dec -8.0°",
+    "coords": "RA 05h 10m 44.7s · Dec −08° 01′ 06.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (14011; 20.7 ks, 19,153 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2012-10-19 with ACIS-012367.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=14011",
+    "img": "chandra/img/ch1420_rxc_j0510_7_0801_14011.jpg",
+    "thumb": "chandra/thumbs/ch1420_rxc_j0510_7_0801_14011_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1420_rxc_j0510_7_0801_14011.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1421",
+    "id": "ch1421_abell_2276_10411",
+    "name": "Abell 2276 — Chandra ACIS Raw-Photon Tri-Band (40 ks)",
+    "short_name": "Abell 2276 · Cluste",
+    "target": "Abell 2276",
+    "location": "Abell 2276",
+    "location_key": "abell-2276",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "10411",
+    "exposure": "39.5 ks",
+    "constellation": "J2000 RA 263.8° · Dec +64.1°",
+    "coords": "RA 17h 35m 04.4s · Dec +64° 06′ 05.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10411; 39.5 ks, 18,335 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2009-07-10 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10411",
+    "img": "chandra/img/ch1421_abell_2276_10411.jpg",
+    "thumb": "chandra/thumbs/ch1421_abell_2276_10411_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1421_abell_2276_10411.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1422",
+    "id": "ch1422_abell_795_30371",
+    "name": "Abell 795 — Chandra ACIS Raw-Photon Tri-Band (64 ks)",
+    "short_name": "Abell 795 · Cluste",
+    "target": "Abell 795",
+    "location": "Abell 795",
+    "location_key": "abell-795",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "30371, 11734",
+    "exposure": "64.1 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 141.0° · Dec +14.2°",
+    "coords": "RA 09h 24m 05.3s · Dec +14° 10′ 21.5″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (30371, 11734; 64.1 ks (2 ObsIDs), 80,905 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2025-05-13 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=30371",
+    "img": "chandra/img/ch1422_abell_795_30371.jpg",
+    "thumb": "chandra/thumbs/ch1422_abell_795_30371_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1422_abell_795_30371.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1423",
+    "id": "ch1423_rxc_j1539_5_8335_8266",
+    "name": "RXC J1539.5−8335 — Chandra ACIS Raw-Photon Tri-Band (8 ks)",
+    "short_name": "RXC J1539.5−8335 · Cluste",
+    "target": "RXC J1539.5−8335",
+    "location": "RXC J1539.5−8335",
+    "location_key": "rxc-j1539-5-8335",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "8266",
+    "exposure": "8.0 ks",
+    "constellation": "J2000 RA 234.9° · Dec -83.6°",
+    "coords": "RA 15h 39m 25.2s · Dec −83° 35′ 34.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (8266; 8.0 ks, 17,908 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2007-06-24 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=8266",
+    "img": "chandra/img/ch1423_rxc_j1539_5_8335_8266.jpg",
+    "thumb": "chandra/thumbs/ch1423_rxc_j1539_5_8335_8266_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1423_rxc_j1539_5_8335_8266.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1424",
+    "id": "ch1424_abell_3921_4973",
+    "name": "Abell 3921 — Chandra ACIS Raw-Photon Tri-Band (29 ks)",
+    "short_name": "Abell 3921 · Cluste",
+    "target": "Abell 3921",
+    "location": "Abell 3921",
+    "location_key": "abell-3921",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "4973",
+    "exposure": "29.4 ks",
+    "constellation": "J2000 RA 342.5° · Dec -64.4°",
+    "coords": "RA 22h 50m 03.0s · Dec −64° 21′ 55.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "16.0′ × 16.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (4973; 29.4 ks, 66,705 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 16.0′ × 16.0′ field framing. Observed 2004-08-20 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=4973",
+    "img": "chandra/img/ch1424_abell_3921_4973.jpg",
+    "thumb": "chandra/thumbs/ch1424_abell_3921_4973_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1424_abell_3921_4973.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1425",
+    "id": "ch1425_abell_1703_16126",
+    "name": "Abell 1703 — Chandra ACIS Raw-Photon Tri-Band (78 ks)",
+    "short_name": "Abell 1703 · Cluste",
+    "target": "Abell 1703",
+    "location": "Abell 1703",
+    "location_key": "abell-1703",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "16126, 15123",
+    "exposure": "77.8 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 198.8° · Dec +51.8°",
+    "coords": "RA 13h 15m 06.7s · Dec +51° 49′ 26.4″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (16126, 15123; 77.8 ks (2 ObsIDs), 45,669 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2014-08-07 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=16126",
+    "img": "chandra/img/ch1425_abell_1703_16126.jpg",
+    "thumb": "chandra/thumbs/ch1425_abell_1703_16126_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1425_abell_1703_16126.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1426",
+    "id": "ch1426_ms1006_0p1202_13390",
+    "name": "MS1006.0+1202 — Chandra ACIS Raw-Photon Tri-Band (68 ks)",
+    "short_name": "MS1006.0+1202 · Cluste",
+    "target": "MS1006.0+1202",
+    "location": "MS1006.0+1202",
+    "location_key": "ms1006-0-1202",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "13390, 925",
+    "exposure": "68.1 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 152.2° · Dec +11.8°",
+    "coords": "RA 10h 08m 47.5s · Dec +11° 48′ 02.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (13390, 925; 68.1 ks (2 ObsIDs), 37,037 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2012-06-26 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=13390",
+    "img": "chandra/img/ch1426_ms1006_0p1202_13390.jpg",
+    "thumb": "chandra/thumbs/ch1426_ms1006_0p1202_13390_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1426_ms1006_0p1202_13390.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1427",
+    "id": "ch1427_rxc_j1852_1p5711_5749",
+    "name": "RXC J1852.1+5711 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "RXC J1852.1+5711 · Cluste",
+    "target": "RXC J1852.1+5711",
+    "location": "RXC J1852.1+5711",
+    "location_key": "rxc-j1852-1-5711",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "5749",
+    "exposure": "29.8 ks",
+    "constellation": "J2000 RA 283.0° · Dec +57.2°",
+    "coords": "RA 18h 52m 08.3s · Dec +57° 11′ 43.5″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (5749; 29.8 ks, 21,345 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2006-05-03 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=5749",
+    "img": "chandra/img/ch1427_rxc_j1852_1p5711_5749.jpg",
+    "thumb": "chandra/thumbs/ch1427_rxc_j1852_1p5711_5749_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1427_rxc_j1852_1p5711_5749.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1428",
+    "id": "ch1428_abell_2552_11730",
+    "name": "Abell 2552 — Chandra ACIS Raw-Photon Tri-Band (36 ks)",
+    "short_name": "Abell 2552 · Cluste",
+    "target": "Abell 2552",
+    "location": "Abell 2552",
+    "location_key": "abell-2552",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "11730, 3288",
+    "exposure": "36.3 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 347.9° · Dec +3.6°",
+    "coords": "RA 23h 11m 33.3s · Dec +03° 38′ 04.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (11730, 3288; 36.3 ks (2 ObsIDs), 35,460 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2009-08-06 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=11730",
+    "img": "chandra/img/ch1428_abell_2552_11730.jpg",
+    "thumb": "chandra/thumbs/ch1428_abell_2552_11730_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1428_abell_2552_11730.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1429",
+    "id": "ch1429_abell_2409_3247",
+    "name": "Abell 2409 — Chandra ACIS Raw-Photon Tri-Band (10 ks)",
+    "short_name": "Abell 2409 · Cluste",
+    "target": "Abell 2409",
+    "location": "Abell 2409",
+    "location_key": "abell-2409",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "3247",
+    "exposure": "10.2 ks",
+    "constellation": "J2000 RA 330.2° · Dec +21.0°",
+    "coords": "RA 22h 00m 54.5s · Dec +20° 57′ 32.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (3247; 10.2 ks, 14,656 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2002-10-08 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=3247",
+    "img": "chandra/img/ch1429_abell_2409_3247.jpg",
+    "thumb": "chandra/thumbs/ch1429_abell_2409_3247_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1429_abell_2409_3247.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1430",
+    "id": "ch1430_abell_773_5006",
+    "name": "Abell 773 — Chandra ACIS Raw-Photon Tri-Band (31 ks)",
+    "short_name": "Abell 773 · Cluste",
+    "target": "Abell 773",
+    "location": "Abell 773",
+    "location_key": "abell-773",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "5006, 533",
+    "exposure": "31.1 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 139.5° · Dec +51.7°",
+    "coords": "RA 09h 17m 53.1s · Dec +51° 43′ 44.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (5006, 533; 31.1 ks (2 ObsIDs), 33,621 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2004-01-21 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=5006",
+    "img": "chandra/img/ch1430_abell_773_5006.jpg",
+    "thumb": "chandra/thumbs/ch1430_abell_773_5006_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1430_abell_773_5006.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1431",
+    "id": "ch1431_abell_3404_15301",
+    "name": "Abell 3404 — Chandra ACIS Raw-Photon Tri-Band (10 ks)",
+    "short_name": "Abell 3404 · Cluste",
+    "target": "Abell 3404",
+    "location": "Abell 3404",
+    "location_key": "abell-3404",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "15301",
+    "exposure": "10.0 ks",
+    "constellation": "J2000 RA 101.4° · Dec -54.2°",
+    "coords": "RA 06h 45m 29.1s · Dec −54° 13′ 44.8″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15301; 10.0 ks, 14,362 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2013-06-13 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15301",
+    "img": "chandra/img/ch1431_abell_3404_15301.jpg",
+    "thumb": "chandra/thumbs/ch1431_abell_3404_15301_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1431_abell_3404_15301.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1432",
+    "id": "ch1432_plckesz_g337_09_25_97_15135",
+    "name": "PLCKESZ G337.09−25.97 — Chandra ACIS Raw-Photon Tri-Band (25 ks)",
+    "short_name": "PLCKESZ G337.09−25.97 · Cluste",
+    "target": "PLCKESZ G337.09−25.97",
+    "location": "PLCKESZ G337.09−25.97",
+    "location_key": "plckesz-g337-09-25-97",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "15135",
+    "exposure": "24.8 ks",
+    "constellation": "J2000 RA 288.7° · Dec -59.5°",
+    "coords": "RA 19h 14m 36.9s · Dec −59° 28′ 19.9″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15135; 24.8 ks, 19,837 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2013-09-30 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15135",
+    "img": "chandra/img/ch1432_plckesz_g337_09_25_97_15135.jpg",
+    "thumb": "chandra/thumbs/ch1432_plckesz_g337_09_25_97_15135_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1432_plckesz_g337_09_25_97_15135.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1433",
+    "id": "ch1433_rx_j0821_0p0752_17563",
+    "name": "RX J0821.0+0752 — Chandra ACIS Raw-Photon Tri-Band (67 ks)",
+    "short_name": "RX J0821.0+0752 · Cluste",
+    "target": "RX J0821.0+0752",
+    "location": "RX J0821.0+0752",
+    "location_key": "rx-j0821-0-0752",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "17563, 17194",
+    "exposure": "66.6 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 125.3° · Dec +7.9°",
+    "coords": "RA 08h 21m 02.2s · Dec +07° 51′ 49.2″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (17563, 17194; 66.6 ks (2 ObsIDs), 47,280 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2014-12-28 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=17563",
+    "img": "chandra/img/ch1433_rx_j0821_0p0752_17563.jpg",
+    "thumb": "chandra/thumbs/ch1433_rx_j0821_0p0752_17563_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1433_rx_j0821_0p0752_17563.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1434",
+    "id": "ch1434_ngc_1291_11272",
+    "name": "NGC 1291 — Chandra ACIS Raw-Photon Tri-Band (108 ks)",
+    "short_name": "NGC 1291 · Galaxi",
+    "target": "NGC 1291",
+    "location": "NGC 1291",
+    "location_key": "ngc-1291",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "11272, 795",
+    "exposure": "108.2 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 49.3° · Dec -41.1°",
+    "coords": "RA 03h 17m 07.8s · Dec −41° 04′ 49.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (11272, 795; 108.2 ks (2 ObsIDs), 52,135 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2010-05-04 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=11272",
+    "img": "chandra/img/ch1434_ngc_1291_11272.jpg",
+    "thumb": "chandra/thumbs/ch1434_ngc_1291_11272_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1434_ngc_1291_11272.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1435",
+    "id": "ch1435_abell_1423_11724",
+    "name": "Abell 1423 — Chandra ACIS Raw-Photon Tri-Band (26 ks)",
+    "short_name": "Abell 1423 · Cluste",
+    "target": "Abell 1423",
+    "location": "Abell 1423",
+    "location_key": "abell-1423",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "11724",
+    "exposure": "25.7 ks",
+    "constellation": "J2000 RA 179.3° · Dec +33.6°",
+    "coords": "RA 11h 57m 17.0s · Dec +33° 36′ 39.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (11724; 25.7 ks, 29,311 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2010-07-12 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=11724",
+    "img": "chandra/img/ch1435_abell_1423_11724.jpg",
+    "thumb": "chandra/thumbs/ch1435_abell_1423_11724_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1435_abell_1423_11724.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1436",
+    "id": "ch1436_3c_288_9275",
+    "name": "3C 288 — Chandra ACIS Raw-Photon Tri-Band (40 ks)",
+    "short_name": "3C 288 · Black ",
+    "target": "3C 288",
+    "location": "3C 288",
+    "location_key": "3c-288",
+    "category": "Black Holes",
+    "tags": [
+      "Black Holes",
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-456789 (Raw evt2)",
+    "obs_ids": "9275",
+    "exposure": "39.6 ks",
+    "constellation": "J2000 RA 204.7° · Dec +38.9°",
+    "coords": "RA 13h 38m 50.0s · Dec +38° 51′ 09.8″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "3.8′ × 3.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Crimson · Med 1.2–2.0 keV Gold · Hard 2.0–7.0 keV Cobalt)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9275; 39.6 ks, 10,409 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 3.8′ × 3.8′ field framing. Observed 2008-04-13 with ACIS-456789.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9275",
+    "img": "chandra/img/ch1436_3c_288_9275.jpg",
+    "thumb": "chandra/thumbs/ch1436_3c_288_9275_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1436_3c_288_9275.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1437",
+    "id": "ch1437_macs_j0553_4_3342_12244",
+    "name": "MACS J0553.4−3342 — Chandra ACIS Raw-Photon Tri-Band (74 ks)",
+    "short_name": "MACS J0553.4−3342 · Cluste",
+    "target": "MACS J0553.4−3342",
+    "location": "MACS J0553.4−3342",
+    "location_key": "macs-j0553-4-3342",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "12244",
+    "exposure": "74.1 ks",
+    "constellation": "J2000 RA 88.4° · Dec -33.7°",
+    "coords": "RA 05h 53m 25.8s · Dec −33° 42′ 32.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (12244; 74.1 ks, 54,632 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2011-06-23 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=12244",
+    "img": "chandra/img/ch1437_macs_j0553_4_3342_12244.jpg",
+    "thumb": "chandra/thumbs/ch1437_macs_j0553_4_3342_12244_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1437_macs_j0553_4_3342_12244.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1438",
+    "id": "ch1438_abell_2009_10438",
+    "name": "Abell 2009 — Chandra ACIS Raw-Photon Tri-Band (20 ks)",
+    "short_name": "Abell 2009 · Cluste",
+    "target": "Abell 2009",
+    "location": "Abell 2009",
+    "location_key": "abell-2009",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "10438",
+    "exposure": "19.9 ks",
+    "constellation": "J2000 RA 225.1° · Dec +21.4°",
+    "coords": "RA 15h 00m 19.6s · Dec +21° 22′ 08.9″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10438; 19.9 ks, 32,486 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2008-12-04 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10438",
+    "img": "chandra/img/ch1438_abell_2009_10438.jpg",
+    "thumb": "chandra/thumbs/ch1438_abell_2009_10438_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1438_abell_2009_10438.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1439",
+    "id": "ch1439_abell_s0295_16524",
+    "name": "Abell S0295 — Chandra ACIS Raw-Photon Tri-Band (89 ks)",
+    "short_name": "Abell S0295 · Cluste",
+    "target": "Abell S0295",
+    "location": "Abell S0295",
+    "location_key": "abell-s0295",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01237 (Raw evt2 Stack)",
+    "obs_ids": "16524, 16525",
+    "exposure": "89.1 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 41.4° · Dec -53.0°",
+    "coords": "RA 02h 45m 27.7s · Dec −53° 02′ 10.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (16524, 16525; 89.1 ks (2 ObsIDs), 59,098 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2014-05-20 with ACIS-01237.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=16524",
+    "img": "chandra/img/ch1439_abell_s0295_16524.jpg",
+    "thumb": "chandra/thumbs/ch1439_abell_s0295_16524_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1439_abell_s0295_16524.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1440",
+    "id": "ch1440_rxc_j0638_7_5358_9420",
+    "name": "RXC J0638.7−5358 — Chandra ACIS Raw-Photon Tri-Band (20 ks)",
+    "short_name": "RXC J0638.7−5358 · Cluste",
+    "target": "RXC J0638.7−5358",
+    "location": "RXC J0638.7−5358",
+    "location_key": "rxc-j0638-7-5358",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "9420",
+    "exposure": "19.9 ks",
+    "constellation": "J2000 RA 99.7° · Dec -54.0°",
+    "coords": "RA 06h 38m 45.2s · Dec −53° 58′ 23.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9420; 19.9 ks, 30,263 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2008-04-11 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9420",
+    "img": "chandra/img/ch1440_rxc_j0638_7_5358_9420.jpg",
+    "thumb": "chandra/thumbs/ch1440_rxc_j0638_7_5358_9420_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1440_rxc_j0638_7_5358_9420.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1441",
+    "id": "ch1441_zwcl_1023p1257_13375",
+    "name": "ZwCl 1023+1257 — Chandra ACIS Raw-Photon Tri-Band (9 ks)",
+    "short_name": "ZwCl 1023+1257 · Cluste",
+    "target": "ZwCl 1023+1257",
+    "location": "ZwCl 1023+1257",
+    "location_key": "zwcl-1023-1257",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "13375",
+    "exposure": "8.9 ks",
+    "constellation": "J2000 RA 156.5° · Dec +12.7°",
+    "coords": "RA 10h 25m 57.8s · Dec +12° 41′ 05.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (13375; 8.9 ks, 11,532 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2012-01-14 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=13375",
+    "img": "chandra/img/ch1441_zwcl_1023p1257_13375.jpg",
+    "thumb": "chandra/thumbs/ch1441_zwcl_1023p1257_13375_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1441_zwcl_1023p1257_13375.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1442",
+    "id": "ch1442_plckesz_g139_59p24_19_15139",
+    "name": "PLCKESZ G139.59+24.19 — Chandra ACIS Raw-Photon Tri-Band (28 ks)",
+    "short_name": "PLCKESZ G139.59+24.19 · Cluste",
+    "target": "PLCKESZ G139.59+24.19",
+    "location": "PLCKESZ G139.59+24.19",
+    "location_key": "plckesz-g139-59-24-19",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "15139, 15297",
+    "exposure": "27.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 95.5° · Dec +74.7°",
+    "coords": "RA 06h 21m 48.1s · Dec +74° 42′ 04.8″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15139, 15297; 27.5 ks (2 ObsIDs), 22,413 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2013-08-13 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15139",
+    "img": "chandra/img/ch1442_plckesz_g139_59p24_19_15139.jpg",
+    "thumb": "chandra/thumbs/ch1442_plckesz_g139_59p24_19_15139_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1442_plckesz_g139_59p24_19_15139.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1443",
+    "id": "ch1443_macs_j0417_5_1154_11759",
+    "name": "MACS J0417.5−1154 — Chandra ACIS Raw-Photon Tri-Band (77 ks)",
+    "short_name": "MACS J0417.5−1154 · Cluste",
+    "target": "MACS J0417.5−1154",
+    "location": "MACS J0417.5−1154",
+    "location_key": "macs-j0417-5-1154",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "11759, 12010",
+    "exposure": "77.1 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 64.4° · Dec -11.9°",
+    "coords": "RA 04h 17m 34.7s · Dec −11° 54′ 33.8″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (11759, 12010; 77.1 ks (2 ObsIDs), 74,779 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2009-10-28 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=11759",
+    "img": "chandra/img/ch1443_macs_j0417_5_1154_11759.jpg",
+    "thumb": "chandra/thumbs/ch1443_macs_j0417_5_1154_11759_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1443_macs_j0417_5_1154_11759.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1444",
+    "id": "ch1444_2maxi_j1947_766_15102",
+    "name": "2MAXI J1947−766 — Chandra ACIS Raw-Photon Tri-Band (20 ks)",
+    "short_name": "2MAXI J1947−766 · Cluste",
+    "target": "2MAXI J1947−766",
+    "location": "2MAXI J1947−766",
+    "location_key": "2maxi-j1947-766",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "15102",
+    "exposure": "19.8 ks",
+    "constellation": "J2000 RA 296.8° · Dec -76.4°",
+    "coords": "RA 19h 47m 09.3s · Dec −76° 23′ 52.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15102; 19.8 ks, 18,849 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2013-10-08 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15102",
+    "img": "chandra/img/ch1444_2maxi_j1947_766_15102.jpg",
+    "thumb": "chandra/thumbs/ch1444_2maxi_j1947_766_15102_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1444_2maxi_j1947_766_15102.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1445",
+    "id": "ch1445_rxc_j0528_9_3927_15658",
+    "name": "RXC J0528.9−3927 — Chandra ACIS Raw-Photon Tri-Band (72 ks)",
+    "short_name": "RXC J0528.9−3927 · Cluste",
+    "target": "RXC J0528.9−3927",
+    "location": "RXC J0528.9−3927",
+    "location_key": "rxc-j0528-9-3927",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "15658",
+    "exposure": "72.1 ks",
+    "constellation": "J2000 RA 82.2° · Dec -39.4°",
+    "coords": "RA 05h 28m 45.0s · Dec −39° 26′ 00.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15658; 72.1 ks, 75,995 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2013-06-23 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15658",
+    "img": "chandra/img/ch1445_rxc_j0528_9_3927_15658.jpg",
+    "thumb": "chandra/thumbs/ch1445_rxc_j0528_9_3927_15658_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1445_rxc_j0528_9_3927_15658.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1446",
+    "id": "ch1446_abell_1668_12877",
+    "name": "Abell 1668 — Chandra ACIS Raw-Photon Tri-Band (10 ks)",
+    "short_name": "Abell 1668 · Cluste",
+    "target": "Abell 1668",
+    "location": "Abell 1668",
+    "location_key": "abell-1668",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-23567 (Raw evt2)",
+    "obs_ids": "12877",
+    "exposure": "10.0 ks",
+    "constellation": "J2000 RA 196.0° · Dec +19.3°",
+    "coords": "RA 13h 03m 51.4s · Dec +19° 15′ 55.1″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (12877; 10.0 ks, 20,067 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2011-04-03 with ACIS-23567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=12877",
+    "img": "chandra/img/ch1446_abell_1668_12877.jpg",
+    "thumb": "chandra/thumbs/ch1446_abell_1668_12877_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1446_abell_1668_12877.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1447",
+    "id": "ch1447_ciza_j1938_3p5409_15104",
+    "name": "CIZA J1938.3+5409 — Chandra ACIS Raw-Photon Tri-Band (15 ks)",
+    "short_name": "CIZA J1938.3+5409 · Cluste",
+    "target": "CIZA J1938.3+5409",
+    "location": "CIZA J1938.3+5409",
+    "location_key": "ciza-j1938-3-5409",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "15104",
+    "exposure": "14.9 ks",
+    "constellation": "J2000 RA 294.6° · Dec +54.2°",
+    "coords": "RA 19h 38m 19.7s · Dec +54° 09′ 26.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15104; 14.9 ks, 13,753 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2014-03-09 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15104",
+    "img": "chandra/img/ch1447_ciza_j1938_3p5409_15104.jpg",
+    "thumb": "chandra/thumbs/ch1447_ciza_j1938_3p5409_15104_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1447_ciza_j1938_3p5409_15104.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1448",
+    "id": "ch1448_macs_j0308_9p2645_3268",
+    "name": "MACS J0308.9+2645 — Chandra ACIS Raw-Photon Tri-Band (24 ks)",
+    "short_name": "MACS J0308.9+2645 · Cluste",
+    "target": "MACS J0308.9+2645",
+    "location": "MACS J0308.9+2645",
+    "location_key": "macs-j0308-9-2645",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "3268",
+    "exposure": "24.4 ks",
+    "constellation": "J2000 RA 47.2° · Dec +26.8°",
+    "coords": "RA 03h 08m 56.0s · Dec +26° 45′ 37.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (3268; 24.4 ks, 21,751 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2002-03-10 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=3268",
+    "img": "chandra/img/ch1448_macs_j0308_9p2645_3268.jpg",
+    "thumb": "chandra/thumbs/ch1448_macs_j0308_9p2645_3268_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1448_macs_j0308_9p2645_3268.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1449",
+    "id": "ch1449_ms_0451_6_0305_902",
+    "name": "MS 0451.6-0305 — Chandra ACIS Raw-Photon Tri-Band (44 ks)",
+    "short_name": "MS 0451.6-0305 · Cluste",
+    "target": "MS 0451.6-0305",
+    "location": "MS 0451.6-0305",
+    "location_key": "ms-0451-6-0305",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "902",
+    "exposure": "44.2 ks",
+    "constellation": "J2000 RA 73.5° · Dec -3.0°",
+    "coords": "RA 04h 54m 10.9s · Dec −03° 01′ 07.2″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (902; 44.2 ks, 34,204 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2000-10-08 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=902",
+    "img": "chandra/img/ch1449_ms_0451_6_0305_902.jpg",
+    "thumb": "chandra/thumbs/ch1449_ms_0451_6_0305_902_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1449_ms_0451_6_0305_902.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1450",
+    "id": "ch1450_rxc_j0532_9_3701_15112",
+    "name": "RXC J0532.9−3701 — Chandra ACIS Raw-Photon Tri-Band (25 ks)",
+    "short_name": "RXC J0532.9−3701 · Cluste",
+    "target": "RXC J0532.9−3701",
+    "location": "RXC J0532.9−3701",
+    "location_key": "rxc-j0532-9-3701",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "15112",
+    "exposure": "24.8 ks",
+    "constellation": "J2000 RA 83.2° · Dec -37.0°",
+    "coords": "RA 05h 32m 59.4s · Dec −37° 01′ 39.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15112; 24.8 ks, 20,298 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2013-06-04 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15112",
+    "img": "chandra/img/ch1450_rxc_j0532_9_3701_15112.jpg",
+    "thumb": "chandra/thumbs/ch1450_rxc_j0532_9_3701_15112_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1450_rxc_j0532_9_3701_15112.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1451",
+    "id": "ch1451_abell_s0592_16598",
+    "name": "Abell S0592 — Chandra ACIS Raw-Photon Tri-Band (42 ks)",
+    "short_name": "Abell S0592 · Cluste",
+    "target": "Abell S0592",
+    "location": "Abell S0592",
+    "location_key": "abell-s0592",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "16598, 15176",
+    "exposure": "42.3 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 99.6° · Dec -54.0°",
+    "coords": "RA 06h 38m 33.9s · Dec −54° 02′ 08.4″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (16598, 15176; 42.3 ks (2 ObsIDs), 51,437 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2014-03-10 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=16598",
+    "img": "chandra/img/ch1451_abell_s0592_16598.jpg",
+    "thumb": "chandra/thumbs/ch1451_abell_s0592_16598_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1451_abell_s0592_16598.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1452",
+    "id": "ch1452_macs_j2211_7_0349_3284",
+    "name": "MACS J2211.7−0349 — Chandra ACIS Raw-Photon Tri-Band (18 ks)",
+    "short_name": "MACS J2211.7−0349 · Cluste",
+    "target": "MACS J2211.7−0349",
+    "location": "MACS J2211.7−0349",
+    "location_key": "macs-j2211-7-0349",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "3284",
+    "exposure": "17.7 ks",
+    "constellation": "J2000 RA 332.9° · Dec -3.8°",
+    "coords": "RA 22h 11m 46.0s · Dec −03° 49′ 45.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (3284; 17.7 ks, 15,638 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2002-10-08 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=3284",
+    "img": "chandra/img/ch1452_macs_j2211_7_0349_3284.jpg",
+    "thumb": "chandra/thumbs/ch1452_macs_j2211_7_0349_3284_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1452_macs_j2211_7_0349_3284.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1453",
+    "id": "ch1453_rxc_j0232_2_4420_4993",
+    "name": "RXC J0232.2−4420 — Chandra ACIS Raw-Photon Tri-Band (23 ks)",
+    "short_name": "RXC J0232.2−4420 · Cluste",
+    "target": "RXC J0232.2−4420",
+    "location": "RXC J0232.2−4420",
+    "location_key": "rxc-j0232-2-4420",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "4993",
+    "exposure": "23.4 ks",
+    "constellation": "J2000 RA 38.1° · Dec -44.3°",
+    "coords": "RA 02h 32m 16.8s · Dec −44° 20′ 51.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (4993; 23.4 ks, 32,335 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2004-06-08 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=4993",
+    "img": "chandra/img/ch1453_rxc_j0232_2_4420_4993.jpg",
+    "thumb": "chandra/thumbs/ch1453_rxc_j0232_2_4420_4993_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1453_rxc_j0232_2_4420_4993.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1454",
+    "id": "ch1454_rx_j0437_1p0043_11729",
+    "name": "RX J0437.1+0043 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "RX J0437.1+0043 · Cluste",
+    "target": "RX J0437.1+0043",
+    "location": "RX J0437.1+0043",
+    "location_key": "rx-j0437-1-0043",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "11729",
+    "exposure": "30.5 ks",
+    "constellation": "J2000 RA 69.3° · Dec +0.7°",
+    "coords": "RA 04h 37m 09.8s · Dec +00° 43′ 56.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (11729; 30.5 ks, 21,916 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2009-10-19 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=11729",
+    "img": "chandra/img/ch1454_rx_j0437_1p0043_11729.jpg",
+    "thumb": "chandra/thumbs/ch1454_rx_j0437_1p0043_11729_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1454_rx_j0437_1p0043_11729.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1455",
+    "id": "ch1455_ms0839_9p2938_2224",
+    "name": "MS0839.9+2938 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "MS0839.9+2938 · Cluste",
+    "target": "MS0839.9+2938",
+    "location": "MS0839.9+2938",
+    "location_key": "ms0839-9-2938",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-236789 (Raw evt2)",
+    "obs_ids": "2224",
+    "exposure": "29.8 ks",
+    "constellation": "J2000 RA 130.7° · Dec +29.5°",
+    "coords": "RA 08h 42m 55.9s · Dec +29° 27′ 27.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2224; 29.8 ks, 30,917 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2001-01-29 with ACIS-236789.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2224",
+    "img": "chandra/img/ch1455_ms0839_9p2938_2224.jpg",
+    "thumb": "chandra/thumbs/ch1455_ms0839_9p2938_2224_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1455_ms0839_9p2938_2224.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1456",
+    "id": "ch1456_macs_j0035_4_2015_3262",
+    "name": "MACS J0035.4−2015 — Chandra ACIS Raw-Photon Tri-Band (21 ks)",
+    "short_name": "MACS J0035.4−2015 · Cluste",
+    "target": "MACS J0035.4−2015",
+    "location": "MACS J0035.4−2015",
+    "location_key": "macs-j0035-4-2015",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "3262",
+    "exposure": "21.4 ks",
+    "constellation": "J2000 RA 8.9° · Dec -20.3°",
+    "coords": "RA 00h 35m 26.1s · Dec −20° 15′ 44.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (3262; 21.4 ks, 16,806 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2003-01-22 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=3262",
+    "img": "chandra/img/ch1456_macs_j0035_4_2015_3262.jpg",
+    "thumb": "chandra/thumbs/ch1456_macs_j0035_4_2015_3262_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1456_macs_j0035_4_2015_3262.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1457",
+    "id": "ch1457_rxc_j2129_6p0005_9370",
+    "name": "RXC J2129.6+0005 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "RXC J2129.6+0005 · Cluste",
+    "target": "RXC J2129.6+0005",
+    "location": "RXC J2129.6+0005",
+    "location_key": "rxc-j2129-6-0005",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "9370",
+    "exposure": "29.6 ks",
+    "constellation": "J2000 RA 322.4° · Dec +0.1°",
+    "coords": "RA 21h 29m 39.9s · Dec +00° 05′ 20.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9370; 29.6 ks, 33,080 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2009-04-03 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9370",
+    "img": "chandra/img/ch1457_rxc_j2129_6p0005_9370.jpg",
+    "thumb": "chandra/thumbs/ch1457_rxc_j2129_6p0005_9370_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1457_rxc_j2129_6p0005_9370.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1458",
+    "id": "ch1458_4cp55_16_4940",
+    "name": "4C+55.16 — Chandra ACIS Raw-Photon Tri-Band (96 ks)",
+    "short_name": "4C+55.16 · Cluste",
+    "target": "4C+55.16",
+    "location": "4C+55.16",
+    "location_key": "4c-55-16",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-23567 (Raw evt2)",
+    "obs_ids": "4940",
+    "exposure": "96.0 ks",
+    "constellation": "J2000 RA 128.7° · Dec +55.6°",
+    "coords": "RA 08h 34m 55.0s · Dec +55° 34′ 21.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (4940; 96.0 ks, 92,335 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2004-01-03 with ACIS-23567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=4940",
+    "img": "chandra/img/ch1458_4cp55_16_4940.jpg",
+    "thumb": "chandra/thumbs/ch1458_4cp55_16_4940_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1458_4cp55_16_4940.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1459",
+    "id": "ch1459_macs0159_8_0849_6106",
+    "name": "MACS0159.8−0849 — Chandra ACIS Raw-Photon Tri-Band (35 ks)",
+    "short_name": "MACS0159.8−0849 · Cluste",
+    "target": "MACS0159.8−0849",
+    "location": "MACS0159.8−0849",
+    "location_key": "macs0159-8-0849",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "6106",
+    "exposure": "35.3 ks",
+    "constellation": "J2000 RA 30.0° · Dec -8.8°",
+    "coords": "RA 01h 59m 49.4s · Dec −08° 49′ 58.5″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (6106; 35.3 ks, 21,566 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2004-12-04 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=6106",
+    "img": "chandra/img/ch1459_macs0159_8_0849_6106.jpg",
+    "thumb": "chandra/thumbs/ch1459_macs0159_8_0849_6106_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1459_macs0159_8_0849_6106.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1460",
+    "id": "ch1460_macs_j1115_8p0129_9375",
+    "name": "MACS J1115.8+0129 — Chandra ACIS Raw-Photon Tri-Band (40 ks)",
+    "short_name": "MACS J1115.8+0129 · Cluste",
+    "target": "MACS J1115.8+0129",
+    "location": "MACS J1115.8+0129",
+    "location_key": "macs-j1115-8-0129",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "9375",
+    "exposure": "39.6 ks",
+    "constellation": "J2000 RA 169.0° · Dec +1.5°",
+    "coords": "RA 11h 15m 52.1s · Dec +01° 29′ 52.9″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9375; 39.6 ks, 28,667 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2008-02-03 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9375",
+    "img": "chandra/img/ch1460_macs_j1115_8p0129_9375.jpg",
+    "thumb": "chandra/thumbs/ch1460_macs_j1115_8p0129_9375_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1460_macs_j1115_8p0129_9375.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1461",
+    "id": "ch1461_rxc_j0331_1_2100_10790",
+    "name": "RXC J0331.1−2100 — Chandra ACIS Raw-Photon Tri-Band (20 ks)",
+    "short_name": "RXC J0331.1−2100 · Cluste",
+    "target": "RXC J0331.1−2100",
+    "location": "RXC J0331.1−2100",
+    "location_key": "rxc-j0331-1-2100",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "10790, 9415",
+    "exposure": "19.9 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 52.8° · Dec -21.0°",
+    "coords": "RA 03h 31m 05.9s · Dec −21° 00′ 32.7″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10790, 9415; 19.9 ks (2 ObsIDs), 21,052 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2008-10-11 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10790",
+    "img": "chandra/img/ch1461_rxc_j0331_1_2100_10790.jpg",
+    "thumb": "chandra/thumbs/ch1461_rxc_j0331_1_2100_10790_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1461_rxc_j0331_1_2100_10790.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1462",
+    "id": "ch1462_zwcl_2089_10463",
+    "name": "ZwCl 2089 — Chandra ACIS Raw-Photon Tri-Band (76 ks)",
+    "short_name": "ZwCl 2089 · Cluste",
+    "target": "ZwCl 2089",
+    "location": "ZwCl 2089",
+    "location_key": "zwcl-2089",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "10463, 30392",
+    "exposure": "75.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 135.2° · Dec +20.9°",
+    "coords": "RA 09h 00m 37.0s · Dec +20° 53′ 43.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10463, 30392; 75.5 ks (2 ObsIDs), 50,629 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2009-02-24 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10463",
+    "img": "chandra/img/ch1462_zwcl_2089_10463.jpg",
+    "thumb": "chandra/thumbs/ch1462_zwcl_2089_10463_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1462_zwcl_2089_10463.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1463",
+    "id": "ch1463_rxc_j2014_8_2430_25841",
+    "name": "RXC J2014.8−2430 — Chandra ACIS Raw-Photon Tri-Band (58 ks)",
+    "short_name": "RXC J2014.8−2430 · Cluste",
+    "target": "RXC J2014.8−2430",
+    "location": "RXC J2014.8−2430",
+    "location_key": "rxc-j2014-8-2430",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-678 (Raw evt2 Stack)",
+    "obs_ids": "25841, 25838",
+    "exposure": "58.4 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 303.7° · Dec -24.5°",
+    "coords": "RA 20h 14m 52.0s · Dec −24° 31′ 56.2″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (25841, 25838; 58.4 ks (2 ObsIDs), 98,420 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2022-08-27 with ACIS-678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=25841",
+    "img": "chandra/img/ch1463_rxc_j2014_8_2430_25841.jpg",
+    "thumb": "chandra/thumbs/ch1463_rxc_j2014_8_2430_25841_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1463_rxc_j2014_8_2430_25841.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1464",
+    "id": "ch1464_macs_j1931_8_2634_9382",
+    "name": "MACS J1931.8−2634 — Chandra ACIS Raw-Photon Tri-Band (99 ks)",
+    "short_name": "MACS J1931.8−2634 · Cluste",
+    "target": "MACS J1931.8−2634",
+    "location": "MACS J1931.8−2634",
+    "location_key": "macs-j1931-8-2634",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "9382",
+    "exposure": "98.9 ks",
+    "constellation": "J2000 RA 293.0° · Dec -26.6°",
+    "coords": "RA 19h 31m 49.6s · Dec −26° 34′ 34.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9382; 98.9 ks, 77,038 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2008-08-21 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9382",
+    "img": "chandra/img/ch1464_macs_j1931_8_2634_9382.jpg",
+    "thumb": "chandra/thumbs/ch1464_macs_j1931_8_2634_9382_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1464_macs_j1931_8_2634_9382.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1465",
+    "id": "ch1465_rcs_j2327_0204_14025",
+    "name": "RCS J2327−0204 — Chandra ACIS Raw-Photon Tri-Band (146 ks)",
+    "short_name": "RCS J2327−0204 · Cluste",
+    "target": "RCS J2327−0204",
+    "location": "RCS J2327−0204",
+    "location_key": "rcs-j2327-0204",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01237 (Raw evt2 Stack)",
+    "obs_ids": "14025, 14361",
+    "exposure": "146.2 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 351.9° · Dec -2.1°",
+    "coords": "RA 23h 27m 27.6s · Dec −02° 04′ 38.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (14025, 14361; 146.2 ks (2 ObsIDs), 91,032 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2011-10-28 with ACIS-01237.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=14025",
+    "img": "chandra/img/ch1465_rcs_j2327_0204_14025.jpg",
+    "thumb": "chandra/thumbs/ch1465_rcs_j2327_0204_14025_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1465_rcs_j2327_0204_14025.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1466",
+    "id": "ch1466_rx_j0439_0p0520_9369",
+    "name": "RX J0439.0+0520 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "RX J0439.0+0520 · Cluste",
+    "target": "RX J0439.0+0520",
+    "location": "RX J0439.0+0520",
+    "location_key": "rx-j0439-0-0520",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2 Stack)",
+    "obs_ids": "9369, 527",
+    "exposure": "29.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 69.8° · Dec +5.3°",
+    "coords": "RA 04h 39m 02.3s · Dec +05° 20′ 43.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9369, 527; 29.5 ks (2 ObsIDs), 25,640 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2007-11-12 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9369",
+    "img": "chandra/img/ch1466_rx_j0439_0p0520_9369.jpg",
+    "thumb": "chandra/thumbs/ch1466_rx_j0439_0p0520_9369_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1466_rx_j0439_0p0520_9369.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1467",
+    "id": "ch1467_macs_j0358_8_2955_12300",
+    "name": "MACS J0358.8−2955 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "MACS J0358.8−2955 · Cluste",
+    "target": "MACS J0358.8−2955",
+    "location": "MACS J0358.8−2955",
+    "location_key": "macs-j0358-8-2955",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "12300",
+    "exposure": "29.7 ks",
+    "constellation": "J2000 RA 59.7° · Dec -29.9°",
+    "coords": "RA 03h 58m 53.3s · Dec −29° 55′ 45.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (12300; 29.7 ks, 30,197 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2010-11-26 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=12300",
+    "img": "chandra/img/ch1467_macs_j0358_8_2955_12300.jpg",
+    "thumb": "chandra/thumbs/ch1467_macs_j0358_8_2955_12300_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1467_macs_j0358_8_2955_12300.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1468",
+    "id": "ch1468_macs0329_7_0212_6108",
+    "name": "MACS0329.7−0212 — Chandra ACIS Raw-Photon Tri-Band (40 ks)",
+    "short_name": "MACS0329.7−0212 · Cluste",
+    "target": "MACS0329.7−0212",
+    "location": "MACS0329.7−0212",
+    "location_key": "macs0329-7-0212",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "6108",
+    "exposure": "39.6 ks",
+    "constellation": "J2000 RA 52.4° · Dec -2.2°",
+    "coords": "RA 03h 29m 41.6s · Dec −02° 11′ 47.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (6108; 39.6 ks, 21,588 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2004-12-06 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=6108",
+    "img": "chandra/img/ch1468_macs0329_7_0212_6108.jpg",
+    "thumb": "chandra/thumbs/ch1468_macs0329_7_0212_6108_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1468_macs0329_7_0212_6108.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1469",
+    "id": "ch1469_ngc_1482_2932",
+    "name": "NGC 1482 — Chandra ACIS Raw-Photon Tri-Band (28 ks)",
+    "short_name": "NGC 1482 · Galaxi",
+    "target": "NGC 1482",
+    "location": "NGC 1482",
+    "location_key": "ngc-1482",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "2932",
+    "exposure": "28.2 ks",
+    "constellation": "J2000 RA 58.7° · Dec -20.5°",
+    "coords": "RA 03h 54m 39.5s · Dec −20° 30′ 07.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2932; 28.2 ks, 10,426 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2002-02-05 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2932",
+    "img": "chandra/img/ch1469_ngc_1482_2932.jpg",
+    "thumb": "chandra/thumbs/ch1469_ngc_1482_2932_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1469_ngc_1482_2932.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1470",
+    "id": "ch1470_iras_09104p4109_10445",
+    "name": "IRAS 09104+4109 — Chandra ACIS Raw-Photon Tri-Band (131 ks)",
+    "short_name": "IRAS 09104+4109 · Cluste",
+    "target": "IRAS 09104+4109",
+    "location": "IRAS 09104+4109",
+    "location_key": "iras-09104-4109",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "10445, 25745",
+    "exposure": "131.0 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 138.4° · Dec +40.9°",
+    "coords": "RA 09h 13m 45.5s · Dec +40° 56′ 29.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10445, 25745; 131.0 ks (2 ObsIDs), 67,687 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2009-01-06 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10445",
+    "img": "chandra/img/ch1470_iras_09104p4109_10445.jpg",
+    "thumb": "chandra/thumbs/ch1470_iras_09104p4109_10445_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1470_iras_09104p4109_10445.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1471",
+    "id": "ch1471_macs_j1447_4p0827_17233",
+    "name": "MACS J1447.4+0827 — Chandra ACIS Raw-Photon Tri-Band (67 ks)",
+    "short_name": "MACS J1447.4+0827 · Cluste",
+    "target": "MACS J1447.4+0827",
+    "location": "MACS J1447.4+0827",
+    "location_key": "macs-j1447-4-0827",
+    "category": "Clusters",
+    "tags": [
+      "Clusters",
+      "Galaxy Clusters"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-0123 (Raw evt2 Stack)",
+    "obs_ids": "17233, 18825",
+    "exposure": "67.3 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 221.9° · Dec +8.5°",
+    "coords": "RA 14h 47m 25.9s · Dec +08° 28′ 23.5″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (17233, 18825; 67.3 ks (2 ObsIDs), 54,739 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2016-04-05 with ACIS-0123.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=17233",
+    "img": "chandra/img/ch1471_macs_j1447_4p0827_17233.jpg",
+    "thumb": "chandra/thumbs/ch1471_macs_j1447_4p0827_17233_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1471_macs_j1447_4p0827_17233.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
   }
 ]

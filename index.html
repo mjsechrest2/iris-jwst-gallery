@@ -2028,7 +2028,7 @@
   #mosaicOsd { width: 100%; height: 100%; background: #000000; }
   .mosaic-hud {
     position: absolute; left: 14px; bottom: 14px; z-index: 20; pointer-events: none;
-    background: rgba(4,6,10,0.78); backdrop-filter: blur(8px);
+    background: rgba(4,6,10,0.88);
     border: 1px solid rgba(125,211,252,0.28); border-radius: 10px;
     padding: 7px 12px; font-size: 11.5px; color: #e2e8f0;
   }
@@ -5778,18 +5778,27 @@ window.syncIrisCounts();
       },
       prefixUrl: "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.0/images/",
       showNavigationControl: false,
+      drawer: "canvas",
+      imageLoaderLimit: 6,
+      maxImageCacheCount: 64,
+      preload: false,
+      immediateRender: false,
+      preserveImageSizeOnResize: true,
       showNavigator: true,
       navigatorPosition: "TOP_RIGHT",
-      navigatorSizeRatio: 0.16,
+      navigatorSizeRatio: 0.15,
       navigatorBackground: "#000000",
       navigatorBorderColor: "rgba(125,211,252,0.45)",
+      navigatorAutoResize: false,
       minZoomImageRatio: 0.8,
       maxZoomPixelRatio: 1.0,
+      zoomPerClick: 1.5,
+      zoomPerScroll: 1.25,
       smoothTileEdgesMinZoom: Infinity,
-      subpixelRoundingForTransparency: OpenSeadragon.SUBPIXEL_ROUNDING_OCCURRENCES.ALWAYS,
+      subpixelRoundingForTransparency: OpenSeadragon.SUBPIXEL_ROUNDING_OCCURRENCES.ONLY_AT_REST,
       placeholderFillStyle: "#000000",
-      animationTime: 0.85,
-      blendTime: 0.12,
+      animationTime: 0.65,
+      blendTime: 0.08,
       visibilityRatio: 0.55,
       constrainDuringPan: true,
       crossOriginPolicy: "Anonymous",
@@ -5802,17 +5811,35 @@ window.syncIrisCounts();
       if (fb) fb.classList.remove("hidden");
       updateHud("Awaiting tile pyramid publish at mjsechrest2/iris-orion-10gp");
     });
+    let lastHudText = "";
     osd.addHandler("zoom", (ev) => {
       const z = ev.zoom || 1;
-      const pct = Math.min(200, Math.round(z * 4));
-      updateHud(`Zoom ${z.toFixed(1)}× (native 1:1 max) · 10.30 GP Orion Nebula Complex (F062 · F146 · F213) · 0.0550″/px`);
+      const txt = `Zoom ${z.toFixed(1)}× (native 1:1 max) · 10.30 GP Orion Nebula Complex (F062 · F146 · F213) · 0.0550″/px`;
+      if (txt !== lastHudText) {
+        lastHudText = txt;
+        updateHud(txt);
+      }
     });
+    osd.addHandler("tile-load-failed", () => {});
     const zi = document.getElementById("mosaicZoomIn");
     const zo = document.getElementById("mosaicZoomOut");
     const fs = document.getElementById("mosaicFull");
-    if (zi) zi.addEventListener("click", () => osd && osd.viewport.zoomBy(1.6).applyConstraints());
-    if (zo) zo.addEventListener("click", () => osd && osd.viewport.zoomBy(0.625).applyConstraints());
+    if (zi) zi.addEventListener("click", () => {
+      if (!osd) return;
+      const maxZ = osd.viewport.getMaxZoom();
+      const target = Math.min(maxZ, osd.viewport.getZoom(true) * 1.5);
+      osd.viewport.zoomTo(target).applyConstraints();
+    });
+    if (zo) zo.addEventListener("click", () => {
+      if (!osd) return;
+      const minZ = osd.viewport.getMinZoom();
+      const target = Math.max(minZ, osd.viewport.getZoom(true) * 0.667);
+      osd.viewport.zoomTo(target).applyConstraints();
+    });
     if (fs) fs.addEventListener("click", () => osd && osd.setFullScreen(!osd.isFullPage()));
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && osd && osd.isFullPage()) osd.setFullScreen(false);
+    });
     document.querySelectorAll("[data-mosaic-go]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const lm = LANDMARKS[btn.dataset.mosaicGo];

@@ -87,3 +87,13 @@ Every rebuilt or newly promoted Program 1400 plate must achieve **`PASS`** on al
 | Upscale ratio (`docs/FRAMING_STANDARD.md`) | `<= 1.50×` | `<= 1.25×` |
 | Saturated core / snowball pinhole eye check | `0` black/red holes | Clean neutral core |
 | Pre-push JS check | `node --check` exit `0` | Exit `0` |
+---
+
+## Rule 8 — Full-Skycell Master First
+
+Every mastered Program 1400 skycell **MUST** be published as its own full-frame master plate **before** cropping hero sub-plates out of it:
+
+1. **Native & Output Dimensions**: Trim `100 px` off each mosaic border (`5000×5000` → **`4800×4800` native**, `~263.9″ × 263.9″` / `4.4′ × 4.4′` at `0.05497″/px`), then linearly area-average `3×` (`INTER_AREA`) down to **`1600×1600` hero** and **`480×480` thumb** before stretching.
+2. **Full 5-Band Stack & Cleanliness**: Use all 5 broadband filters (`F087/F106/F129/F146/F213`) with snowball/`WEIGHT`-collapse masking, cross-band CR suppression, enclosed star-core pinhole healing, neutral obsidian sky (`~[5,5,5]`–`[6,6,6]`), zero confetti (`chroma > 25 <= 0.50%`), zero tiling seams, and zero rainbow beacon cores.
+3. **Honest Metadata & Language**: Report exact `native_px` (`4800×4800`), output `size` (`1600×1600`), exact `fov` (`263.9″ × 263.9″ (4.4′)`), exact skycell center WCS coordinates, and exact per-filter visit/exposure sums. Do **not** use `"unseen"` or `"discovery"` wording in titles or captions.
+4. **Gallery Routing & Synced Counts**: Tag and route every Program 1400 (`035m06…`) plate into the dedicated **`XMM-LSS`** location card (never buried inside `Deep Fields` or `Other`). Keep `<title>`, meta descriptions, global audit badge, Roman tab/portal counters, and Roman intro plate range (`R-07–R-NNNN`) synced to the exact live plate sum.

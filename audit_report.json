@@ -3,11 +3,11 @@
   "audit_date": "2026-12-30",
   "total_plates": 881,
   "roman_total_plates": 2338,
-  "combined_observatory_plates": 5435,
+  "combined_observatory_plates": 5451,
   "collections": {
     "JWST": 881,
     "ROMAN": 2338,
-    "CHANDRA": 1457,
+    "CHANDRA": 1473,
     "HUBBLE": 351,
     "EMERALD": 75,
     "SAPPHIRE": 20,

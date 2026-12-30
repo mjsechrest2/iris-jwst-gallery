@@ -124786,5 +124786,901 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-1549",
+    "id": "ch1549_rcw_86_15609",
+    "name": "RCW 86 — Chandra ACIS Raw-Photon Tri-Band (70 ks)",
+    "short_name": "RCW 86 · Supern",
+    "target": "RCW 86",
+    "location": "RCW 86 (SN 185)",
+    "location_key": "rcw-86-sn-185",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "15609, 24331",
+    "exposure": "70.2 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 220.4° · Dec -62.2°",
+    "coords": "RA 14h 41m 46.0s · Dec −62° 14′ 08.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "16.0′ × 16.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Crimson · Med 1.2–2.0 keV Gold · Hard 2.0–7.0 keV Cobalt)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15609, 24331; 70.2 ks (2 ObsIDs), 151,106 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 16.0′ × 16.0′ field framing. Observed 2013-02-10 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15609",
+    "img": "chandra/img/ch1549_rcw_86_15609.jpg",
+    "thumb": "chandra/thumbs/ch1549_rcw_86_15609_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1549_rcw_86_15609.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1550",
+    "id": "ch1550_snr_0532_710_4421",
+    "name": "SNR 0532-710 — Chandra ACIS Raw-Photon Tri-Band (68 ks)",
+    "short_name": "SNR 0532-710 · Supern",
+    "target": "SNR 0532-710",
+    "location": "SNR 0532-710",
+    "location_key": "snr-0532-710",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-23678 (Raw evt2 Stack)",
+    "obs_ids": "4421, 3848",
+    "exposure": "67.8 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 83.0° · Dec -71.0°",
+    "coords": "RA 05h 31m 60.0s · Dec −71° 00′ 20.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Crimson · Med 1.2–2.0 keV Gold · Hard 2.0–7.0 keV Cobalt)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (4421, 3848; 67.8 ks (2 ObsIDs), 29,264 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2003-02-28 with ACIS-23678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=4421",
+    "img": "chandra/img/ch1550_snr_0532_710_4421.jpg",
+    "thumb": "chandra/thumbs/ch1550_snr_0532_710_4421_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1550_snr_0532_710_4421.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1551",
+    "id": "ch1551_snr_b0454_67_2_3847",
+    "name": "SNR B0454-67.2 — Chandra ACIS Raw-Photon Tri-Band (66 ks)",
+    "short_name": "SNR B0454-67.2 · Supern",
+    "target": "SNR B0454-67.2",
+    "location": "SNR B0454-67.2",
+    "location_key": "snr-b0454-67-2",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-23678 (Raw evt2)",
+    "obs_ids": "3847",
+    "exposure": "66.4 ks",
+    "constellation": "J2000 RA 73.6° · Dec -67.2°",
+    "coords": "RA 04h 54m 30.0s · Dec −67° 13′ 00.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Crimson · Med 1.2–2.0 keV Gold · Hard 2.0–7.0 keV Cobalt)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (3847; 66.4 ks, 21,187 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2004-02-06 with ACIS-23678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=3847",
+    "img": "chandra/img/ch1551_snr_b0454_67_2_3847.jpg",
+    "thumb": "chandra/thumbs/ch1551_snr_b0454_67_2_3847_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1551_snr_b0454_67_2_3847.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1552",
+    "id": "ch1552_psr_j1135_6055_15966",
+    "name": "PSR J1135−6055 — Chandra ACIS Raw-Photon Tri-Band (92 ks)",
+    "short_name": "PSR J1135−6055 · Supern",
+    "target": "PSR J1135−6055",
+    "location": "PSR J1135−6055",
+    "location_key": "psr-j1135-6055",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-23678 (Raw evt2 Stack)",
+    "obs_ids": "15966, 3924",
+    "exposure": "91.7 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 173.8° · Dec -60.9°",
+    "coords": "RA 11h 35m 08.3s · Dec −60° 55′ 36.5″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Crimson · Med 1.2–2.0 keV Gold · Hard 2.0–7.0 keV Cobalt)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (15966, 3924; 91.7 ks (2 ObsIDs), 35,917 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2014-12-30 with ACIS-23678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=15966",
+    "img": "chandra/img/ch1552_psr_j1135_6055_15966.jpg",
+    "thumb": "chandra/thumbs/ch1552_psr_j1135_6055_15966_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1552_psr_j1135_6055_15966.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1553",
+    "id": "ch1553_snr_j0529_6653_18851",
+    "name": "SNR J0529−6653 — Chandra ACIS Raw-Photon Tri-Band (64 ks)",
+    "short_name": "SNR J0529−6653 · Supern",
+    "target": "SNR J0529−6653",
+    "location": "SNR J0529−6653",
+    "location_key": "snr-j0529-6653",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-3678 (Raw evt2 Stack)",
+    "obs_ids": "18851, 17456",
+    "exposure": "63.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 82.5° · Dec -66.9°",
+    "coords": "RA 05h 29m 51.0s · Dec −66° 53′ 27.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (18851, 17456; 63.5 ks (2 ObsIDs), 12,304 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2016-05-16 with ACIS-3678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=18851",
+    "img": "chandra/img/ch1553_snr_j0529_6653_18851.jpg",
+    "thumb": "chandra/thumbs/ch1553_snr_j0529_6653_18851_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1553_snr_j0529_6653_18851.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1554",
+    "id": "ch1554_sn_2020nlb_23314",
+    "name": "SN 2020nlb — Chandra ACIS Raw-Photon Tri-Band (114 ks)",
+    "short_name": "SN 2020nlb · Supern",
+    "target": "SN 2020nlb",
+    "location": "SN 2020nlb",
+    "location_key": "sn-2020nlb",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "23314, 20014",
+    "exposure": "113.8 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 186.4° · Dec +18.2°",
+    "coords": "RA 12h 25m 24.2s · Dec +18° 12′ 12.5″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Crimson · Med 1.2–2.0 keV Gold · Hard 2.0–7.0 keV Cobalt)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (23314, 20014; 113.8 ks (2 ObsIDs), 23,640 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2020-07-09 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=23314",
+    "img": "chandra/img/ch1554_sn_2020nlb_23314.jpg",
+    "thumb": "chandra/thumbs/ch1554_sn_2020nlb_23314_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1554_sn_2020nlb_23314.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1555",
+    "id": "ch1555_psr_j2229p6114_2787",
+    "name": "PSR J2229+6114 — Chandra ACIS Raw-Photon Tri-Band (134 ks)",
+    "short_name": "PSR J2229+6114 · Supern",
+    "target": "PSR J2229+6114",
+    "location": "PSR J2229+6114",
+    "location_key": "psr-j2229-6114",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "2787, 28051",
+    "exposure": "133.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 337.3° · Dec +61.2°",
+    "coords": "RA 22h 29m 05.3s · Dec +61° 14′ 09.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "3.8′ × 3.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2787, 28051; 133.5 ks (2 ObsIDs), 15,468 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 3.8′ × 3.8′ field framing. Observed 2002-03-15 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2787",
+    "img": "chandra/img/ch1555_psr_j2229p6114_2787.jpg",
+    "thumb": "chandra/thumbs/ch1555_psr_j2229p6114_2787_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1555_psr_j2229p6114_2787.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1556",
+    "id": "ch1556_ngc_1624_14571",
+    "name": "NGC 1624 — Chandra ACIS Raw-Photon Tri-Band (99 ks)",
+    "short_name": "NGC 1624 · Nebula",
+    "target": "NGC 1624",
+    "location": "NGC 1624",
+    "location_key": "ngc-1624",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-567 (Raw evt2 Stack)",
+    "obs_ids": "14571, 14572",
+    "exposure": "98.9 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 70.2° · Dec +50.5°",
+    "coords": "RA 04h 40m 37.3s · Dec +50° 27′ 41.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (14571, 14572; 98.9 ks (2 ObsIDs), 6,729 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2013-10-27 with ACIS-567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=14571",
+    "img": "chandra/img/ch1556_ngc_1624_14571.jpg",
+    "thumb": "chandra/thumbs/ch1556_ngc_1624_14571_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1556_ngc_1624_14571.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1557",
+    "id": "ch1557_ngc_1893_6407",
+    "name": "NGC 1893 — Chandra ACIS Raw-Photon Tri-Band (242 ks)",
+    "short_name": "NGC 1893 · Nebula",
+    "target": "NGC 1893",
+    "location": "NGC 1893",
+    "location_key": "ngc-1893",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-012367 (Raw evt2 Stack)",
+    "obs_ids": "6407, 6406",
+    "exposure": "241.9 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 80.7° · Dec +33.5°",
+    "coords": "RA 05h 22m 50.0s · Dec +33° 28′ 05.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (6407, 6406; 241.9 ks (2 ObsIDs), 165,642 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2006-11-15 with ACIS-012367.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=6407",
+    "img": "chandra/img/ch1557_ngc_1893_6407.jpg",
+    "thumb": "chandra/thumbs/ch1557_ngc_1893_6407_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1557_ngc_1893_6407.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1558",
+    "id": "ch1558_trifid_nebula_2566",
+    "name": "TRIFID NEBULA — Chandra ACIS Raw-Photon Tri-Band (58 ks)",
+    "short_name": "TRIFID NEBULA · Nebula",
+    "target": "TRIFID NEBULA",
+    "location": "TRIFID NEBULA",
+    "location_key": "trifid-nebula",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-012367 (Raw evt2)",
+    "obs_ids": "2566",
+    "exposure": "58.1 ks",
+    "constellation": "J2000 RA 270.6° · Dec -23.0°",
+    "coords": "RA 18h 02m 30.3s · Dec −23° 01′ 29.4″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2566; 58.1 ks, 32,118 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2002-06-13 with ACIS-012367.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2566",
+    "img": "chandra/img/ch1558_trifid_nebula_2566.jpg",
+    "thumb": "chandra/thumbs/ch1558_trifid_nebula_2566_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1558_trifid_nebula_2566.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1559",
+    "id": "ch1559_ngc_2362_4469",
+    "name": "NGC 2362 — Chandra ACIS Raw-Photon Tri-Band (98 ks)",
+    "short_name": "NGC 2362 · Nebula",
+    "target": "NGC 2362",
+    "location": "NGC 2362",
+    "location_key": "ngc-2362",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-012367 (Raw evt2)",
+    "obs_ids": "4469",
+    "exposure": "97.9 ks",
+    "constellation": "J2000 RA 109.7° · Dec -25.0°",
+    "coords": "RA 07h 18m 42.8s · Dec −24° 57′ 18.5″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (4469; 97.9 ks, 72,502 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2003-12-23 with ACIS-012367.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=4469",
+    "img": "chandra/img/ch1559_ngc_2362_4469.jpg",
+    "thumb": "chandra/thumbs/ch1559_ngc_2362_4469_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1559_ngc_2362_4469.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1560",
+    "id": "ch1560_ic_1396_11807",
+    "name": "IC 1396 — Chandra ACIS Raw-Photon Tri-Band (59 ks)",
+    "short_name": "IC 1396 · Nebula",
+    "target": "IC 1396",
+    "location": "IC 1396",
+    "location_key": "ic-1396",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-012367 (Raw evt2 Stack)",
+    "obs_ids": "11807, 10990",
+    "exposure": "59.4 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 324.2° · Dec +57.5°",
+    "coords": "RA 21h 36m 50.3s · Dec +57° 30′ 24.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (11807, 10990; 59.4 ks (2 ObsIDs), 27,505 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2010-03-31 with ACIS-012367.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=11807",
+    "img": "chandra/img/ch1560_ic_1396_11807.jpg",
+    "thumb": "chandra/thumbs/ch1560_ic_1396_11807_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1560_ic_1396_11807.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1561",
+    "id": "ch1561_hess_j1809_193_16489",
+    "name": "HESS J1809−193 — Chandra ACIS Raw-Photon Tri-Band (112 ks)",
+    "short_name": "HESS J1809−193 · Supern",
+    "target": "HESS J1809−193",
+    "location": "HESS J1809−193",
+    "location_key": "hess-j1809-193",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01237 (Raw evt2 Stack)",
+    "obs_ids": "16489, 14820",
+    "exposure": "111.6 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 272.4° · Dec -19.3°",
+    "coords": "RA 18h 09m 44.2s · Dec −19° 20′ 07.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (16489, 14820; 111.6 ks (2 ObsIDs), 7,801 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2014-05-25 with ACIS-01237.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=16489",
+    "img": "chandra/img/ch1561_hess_j1809_193_16489.jpg",
+    "thumb": "chandra/thumbs/ch1561_hess_j1809_193_16489_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1561_hess_j1809_193_16489.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1562",
+    "id": "ch1562_sn_2004c_7607",
+    "name": "SN 2004C — Chandra ACIS Raw-Photon Tri-Band (99 ks)",
+    "short_name": "SN 2004C · Supern",
+    "target": "SN 2004C",
+    "location": "SN 2004C",
+    "location_key": "sn-2004c",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "7607, 4659",
+    "exposure": "98.9 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 171.9° · Dec +56.9°",
+    "coords": "RA 11h 27m 29.7s · Dec +56° 52′ 48.2″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (7607, 4659; 98.9 ks (2 ObsIDs), 29,883 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2007-01-31 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=7607",
+    "img": "chandra/img/ch1562_sn_2004c_7607.jpg",
+    "thumb": "chandra/thumbs/ch1562_sn_2004c_7607_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1562_sn_2004c_7607.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1563",
+    "id": "ch1563_ngc_752_3752",
+    "name": "NGC 752 — Chandra ACIS Raw-Photon Tri-Band (132 ks)",
+    "short_name": "NGC 752 · Nebula",
+    "target": "NGC 752",
+    "location": "NGC 752",
+    "location_key": "ngc-752",
+    "category": "Nebulae",
+    "tags": [
+      "Nebulae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-012357 (Raw evt2)",
+    "obs_ids": "3752",
+    "exposure": "132.4 ks",
+    "constellation": "J2000 RA 29.4° · Dec +37.8°",
+    "coords": "RA 01h 57m 39.0s · Dec +37° 46′ 10.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (3752; 132.4 ks, 30,608 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2003-09-29 with ACIS-012357.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=3752",
+    "img": "chandra/img/ch1563_ngc_752_3752.jpg",
+    "thumb": "chandra/thumbs/ch1563_ngc_752_3752_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1563_ngc_752_3752.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1564",
+    "id": "ch1564_snr_g359_1_0_5_13807",
+    "name": "SNR G359.1-0.5 — Chandra ACIS Raw-Photon Tri-Band (89 ks)",
+    "short_name": "SNR G359.1-0.5 · Supern",
+    "target": "SNR G359.1-0.5",
+    "location": "SNR G359.1-0.5",
+    "location_key": "snr-g359-1-0-5",
+    "category": "Supernovae",
+    "tags": [
+      "Supernovae"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01237 (Raw evt2)",
+    "obs_ids": "13807",
+    "exposure": "89.4 ks",
+    "constellation": "J2000 RA 266.3° · Dec -30.0°",
+    "coords": "RA 17h 45m 22.0s · Dec −29° 57′ 14.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Crimson · Med 1.2–2.0 keV Gold · Hard 2.0–7.0 keV Cobalt)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (13807; 89.4 ks, 96,106 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2012-11-01 with ACIS-01237.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=13807",
+    "img": "chandra/img/ch1564_snr_g359_1_0_5_13807.jpg",
+    "thumb": "chandra/thumbs/ch1564_snr_g359_1_0_5_13807_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1564_snr_g359_1_0_5_13807.jpg",
+        "color": "#f43f5e",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
   }
 ]

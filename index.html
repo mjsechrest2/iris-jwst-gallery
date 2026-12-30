@@ -2181,7 +2181,8 @@
   </div>
   <div class="roman-filter-bar" role="region" aria-label="Roman image quality filter">
     <div class="roman-filter-btns">
-      <button type="button" class="rf-btn active" id="rfMuseum" aria-pressed="true">Museum Grade (1,373)</button>
+      <button type="button" class="rf-btn active" id="rfTop100" aria-pressed="true">Curated Top 100</button>
+      <button type="button" class="rf-btn" id="rfMuseum" aria-pressed="false">Museum Grade (1,373)</button>
       <button type="button" class="rf-btn" id="rfAll" aria-pressed="false">All Archival (1,968)</button>
     </div>
     <div class="roman-filter-note" id="rfNote">Showing strict ≥1200px museum plates (plus ≥1080px extreme deep fields). Experimental HLWAS XMM-LSS plates live in the dedicated Program 1400 tab.</div>
@@ -2264,8 +2265,9 @@
   </div>
   <div class="loc-toolbar" id="hubbleLocToolbar" role="region" aria-label="Hubble browse layout">
     <div class="loc-pills">
+      <button type="button" class="loc-pill active" id="hubbleTop100Btn" aria-pressed="true">Curated Top 100</button>
       <button type="button" class="loc-pill" id="hubbleViewLoc" aria-pressed="false">By Location</button>
-      <button type="button" class="loc-pill active" id="hubbleViewAll" aria-pressed="true">All Plates</button>
+      <button type="button" class="loc-pill" id="hubbleViewAll" aria-pressed="false">All Plates</button>
     </div>
     <div class="loc-drill-bar" id="hubbleLocBar"></div>
   </div>
@@ -2561,8 +2563,9 @@
   <div class="chandra-cat-bar" role="region" aria-label="Chandra plate category filter">
     <div class="cx-filter-top">
       <div class="cx-view-toggle" role="group" aria-label="Gallery grouping mode">
+        <button type="button" class="cx-view-btn active" id="cxViewTop100" aria-pressed="true">Curated Top 100</button>
         <button type="button" class="cx-view-btn" id="cxViewGrouped" aria-pressed="false">Grouped by Location</button>
-        <button type="button" class="cx-view-btn active" id="cxViewAll" aria-pressed="true">All Plates</button>
+        <button type="button" class="cx-view-btn" id="cxViewAll" aria-pressed="false">All Plates</button>
       </div>
       <input type="search" class="cx-search" id="cxSearch" placeholder="Search object, constellation, ObsID, or CH-#…" aria-label="Search Chandra locations and plates" />
     </div>
@@ -2653,8 +2656,9 @@
 
 <div class="loc-toolbar" id="jwstLocToolbar" role="region" aria-label="JWST browse layout">
   <div class="loc-pills">
+    <button type="button" class="loc-pill active" id="jwstTop100Btn" aria-pressed="true">Curated Top 100</button>
     <button type="button" class="loc-pill" id="jwstViewLoc" aria-pressed="false">By Location</button>
-    <button type="button" class="loc-pill active" id="jwstViewAll" aria-pressed="true">All Plates</button>
+    <button type="button" class="loc-pill" id="jwstViewAll" aria-pressed="false">All Plates</button>
   </div>
   <div class="loc-drill-bar" id="jwstLocBar"></div>
 </div>
@@ -2740,6 +2744,139 @@ const BANDS = [
   { key: "Multi-band", label: "Multi-band", cls: "band-mix" }
 ];
 
+
+// --- Diversity-Balanced Curated Top 100 Engine (all major observatories) ---
+window.irisCurateTop100 = function(items, opts) {
+  const limit = (opts && opts.limit) || 100;
+  if (!Array.isArray(items) || items.length <= limit) return (items || []).slice();
+  const mode = (opts && opts.mode) || "roman";
+  const maxGroupPass1 = (opts && opts.maxGroupPass1) || 1;
+  const maxGroupPass2 = (opts && opts.maxGroupPass2) || 2;
+  const maxPidPass1 = (opts && opts.maxPidPass1) || (mode === "roman" ? 12 : 8);
+
+  function scoreItem(it) {
+    let s = 0;
+    const name = String(it.name || "").toLowerCase();
+    const cat = String(it.category || "").toLowerCase();
+    const note = String(it.note || "").toLowerCase();
+    const fov = String(it.fov || "").toLowerCase();
+    const blob = name + " " + cat + " " + note + " " + String(it.slug || "").toLowerCase();
+    if (it.featured) s += 120;
+    if (it.pure_band) s += 18;
+    if (Array.isArray(it.layers)) s += Math.min(it.layers.length, 6) * 14;
+    // Museum hero subjects
+    if (/cliff|pillar|elephant|bok globule|ionization|bow[- ]?shock|shock arc|protostar|outflow|jet|merger|interacting|ring|eyeball|hourglass|voorwerp|supernova|remnant|planetary/.test(blob)) s += 38;
+    if (/gravitational|lensing|einstein|arc|weirdo|12[- ]?point|12[- ]?spike|triple beacon|binary|chromatic|diamond|supergiant|fireball/.test(blob)) s += 32;
+    if (/spiral|edge[- ]?on|barred|grand[- ]?design|face[- ]?on|lenticular/.test(blob)) s += 20;
+    if (/nebula|carina|orion|m42|gum 31|crab|cassiopeia|tarantula|eagle|lagoon|rosette|veil|helix|ngc \d+|ic \d+|m\d+/.test(blob)) s += 14;
+    if (/close[- ]?up|hero|crop|native 1200|66\.0″|132\.0″|x\d+_y\d+/.test(blob + " " + fov)) s += 22;
+    // High native resolution
+    const nums = String(it.size || "").match(/\d+/g);
+    const maxDim = nums ? Math.max(...nums.map(Number)) : 0;
+    if (maxDim >= 1200) s += 18;
+    else if (maxDim > 0 && maxDim < 1000) s -= 22;
+    // Slight bonus for newer Pierre v4.0 / museum-audited editions
+    const rMatch = String(it.plate || "").match(/\d+/);
+    if (rMatch) {
+      const pn = Number(rMatch[0]);
+      if (mode === "roman" && pn >= 2278) s += 14;
+      if (mode === "roman" && pn <= 6) s += 55; // Official press-release icons R-01..R-06
+      s += (pn % 17) * 0.01; // deterministic tie-break
+    }
+    // Penalize repetitive wide-field dot filler / generic deep-field mosaics
+    if (/starfield|wide field|deep[- ]?field mosaic|edf[- ]?s deep field|tapestry|high[- ]?z deep/.test(name) && !/cliff|pillar|arc|merger|spiral|ring|12[- ]?point|globule|nebula/.test(name)) {
+      s -= 28;
+    }
+    if (/275\.0″/.test(fov) && !/cliff|pillar|globule|ionization|cavern|wash|ridge|bay|bok/.test(name)) {
+      s -= 14;
+    }
+    return s;
+  }
+
+  function groupKey(it) {
+    if (mode === "roman") {
+      const sc = (String(it.coords || "") + " " + String(it.img || "")).match(/(?:\d+[mp]\d+x\d+y\d+)/i);
+      if (sc) return sc[0].toLowerCase();
+      return String(it.name || it.plate).toLowerCase().split(/\s+/).slice(0, 3).join("_");
+    }
+    if (mode === "chandra") {
+      return String(it.location_key || it.location || it.target || it.plate).toLowerCase();
+    }
+    // JWST & Hubble: group by PID + first 2 meaningful words of name
+    const pid = String(it.pid || "").trim();
+    const stem = String(it.name || "").toLowerCase().replace(/[^a-z0-9 ]+/g, " ").trim().split(/\s+/).slice(0, 2).join("_");
+    return pid ? (pid + ":" + stem) : stem;
+  }
+
+  function pidKey(it) {
+    const m = (String(it.pid || "") + " " + String(it.distance || "") + " " + String(it.exposure || "")).match(/(?:PID\s*)?(\d{3,5})/i);
+    return m ? m[1] : String(it.constellation || it.category || "other").toLowerCase().slice(0, 12);
+  }
+
+  function catKey(it) {
+    const c = String(it.category || "Other").toLowerCase();
+    if (/cliff|nebula|dust|pillar|forming|formation/.test(c)) return "nebulae";
+    if (/arc|lens|weirdo|cluster|group/.test(c)) return "clusters_lenses";
+    if (/star|12-point/.test(c)) return "stars";
+    if (/proto|supernov|remnant|black hole|solar/.test(c)) return "exotics";
+    if (/galax|spiral|merger|deep/.test(c)) return "galaxies";
+    return "other";
+  }
+
+  const scored = items.map(it => ({ it, s: scoreItem(it), gk: groupKey(it), pk: pidKey(it), ck: catKey(it) }))
+                      .sort((a, b) => b.s - a.s);
+
+  // Build category buckets so Top 100 interleaves visually diverse subjects
+  const buckets = new Map();
+  scored.forEach(x => {
+    if (!buckets.has(x.ck)) buckets.set(x.ck, []);
+    buckets.get(x.ck).push(x);
+  });
+  const bucketOrder = ["nebulae", "clusters_lenses", "stars", "exotics", "galaxies", "other"].filter(k => buckets.has(k));
+
+  const chosen = [];
+  const chosenSet = new Set();
+  const gCount = new Map();
+  const pCount = new Map();
+
+  function runPass(maxG, maxP) {
+    let progressed = true;
+    while (chosen.length < limit && progressed) {
+      progressed = false;
+      for (const bk of bucketOrder) {
+        if (chosen.length >= limit) break;
+        const arr = buckets.get(bk);
+        for (let i = 0; i < arr.length; i++) {
+          const x = arr[i];
+          if (chosenSet.has(x.it)) continue;
+          const gc = gCount.get(x.gk) || 0;
+          const pc = pCount.get(x.pk) || 0;
+          if (gc < maxG && pc < maxP) {
+            chosen.push(x.it);
+            chosenSet.add(x.it);
+            gCount.set(x.gk, gc + 1);
+            pCount.set(x.pk, pc + 1);
+            progressed = true;
+            break;
+          }
+        }
+      }
+    }
+  }
+
+  runPass(maxGroupPass1, maxPidPass1);
+  if (chosen.length < limit) runPass(maxGroupPass2, maxPidPass1 * 2);
+  if (chosen.length < limit) {
+    for (const x of scored) {
+      if (chosen.length >= limit) break;
+      if (!chosenSet.has(x.it)) { chosen.push(x.it); chosenSet.add(x.it); }
+    }
+  }
+  return chosen;
+};
+let jwstCuratedMode = "top100";
+let hubbleCuratedMode = "top100";
+
 let activeObs = "jwst";
 let activeCat = "All";
 let activeBand = "All";
@@ -2751,7 +2888,7 @@ let visibleCount = pageSize;
 let idx = 0;
 let lbIdx = 0;
 
-const ASSET_V = "20261230heroes_stars_gal_w2"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
+const ASSET_V = "20261230top100_curated_v1"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
 const totalEl = document.getElementById("totalCount");
 const telemetryEl = document.getElementById("telemetry");
 const catPills = document.getElementById("catPills");
@@ -2817,6 +2954,9 @@ function filtered() {
     if (!q) return true;
     return [p.label, p.name, p.constellation, p.distance, p.exposure, p.instrument, p.category, p.pid, p.filters, p.band].join(" ").toLowerCase().includes(q);
   });
+  if (jwstCuratedMode === "top100" && !q && activeCat === "All" && activeBand === "All" && jwstBrowseMode !== "location" && typeof window.irisCurateTop100 === "function") {
+    return window.irisCurateTop100(list, { limit: 100, mode: "jwst", maxGroupPass1: 1, maxGroupPass2: 2, maxPidPass1: 6 });
+  }
   const out = list.slice();
   if (sortBy === "newest") out.sort((a, b) => b.plate - a.plate);
   else if (sortBy === "oldest") out.sort((a, b) => a.plate - b.plate);
@@ -3247,10 +3387,19 @@ function render() {
 }
 
 (function wireJwstLocToggles() {
+  const btnTop = document.getElementById("jwstTop100Btn");
   const btnLoc = document.getElementById("jwstViewLoc");
   const btnAll = document.getElementById("jwstViewAll");
-  if (btnLoc) btnLoc.onclick = () => { jwstBrowseMode = "location"; jwstActiveLoc = null; visibleCount = pageSize; render(); };
-  if (btnAll) btnAll.onclick = () => { jwstBrowseMode = "all"; jwstActiveLoc = null; visibleCount = pageSize; render(); };
+  function syncJwstBtns() {
+    if (btnTop) { btnTop.classList.toggle("active", jwstCuratedMode === "top100" && jwstBrowseMode !== "location"); btnTop.setAttribute("aria-pressed", String(jwstCuratedMode === "top100" && jwstBrowseMode !== "location")); }
+    if (btnAll) { btnAll.classList.toggle("active", jwstCuratedMode === "all" && jwstBrowseMode !== "location"); btnAll.setAttribute("aria-pressed", String(jwstCuratedMode === "all" && jwstBrowseMode !== "location")); btnAll.textContent = `All Plates (${PLATES.length.toLocaleString()})`; }
+    if (btnLoc) { btnLoc.classList.toggle("active", jwstBrowseMode === "location"); btnLoc.setAttribute("aria-pressed", String(jwstBrowseMode === "location")); }
+  }
+  window.__syncJwstTop100Btns = syncJwstBtns;
+  if (btnTop) btnTop.onclick = () => { jwstCuratedMode = "top100"; jwstBrowseMode = "all"; jwstActiveLoc = null; visibleCount = pageSize; render(); syncJwstBtns(); };
+  if (btnLoc) btnLoc.onclick = () => { jwstCuratedMode = "all"; jwstBrowseMode = "location"; jwstActiveLoc = null; visibleCount = pageSize; render(); syncJwstBtns(); };
+  if (btnAll) btnAll.onclick = () => { jwstCuratedMode = "all"; jwstBrowseMode = "all"; jwstActiveLoc = null; visibleCount = pageSize; render(); syncJwstBtns(); };
+  syncJwstBtns();
 })();
 
 function stepCarousel(delta) {
@@ -3680,8 +3829,10 @@ function renderHubbleView() {
   const bar = document.getElementById("hubbleLocBar");
   const groups = groupPlatesByLocation(sorted, item => item.constellation);
 
+  const btnTopH = document.getElementById("hubbleTop100Btn");
+  if (btnTopH) { btnTopH.classList.toggle("active", hubbleCuratedMode === "top100" && hubbleBrowseMode !== "location"); btnTopH.setAttribute("aria-pressed", String(hubbleCuratedMode === "top100" && hubbleBrowseMode !== "location")); }
   if (btnLoc) { btnLoc.classList.toggle("active", hubbleBrowseMode === "location"); btnLoc.setAttribute("aria-pressed", String(hubbleBrowseMode === "location")); }
-  if (btnAll) { btnAll.classList.toggle("active", hubbleBrowseMode === "all"); btnAll.setAttribute("aria-pressed", String(hubbleBrowseMode === "all")); }
+  if (btnAll) { btnAll.classList.toggle("active", hubbleCuratedMode === "all" && hubbleBrowseMode !== "location"); btnAll.setAttribute("aria-pressed", String(hubbleCuratedMode === "all" && hubbleBrowseMode !== "location")); btnAll.textContent = `All Plates (${HUBBLE_PLATES.length.toLocaleString()})`; }
   if (bar) {
     bar.innerHTML = "";
     if (hubbleBrowseMode === "location" && hubbleActiveLoc) {
@@ -3718,7 +3869,9 @@ function renderHubbleView() {
   hubbleGrid.style.display = "";
   const list = (hubbleBrowseMode === "location" && hubbleActiveLoc)
     ? sorted.filter(it => normalizeLocLabel(it.constellation) === hubbleActiveLoc)
-    : sorted;
+    : (hubbleCuratedMode === "top100" && typeof window.irisCurateTop100 === "function")
+      ? window.irisCurateTop100(sorted, { limit: 100, mode: "hubble", maxGroupPass1: 1, maxGroupPass2: 2, maxPidPass1: 6 })
+      : sorted;
   hubbleLastList = list;
   hubbleGrid.innerHTML = "";
   const hFrag = document.createDocumentFragment();
@@ -3752,8 +3905,10 @@ function renderHubbleView() {
 if (hubbleGrid) {
   const hbLocBtn = document.getElementById("hubbleViewLoc");
   const hbAllBtn = document.getElementById("hubbleViewAll");
-  if (hbLocBtn) hbLocBtn.onclick = () => { hubbleBrowseMode = "location"; hubbleActiveLoc = null; renderHubbleView(); };
-  if (hbAllBtn) hbAllBtn.onclick = () => { hubbleBrowseMode = "all"; hubbleActiveLoc = null; renderHubbleView(); };
+  const hbTopBtn = document.getElementById("hubbleTop100Btn");
+  if (hbTopBtn) hbTopBtn.onclick = () => { hubbleCuratedMode = "top100"; hubbleBrowseMode = "all"; hubbleActiveLoc = null; renderHubbleView(); };
+  if (hbLocBtn) hbLocBtn.onclick = () => { hubbleCuratedMode = "all"; hubbleBrowseMode = "location"; hubbleActiveLoc = null; renderHubbleView(); };
+  if (hbAllBtn) hbAllBtn.onclick = () => { hubbleCuratedMode = "all"; hubbleBrowseMode = "all"; hubbleActiveLoc = null; renderHubbleView(); };
   renderHubbleView();
 }
 
@@ -3965,7 +4120,7 @@ function isRomanMuseum(item) {
 }
 
 const ROMAN_PAGE_SIZE = 72;
-let romanState = { mode: "museum", target: "all", query: "", view: "all", loc: null, shown: ROMAN_PAGE_SIZE, lastList: [] };
+let romanState = { mode: "top100", target: "all", query: "", view: "all", loc: null, shown: ROMAN_PAGE_SIZE, lastList: [] };
 
 function matchRomanTarget(item, target) {
   if (target === "all") return true;
@@ -3982,8 +4137,12 @@ function matchRomanTarget(item, target) {
 }
 
 function getFilteredRomanList() {
-  const isMuseum = (romanState.mode !== "all");
   const q = romanState.query.trim().toLowerCase();
+  const isTop100 = (romanState.mode === "top100" && !q && romanState.target === "all" && romanState.view !== "location");
+  const isMuseum = (romanState.mode === "museum");
+  if (isTop100 && typeof window.irisCurateTop100 === "function") {
+    return window.irisCurateTop100(ROMAN_MAIN_PLATES.filter(isRomanMuseum), { limit: 100, mode: "roman", maxGroupPass1: 1, maxGroupPass2: 2, maxPidPass1: 14 });
+  }
   return ROMAN_MAIN_PLATES
     .filter(item => {
       if (isMuseum && !isRomanMuseum(item)) return false;
@@ -3999,11 +4158,14 @@ function renderRomanGrid(mode, opts) {
   if (!romanGrid) return;
   if (mode) romanState.mode = mode;
   if (!opts || !opts.keepShown) romanState.shown = ROMAN_PAGE_SIZE;
-  const isMuseum = (romanState.mode !== "all");
+  const isTop100 = (romanState.mode === "top100");
+  const isMuseum = (romanState.mode === "museum");
+  const isAll = (romanState.mode === "all");
   const list = getFilteredRomanList();
   romanState.lastList = list;
   const visible = list.slice(0, romanState.shown);
 
+  const rfTop100 = document.getElementById("rfTop100");
   const rfMuseum = document.getElementById("rfMuseum");
   const rfAll = document.getElementById("rfAll");
   const rfNote = document.getElementById("rfNote");
@@ -4011,10 +4173,11 @@ function renderRomanGrid(mode, opts) {
   const moreBtn = document.getElementById("romanLoadMoreBtn");
   const shownNote = document.getElementById("romanShownNote");
 
+  if (rfTop100) { rfTop100.classList.toggle("active", isTop100); rfTop100.setAttribute("aria-pressed", String(isTop100)); }
   if (rfMuseum) { rfMuseum.classList.toggle("active", isMuseum); rfMuseum.setAttribute("aria-pressed", String(isMuseum)); rfMuseum.textContent = `Museum Grade (${ROMAN_MAIN_PLATES.filter(isRomanMuseum).length.toLocaleString()})`; }
-  if (rfAll) { rfAll.classList.toggle("active", !isMuseum); rfAll.setAttribute("aria-pressed", String(!isMuseum)); rfAll.textContent = `All Archival (${ROMAN_MAIN_PLATES.length.toLocaleString()})`; }
+  if (rfAll) { rfAll.classList.toggle("active", isAll); rfAll.setAttribute("aria-pressed", String(isAll)); rfAll.textContent = `All Archival (${ROMAN_MAIN_PLATES.length.toLocaleString()})`; }
   if (rfNote) {
-    const scope = isMuseum ? "museum-grade (≥1200px strict, ≥1080px deep fields)" : "all archival";
+    const scope = isTop100 ? "curated Top 100 (diversity-balanced heroes, max 1 per skycell)" : isMuseum ? "museum-grade (≥1200px strict, ≥1080px deep fields)" : "all archival";
     rfNote.textContent = list.length
       ? `Showing ${visible.length.toLocaleString()} of ${list.length.toLocaleString()} ${scope} Roman WFI plates.`
       : `No Roman plates match your current filter.`;
@@ -4113,8 +4276,10 @@ function renderRomanGrid(mode, opts) {
 }
 
 if (romanGrid) {
+  const rfTop100Btn = document.getElementById("rfTop100");
   const rfMuseumBtn = document.getElementById("rfMuseum");
   const rfAllBtn = document.getElementById("rfAll");
+  if (rfTop100Btn) rfTop100Btn.onclick = () => renderRomanGrid("top100");
   const rSearch = document.getElementById("romanSearch");
   const rChips = document.getElementById("romanTargetChips");
   const moreBtn = document.getElementById("romanLoadMoreBtn");
@@ -4402,7 +4567,7 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
   let pulseRaf = null;
   let pulseStart = performance.now();
   let activeCategory = "All";
-  let viewGrouping = "all"; // all (default flat view) | grouped (alternate: 1 card per location)
+  let viewGrouping = "top100"; // top100 (default curated) | grouped (1 per location) | all (all editions)
   let searchQuery = "";
   let taintBlocked = false;
   let activePresetName = "";
@@ -5421,19 +5586,29 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
   // Build filter pills, view toggle, search & gallery grid (DEFAULT: 1 card per unique location!)
   const cats = ["All", "Winter Festival", "JWST + Chandra", "Nebulae", "Supernovae", "Galaxies", "Clusters", "Black Holes", "Stars", "Galactic Core", "Deep Fields", "Solar System"];
   const catBar = document.getElementById("cxCatBar");
+  const btnTop100Cx = document.getElementById("cxViewTop100");
   const btnGrouped = document.getElementById("cxViewGrouped");
   const btnAll = document.getElementById("cxViewAll");
   const searchInput = document.getElementById("cxSearch");
-  if (btnGrouped) { btnGrouped.textContent = `By Location (${LOCATION_GROUPS.length})`; btnGrouped.classList.remove("active"); btnGrouped.setAttribute("aria-pressed", "false"); }
-  if (btnAll) { btnAll.textContent = `All Editions (${CHANDRA_PLATES.length})`; btnAll.classList.add("active"); btnAll.setAttribute("aria-pressed", "true"); }
-  if (btnGrouped) btnGrouped.onclick = () => { viewGrouping = "grouped"; btnGrouped.classList.add("active"); btnGrouped.setAttribute("aria-pressed", "true"); if (btnAll) { btnAll.classList.remove("active"); btnAll.setAttribute("aria-pressed", "false"); } renderChandraGallery(); };
-  if (btnAll) btnAll.onclick = () => { viewGrouping = "all"; btnAll.classList.add("active"); btnAll.setAttribute("aria-pressed", "true"); if (btnGrouped) { btnGrouped.classList.remove("active"); btnGrouped.setAttribute("aria-pressed", "false"); } renderChandraGallery(); };
+  function syncCxBtns() {
+    if (btnTop100Cx) { btnTop100Cx.classList.toggle("active", viewGrouping === "top100"); btnTop100Cx.setAttribute("aria-pressed", String(viewGrouping === "top100")); }
+    if (btnGrouped) { btnGrouped.textContent = `By Location (${LOCATION_GROUPS.length})`; btnGrouped.classList.toggle("active", viewGrouping === "grouped"); btnGrouped.setAttribute("aria-pressed", String(viewGrouping === "grouped")); }
+    if (btnAll) { btnAll.textContent = `All Editions (${CHANDRA_PLATES.length})`; btnAll.classList.toggle("active", viewGrouping === "all"); btnAll.setAttribute("aria-pressed", String(viewGrouping === "all")); }
+  }
+  if (btnTop100Cx) btnTop100Cx.onclick = () => { viewGrouping = "top100"; syncCxBtns(); renderChandraGallery(); };
+  if (btnGrouped) btnGrouped.onclick = () => { viewGrouping = "grouped"; syncCxBtns(); renderChandraGallery(); };
+  if (btnAll) btnAll.onclick = () => { viewGrouping = "all"; syncCxBtns(); renderChandraGallery(); };
+  syncCxBtns();
   if (searchInput) searchInput.addEventListener("input", () => { searchQuery = searchInput.value.trim().toLowerCase(); renderChandraGallery(); });
 
   function renderChandraGallery() {
     const q = searchQuery;
+    const isTop100 = (viewGrouping === "top100" && !q && activeCategory === "All");
     const isGrouped = viewGrouping === "grouped";
-    const pool = isGrouped ? LOCATION_GROUPS : CHANDRA_PLATES;
+    const pool = isGrouped ? LOCATION_GROUPS
+      : (isTop100 && typeof window.irisCurateTop100 === "function")
+        ? window.irisCurateTop100(CHANDRA_PLATES, { limit: 100, mode: "chandra", maxGroupPass1: 1, maxGroupPass2: 1, maxPidPass1: 20 })
+        : CHANDRA_PLATES;
     const matchCat = (entry, cat) => {
       if (cat === "All") return true;
       return isGrouped ? entry.cats.has(cat) : (entry.category === cat || (entry.tags || []).includes(cat));
@@ -5535,7 +5710,9 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
     }
     document.getElementById("cxGalleryNote").textContent = isGrouped
       ? `Showing ${visibleList.length} of ${list.length} unique locations (${CHANDRA_PLATES.length} total archival plates) — click any location to switch between its stacked editions.`
-      : `Showing ${visibleList.length} of ${list.length} individual Chandra editions.`;
+      : isTop100
+        ? `Showing ${visibleList.length} of ${list.length} curated Top 100 unique Chandra locations (out of ${CHANDRA_PLATES.length.toLocaleString()} total editions).`
+        : `Showing ${visibleList.length} of ${list.length} individual Chandra editions.`;
   }
 
   renderChandraGallery();

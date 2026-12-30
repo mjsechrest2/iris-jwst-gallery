@@ -39894,5 +39894,24 @@
     "size": "1080×1080",
     "img": "images/roman/roman_wfi_1059_160m57x24y45_f062_f106_f213_1080.jpg?v=20261229wc1",
     "thumb": "thumbs/roman/roman_wfi_1059_160m57x24y45_f062_f106_f213_1080.jpg?v=20261229wc1"
+  },
+  {
+    "plate": "R-2089",
+    "slug": "xmmlss-p1400-035m06x35y61-full-skycell-deep-field",
+    "name": "XMM-LSS Full Skycell 35y61 Deep Field",
+    "category": "Deep Fields",
+    "instrument": "WFI (F087 / F106 / F129 / F146 / F213)",
+    "fov": "263.9″ × 263.9″ (4.4′)",
+    "coords": "02h 22m 52.7s, -05° 04′ 45.4″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.06 / 1.29 / 1.46 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "14,386.5 s (32-visit 5-band stack)",
+    "note": "Roman Program 1400 (HLWA / XMM-LSS) FULL skycell 035m06x35y61 master (4800×4800 px trimmed, linear area-averaged 3× down to 1600×1600 px; 32/32 visits across all 5 broadband filters F087:6 / F106:5 / F129:5 / F146:8 / F213:8, 14,386.5 s total, 99.98%–99.99% valid coverage). Highlights include a dramatic diagonal triple diffraction-star chain in the lower left, a vertical sapphire-and-gold star pair right of center, a luminous elliptical ringed by compact satellite knots near the bottom-left edge, and a face-on ringed spiral on the left border. Built under ROMAN_P1400_RULES v1.0: sky grain σ=0.59 DN, Laplacian sharpness 57.3, clip 0.0000%, crush 0.02%, confetti 0.0000%, neutral obsidian sky (6,6,6), 140 spikes, 143 enclosed min_c star-core pinholes (2039 px) healed cleanly to neutral white.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1600×1600",
+    "img": "images/roman/xmmlss-p1400-035m06x35y61-full-skycell-deep-field.jpg?v=20261229p1400full6",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x35y61-full-skycell-deep-field.jpg?v=20261229p1400full6"
   }
 ]

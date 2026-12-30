@@ -120420,5 +120420,1237 @@
         "blend": "screen"
       }
     ]
+  },
+  {
+    "plate": "CH-1472",
+    "id": "ch1472_ngc_4472_ulxs_21647",
+    "name": "NGC 4472 ULXs — Chandra ACIS Raw-Photon Tri-Band (59 ks)",
+    "short_name": "NGC 4472 ULXs · Galaxi",
+    "target": "NGC 4472 ULXs",
+    "location": "Messier 49",
+    "location_key": "messier-49",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "21647, 21648",
+    "exposure": "59.4 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 187.4° · Dec +7.9°",
+    "coords": "RA 12h 29m 39.7s · Dec +07° 54′ 33.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (21647, 21648; 59.4 ks (2 ObsIDs), 49,281 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Grouped with existing archive editions of this location. Observed 2019-04-17 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=21647",
+    "img": "chandra/img/ch1472_ngc_4472_ulxs_21647.jpg",
+    "thumb": "chandra/thumbs/ch1472_ngc_4472_ulxs_21647_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1472_ngc_4472_ulxs_21647.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1473",
+    "id": "ch1473_ngc_6107_8180",
+    "name": "NGC 6107 — Chandra ACIS Raw-Photon Tri-Band (21 ks)",
+    "short_name": "NGC 6107 · Galaxi",
+    "target": "NGC 6107",
+    "location": "NGC 6107",
+    "location_key": "ngc-6107",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-23567 (Raw evt2)",
+    "obs_ids": "8180",
+    "exposure": "20.9 ks",
+    "constellation": "J2000 RA 244.3° · Dec +34.9°",
+    "coords": "RA 16h 17m 19.9s · Dec +34° 54′ 05.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "3.8′ × 3.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (8180; 20.9 ks, 5,503 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 3.8′ × 3.8′ field framing. Observed 2007-09-29 with ACIS-23567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=8180",
+    "img": "chandra/img/ch1473_ngc_6107_8180.jpg",
+    "thumb": "chandra/thumbs/ch1473_ngc_6107_8180_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1473_ngc_6107_8180.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1474",
+    "id": "ch1474_ic_4451_13808",
+    "name": "IC 4451 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "IC 4451 · Galaxi",
+    "target": "IC 4451",
+    "location": "IC 4451",
+    "location_key": "ic-4451",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "13808",
+    "exposure": "29.6 ks",
+    "constellation": "J2000 RA 218.7° · Dec -36.3°",
+    "coords": "RA 14h 34m 37.1s · Dec −36° 17′ 09.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (13808; 29.6 ks, 4,793 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2012-07-08 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=13808",
+    "img": "chandra/img/ch1474_ic_4451_13808.jpg",
+    "thumb": "chandra/thumbs/ch1474_ic_4451_13808_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1474_ic_4451_13808.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1475",
+    "id": "ch1475_ngc_4214_5197",
+    "name": "NGC 4214 — Chandra ACIS Raw-Photon Tri-Band (56 ks)",
+    "short_name": "NGC 4214 · Galaxi",
+    "target": "NGC 4214",
+    "location": "NGC 4214",
+    "location_key": "ngc-4214",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-235678 (Raw evt2 Stack)",
+    "obs_ids": "5197, 4743",
+    "exposure": "55.8 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 183.9° · Dec +36.3°",
+    "coords": "RA 12h 15m 38.9s · Dec +36° 19′ 40.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (5197, 4743; 55.8 ks (2 ObsIDs), 35,264 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2004-07-30 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=5197",
+    "img": "chandra/img/ch1475_ngc_4214_5197.jpg",
+    "thumb": "chandra/thumbs/ch1475_ngc_4214_5197_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1475_ngc_4214_5197.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1476",
+    "id": "ch1476_ngc_2681_2060",
+    "name": "NGC 2681 — Chandra ACIS Raw-Photon Tri-Band (160 ks)",
+    "short_name": "NGC 2681 · Galaxi",
+    "target": "NGC 2681",
+    "location": "NGC 2681",
+    "location_key": "ngc-2681",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-235678 (Raw evt2 Stack)",
+    "obs_ids": "2060, 2061",
+    "exposure": "159.9 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 133.4° · Dec +51.3°",
+    "coords": "RA 08h 53m 32.8s · Dec +51° 18′ 50.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2060, 2061; 159.9 ks (2 ObsIDs), 95,689 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2001-01-30 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2060",
+    "img": "chandra/img/ch1476_ngc_2681_2060.jpg",
+    "thumb": "chandra/thumbs/ch1476_ngc_2681_2060_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1476_ngc_2681_2060.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1477",
+    "id": "ch1477_ngc_4555_2884",
+    "name": "NGC 4555 — Chandra ACIS Raw-Photon Tri-Band (30 ks)",
+    "short_name": "NGC 4555 · Galaxi",
+    "target": "NGC 4555",
+    "location": "NGC 4555",
+    "location_key": "ngc-4555",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "2884",
+    "exposure": "30.0 ks",
+    "constellation": "J2000 RA 188.9° · Dec +26.5°",
+    "coords": "RA 12h 35m 41.2s · Dec +26° 31′ 23.2″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2884; 30.0 ks, 10,465 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2003-02-04 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2884",
+    "img": "chandra/img/ch1477_ngc_4555_2884.jpg",
+    "thumb": "chandra/thumbs/ch1477_ngc_4555_2884_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1477_ngc_4555_2884.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1478",
+    "id": "ch1478_ngc_2305_10549",
+    "name": "NGC 2305 — Chandra ACIS Raw-Photon Tri-Band (10 ks)",
+    "short_name": "NGC 2305 · Galaxi",
+    "target": "NGC 2305",
+    "location": "NGC 2305",
+    "location_key": "ngc-2305",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "10549",
+    "exposure": "9.9 ks",
+    "constellation": "J2000 RA 102.2° · Dec -64.3°",
+    "coords": "RA 06h 48m 37.3s · Dec −64° 16′ 23.9″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "3.8′ × 3.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10549; 9.9 ks, 3,569 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 3.8′ × 3.8′ field framing. Observed 2009-07-19 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10549",
+    "img": "chandra/img/ch1478_ngc_2305_10549.jpg",
+    "thumb": "chandra/thumbs/ch1478_ngc_2305_10549_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1478_ngc_2305_10549.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1479",
+    "id": "ch1479_ngc_1316_22187",
+    "name": "NGC 1316 — Chandra ACIS Raw-Photon Tri-Band (105 ks)",
+    "short_name": "NGC 1316 · Galaxi",
+    "target": "NGC 1316",
+    "location": "NGC 1316",
+    "location_key": "ngc-1316",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": true,
+    "instrument": "Chandra ACIS-3567 (Raw evt2 Stack)",
+    "obs_ids": "22187, 20341",
+    "exposure": "104.6 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 50.7° · Dec -37.2°",
+    "coords": "RA 03h 22m 41.8s · Dec −37° 12′ 30.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (22187, 20341; 104.6 ks (2 ObsIDs), 72,203 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2019-04-25 with ACIS-3567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=22187",
+    "img": "chandra/img/ch1479_ngc_1316_22187.jpg",
+    "thumb": "chandra/thumbs/ch1479_ngc_1316_22187_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1479_ngc_1316_22187.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1480",
+    "id": "ch1480_ngc_1380_9526",
+    "name": "NGC 1380 — Chandra ACIS Raw-Photon Tri-Band (42 ks)",
+    "short_name": "NGC 1380 · Galaxi",
+    "target": "NGC 1380",
+    "location": "NGC 1380",
+    "location_key": "ngc-1380",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-35678 (Raw evt2)",
+    "obs_ids": "9526",
+    "exposure": "41.6 ks",
+    "constellation": "J2000 RA 54.1° · Dec -35.0°",
+    "coords": "RA 03h 36m 27.3s · Dec −34° 58′ 33.7″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9526; 41.6 ks, 5,878 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2008-03-26 with ACIS-35678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9526",
+    "img": "chandra/img/ch1480_ngc_1380_9526.jpg",
+    "thumb": "chandra/thumbs/ch1480_ngc_1380_9526_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1480_ngc_1380_9526.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1481",
+    "id": "ch1481_ngc_3585_19332",
+    "name": "NGC 3585 — Chandra ACIS Raw-Photon Tri-Band (121 ks)",
+    "short_name": "NGC 3585 · Galaxi",
+    "target": "NGC 3585",
+    "location": "NGC 3585",
+    "location_key": "ngc-3585",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "19332, 9506",
+    "exposure": "120.7 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 168.3° · Dec -26.7°",
+    "coords": "RA 11h 13m 17.1s · Dec −26° 44′ 42.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (19332, 9506; 120.7 ks (2 ObsIDs), 9,698 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2018-03-13 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=19332",
+    "img": "chandra/img/ch1481_ngc_3585_19332.jpg",
+    "thumb": "chandra/thumbs/ch1481_ngc_3585_19332_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1481_ngc_3585_19332.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1482",
+    "id": "ch1482_ngc_1521_10539",
+    "name": "NGC 1521 — Chandra ACIS Raw-Photon Tri-Band (49 ks)",
+    "short_name": "NGC 1521 · Galaxi",
+    "target": "NGC 1521",
+    "location": "NGC 1521",
+    "location_key": "ngc-1521",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "10539",
+    "exposure": "49.4 ks",
+    "constellation": "J2000 RA 62.1° · Dec -21.1°",
+    "coords": "RA 04h 08m 18.9s · Dec −21° 03′ 07.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (10539; 49.4 ks, 13,107 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2009-07-04 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=10539",
+    "img": "chandra/img/ch1482_ngc_1521_10539.jpg",
+    "thumb": "chandra/thumbs/ch1482_ngc_1521_10539_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1482_ngc_1521_10539.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1483",
+    "id": "ch1483_ngc_278_2055",
+    "name": "NGC 278 — Chandra ACIS Raw-Photon Tri-Band (76 ks)",
+    "short_name": "NGC 278 · Galaxi",
+    "target": "NGC 278",
+    "location": "NGC 278",
+    "location_key": "ngc-278",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2 Stack)",
+    "obs_ids": "2055, 2056",
+    "exposure": "75.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 13.0° · Dec +47.6°",
+    "coords": "RA 00h 52m 04.6s · Dec +47° 33′ 04.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "10.5′ × 10.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2055, 2056; 75.5 ks (2 ObsIDs), 38,323 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 10.5′ × 10.5′ field framing. Observed 2001-06-22 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2055",
+    "img": "chandra/img/ch1483_ngc_278_2055.jpg",
+    "thumb": "chandra/thumbs/ch1483_ngc_278_2055_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1483_ngc_278_2055.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1484",
+    "id": "ch1484_ngc_5087_12956",
+    "name": "NGC 5087 — Chandra ACIS Raw-Photon Tri-Band (49 ks)",
+    "short_name": "NGC 5087 · Galaxi",
+    "target": "NGC 5087",
+    "location": "NGC 5087",
+    "location_key": "ngc-5087",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "12956",
+    "exposure": "49.4 ks",
+    "constellation": "J2000 RA 200.1° · Dec -20.6°",
+    "coords": "RA 13h 20m 25.0s · Dec −20° 36′ 39.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (12956; 49.4 ks, 13,931 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2011-03-18 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=12956",
+    "img": "chandra/img/ch1484_ngc_5087_12956.jpg",
+    "thumb": "chandra/thumbs/ch1484_ngc_5087_12956_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1484_ngc_5087_12956.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1485",
+    "id": "ch1485_ngc_3521_9552",
+    "name": "NGC 3521 — Chandra ACIS Raw-Photon Tri-Band (72 ks)",
+    "short_name": "NGC 3521 · Galaxi",
+    "target": "NGC 3521",
+    "location": "NGC 3521",
+    "location_key": "ngc-3521",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-01236 (Raw evt2)",
+    "obs_ids": "9552",
+    "exposure": "71.5 ks",
+    "constellation": "J2000 RA 166.5° · Dec -0.0°",
+    "coords": "RA 11h 05m 48.9s · Dec −00° 02′ 05.9″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "13.0′ × 13.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9552; 71.5 ks, 50,459 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 13.0′ × 13.0′ field framing. Observed 2008-01-28 with ACIS-01236.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9552",
+    "img": "chandra/img/ch1485_ngc_3521_9552.jpg",
+    "thumb": "chandra/thumbs/ch1485_ngc_3521_9552_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1485_ngc_3521_9552.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1486",
+    "id": "ch1486_ic_5157_13809",
+    "name": "IC 5157 — Chandra ACIS Raw-Photon Tri-Band (50 ks)",
+    "short_name": "IC 5157 · Galaxi",
+    "target": "IC 5157",
+    "location": "IC 5157",
+    "location_key": "ic-5157",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "13809",
+    "exposure": "50.3 ks",
+    "constellation": "J2000 RA 330.9° · Dec -34.9°",
+    "coords": "RA 22h 03m 27.0s · Dec −34° 56′ 31.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (13809; 50.3 ks, 22,534 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2011-12-20 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=13809",
+    "img": "chandra/img/ch1486_ic_5157_13809.jpg",
+    "thumb": "chandra/thumbs/ch1486_ic_5157_13809_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1486_ic_5157_13809.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1487",
+    "id": "ch1487_ngc_1023_8198",
+    "name": "NGC 1023 — Chandra ACIS Raw-Photon Tri-Band (98 ks)",
+    "short_name": "NGC 1023 · Galaxi",
+    "target": "NGC 1023",
+    "location": "NGC 1023",
+    "location_key": "ngc-1023",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-35678 (Raw evt2 Stack)",
+    "obs_ids": "8198, 8197",
+    "exposure": "98.0 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 40.1° · Dec +39.1°",
+    "coords": "RA 02h 40m 24.0s · Dec +39° 03′ 47.7″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (8198, 8197; 98.0 ks (2 ObsIDs), 31,159 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2006-12-17 with ACIS-35678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=8198",
+    "img": "chandra/img/ch1487_ngc_1023_8198.jpg",
+    "thumb": "chandra/thumbs/ch1487_ngc_1023_8198_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1487_ngc_1023_8198.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1488",
+    "id": "ch1488_ngc_4552_2072",
+    "name": "NGC 4552 — Chandra ACIS Raw-Photon Tri-Band (104 ks)",
+    "short_name": "NGC 4552 · Galaxi",
+    "target": "NGC 4552",
+    "location": "NGC 4552",
+    "location_key": "ngc-4552",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "2072, 14358",
+    "exposure": "103.8 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 188.9° · Dec +12.6°",
+    "coords": "RA 12h 35m 39.8s · Dec +12° 33′ 23.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "8.2′ × 8.2′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Ruby · Med 1.2–2.0 keV Gold/Green · Hard 2.0–7.0 keV Sapphire)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (2072, 14358; 103.8 ks (2 ObsIDs), 73,843 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 8.2′ × 8.2′ field framing. Observed 2001-04-22 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=2072",
+    "img": "chandra/img/ch1488_ngc_4552_2072.jpg",
+    "thumb": "chandra/thumbs/ch1488_ngc_4552_2072_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1488_ngc_4552_2072.jpg",
+        "color": "#f97316",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1489",
+    "id": "ch1489_ngc_3384_13829",
+    "name": "NGC 3384 — Chandra ACIS Raw-Photon Tri-Band (124 ks)",
+    "short_name": "NGC 3384 · Galaxi",
+    "target": "NGC 3384",
+    "location": "NGC 3384",
+    "location_key": "ngc-3384",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS (Raw evt2 Stack)",
+    "obs_ids": "13829, 11782",
+    "exposure": "123.5 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 162.1° · Dec +12.6°",
+    "coords": "RA 10h 48m 16.9s · Dec +12° 37′ 46.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "5.0′ × 5.0′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (13829, 11782; 123.5 ks (2 ObsIDs), 20,623 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 5.0′ × 5.0′ field framing. Observed 2012-06-23 with ACIS.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=13829",
+    "img": "chandra/img/ch1489_ngc_3384_13829.jpg",
+    "thumb": "chandra/thumbs/ch1489_ngc_3384_13829_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1489_ngc_3384_13829.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1490",
+    "id": "ch1490_ngc_3631_3951",
+    "name": "NGC 3631 — Chandra ACIS Raw-Photon Tri-Band (89 ks)",
+    "short_name": "NGC 3631 · Galaxi",
+    "target": "NGC 3631",
+    "location": "NGC 3631",
+    "location_key": "ngc-3631",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2)",
+    "obs_ids": "3951",
+    "exposure": "89.1 ks",
+    "constellation": "J2000 RA 170.3° · Dec +53.2°",
+    "coords": "RA 11h 21m 02.8s · Dec +53° 10′ 09.3″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "6.5′ × 6.5′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (3951; 89.1 ks, 39,897 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 6.5′ × 6.5′ field framing. Observed 2003-07-05 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=3951",
+    "img": "chandra/img/ch1490_ngc_3631_3951.jpg",
+    "thumb": "chandra/thumbs/ch1490_ngc_3631_3951_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1490_ngc_3631_3951.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1491",
+    "id": "ch1491_ngc_3379_7073",
+    "name": "NGC 3379 — Chandra ACIS Raw-Photon Tri-Band (167 ks)",
+    "short_name": "NGC 3379 · Galaxi",
+    "target": "NGC 3379",
+    "location": "NGC 3379",
+    "location_key": "ngc-3379",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-235678 (Raw evt2 Stack)",
+    "obs_ids": "7073, 7075",
+    "exposure": "167.2 ks (2 ObsIDs)",
+    "constellation": "J2000 RA 162.0° · Dec +12.6°",
+    "coords": "RA 10h 47m 49.7s · Dec +12° 34′ 54.6″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "3.8′ × 3.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Amber · Med 1.2–2.0 keV Ivory/Teal · Hard 2.0–7.0 keV Glacial Blue)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (7073, 7075; 167.2 ks (2 ObsIDs), 29,310 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 3.8′ × 3.8′ field framing. Observed 2006-01-23 with ACIS-235678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=7073",
+    "img": "chandra/img/ch1491_ngc_3379_7073.jpg",
+    "thumb": "chandra/thumbs/ch1491_ngc_3379_7073_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1491_ngc_3379_7073.jpg",
+        "color": "#38bdf8",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1492",
+    "id": "ch1492_ngc_7673_9554",
+    "name": "NGC 7673 — Chandra ACIS Raw-Photon Tri-Band (59 ks)",
+    "short_name": "NGC 7673 · Galaxi",
+    "target": "NGC 7673",
+    "location": "NGC 7673",
+    "location_key": "ngc-7673",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-23567 (Raw evt2)",
+    "obs_ids": "9554",
+    "exposure": "58.7 ks",
+    "constellation": "J2000 RA 351.9° · Dec +23.6°",
+    "coords": "RA 23h 27m 41.0s · Dec +23° 35′ 20.0″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (9554; 58.7 ks, 6,724 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2008-09-01 with ACIS-23567.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=9554",
+    "img": "chandra/img/ch1492_ngc_7673_9554.jpg",
+    "thumb": "chandra/thumbs/ch1492_ngc_7673_9554_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1492_ngc_7673_9554.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
+  },
+  {
+    "plate": "CH-1493",
+    "id": "ch1493_iras_18293_3413_21379",
+    "name": "IRAS 18293-3413 — Chandra ACIS Raw-Photon Tri-Band (79 ks)",
+    "short_name": "IRAS 18293-3413 · Galaxi",
+    "target": "IRAS 18293-3413",
+    "location": "IRAS 18293-3413",
+    "location_key": "iras-18293-3413",
+    "category": "Galaxies",
+    "tags": [
+      "Galaxies"
+    ],
+    "featured": false,
+    "instrument": "Chandra ACIS-3678 (Raw evt2)",
+    "obs_ids": "21379",
+    "exposure": "79.0 ks",
+    "constellation": "J2000 RA 278.2° · Dec -34.2°",
+    "coords": "RA 18h 32m 41.2s · Dec −34° 11′ 27.4″",
+    "distance": "See CXC ObsCat archive",
+    "scale": "2.8′ × 2.8′ adaptive-smoothed Chandra ACIS raw-photon field",
+    "wavelengths": "Chandra ACIS Tri-Band (Soft 0.5–1.2 keV Molten Amber · Med 1.2–2.0 keV Chartreuse-Gold · Hard 2.0–7.0 keV Amethyst)",
+    "release_date": "2026-12-30",
+    "size": "1280×1280",
+    "note": "Raw archival Chandra X-ray Observatory event data (21379; 79.0 ks, 6,200 photons in 0.5–7.0 keV) rendered by Pierre via exposure-normalized adaptive smoothing and core-protected Lupton HDR (v5.1) in 2.8′ × 2.8′ field framing. Observed 2019-08-08 with ACIS-3678.",
+    "credit": "NASA/CXC/SAO (Chandra Data Archive raw evt2.fits; Pierre HDR v5.1)",
+    "source_url": "https://cda.cfa.harvard.edu/chaser/mainEntry.do?obsid=21379",
+    "img": "chandra/img/ch1493_iras_18293_3413_21379.jpg",
+    "thumb": "chandra/thumbs/ch1493_iras_18293_3413_21379_thumb.jpg",
+    "aspect": 1.0,
+    "layers": [
+      {
+        "id": "xray",
+        "label": "Chandra ACIS Raw evt2 HDR",
+        "band": "0.5–7.0 keV",
+        "src": "chandra/img/ch1493_iras_18293_3413_21379.jpg",
+        "color": "#fbbf24",
+        "default_opacity": 1.0
+      }
+    ],
+    "presets": [
+      {
+        "name": "Obsidian HDR",
+        "opacity": {
+          "xray": 1.0
+        },
+        "blend": "normal"
+      },
+      {
+        "name": "Soft Contrast",
+        "opacity": {
+          "xray": 0.92
+        },
+        "blend": "screen"
+      }
+    ]
   }
 ]

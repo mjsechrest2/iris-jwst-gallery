@@ -39583,5 +39583,24 @@
     "upscale_factor": 1.2,
     "img": "images/roman/xmmlss-p1400-035m06x34y66-solitary-golden-elliptical.jpg?v=20261229p1400w13",
     "thumb": "thumbs/roman/xmmlss-p1400-035m06x34y66-solitary-golden-elliptical.jpg?v=20261229p1400w13"
+  },
+  {
+    "plate": "R-2074",
+    "slug": "xmmlss-p1400-035m06x35y68-full-skycell-deep-field",
+    "name": "XMM-LSS Full Skycell 35y68 Deep Field",
+    "category": "Deep Fields",
+    "instrument": "WFI (F087 / F106 / F129 / F146 / F213)",
+    "fov": "263.8″ × 263.8″ (4.4′)",
+    "coords": "02h 22m 52.4s, -04° 33′ 58.4″",
+    "distance": "Field (XMM-LSS)",
+    "wavelengths": "0.87 / 1.06 / 1.29 / 1.46 / 2.13 µm",
+    "release_date": "2026-12-27",
+    "exposure": "14,472.1 s (40-visit 5-band stack)",
+    "note": "Roman Program 1400 (HLWA / XMM-LSS) FULL skycell 035m06x35y68 master (4800×4800 px trimmed, linear area-averaged 3× down to 1600×1600 px; 40/40 visits across all 5 broadband filters F087:6 / F106:7 / F129:7 / F146:10 / F213:10, 14,472.1 s total, 99.99%–100.00% valid coverage). Anchored by a luminous emerald-gold central diffraction star and a giant prismatic foreground star near the lower-left corner, surrounded by a dense field of amber ellipticals, sapphire spirals, and interacting pairs. Built under ROMAN_P1400_RULES v1.0: sky grain σ=0.58 DN, Laplacian sharpness 71.6, clip 0.0000%, crush 0.01%, confetti 0.0000%, neutral obsidian sky (6,6,6), 248 spikes, 144 enclosed min_c star-core pinholes (1958 px) healed cleanly to neutral white.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope (PID 1400)",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman_wfi",
+    "size": "1600×1600",
+    "img": "images/roman/xmmlss-p1400-035m06x35y68-full-skycell-deep-field.jpg?v=20261229p1400full4",
+    "thumb": "thumbs/roman/xmmlss-p1400-035m06x35y68-full-skycell-deep-field.jpg?v=20261229p1400full4"
   }
 ]

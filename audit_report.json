@@ -1,12 +1,12 @@
 {
   "schema_version": "2.3",
   "audit_date": "2026-12-29",
-  "total_plates": 888,
-  "roman_total_plates": 2061,
-  "combined_observatory_plates": 4878,
+  "total_plates": 909,
+  "roman_total_plates": 2055,
+  "combined_observatory_plates": 4893,
   "collections": {
-    "JWST": 888,
-    "ROMAN": 2061,
+    "JWST": 909,
+    "ROMAN": 2055,
     "CHANDRA": 1276,
     "HUBBLE": 245,
     "EMERALD": 75,
@@ -16,23 +16,24 @@
     "VIOLET": 27,
     "ANOMALY": 239
   },
-  "unique_pids": 330,
-  "pure_same_band": 677,
-  "pure_same_band_pct": 76.2,
+  "unique_pids": 332,
+  "pure_same_band": 678,
+  "pure_same_band_pct": 74.6,
   "categories": {
     "Protostars & Supernovae": 115,
     "Nebulae & Star Forming": 176,
     "Clusters & Lenses": 153,
     "Galaxies": 359,
-    "Star Clusters": 33,
+    "Star Clusters": 34,
     "Solar System": 7,
     "Nebulae & Star Formation": 16,
     "Nebulae": 6,
     "Galactic Center & Bulge": 2,
     "Galaxies & Clusters": 6,
-    "Deep Fields": 5,
+    "Deep Fields": 8,
     "Nebulae & Dust": 9,
-    "Galactic Center": 1
+    "Galactic Center": 1,
+    "Gravitational Lenses": 17
   },
   "bands": {
     "LW": 375,
@@ -45,8 +46,8 @@
     "NIRCam SW/LW": 2,
     "NIRCam SW/LW (ECC-Aligned)": 9,
     "NIRCam": 17,
-    "SW+LW": 97,
-    "NIRCam (SW+LW)": 1
+    "SW+LW": 117,
+    "NIRCam (SW+LW)": 2
   },
   "metadata_hygiene": {
     "jwst_missing_credit": 0,

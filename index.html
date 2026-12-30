@@ -5748,7 +5748,7 @@ window.syncIrisCounts();
     m42:   { x: 0.52, y: 0.52, z: 9.0,  label: "M42 Core & Sculpted Ridge (083m06x40y56)" },
     bar:   { x: 0.54, y: 0.49, z: 14.0, label: "Orion Bar PDR Region" },
     m43:   { x: 0.48, y: 0.40, z: 8.5,  label: "M43 De Mairan's Nebula Region" },
-    north: { x: 0.50, y: 0.25, z: 6.5,  label: "Northern Filaments" },
+    north: { x: 0.50, y: 0.34, z: 8.5,  label: "Northern Filaments (OMC-2/3)" },
     south: { x: 0.50, y: 0.74, z: 6.5,  label: "Southern Molecular Cloud" },
   };
   let osd = null;
@@ -5767,13 +5767,21 @@ window.syncIrisCounts();
     }
     osd = OpenSeadragon({
       element: el,
-      tileSources: MOSAIC_DZI,
+      tileSources: {
+        width: 105600,
+        height: 105600,
+        tileSize: 512,
+        tileOverlap: 0,
+        minLevel: 0,
+        maxLevel: 17,
+        getTileUrl: (level, x, y) => `https://mjsechrest2.github.io/iris-orion-10gp/mosaic_files/${level}/${x}_${y}.webp?v=7`,
+      },
       prefixUrl: "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.0/images/",
       showNavigationControl: false,
       showNavigator: true,
       navigatorPosition: "TOP_RIGHT",
       navigatorSizeRatio: 0.16,
-      navigatorBackground: "#04060a",
+      navigatorBackground: "#000000",
       navigatorBorderColor: "rgba(125,211,252,0.45)",
       minZoomImageRatio: 0.8,
       maxZoomPixelRatio: 1.0,

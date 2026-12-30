@@ -44655,5 +44655,24 @@
     "size": "1200×1200",
     "img": "images/roman/roman_wfi_1062_057m50x38y47_x3300_y3300_1200.jpg?v=20261230pierre13w3",
     "thumb": "thumbs/roman/roman_wfi_1062_057m50x38y47_x3300_y3300_1200.jpg?v=20261230pierre13w3"
+  },
+  {
+    "plate": "R-2497",
+    "slug": "roman_carina_crux_1019_180m61x32y33_cluster_hero",
+    "name": "Carina-Crux Amber Embedded Cluster",
+    "category": "Star Clusters",
+    "instrument": "Roman WFI (L3 ASDF)",
+    "fov": "2.2' × 2.2' (1200×1200 native)",
+    "coords": "RA ~180°, Dec ~-61° (180m61x32y33)",
+    "distance": "Milky Way (Carina-Crux arm)",
+    "wavelengths": "F106 (B) · F158 (G) · F184 (R)",
+    "release_date": "2026-12-30",
+    "exposure": "PID 1019 L3 coadd",
+    "note": "Compact amber-gold embedded star cluster centered 1:1 natively at (1796, 1496) inside the 5000×5000 skycell mosaic, framed by blue-white field stars with zero upscaling. Pierre v4.0 shared-scale linear subtraction (p_lo=2.0, shared p_hi=99.5, arcsinh k=11.0, sat=1.22, floor=0.014). 100.0% finite, clip=0.022%.",
+    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope — OURANOS IRIS Pierre v4.0",
+    "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1019/L3/",
+    "size": "1200×1200",
+    "img": "images/roman/roman_wfi_1019_180m61x32y33_cluster_hero_1200.jpg",
+    "thumb": "thumbs/roman/roman_wfi_1019_180m61x32y33_cluster_hero_1200.jpg"
   }
 ]

@@ -17955,5 +17955,25 @@
     "exposure": "3,092.2 s (F150W+F444W sub-pixel aligned)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI (PID 1187) · Composite: IRIS"
+  },
+  {
+    "plate": 1028,
+    "label": "NGC 4689 · Flocculent Spiral",
+    "name": "NGC 4689 — Ruby PAH Knots & Resolved Star Clouds (PID 3707)",
+    "constellation": "Coma Berenices",
+    "distance": "54 Mly",
+    "category": "Spiral Galaxies",
+    "pid": "3707",
+    "filters": "F150W / F200W / F300M / F335M",
+    "edition": "IRIS Museum Master",
+    "img": "images/ngc4689_phangs_nircam_4band.jpg?v=20261230jwst_ngc4689",
+    "thumb": "thumbs/ngc4689_phangs_nircam_4band.jpg?v=20261230jwst_ngc4689",
+    "size": "1584×1600",
+    "band": "NIRCam (SW+LW)",
+    "pure_band": true,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "1,202.5 s (4-band NIRCam sub-pixel aligned)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI (PID 3707) · Composite: IRIS"
   }
 ]

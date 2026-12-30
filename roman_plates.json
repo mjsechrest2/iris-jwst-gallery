@@ -125,12 +125,12 @@
     "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-08",
     "exposure": "Commissioning L3 coadd",
-    "note": "Unseen Roman WFI L3 skycell composite revealing a luminous ionized blue H II bubble nebula and young star cluster inside the dense LMC stellar bar.",
+    "note": "Unseen Roman WFI L3 skycell composite revealing a luminous ionized blue H II bubble nebula and young star cluster inside the dense LMC stellar bar. [Remastered 2026-12-29: pre-v2.0 highlight clip 0.27% → 0.0000%, blue sky pedestal neutralized, ratio-preserving highlight roll-off.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1047) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1047/L3/",
     "size": "1064×1030",
-    "img": "images/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg",
-    "thumb": "thumbs/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg"
+    "img": "images/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg?v=20261229remaster1",
+    "thumb": "thumbs/roman/roman_wfi_1047_082m68x60y31_f062_f146_f213.jpg?v=20261229remaster1"
   },
   {
     "plate": "R-08",
@@ -296,12 +296,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "Commissioning L3 coadd",
-    "note": "Unseen Roman WFI commissioning skycell looking deep into the crowded Milky Way galactic plane with vibrant hot-blue and cool-gold stars.",
+    "note": "Unseen Roman WFI commissioning skycell looking deep into the crowded Milky Way galactic plane with vibrant hot-blue and cool-gold stars. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,52] → [8,8,10], GCAST -24.5 → -1.0), clipped star cores neutralized, clip 0.22% → 0.0000%.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1069×1032",
-    "img": "images/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg"
+    "img": "images/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg?v=20261229remaster1",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m03x51y45_f062_f129_f184.jpg?v=20261229remaster1"
   },
   {
     "plate": "R-17",
@@ -315,12 +315,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "Commissioning L3 coadd",
-    "note": "Wide-band Roman WFI composite of a rich Sagittarius galactic disk starfield from public AWS S3 program 1053.",
+    "note": "Wide-band Roman WFI composite of a rich Sagittarius galactic disk starfield from public AWS S3 program 1053. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,66] → [8,8,11], GCAST -31.5 → -1.5), clipped star cores neutralized, clip 0.20% → 0.0000%.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1047×1039",
-    "img": "images/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg"
+    "img": "images/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261229remaster1",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261229remaster1"
   },
   {
     "plate": "R-18",
@@ -448,12 +448,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "Commissioning L3 coadd",
-    "note": "Foreground Milky Way dust gradient dimming the upper-left corner against a glittering sapphire-and-gold stellar carpet (PID 1053).",
+    "note": "Foreground Milky Way dust gradient dimming the upper-left corner against a glittering sapphire-and-gold stellar carpet (PID 1053). [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [4,3,56] → [8,8,10], GCAST -27.0 → -1.0), clipped star cores neutralized, clip 0.19% → 0.0000%.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
     "size": "1059×936",
-    "img": "images/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg"
+    "img": "images/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg?v=20261229remaster1",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg?v=20261229remaster1"
   },
   {
     "plate": "R-25",

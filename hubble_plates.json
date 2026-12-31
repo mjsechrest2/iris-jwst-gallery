@@ -7771,5 +7771,41 @@
     "note": "3-filter HST WFC3/UVIS Level-3 DRC composite (F475W/F555W/F814W, 2,216 s total) revealing delicate sweeping dark dust arcs across the smooth pearl disk of barred lenticular NGC 4477. Isolated single-filter cosmic-ray trail locally healed; clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 12500 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12500_18_wfc3_uvis_f475w_ibpl18_drc.fits"
+  },
+  {
+    "plate": "H-407",
+    "slug": "hb_w20_ngc3156_clean",
+    "name": "NGC 3156 (Dust-Ribbon Lenticular Galaxy)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12500",
+    "constellation": "Sextans",
+    "distance": "~73 million ly",
+    "wavelengths": "F475W / F555W / F814W",
+    "exposure": "2,216 s total",
+    "size": "1221×1221",
+    "img": "images/hubble/hb_w20_ngc3156_clean.jpg?v=20261231hbw20",
+    "thumb": "thumbs/hubble/hb_w20_ngc3156_clean.jpg?v=20261231hbw20",
+    "note": "3-filter HST WFC3/UVIS Level-3 DRC composite (F475W/F555W/F814W, 2,216 s total) highlighting the sweeping mahogany-crimson dust ribbon curving beneath the alabaster nucleus of lenticular galaxy NGC 3156. Isolated lower-left cosmic-ray ticks locally healed; clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12500 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12500_15_wfc3_uvis_f475w_ibpl15_drc.fits"
+  },
+  {
+    "plate": "H-408",
+    "slug": "hb_w20_ngc265_clean",
+    "name": "NGC 265 (SMC Open Star Cluster)",
+    "category": "Star Clusters",
+    "instrument": "HST ACS/WFC",
+    "pid": "10126",
+    "constellation": "Tucana",
+    "distance": "~200,000 ly",
+    "wavelengths": "F435W / F555W / F814W",
+    "exposure": "1,560 s total",
+    "size": "1221×1221",
+    "img": "images/hubble/hb_w20_ngc265_clean.jpg?v=20261231hbw20",
+    "thumb": "thumbs/hubble/hb_w20_ngc265_clean.jpg?v=20261231hbw20",
+    "note": "3-filter HST ACS/WFC Level-3 DRC composite (F435W/F555W/F814W, 1,560 s total) resolving hundreds of sapphire, pearl, and warm amber stars across young Small Magellanic Cloud open cluster NGC 265. Isolated single-filter blue cosmic-ray streaks locally healed; clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 10126 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_10126_01_acs_wfc_f435w_j90601_drc.fits"
   }
 ]

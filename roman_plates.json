@@ -977,15 +977,15 @@
     "fov": "Skycell 054m53x60y58 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.41 hr (5,077s F062) · 5-band HDR master",
-    "note": "Showcase 5-band HDR trio pairing a sweeping edge-on blue disk spiral beside a lacy sapphire starburst ring galaxy packed with resolved H-II knots and a golden face-on spiral upper-right.",
+    "note": "Showcase 5-band HDR trio pairing a sweeping edge-on blue disk spiral beside a lacy sapphire starburst ring galaxy packed with resolved H-II knots and a golden face-on spiral upper-right. [Remastered 20261231early_a3128_w3: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x60y58_blue_disk_ring_spiral_trio.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x60y58_blue_disk_ring_spiral_trio.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x60y58_blue_disk_ring_spiral_trio.jpg?v=20261231early_a3128_w3",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x60y58_blue_disk_ring_spiral_trio.jpg?v=20261231early_a3128_w3"
   },
   {
     "plate": "R-94",
@@ -1376,15 +1376,15 @@
     "fov": "Skycell 054m53x62y40 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.74 hr (6,279s F062) · 5-band HDR master",
-    "note": "Crown-jewel 5-band crop revealing a sweeping sapphire-armed face-on grand-design spiral flanked by a crisp 12-point chromatic foreground star left and a delicate blue-and-gold galaxy pair lower-right.",
+    "note": "Crown-jewel 5-band crop revealing a sweeping sapphire-armed face-on grand-design spiral flanked by a crisp 12-point chromatic foreground star left and a delicate blue-and-gold galaxy pair lower-right. [Remastered 20261231early_a3128_w3: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x62y40_sapphire_grand_spiral.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y40_sapphire_grand_spiral.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x62y40_sapphire_grand_spiral.jpg?v=20261231early_a3128_w3",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y40_sapphire_grand_spiral.jpg?v=20261231early_a3128_w3"
   },
   {
     "plate": "R-115",

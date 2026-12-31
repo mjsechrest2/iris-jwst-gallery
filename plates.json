@@ -109,8 +109,8 @@
     "pid": "6554",
     "filters": "F356W / F405N+F444W / F470N+F444W",
     "edition": "MAST L3 · Obsidian Remaster",
-    "img": "images/plate_0006.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0006.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0006.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0006.jpg?v=20261231jwst_rem_b1_14f1p",
     "size": "2019×2048",
     "band": "LW",
     "pure_band": true,
@@ -449,8 +449,8 @@
     "pid": "1558",
     "filters": "F150W2;F162M / F212N / F300M / F335M",
     "edition": "MAST L3 · Obsidian Remaster",
-    "img": "images/plate_0023.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0023.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0023.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0023.jpg?v=20261231jwst_rem_b1_14f1p",
     "size": "1256x1257",
     "band": "Mixed",
     "pure_band": false,
@@ -3149,8 +3149,8 @@
     "pid": "6882",
     "filters": "F277W / F356W / F444W",
     "edition": "MAST L3 · Obsidian Remaster",
-    "img": "images/plate_0158.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0158.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0158.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0158.jpg?v=20261231jwst_rem_b1_14f1p",
     "size": "640×400",
     "band": "LW",
     "pure_band": true,
@@ -4291,8 +4291,8 @@
     "pid": "4793",
     "filters": "F277W / F360M / F444W;F405N",
     "edition": "MAST L3 · Obsidian Remaster",
-    "img": "images/plate_0215.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0215.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0215.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0215.jpg?v=20261231jwst_rem_b1_14f1p",
     "size": "664×660",
     "band": "LW",
     "pure_band": true,
@@ -10162,26 +10162,6 @@
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
-    "plate": 509,
-    "label": "Plate 509",
-    "name": "LMC N159 South Ridge (LW)",
-    "constellation": "Dorado",
-    "distance": "~160 kly",
-    "category": "Nebulae & Star Forming",
-    "pid": "5114",
-    "filters": "F300M / F360M / F460M",
-    "edition": "MAST L3 · Obsidian Remaster",
-    "img": "images/plate_0509.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0509.jpg?v=20261231jwst_renum_865",
-    "size": "1548×669",
-    "band": "LW",
-    "pure_band": true,
-    "instrument": "NIRCam (LW)",
-    "exposure": "429s",
-    "is_coord_only": false,
-    "credit": "NASA/ESA/CSA/STScI"
-  },
-  {
     "plate": 510,
     "label": "Plate 510",
     "name": "SN 1987A Equatorial Ring (LW)",
@@ -10277,8 +10257,8 @@
     "instrument": "MIRI",
     "exposure": "500s",
     "is_coord_only": false,
-    "img": "images/plate_0514.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0514.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0514.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0514.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -10297,8 +10277,8 @@
     "instrument": "MIRI",
     "exposure": "1332s",
     "is_coord_only": false,
-    "img": "images/plate_0515.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0515.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0515.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0515.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -10517,8 +10497,8 @@
     "instrument": "MIRI",
     "exposure": "56s",
     "is_coord_only": false,
-    "img": "images/plate_0526.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0526.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0526.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0526.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -11077,8 +11057,8 @@
     "instrument": "MIRI",
     "exposure": "1287s",
     "is_coord_only": false,
-    "img": "images/plate_0554.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0554.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0554.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0554.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -11637,8 +11617,8 @@
     "instrument": "MIRI",
     "exposure": "333s",
     "is_coord_only": false,
-    "img": "images/plate_0582.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0582.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0582.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0582.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -11737,8 +11717,8 @@
     "instrument": "MIRI",
     "exposure": "444s",
     "is_coord_only": false,
-    "img": "images/plate_0587.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0587.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0587.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0587.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -11837,8 +11817,8 @@
     "instrument": "MIRI",
     "exposure": "666s",
     "is_coord_only": true,
-    "img": "images/plate_0592.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0592.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0592.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0592.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -11937,8 +11917,8 @@
     "instrument": "MIRI",
     "exposure": "1698s",
     "is_coord_only": false,
-    "img": "images/plate_0597.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0597.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0597.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0597.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -11957,8 +11937,8 @@
     "instrument": "MIRI",
     "exposure": "566s",
     "is_coord_only": false,
-    "img": "images/plate_0598.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0598.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0598.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0598.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
@@ -12077,8 +12057,8 @@
     "instrument": "MIRI",
     "exposure": "4484s",
     "is_coord_only": false,
-    "img": "images/plate_0604.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0604.jpg?v=20261231jwst_renum_865",
+    "img": "images/plate_0604.jpg?v=20261231jwst_rem_b1_14f1p",
+    "thumb": "thumbs/plate_0604.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {

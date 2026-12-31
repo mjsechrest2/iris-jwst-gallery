@@ -346,16 +346,24 @@ def render_museum_rgb(R_in, G_in, B_in, out_jpg, out_thumb=None, q=120.0, vmax_p
     gg = G0 * tg
     bb = B0 * (tb / max(med_b_g, 0.1))
 
-    # Final safety guard: remove any isolated single-channel BCG-halo dropout/hot pixel (magenta/red/cyan speck)
+    # Final safety guard: remove any isolated single-channel dropout/hot pixel OR saturated-core cyan/magenta hole
     for arr_c in (rr, gg, bb):
         mf = median_filter(arr_c, size=5)
         _, cmad = sigma_clip_sky(arr_c)
-        # Check relative deficit inside bright halos (>5 sigma above sky) too
         rel_drop = (mf > 5.0 * max(cmad, 1e-4)) & (arr_c < 0.45 * mf)
         abs_hot = (arr_c - mf) > 15.0 * max(cmad, 1e-4)
         spec = rel_drop | abs_hot
         if spec.any():
             arr_c[spec] = mf[spec]
+    # Saturated ULIRG/AGN core guard: if any channel is in the extreme top 0.1% and a sibling drops < 0.35x max,
+    # promote the dropped channel to the bright core peak (prevents cyan/magenta DQ_SATURATED holes).
+    cmax = np.maximum(np.maximum(rr, gg), bb)
+    core_hi = np.percentile(cmax, 99.85)
+    core_mask = cmax >= max(core_hi * 0.55, 1e-3)
+    for arr_c in (rr, gg, bb):
+        hole = core_mask & (arr_c < 0.35 * cmax)
+        if hole.any():
+            arr_c[hole] = cmax[hole]
 
     lum_lin = 0.299 * rr + 0.587 * gg + 0.114 * bb
     l_med, l_mad = sigma_clip_sky(lum_lin)

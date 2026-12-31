@@ -1,11 +1,11 @@
 {
   "schema_version": "2.3",
   "audit_date": "2026-12-31",
-  "total_plates": 888,
+  "total_plates": 865,
   "roman_total_plates": 2344,
-  "combined_observatory_plates": 5667,
+  "combined_observatory_plates": 5644,
   "collections": {
-    "JWST": 888,
+    "JWST": 865,
     "ROMAN": 2344,
     "CHANDRA": 1676,
     "HUBBLE": 351,

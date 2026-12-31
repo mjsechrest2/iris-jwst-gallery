@@ -17149,21 +17149,21 @@
   {
     "plate": 1080,
     "label": "Plate 1080",
-    "name": "MACS J2214.9-1359 — 8-Band Golden BCG & Crimson Lensing Arc (PID 6882)",
-    "constellation": "Aquarius",
-    "distance": "~5.1 Gly (z=0.503)",
+    "name": "Abell 209 — 8-Band Golden BCG & Tangential Arc (PID 6882)",
+    "constellation": "Cetus",
+    "distance": "~2.6 Gly (z=0.206)",
     "category": "Clusters & Lenses",
     "pid": "6882",
     "filters": "F090W / F115W / F150W / F200W / F277W / F356W / F410M / F444W",
-    "edition": "MAST L3 · 8-Band VENUS Obsidian HDR",
+    "edition": "MAST L3 · 8-Band VENUS Anti-Stripe HDR",
+    "img": "images/plate_1080.jpg",
+    "thumb": "thumbs/plate_1080.jpg",
     "size": "1200×1200",
     "band": "SW+LW",
     "pure_band": false,
     "instrument": "NIRCam (SW+LW)",
     "exposure": "12,455 s across 8 bands (F090W–F444W, PID 6882)",
     "is_coord_only": false,
-    "credit": "NASA/ESA/CSA/STScI · PID 6882 (Archival) · OURANOS IRIS",
-    "img": "images/plate_1080.jpg",
-    "thumb": "thumbs/plate_1080.jpg"
+    "credit": "NASA/ESA/CSA/STScI · PID 6882 (Archival) · OURANOS IRIS"
   }
 ]

@@ -1,0 +1,6062 @@
+{
+  "date": "2026-12-31",
+  "asset_v": "20261231jwst_renum_865",
+  "count": 865,
+  "mapping": [
+    {
+      "new": 1,
+      "old": 1,
+      "name": "W3-3A Protostellar Outflows",
+      "old_img": "images/plate_001.jpg",
+      "new_img": "images/plate_0001.jpg"
+    },
+    {
+      "new": 2,
+      "old": 2,
+      "name": "W3-2 Star-Forming Field",
+      "old_img": "images/plate_002.jpg",
+      "new_img": "images/plate_0002.jpg"
+    },
+    {
+      "new": 3,
+      "old": 3,
+      "name": "G054.093+01.748 Dust Ridge",
+      "old_img": "images/plate_003.jpg",
+      "new_img": "images/plate_0003.jpg"
+    },
+    {
+      "new": 4,
+      "old": 4,
+      "name": "Abell S1063 Galaxy Cluster",
+      "old_img": "images/plate_004.jpg",
+      "new_img": "images/plate_0004.jpg"
+    },
+    {
+      "new": 5,
+      "old": 5,
+      "name": "BHR 71 Bipolar Jet",
+      "old_img": "images/plate_005.jpg",
+      "new_img": "images/plate_0005.jpg"
+    },
+    {
+      "new": 6,
+      "old": 6,
+      "name": "NGC 6072 Planetary Nebula",
+      "old_img": "images/plate_006.jpg",
+      "new_img": "images/plate_0006.jpg"
+    },
+    {
+      "new": 7,
+      "old": 7,
+      "name": "Cigar Galaxy (M82)",
+      "old_img": "images/plate_007.jpg",
+      "new_img": "images/plate_0007.jpg"
+    },
+    {
+      "new": 8,
+      "old": 8,
+      "name": "NGC 3256 Galaxy Merger",
+      "old_img": "images/plate_008.jpg",
+      "new_img": "images/plate_0008.jpg"
+    },
+    {
+      "new": 9,
+      "old": 9,
+      "name": "Serpens Main Protostellar Disks",
+      "old_img": "images/plate_009.jpg",
+      "new_img": "images/plate_0009.jpg"
+    },
+    {
+      "new": 10,
+      "old": 10,
+      "name": "Cassiopeia A",
+      "old_img": "images/plate_010.jpg",
+      "new_img": "images/plate_0010.jpg"
+    },
+    {
+      "new": 11,
+      "old": 11,
+      "name": "Wolf-Rayet 124 (WR 124)",
+      "old_img": "images/plate_011.jpg",
+      "new_img": "images/plate_0011.jpg"
+    },
+    {
+      "new": 12,
+      "old": 12,
+      "name": "Abell 370 Cluster Lens",
+      "old_img": "images/plate_012.jpg",
+      "new_img": "images/plate_0012.jpg"
+    },
+    {
+      "new": 13,
+      "old": 14,
+      "name": "Cartwheel Galaxy",
+      "old_img": "images/plate_014.jpg",
+      "new_img": "images/plate_0013.jpg"
+    },
+    {
+      "new": 14,
+      "old": 15,
+      "name": "Messier 92",
+      "old_img": "images/plate_015.jpg",
+      "new_img": "images/plate_0014.jpg"
+    },
+    {
+      "new": 15,
+      "old": 16,
+      "name": "NGC 628 (Phantom Galaxy)",
+      "old_img": "images/plate_016.jpg",
+      "new_img": "images/plate_0015.jpg"
+    },
+    {
+      "new": 16,
+      "old": 17,
+      "name": "Tarantula Nebula (NGC 2070)",
+      "old_img": "images/plate_017.jpg",
+      "new_img": "images/plate_0016.jpg"
+    },
+    {
+      "new": 17,
+      "old": 18,
+      "name": "El Gordo Galaxy Cluster",
+      "old_img": "images/plate_018.jpg",
+      "new_img": "images/plate_0017.jpg"
+    },
+    {
+      "new": 18,
+      "old": 19,
+      "name": "HH 211 Protostellar Jet",
+      "old_img": "images/plate_019.jpg",
+      "new_img": "images/plate_0018.jpg"
+    },
+    {
+      "new": 19,
+      "old": 20,
+      "name": "Pillars of Creation (M16)",
+      "old_img": "images/plate_020.jpg",
+      "new_img": "images/plate_0019.jpg"
+    },
+    {
+      "new": 20,
+      "old": 21,
+      "name": "Cosmic Cliffs (NGC 3324 · MIRI 4-Band)",
+      "old_img": "images/plate_021.jpg",
+      "new_img": "images/plate_0020.jpg"
+    },
+    {
+      "new": 21,
+      "old": 22,
+      "name": "Southern Ring Nebula (NGC 3132 · MIRI 4-Band)",
+      "old_img": "images/plate_022.jpg",
+      "new_img": "images/plate_0021.jpg"
+    },
+    {
+      "new": 22,
+      "old": 23,
+      "name": "Stephan's Quintet (NGC 7318A/B & NGC 7319 · MIRI)",
+      "old_img": "images/plate_023.jpg",
+      "new_img": "images/plate_0022.jpg"
+    },
+    {
+      "new": 23,
+      "old": 24,
+      "name": "Ring Nebula (M57)",
+      "old_img": "images/plate_024.jpg",
+      "new_img": "images/plate_0023.jpg"
+    },
+    {
+      "new": 24,
+      "old": 25,
+      "name": "Crab Nebula (M1)",
+      "old_img": "images/plate_025.jpg",
+      "new_img": "images/plate_0024.jpg"
+    },
+    {
+      "new": 25,
+      "old": 26,
+      "name": "Webb's First Deep Field (SMACS 0723 Core · LW)",
+      "old_img": "images/plate_026.jpg",
+      "new_img": "images/plate_0025.jpg"
+    },
+    {
+      "new": 26,
+      "old": 27,
+      "name": "Barnard 335 Bok Globule",
+      "old_img": "images/plate_027.jpg",
+      "new_img": "images/plate_0026.jpg"
+    },
+    {
+      "new": 27,
+      "old": 28,
+      "name": "Flame Nebula (NGC 2024)",
+      "old_img": "images/plate_028.jpg",
+      "new_img": "images/plate_0027.jpg"
+    },
+    {
+      "new": 28,
+      "old": 29,
+      "name": "NGC 346 Star Cluster",
+      "old_img": "images/plate_029.jpg",
+      "new_img": "images/plate_0028.jpg"
+    },
+    {
+      "new": 29,
+      "old": 30,
+      "name": "Wolf-Lundmark-Melotte (WLM)",
+      "old_img": "images/plate_030.jpg",
+      "new_img": "images/plate_0029.jpg"
+    },
+    {
+      "new": 30,
+      "old": 31,
+      "name": "Omega Centauri (NGC 5139)",
+      "old_img": "images/plate_031.jpg",
+      "new_img": "images/plate_0030.jpg"
+    },
+    {
+      "new": 31,
+      "old": 32,
+      "name": "Rho Ophiuchi South",
+      "old_img": "images/plate_032.jpg",
+      "new_img": "images/plate_0031.jpg"
+    },
+    {
+      "new": 32,
+      "old": 33,
+      "name": "NGC 1851 Globular Cluster",
+      "old_img": "images/plate_033.jpg",
+      "new_img": "images/plate_0032.jpg"
+    },
+    {
+      "new": 33,
+      "old": 34,
+      "name": "Bode's Galaxy (M81)",
+      "old_img": "images/plate_034.jpg",
+      "new_img": "images/plate_0033.jpg"
+    },
+    {
+      "new": 34,
+      "old": 36,
+      "name": "VV 191 Galaxy Pair",
+      "old_img": "images/plate_036.jpg",
+      "new_img": "images/plate_0034.jpg"
+    },
+    {
+      "new": 35,
+      "old": 37,
+      "name": "NGC 1087 Spiral",
+      "old_img": "images/plate_037.jpg",
+      "new_img": "images/plate_0035.jpg"
+    },
+    {
+      "new": 36,
+      "old": 38,
+      "name": "NGC 2403 Spiral",
+      "old_img": "images/plate_038.jpg",
+      "new_img": "images/plate_0036.jpg"
+    },
+    {
+      "new": 37,
+      "old": 39,
+      "name": "NGC 4214 Irregular Galaxy",
+      "old_img": "images/plate_039.jpg",
+      "new_img": "images/plate_0037.jpg"
+    },
+    {
+      "new": 38,
+      "old": 40,
+      "name": "Messier 99 (NGC 4254)",
+      "old_img": "images/plate_040.jpg",
+      "new_img": "images/plate_0038.jpg"
+    },
+    {
+      "new": 39,
+      "old": 41,
+      "name": "Messier 100 (NGC 4321)",
+      "old_img": "images/plate_041.jpg",
+      "new_img": "images/plate_0039.jpg"
+    },
+    {
+      "new": 40,
+      "old": 42,
+      "name": "NGC 5068 Spiral",
+      "old_img": "images/plate_042.jpg",
+      "new_img": "images/plate_0040.jpg"
+    },
+    {
+      "new": 41,
+      "old": 43,
+      "name": "NGC 5253 Dwarf Starburst",
+      "old_img": "images/plate_043.jpg",
+      "new_img": "images/plate_0041.jpg"
+    },
+    {
+      "new": 42,
+      "old": 44,
+      "name": "Orion Bar (M42)",
+      "old_img": "images/plate_044.jpg",
+      "new_img": "images/plate_0042.jpg"
+    },
+    {
+      "new": 43,
+      "old": 45,
+      "name": "Cocoon Galaxy Pair (NGC 4485/4490)",
+      "old_img": "images/plate_045.jpg",
+      "new_img": "images/plate_0043.jpg"
+    },
+    {
+      "new": 44,
+      "old": 46,
+      "name": "Whirlpool Galaxy (M51 / NGC 5194)",
+      "old_img": "images/plate_046.jpg",
+      "new_img": "images/plate_0044.jpg"
+    },
+    {
+      "new": 45,
+      "old": 47,
+      "name": "Messier 61 (NGC 4303)",
+      "old_img": "images/plate_047.jpg",
+      "new_img": "images/plate_0045.jpg"
+    },
+    {
+      "new": 46,
+      "old": 48,
+      "name": "NGC 3621 Grand Spiral",
+      "old_img": "images/plate_048.jpg",
+      "new_img": "images/plate_0046.jpg"
+    },
+    {
+      "new": 47,
+      "old": 49,
+      "name": "NGC 3059 Barred Spiral",
+      "old_img": "images/plate_049.jpg",
+      "new_img": "images/plate_0047.jpg"
+    },
+    {
+      "new": 48,
+      "old": 50,
+      "name": "NGC 1511 Irregular Spiral",
+      "old_img": "images/plate_050.jpg",
+      "new_img": "images/plate_0048.jpg"
+    },
+    {
+      "new": 49,
+      "old": 51,
+      "name": "NGC 1559 Barred Spiral",
+      "old_img": "images/plate_051.jpg",
+      "new_img": "images/plate_0049.jpg"
+    },
+    {
+      "new": 50,
+      "old": 52,
+      "name": "ACO 2744",
+      "old_img": "images/plate_052.jpg",
+      "new_img": "images/plate_0050.jpg"
+    },
+    {
+      "new": 51,
+      "old": 53,
+      "name": "CLG J1212+2733",
+      "old_img": "images/plate_053.jpg",
+      "new_img": "images/plate_0051.jpg"
+    },
+    {
+      "new": 52,
+      "old": 54,
+      "name": "A1689 ZD1",
+      "old_img": "images/plate_054.jpg",
+      "new_img": "images/plate_0052.jpg"
+    },
+    {
+      "new": 53,
+      "old": 55,
+      "name": "RXC J2248 ID3",
+      "old_img": "images/plate_055.jpg",
+      "new_img": "images/plate_0053.jpg"
+    },
+    {
+      "new": 54,
+      "old": 56,
+      "name": "NGC 4298 Spiral",
+      "old_img": "images/plate_056.jpg",
+      "new_img": "images/plate_0054.jpg"
+    },
+    {
+      "new": 55,
+      "old": 57,
+      "name": "NGC 2997 Grand Spiral",
+      "old_img": "images/plate_057.jpg",
+      "new_img": "images/plate_0055.jpg"
+    },
+    {
+      "new": 56,
+      "old": 58,
+      "name": "NGC 1792 Spiral",
+      "old_img": "images/plate_058.jpg",
+      "new_img": "images/plate_0056.jpg"
+    },
+    {
+      "new": 57,
+      "old": 59,
+      "name": "NGC 1097 Barred Spiral",
+      "old_img": "images/plate_059.jpg",
+      "new_img": "images/plate_0057.jpg"
+    },
+    {
+      "new": 58,
+      "old": 60,
+      "name": "Lost Galaxy (NGC 4535)",
+      "old_img": "images/plate_060.jpg",
+      "new_img": "images/plate_0058.jpg"
+    },
+    {
+      "new": 59,
+      "old": 61,
+      "name": "NGC 7496 Barred Spiral",
+      "old_img": "images/plate_061.jpg",
+      "new_img": "images/plate_0059.jpg"
+    },
+    {
+      "new": 60,
+      "old": 62,
+      "name": "NGC 3626",
+      "old_img": "images/plate_062.jpg",
+      "new_img": "images/plate_0060.jpg"
+    },
+    {
+      "new": 61,
+      "old": 63,
+      "name": "NGC 3344",
+      "old_img": "images/plate_063.jpg",
+      "new_img": "images/plate_0061.jpg"
+    },
+    {
+      "new": 62,
+      "old": 64,
+      "name": "IR 13120",
+      "old_img": "images/plate_064.jpg",
+      "new_img": "images/plate_0062.jpg"
+    },
+    {
+      "new": 63,
+      "old": 65,
+      "name": "Messier 66 (NGC 3627)",
+      "old_img": "images/plate_065.jpg",
+      "new_img": "images/plate_0063.jpg"
+    },
+    {
+      "new": 64,
+      "old": 66,
+      "name": "Messier 95 (NGC 3351)",
+      "old_img": "images/plate_066.jpg",
+      "new_img": "images/plate_0064.jpg"
+    },
+    {
+      "new": 65,
+      "old": 67,
+      "name": "Messier 91 (NGC 4548)",
+      "old_img": "images/plate_067.jpg",
+      "new_img": "images/plate_0065.jpg"
+    },
+    {
+      "new": 66,
+      "old": 68,
+      "name": "NGC 1512 Ringed Spiral",
+      "old_img": "images/plate_068.jpg",
+      "new_img": "images/plate_0066.jpg"
+    },
+    {
+      "new": 67,
+      "old": 69,
+      "name": "NGC 1433 Double-Ring Spiral",
+      "old_img": "images/plate_069.jpg",
+      "new_img": "images/plate_0067.jpg"
+    },
+    {
+      "new": 68,
+      "old": 70,
+      "name": "NGC 1672 Barred Spiral",
+      "old_img": "images/plate_070.jpg",
+      "new_img": "images/plate_0068.jpg"
+    },
+    {
+      "new": 69,
+      "old": 71,
+      "name": "NGC 2903 Barred Spiral",
+      "old_img": "images/plate_071.jpg",
+      "new_img": "images/plate_0069.jpg"
+    },
+    {
+      "new": 70,
+      "old": 72,
+      "name": "NGC 5248 Grand Spiral",
+      "old_img": "images/plate_072.jpg",
+      "new_img": "images/plate_0070.jpg"
+    },
+    {
+      "new": 71,
+      "old": 73,
+      "name": "NGC 1808 Starburst Spiral",
+      "old_img": "images/plate_073.jpg",
+      "new_img": "images/plate_0071.jpg"
+    },
+    {
+      "new": 72,
+      "old": 74,
+      "name": "NGC 6300 Ringed Seyfert Spiral",
+      "old_img": "images/plate_074.jpg",
+      "new_img": "images/plate_0072.jpg"
+    },
+    {
+      "new": 73,
+      "old": 75,
+      "name": "Arp 220 (IC 4553)",
+      "old_img": "images/plate_075.jpg",
+      "new_img": "images/plate_0073.jpg"
+    },
+    {
+      "new": 74,
+      "old": 76,
+      "name": "Sunrise Arc Cluster (WHL0137-08)",
+      "old_img": "images/plate_076.jpg",
+      "new_img": "images/plate_0074.jpg"
+    },
+    {
+      "new": 75,
+      "old": 77,
+      "name": "Cosmic Gems Arc (SPT-CL J0615-5746)",
+      "old_img": "images/plate_077.jpg",
+      "new_img": "images/plate_0075.jpg"
+    },
+    {
+      "new": 76,
+      "old": 78,
+      "name": "PLCK G191.24+62.04 Lens",
+      "old_img": "images/plate_078.jpg",
+      "new_img": "images/plate_0076.jpg"
+    },
+    {
+      "new": 77,
+      "old": 79,
+      "name": "JADES GOODS-S Deep Field",
+      "old_img": "images/plate_079.jpg",
+      "new_img": "images/plate_0077.jpg"
+    },
+    {
+      "new": 78,
+      "old": 80,
+      "name": "JADES Origins Field (PID 3215)",
+      "old_img": "images/plate_080.jpg",
+      "new_img": "images/plate_0078.jpg"
+    },
+    {
+      "new": 79,
+      "old": 81,
+      "name": "PEARLS WFC3 ERS Deep Field",
+      "old_img": "images/plate_081.jpg",
+      "new_img": "images/plate_0079.jpg"
+    },
+    {
+      "new": 80,
+      "old": 82,
+      "name": "MACS J0416.1-2403 Cluster Lens",
+      "old_img": "images/plate_082.jpg",
+      "new_img": "images/plate_0080.jpg"
+    },
+    {
+      "new": 81,
+      "old": 83,
+      "name": "MACS J1149+2223 Cluster Lens",
+      "old_img": "images/plate_083.jpg",
+      "new_img": "images/plate_0081.jpg"
+    },
+    {
+      "new": 82,
+      "old": 84,
+      "name": "MACS J0417.5-1154 Merging Cluster",
+      "old_img": "images/plate_084.jpg",
+      "new_img": "images/plate_0082.jpg"
+    },
+    {
+      "new": 83,
+      "old": 85,
+      "name": "Early Galaxy Assembly Field",
+      "old_img": "images/plate_085.jpg",
+      "new_img": "images/plate_0083.jpg"
+    },
+    {
+      "new": 84,
+      "old": 86,
+      "name": "Horsehead Nebula PDR (Barnard 33)",
+      "old_img": "images/plate_086.jpg",
+      "new_img": "images/plate_0084.jpg"
+    },
+    {
+      "new": 85,
+      "old": 87,
+      "name": "N159 Giant H II Region",
+      "old_img": "images/plate_087.jpg",
+      "new_img": "images/plate_0085.jpg"
+    },
+    {
+      "new": 86,
+      "old": 88,
+      "name": "Rosette Nebula Core (NGC 2244)",
+      "old_img": "images/plate_088.jpg",
+      "new_img": "images/plate_0086.jpg"
+    },
+    {
+      "new": 87,
+      "old": 89,
+      "name": "Orion Trapezium Cluster",
+      "old_img": "images/plate_089.jpg",
+      "new_img": "images/plate_0087.jpg"
+    },
+    {
+      "new": 88,
+      "old": 90,
+      "name": "Westerlund 2 Star-Forming Core",
+      "old_img": "images/plate_090.jpg",
+      "new_img": "images/plate_0088.jpg"
+    },
+    {
+      "new": 89,
+      "old": 91,
+      "name": "The Brick (G0.253+0.015)",
+      "old_img": "images/plate_091.jpg",
+      "new_img": "images/plate_0089.jpg"
+    },
+    {
+      "new": 90,
+      "old": 92,
+      "name": "MSA FINAL CAT MSATA",
+      "old_img": "images/plate_092.jpg",
+      "new_img": "images/plate_0090.jpg"
+    },
+    {
+      "new": 91,
+      "old": 93,
+      "name": "CLG 0451 03",
+      "old_img": "images/plate_093.jpg",
+      "new_img": "images/plate_0091.jpg"
+    },
+    {
+      "new": 92,
+      "old": 94,
+      "name": "SGRB2 NIRCAM",
+      "old_img": "images/plate_094.jpg",
+      "new_img": "images/plate_0092.jpg"
+    },
+    {
+      "new": 93,
+      "old": 95,
+      "name": "NGC1614",
+      "old_img": "images/plate_095.jpg",
+      "new_img": "images/plate_0093.jpg"
+    },
+    {
+      "new": 94,
+      "old": 96,
+      "name": "Fomalhaut (α PsA · SW)",
+      "old_img": "images/plate_096.jpg",
+      "new_img": "images/plate_0094.jpg"
+    },
+    {
+      "new": 95,
+      "old": 97,
+      "name": "MACSJ0553 3342",
+      "old_img": "images/plate_097.jpg",
+      "new_img": "images/plate_0095.jpg"
+    },
+    {
+      "new": 96,
+      "old": 98,
+      "name": "SPT0311 58 NIRCAM",
+      "old_img": "images/plate_098.jpg",
+      "new_img": "images/plate_0096.jpg"
+    },
+    {
+      "new": 97,
+      "old": 99,
+      "name": "Colliding galaxy CTR",
+      "old_img": "images/plate_099.jpg",
+      "new_img": "images/plate_0097.jpg"
+    },
+    {
+      "new": 98,
+      "old": 100,
+      "name": "RXJ2129",
+      "old_img": "images/plate_100.jpg",
+      "new_img": "images/plate_0098.jpg"
+    },
+    {
+      "new": 99,
+      "old": 101,
+      "name": "PLCK G165.7+67.0",
+      "old_img": "images/plate_101.jpg",
+      "new_img": "images/plate_0099.jpg"
+    },
+    {
+      "new": 100,
+      "old": 102,
+      "name": "GAMA 100033",
+      "old_img": "images/plate_102.jpg",
+      "new_img": "images/plate_0100.jpg"
+    },
+    {
+      "new": 101,
+      "old": 103,
+      "name": "SGR C",
+      "old_img": "images/plate_103.jpg",
+      "new_img": "images/plate_0101.jpg"
+    },
+    {
+      "new": 102,
+      "old": 104,
+      "name": "NGC 5643",
+      "old_img": "images/plate_104.jpg",
+      "new_img": "images/plate_0102.jpg"
+    },
+    {
+      "new": 103,
+      "old": 105,
+      "name": "Double Shell PN",
+      "old_img": "images/plate_105.jpg",
+      "new_img": "images/plate_0103.jpg"
+    },
+    {
+      "new": 104,
+      "old": 106,
+      "name": "Westerlund 2 Control Field (LW)",
+      "old_img": "images/plate_106.jpg",
+      "new_img": "images/plate_0104.jpg"
+    },
+    {
+      "new": 105,
+      "old": 107,
+      "name": "PJ0846",
+      "old_img": "images/plate_107.jpg",
+      "new_img": "images/plate_0105.jpg"
+    },
+    {
+      "new": 106,
+      "old": 108,
+      "name": "twinkle pointing2 e2",
+      "old_img": "images/plate_108.jpg",
+      "new_img": "images/plate_0106.jpg"
+    },
+    {
+      "new": 107,
+      "old": 109,
+      "name": "Protostellar System",
+      "old_img": "images/plate_109.jpg",
+      "new_img": "images/plate_0107.jpg"
+    },
+    {
+      "new": 108,
+      "old": 110,
+      "name": "MACSJ0025 1222",
+      "old_img": "images/plate_110.jpg",
+      "new_img": "images/plate_0108.jpg"
+    },
+    {
+      "new": 109,
+      "old": 111,
+      "name": "MACSJ0159 0849",
+      "old_img": "images/plate_111.jpg",
+      "new_img": "images/plate_0109.jpg"
+    },
+    {
+      "new": 110,
+      "old": 112,
+      "name": "MACSJ0257 2209",
+      "old_img": "images/plate_112.jpg",
+      "new_img": "images/plate_0110.jpg"
+    },
+    {
+      "new": 111,
+      "old": 113,
+      "name": "MACSJ0308+2645",
+      "old_img": "images/plate_113.jpg",
+      "new_img": "images/plate_0111.jpg"
+    },
+    {
+      "new": 112,
+      "old": 114,
+      "name": "MACSJ0429 0253",
+      "old_img": "images/plate_114.jpg",
+      "new_img": "images/plate_0112.jpg"
+    },
+    {
+      "new": 113,
+      "old": 115,
+      "name": "MACSJ0451+0006",
+      "old_img": "images/plate_115.jpg",
+      "new_img": "images/plate_0113.jpg"
+    },
+    {
+      "new": 114,
+      "old": 116,
+      "name": "MACSJ1206 0847",
+      "old_img": "images/plate_116.jpg",
+      "new_img": "images/plate_0114.jpg"
+    },
+    {
+      "new": 115,
+      "old": 117,
+      "name": "RXCJ0018+1626",
+      "old_img": "images/plate_117.jpg",
+      "new_img": "images/plate_0115.jpg"
+    },
+    {
+      "new": 116,
+      "old": 118,
+      "name": "RXCJ0232 4420",
+      "old_img": "images/plate_118.jpg",
+      "new_img": "images/plate_0116.jpg"
+    },
+    {
+      "new": 117,
+      "old": 119,
+      "name": "RXCJ0911+1746",
+      "old_img": "images/plate_119.jpg",
+      "new_img": "images/plate_0117.jpg"
+    },
+    {
+      "new": 118,
+      "old": 120,
+      "name": "RXCJ0949+1707",
+      "old_img": "images/plate_120.jpg",
+      "new_img": "images/plate_0118.jpg"
+    },
+    {
+      "new": 119,
+      "old": 121,
+      "name": "RXCJ2211 0350",
+      "old_img": "images/plate_121.jpg",
+      "new_img": "images/plate_0119.jpg"
+    },
+    {
+      "new": 120,
+      "old": 122,
+      "name": "SMACSJ2131 4019",
+      "old_img": "images/plate_122.jpg",
+      "new_img": "images/plate_0120.jpg"
+    },
+    {
+      "new": 121,
+      "old": 123,
+      "name": "SGAS1110 IFU POS1",
+      "old_img": "images/plate_123.jpg",
+      "new_img": "images/plate_0121.jpg"
+    },
+    {
+      "new": 122,
+      "old": 124,
+      "name": "AT2026abck",
+      "old_img": "images/plate_124.jpg",
+      "new_img": "images/plate_0122.jpg"
+    },
+    {
+      "new": 123,
+      "old": 125,
+      "name": "Star Forming Pillar",
+      "old_img": "images/plate_125.jpg",
+      "new_img": "images/plate_0123.jpg"
+    },
+    {
+      "new": 124,
+      "old": 126,
+      "name": "NGC 300",
+      "old_img": "images/plate_126.jpg",
+      "new_img": "images/plate_0124.jpg"
+    },
+    {
+      "new": 125,
+      "old": 127,
+      "name": "Requiem2",
+      "old_img": "images/plate_127.jpg",
+      "new_img": "images/plate_0125.jpg"
+    },
+    {
+      "new": 126,
+      "old": 128,
+      "name": "3215JOFDH",
+      "old_img": "images/plate_128.jpg",
+      "new_img": "images/plate_0126.jpg"
+    },
+    {
+      "new": 127,
+      "old": 129,
+      "name": "Galaxy pair CTR",
+      "old_img": "images/plate_129.jpg",
+      "new_img": "images/plate_0127.jpg"
+    },
+    {
+      "new": 128,
+      "old": 130,
+      "name": "Butterfly Nebula Core (NGC 6302 · MIRI)",
+      "old_img": "images/plate_130.jpg",
+      "new_img": "images/plate_0128.jpg"
+    },
+    {
+      "new": 129,
+      "old": 131,
+      "name": "POINTING1",
+      "old_img": "images/plate_131.jpg",
+      "new_img": "images/plate_0129.jpg"
+    },
+    {
+      "new": 130,
+      "old": 132,
+      "name": "POINTING4",
+      "old_img": "images/plate_132.jpg",
+      "new_img": "images/plate_0130.jpg"
+    },
+    {
+      "new": 131,
+      "old": 133,
+      "name": "WR 140 Outer Dust Shells (Legacy Crop · MIRI)",
+      "old_img": "images/plate_133.jpg",
+      "new_img": "images/plate_0131.jpg"
+    },
+    {
+      "new": 132,
+      "old": 134,
+      "name": "G286",
+      "old_img": "images/plate_134.jpg",
+      "new_img": "images/plate_0132.jpg"
+    },
+    {
+      "new": 133,
+      "old": 135,
+      "name": "NIRCAM CENTER",
+      "old_img": "images/plate_135.jpg",
+      "new_img": "images/plate_0133.jpg"
+    },
+    {
+      "new": 134,
+      "old": 136,
+      "name": "G054.093+01.748",
+      "old_img": "images/plate_136.jpg",
+      "new_img": "images/plate_0134.jpg"
+    },
+    {
+      "new": 135,
+      "old": 137,
+      "name": "G033.007+01.150",
+      "old_img": "images/plate_137.jpg",
+      "new_img": "images/plate_0135.jpg"
+    },
+    {
+      "new": 136,
+      "old": 138,
+      "name": "Crowded Field l=3° (Bulge · LW)",
+      "old_img": "images/plate_138.jpg",
+      "new_img": "images/plate_0136.jpg"
+    },
+    {
+      "new": 137,
+      "old": 139,
+      "name": "Crowded Field l=20° (Disk · LW)",
+      "old_img": "images/plate_139.jpg",
+      "new_img": "images/plate_0137.jpg"
+    },
+    {
+      "new": 138,
+      "old": 140,
+      "name": "NGC 253",
+      "old_img": "images/plate_140.jpg",
+      "new_img": "images/plate_0138.jpg"
+    },
+    {
+      "new": 139,
+      "old": 141,
+      "name": "G007.470+00.050",
+      "old_img": "images/plate_141.jpg",
+      "new_img": "images/plate_0139.jpg"
+    },
+    {
+      "new": 140,
+      "old": 142,
+      "name": "G028.320+01.243",
+      "old_img": "images/plate_142.jpg",
+      "new_img": "images/plate_0140.jpg"
+    },
+    {
+      "new": 141,
+      "old": 143,
+      "name": "G040.954+02.473",
+      "old_img": "images/plate_143.jpg",
+      "new_img": "images/plate_0141.jpg"
+    },
+    {
+      "new": 142,
+      "old": 144,
+      "name": "SN 2013EJ",
+      "old_img": "images/plate_144.jpg",
+      "new_img": "images/plate_0142.jpg"
+    },
+    {
+      "new": 143,
+      "old": 145,
+      "name": "G339.88 1.26",
+      "old_img": "images/plate_145.jpg",
+      "new_img": "images/plate_0143.jpg"
+    },
+    {
+      "new": 144,
+      "old": 146,
+      "name": "LHA 120 N 159S MIRI",
+      "old_img": "images/plate_146.jpg",
+      "new_img": "images/plate_0144.jpg"
+    },
+    {
+      "new": 145,
+      "old": 147,
+      "name": "POINTINGTHREE B",
+      "old_img": "images/plate_147.jpg",
+      "new_img": "images/plate_0145.jpg"
+    },
+    {
+      "new": 146,
+      "old": 148,
+      "name": "UDS cat P8 epoch3",
+      "old_img": "images/plate_148.jpg",
+      "new_img": "images/plate_0146.jpg"
+    },
+    {
+      "new": 147,
+      "old": 149,
+      "name": "ANTENNAE NIRCAM",
+      "old_img": "images/plate_149.jpg",
+      "new_img": "images/plate_0147.jpg"
+    },
+    {
+      "new": 148,
+      "old": 150,
+      "name": "SPT0615 57",
+      "old_img": "images/plate_150.jpg",
+      "new_img": "images/plate_0148.jpg"
+    },
+    {
+      "new": 149,
+      "old": 151,
+      "name": "SUNBURSTFULL",
+      "old_img": "images/plate_151.jpg",
+      "new_img": "images/plate_0149.jpg"
+    },
+    {
+      "new": 150,
+      "old": 152,
+      "name": "2011JY31",
+      "old_img": "images/plate_152.jpg",
+      "new_img": "images/plate_0150.jpg"
+    },
+    {
+      "new": 151,
+      "old": 153,
+      "name": "2011JX31",
+      "old_img": "images/plate_153.jpg",
+      "new_img": "images/plate_0151.jpg"
+    },
+    {
+      "new": 152,
+      "old": 154,
+      "name": "2012HE85",
+      "old_img": "images/plate_154.jpg",
+      "new_img": "images/plate_0152.jpg"
+    },
+    {
+      "new": 153,
+      "old": 155,
+      "name": "AS295",
+      "old_img": "images/plate_155.jpg",
+      "new_img": "images/plate_0153.jpg"
+    },
+    {
+      "new": 154,
+      "old": 156,
+      "name": "A2813",
+      "old_img": "images/plate_156.jpg",
+      "new_img": "images/plate_0154.jpg"
+    },
+    {
+      "new": 155,
+      "old": 157,
+      "name": "A3192",
+      "old_img": "images/plate_157.jpg",
+      "new_img": "images/plate_0155.jpg"
+    },
+    {
+      "new": 156,
+      "old": 158,
+      "name": "PLCKG171 40.7",
+      "old_img": "images/plate_158.jpg",
+      "new_img": "images/plate_0156.jpg"
+    },
+    {
+      "new": 157,
+      "old": 159,
+      "name": "A2537",
+      "old_img": "images/plate_159.jpg",
+      "new_img": "images/plate_0157.jpg"
+    },
+    {
+      "new": 158,
+      "old": 160,
+      "name": "PLCKG004 19.5",
+      "old_img": "images/plate_160.jpg",
+      "new_img": "images/plate_0158.jpg"
+    },
+    {
+      "new": 159,
+      "old": 161,
+      "name": "NGC 2403",
+      "old_img": "images/plate_161.jpg",
+      "new_img": "images/plate_0159.jpg"
+    },
+    {
+      "new": 160,
+      "old": 162,
+      "name": "M 81",
+      "old_img": "images/plate_162.jpg",
+      "new_img": "images/plate_0160.jpg"
+    },
+    {
+      "new": 161,
+      "old": 163,
+      "name": "COSMOS cat",
+      "old_img": "images/plate_163.jpg",
+      "new_img": "images/plate_0161.jpg"
+    },
+    {
+      "new": 162,
+      "old": 164,
+      "name": "SMACSJ2031 4036",
+      "old_img": "images/plate_164.jpg",
+      "new_img": "images/plate_0162.jpg"
+    },
+    {
+      "new": 163,
+      "old": 165,
+      "name": "ANDROMEDA INNER",
+      "old_img": "images/plate_165.jpg",
+      "new_img": "images/plate_0163.jpg"
+    },
+    {
+      "new": 164,
+      "old": 166,
+      "name": "TRIANGULUM OUTER",
+      "old_img": "images/plate_166.jpg",
+      "new_img": "images/plate_0164.jpg"
+    },
+    {
+      "new": 165,
+      "old": 167,
+      "name": "TRIANGULUM INNER",
+      "old_img": "images/plate_167.jpg",
+      "new_img": "images/plate_0165.jpg"
+    },
+    {
+      "new": 166,
+      "old": 168,
+      "name": "OMC3 NW",
+      "old_img": "images/plate_168.jpg",
+      "new_img": "images/plate_0166.jpg"
+    },
+    {
+      "new": 167,
+      "old": 169,
+      "name": "ANDROMEDA OUTER",
+      "old_img": "images/plate_169.jpg",
+      "new_img": "images/plate_0167.jpg"
+    },
+    {
+      "new": 168,
+      "old": 170,
+      "name": "IC348 MOSAIC",
+      "old_img": "images/plate_170.jpg",
+      "new_img": "images/plate_0168.jpg"
+    },
+    {
+      "new": 169,
+      "old": 171,
+      "name": "JWST NEP TDS FIELD",
+      "old_img": "images/plate_171.jpg",
+      "new_img": "images/plate_0169.jpg"
+    },
+    {
+      "new": 170,
+      "old": 172,
+      "name": "ULASJ1120+0641 host",
+      "old_img": "images/plate_172.jpg",
+      "new_img": "images/plate_0170.jpg"
+    },
+    {
+      "new": 171,
+      "old": 173,
+      "name": "QUASAR SDSS J2054 0005",
+      "old_img": "images/plate_173.jpg",
+      "new_img": "images/plate_0171.jpg"
+    },
+    {
+      "new": 172,
+      "old": 174,
+      "name": "QUASAR SDSS J0129 0035",
+      "old_img": "images/plate_174.jpg",
+      "new_img": "images/plate_0172.jpg"
+    },
+    {
+      "new": 173,
+      "old": 175,
+      "name": "NGC 5253",
+      "old_img": "images/plate_175.jpg",
+      "new_img": "images/plate_0173.jpg"
+    },
+    {
+      "new": 174,
+      "old": 176,
+      "name": "MIRI6",
+      "old_img": "images/plate_176.jpg",
+      "new_img": "images/plate_0174.jpg"
+    },
+    {
+      "new": 175,
+      "old": 177,
+      "name": "J0313 1806",
+      "old_img": "images/plate_177.jpg",
+      "new_img": "images/plate_0175.jpg"
+    },
+    {
+      "new": 176,
+      "old": 178,
+      "name": "AQUARIUS DIRR",
+      "old_img": "images/plate_178.jpg",
+      "new_img": "images/plate_0176.jpg"
+    },
+    {
+      "new": 177,
+      "old": 179,
+      "name": "OPH CORE",
+      "old_img": "images/plate_179.jpg",
+      "new_img": "images/plate_0177.jpg"
+    },
+    {
+      "new": 178,
+      "old": 180,
+      "name": "SN 2011FE FIELD",
+      "old_img": "images/plate_180.jpg",
+      "new_img": "images/plate_0178.jpg"
+    },
+    {
+      "new": 179,
+      "old": 181,
+      "name": "GRB241105A",
+      "old_img": "images/plate_181.jpg",
+      "new_img": "images/plate_0179.jpg"
+    },
+    {
+      "new": 180,
+      "old": 182,
+      "name": "GRB230307A",
+      "old_img": "images/plate_182.jpg",
+      "new_img": "images/plate_0180.jpg"
+    },
+    {
+      "new": 181,
+      "old": 184,
+      "name": "NGC 205",
+      "old_img": "images/plate_184.jpg",
+      "new_img": "images/plate_0181.jpg"
+    },
+    {
+      "new": 182,
+      "old": 185,
+      "name": "BDF 3299",
+      "old_img": "images/plate_185.jpg",
+      "new_img": "images/plate_0182.jpg"
+    },
+    {
+      "new": 183,
+      "old": 186,
+      "name": "MACSJ0035 2015",
+      "old_img": "images/plate_186.jpg",
+      "new_img": "images/plate_0183.jpg"
+    },
+    {
+      "new": 184,
+      "old": 187,
+      "name": "GRB250702B",
+      "old_img": "images/plate_187.jpg",
+      "new_img": "images/plate_0184.jpg"
+    },
+    {
+      "new": 185,
+      "old": 188,
+      "name": "HSCJ2236+0032",
+      "old_img": "images/plate_188.jpg",
+      "new_img": "images/plate_0185.jpg"
+    },
+    {
+      "new": 186,
+      "old": 189,
+      "name": "PEGASUS DIRR",
+      "old_img": "images/plate_189.jpg",
+      "new_img": "images/plate_0186.jpg"
+    },
+    {
+      "new": 187,
+      "old": 190,
+      "name": "MACSJ1931 2635",
+      "old_img": "images/plate_190.jpg",
+      "new_img": "images/plate_0187.jpg"
+    },
+    {
+      "new": 188,
+      "old": 191,
+      "name": "MACSJ1115+0129",
+      "old_img": "images/plate_191.jpg",
+      "new_img": "images/plate_0188.jpg"
+    },
+    {
+      "new": 189,
+      "old": 192,
+      "name": "MACSJ1311 0310",
+      "old_img": "images/plate_192.jpg",
+      "new_img": "images/plate_0189.jpg"
+    },
+    {
+      "new": 190,
+      "old": 193,
+      "name": "CETUS DSPH",
+      "old_img": "images/plate_193.jpg",
+      "new_img": "images/plate_0190.jpg"
+    },
+    {
+      "new": 191,
+      "old": 194,
+      "name": "NGC 147",
+      "old_img": "images/plate_194.jpg",
+      "new_img": "images/plate_0191.jpg"
+    },
+    {
+      "new": 192,
+      "old": 195,
+      "name": "NGC 4258",
+      "old_img": "images/plate_195.jpg",
+      "new_img": "images/plate_0192.jpg"
+    },
+    {
+      "new": 193,
+      "old": 196,
+      "name": "NGC 185",
+      "old_img": "images/plate_196.jpg",
+      "new_img": "images/plate_0193.jpg"
+    },
+    {
+      "new": 194,
+      "old": 197,
+      "name": "BLUEJAY MASTER NORTH",
+      "old_img": "images/plate_197.jpg",
+      "new_img": "images/plate_0194.jpg"
+    },
+    {
+      "new": 195,
+      "old": 198,
+      "name": "BulletCluster",
+      "old_img": "images/plate_198.jpg",
+      "new_img": "images/plate_0195.jpg"
+    },
+    {
+      "new": 196,
+      "old": 199,
+      "name": "MOA 2010 BLG 477",
+      "old_img": "images/plate_199.jpg",
+      "new_img": "images/plate_0196.jpg"
+    },
+    {
+      "new": 197,
+      "old": 200,
+      "name": "ESO 350 IG 038",
+      "old_img": "images/plate_200.jpg",
+      "new_img": "images/plate_0197.jpg"
+    },
+    {
+      "new": 198,
+      "old": 201,
+      "name": "NGC 4214",
+      "old_img": "images/plate_201.jpg",
+      "new_img": "images/plate_0198.jpg"
+    },
+    {
+      "new": 199,
+      "old": 202,
+      "name": "Sextans A Pos 1 (Legacy Crop · LW)",
+      "old_img": "images/plate_202.jpg",
+      "new_img": "images/plate_0199.jpg"
+    },
+    {
+      "new": 200,
+      "old": 204,
+      "name": "IC4687",
+      "old_img": "images/plate_204.jpg",
+      "new_img": "images/plate_0200.jpg"
+    },
+    {
+      "new": 201,
+      "old": 205,
+      "name": "OFF FIELD NIRCam",
+      "old_img": "images/plate_205.jpg",
+      "new_img": "images/plate_0201.jpg"
+    },
+    {
+      "new": 202,
+      "old": 206,
+      "name": "ECHOW1 NIRCAM",
+      "old_img": "images/plate_206.jpg",
+      "new_img": "images/plate_0202.jpg"
+    },
+    {
+      "new": 203,
+      "old": 207,
+      "name": "NGC 3521 (Legacy Crop · PID 9258)",
+      "old_img": "images/plate_207.jpg",
+      "new_img": "images/plate_0203.jpg"
+    },
+    {
+      "new": 204,
+      "old": 208,
+      "name": "NGC 6357",
+      "old_img": "images/plate_208.jpg",
+      "new_img": "images/plate_0204.jpg"
+    },
+    {
+      "new": 205,
+      "old": 209,
+      "name": "NGC 5195",
+      "old_img": "images/plate_209.jpg",
+      "new_img": "images/plate_0205.jpg"
+    },
+    {
+      "new": 206,
+      "old": 210,
+      "name": "NGC 602 (SMC)",
+      "old_img": "images/plate_210.jpg",
+      "new_img": "images/plate_0206.jpg"
+    },
+    {
+      "new": 207,
+      "old": 211,
+      "name": "NGC4449 NIRCAM",
+      "old_img": "images/plate_211.jpg",
+      "new_img": "images/plate_0207.jpg"
+    },
+    {
+      "new": 208,
+      "old": 212,
+      "name": "MACSJ0329 0211",
+      "old_img": "images/plate_212.jpg",
+      "new_img": "images/plate_0208.jpg"
+    },
+    {
+      "new": 209,
+      "old": 213,
+      "name": "CLJ0152 1357",
+      "old_img": "images/plate_213.jpg",
+      "new_img": "images/plate_0209.jpg"
+    },
+    {
+      "new": 210,
+      "old": 214,
+      "name": "HH288 offset",
+      "old_img": "images/plate_214.jpg",
+      "new_img": "images/plate_0210.jpg"
+    },
+    {
+      "new": 211,
+      "old": 215,
+      "name": "PN edge",
+      "old_img": "images/plate_215.jpg",
+      "new_img": "images/plate_0211.jpg"
+    },
+    {
+      "new": 212,
+      "old": 216,
+      "name": "IC 1613",
+      "old_img": "images/plate_216.jpg",
+      "new_img": "images/plate_0212.jpg"
+    },
+    {
+      "new": 213,
+      "old": 217,
+      "name": "COSMIC.EYE",
+      "old_img": "images/plate_217.jpg",
+      "new_img": "images/plate_0213.jpg"
+    },
+    {
+      "new": 214,
+      "old": 218,
+      "name": "SGAS1050",
+      "old_img": "images/plate_218.jpg",
+      "new_img": "images/plate_0214.jpg"
+    },
+    {
+      "new": 215,
+      "old": 219,
+      "name": "NGC 1637",
+      "old_img": "images/plate_219.jpg",
+      "new_img": "images/plate_0215.jpg"
+    },
+    {
+      "new": 216,
+      "old": 220,
+      "name": "NGC 1300",
+      "old_img": "images/plate_220.jpg",
+      "new_img": "images/plate_0216.jpg"
+    },
+    {
+      "new": 217,
+      "old": 221,
+      "name": "HH 24 North Bipolar Jet",
+      "old_img": "images/plate_221.jpg",
+      "new_img": "images/plate_0217.jpg"
+    },
+    {
+      "new": 218,
+      "old": 222,
+      "name": "M83 Spiral Arm Detail (Legacy Crop · LW)",
+      "old_img": "images/plate_222.jpg",
+      "new_img": "images/plate_0218.jpg"
+    },
+    {
+      "new": 219,
+      "old": 223,
+      "name": "NGC 1566 (MIRI)",
+      "old_img": "images/plate_223.jpg",
+      "new_img": "images/plate_0219.jpg"
+    },
+    {
+      "new": 220,
+      "old": 224,
+      "name": "II Zw 96",
+      "old_img": "images/plate_224.jpg",
+      "new_img": "images/plate_0220.jpg"
+    },
+    {
+      "new": 221,
+      "old": 225,
+      "name": "NGC 1068 (M77)",
+      "old_img": "images/plate_225.jpg",
+      "new_img": "images/plate_0221.jpg"
+    },
+    {
+      "new": 222,
+      "old": 226,
+      "name": "NGC 2566",
+      "old_img": "images/plate_226.jpg",
+      "new_img": "images/plate_0222.jpg"
+    },
+    {
+      "new": 223,
+      "old": 227,
+      "name": "NGC 3507",
+      "old_img": "images/plate_227.jpg",
+      "new_img": "images/plate_0223.jpg"
+    },
+    {
+      "new": 224,
+      "old": 228,
+      "name": "HH 212 Bipolar Jet & Bow Shock",
+      "old_img": "images/plate_228.jpg",
+      "new_img": "images/plate_0224.jpg"
+    },
+    {
+      "new": 225,
+      "old": 229,
+      "name": "NGC 3690 (Arp 299 Merger SW)",
+      "old_img": "images/plate_229.jpg",
+      "new_img": "images/plate_0225.jpg"
+    },
+    {
+      "new": 226,
+      "old": 230,
+      "name": "NGC 3690 (Arp 299 Starburst LW)",
+      "old_img": "images/plate_230.jpg",
+      "new_img": "images/plate_0226.jpg"
+    },
+    {
+      "new": 227,
+      "old": 231,
+      "name": "ESO-484-36",
+      "old_img": "images/plate_231.jpg",
+      "new_img": "images/plate_0227.jpg"
+    },
+    {
+      "new": 228,
+      "old": 232,
+      "name": "NGC 3521 · SN 2024aecx Host (LW)",
+      "old_img": "images/plate_232.jpg",
+      "new_img": "images/plate_0228.jpg"
+    },
+    {
+      "new": 229,
+      "old": 233,
+      "name": "SMC SW Bar 3",
+      "old_img": "images/plate_233.jpg",
+      "new_img": "images/plate_0229.jpg"
+    },
+    {
+      "new": 230,
+      "old": 234,
+      "name": "W51A Ionization Arcs",
+      "old_img": "images/plate_234.jpg",
+      "new_img": "images/plate_0230.jpg"
+    },
+    {
+      "new": 231,
+      "old": 235,
+      "name": "OMC2 SE Shock Curtains (LW)",
+      "old_img": "images/plate_235.jpg",
+      "new_img": "images/plate_0231.jpg"
+    },
+    {
+      "new": 232,
+      "old": 236,
+      "name": "NGC 2440",
+      "old_img": "images/plate_236.jpg",
+      "new_img": "images/plate_0232.jpg"
+    },
+    {
+      "new": 233,
+      "old": 237,
+      "name": "Pa 30 (SN 1181)",
+      "old_img": "images/plate_237.jpg",
+      "new_img": "images/plate_0233.jpg"
+    },
+    {
+      "new": 234,
+      "old": 238,
+      "name": "WR 137",
+      "old_img": "images/plate_238.jpg",
+      "new_img": "images/plate_0234.jpg"
+    },
+    {
+      "new": 235,
+      "old": 239,
+      "name": "WR 125",
+      "old_img": "images/plate_239.jpg",
+      "new_img": "images/plate_0235.jpg"
+    },
+    {
+      "new": 236,
+      "old": 240,
+      "name": "G34.41+0.24 (MIRI)",
+      "old_img": "images/plate_240.jpg",
+      "new_img": "images/plate_0236.jpg"
+    },
+    {
+      "new": 237,
+      "old": 241,
+      "name": "G24.33+0.14 (MIRI)",
+      "old_img": "images/plate_241.jpg",
+      "new_img": "images/plate_0237.jpg"
+    },
+    {
+      "new": 238,
+      "old": 242,
+      "name": "NGC 2174 (HD 42088)",
+      "old_img": "images/plate_242.jpg",
+      "new_img": "images/plate_0238.jpg"
+    },
+    {
+      "new": 239,
+      "old": 243,
+      "name": "SN 2008S (NGC 6946)",
+      "old_img": "images/plate_243.jpg",
+      "new_img": "images/plate_0239.jpg"
+    },
+    {
+      "new": 240,
+      "old": 244,
+      "name": "NGC 7023 (Knot 5)",
+      "old_img": "images/plate_244.jpg",
+      "new_img": "images/plate_0240.jpg"
+    },
+    {
+      "new": 241,
+      "old": 245,
+      "name": "NGC 1569 (Dwarf Starburst)",
+      "old_img": "images/plate_245.jpg",
+      "new_img": "images/plate_0241.jpg"
+    },
+    {
+      "new": 242,
+      "old": 247,
+      "name": "NGC 4631 (Whale MIRI)",
+      "old_img": "images/plate_247.jpg",
+      "new_img": "images/plate_0242.jpg"
+    },
+    {
+      "new": 243,
+      "old": 248,
+      "name": "NGC 5775 (Superwind)",
+      "old_img": "images/plate_248.jpg",
+      "new_img": "images/plate_0243.jpg"
+    },
+    {
+      "new": 244,
+      "old": 249,
+      "name": "NGC 4666 (Starburst)",
+      "old_img": "images/plate_249.jpg",
+      "new_img": "images/plate_0244.jpg"
+    },
+    {
+      "new": 245,
+      "old": 250,
+      "name": "NGC 3079 (Superbubble)",
+      "old_img": "images/plate_250.jpg",
+      "new_img": "images/plate_0245.jpg"
+    },
+    {
+      "new": 246,
+      "old": 251,
+      "name": "NGC 1482 (Hourglass Wind)",
+      "old_img": "images/plate_251.jpg",
+      "new_img": "images/plate_0246.jpg"
+    },
+    {
+      "new": 247,
+      "old": 252,
+      "name": "W3 Complex 1A (LW)",
+      "old_img": "images/plate_252.jpg",
+      "new_img": "images/plate_0247.jpg"
+    },
+    {
+      "new": 248,
+      "old": 253,
+      "name": "W3 Complex 2 (LW)",
+      "old_img": "images/plate_253.jpg",
+      "new_img": "images/plate_0248.jpg"
+    },
+    {
+      "new": 249,
+      "old": 254,
+      "name": "W3 Complex 3A (LW)",
+      "old_img": "images/plate_254.jpg",
+      "new_img": "images/plate_0249.jpg"
+    },
+    {
+      "new": 250,
+      "old": 255,
+      "name": "Galactic Center (MIRI)",
+      "old_img": "images/plate_255.jpg",
+      "new_img": "images/plate_0250.jpg"
+    },
+    {
+      "new": 251,
+      "old": 256,
+      "name": "SN 2023dbc (MIRI)",
+      "old_img": "images/plate_256.jpg",
+      "new_img": "images/plate_0251.jpg"
+    },
+    {
+      "new": 252,
+      "old": 257,
+      "name": "NGC 4579 (M58 MIRI)",
+      "old_img": "images/plate_257.jpg",
+      "new_img": "images/plate_0252.jpg"
+    },
+    {
+      "new": 253,
+      "old": 258,
+      "name": "SN 2003gd (MIRI)",
+      "old_img": "images/plate_258.jpg",
+      "new_img": "images/plate_0253.jpg"
+    },
+    {
+      "new": 254,
+      "old": 259,
+      "name": "N6946-BH1 (Failed SN)",
+      "old_img": "images/plate_259.jpg",
+      "new_img": "images/plate_0254.jpg"
+    },
+    {
+      "new": 255,
+      "old": 261,
+      "name": "SN 1987A (MIRI)",
+      "old_img": "images/plate_261.jpg",
+      "new_img": "images/plate_0255.jpg"
+    },
+    {
+      "new": 256,
+      "old": 262,
+      "name": "NGC 7023 NW Filament",
+      "old_img": "images/plate_262.jpg",
+      "new_img": "images/plate_0256.jpg"
+    },
+    {
+      "new": 257,
+      "old": 263,
+      "name": "HH 49/50 (Cosmic Tornado)",
+      "old_img": "images/plate_263.jpg",
+      "new_img": "images/plate_0257.jpg"
+    },
+    {
+      "new": 258,
+      "old": 264,
+      "name": "Protostellar Jet (PID 6785)",
+      "old_img": "images/plate_264.jpg",
+      "new_img": "images/plate_0258.jpg"
+    },
+    {
+      "new": 259,
+      "old": 265,
+      "name": "Sh2-284 Bipolar Jet",
+      "old_img": "images/plate_265.jpg",
+      "new_img": "images/plate_0259.jpg"
+    },
+    {
+      "new": 260,
+      "old": 266,
+      "name": "Westerlund 2 Pillars (LW)",
+      "old_img": "images/plate_266.jpg",
+      "new_img": "images/plate_0260.jpg"
+    },
+    {
+      "new": 261,
+      "old": 267,
+      "name": "Cat's Paw Nebula (NGC 6334)",
+      "old_img": "images/plate_267.jpg",
+      "new_img": "images/plate_0261.jpg"
+    },
+    {
+      "new": 262,
+      "old": 268,
+      "name": "M33 H II Region (PID 6555)",
+      "old_img": "images/plate_268.jpg",
+      "new_img": "images/plate_0262.jpg"
+    },
+    {
+      "new": 263,
+      "old": 269,
+      "name": "NGC 7129 (NIRCam LW)",
+      "old_img": "images/plate_269.jpg",
+      "new_img": "images/plate_0263.jpg"
+    },
+    {
+      "new": 264,
+      "old": 270,
+      "name": "NGC 3603 Nebula",
+      "old_img": "images/plate_270.jpg",
+      "new_img": "images/plate_0264.jpg"
+    },
+    {
+      "new": 265,
+      "old": 271,
+      "name": "Sh2-305 (S305)",
+      "old_img": "images/plate_271.jpg",
+      "new_img": "images/plate_0265.jpg"
+    },
+    {
+      "new": 266,
+      "old": 272,
+      "name": "NGC 602 (SMC Cavity)",
+      "old_img": "images/plate_272.jpg",
+      "new_img": "images/plate_0266.jpg"
+    },
+    {
+      "new": 267,
+      "old": 273,
+      "name": "Great Serpens Disk Shadow",
+      "old_img": "images/plate_273.jpg",
+      "new_img": "images/plate_0267.jpg"
+    },
+    {
+      "new": 268,
+      "old": 274,
+      "name": "Kepler SNR (SN 1604)",
+      "old_img": "images/plate_274.jpg",
+      "new_img": "images/plate_0268.jpg"
+    },
+    {
+      "new": 269,
+      "old": 275,
+      "name": "Whirlpool Galaxy (M51 · MIRI)",
+      "old_img": "images/plate_275.jpg",
+      "new_img": "images/plate_0269.jpg"
+    },
+    {
+      "new": 270,
+      "old": 277,
+      "name": "Arp 142 (Penguin & Egg)",
+      "old_img": "images/plate_277.jpg",
+      "new_img": "images/plate_0270.jpg"
+    },
+    {
+      "new": 271,
+      "old": 278,
+      "name": "PMR 1 (Exposed Cranium)",
+      "old_img": "images/plate_278.jpg",
+      "new_img": "images/plate_0271.jpg"
+    },
+    {
+      "new": 272,
+      "old": 279,
+      "name": "NGC 1514 (Crystal Ball)",
+      "old_img": "images/plate_279.jpg",
+      "new_img": "images/plate_0272.jpg"
+    },
+    {
+      "new": 273,
+      "old": 280,
+      "name": "Cassiopeia A Field 1 (MIRI)",
+      "old_img": "images/plate_280.jpg",
+      "new_img": "images/plate_0273.jpg"
+    },
+    {
+      "new": 274,
+      "old": 281,
+      "name": "Cassiopeia A Knot 1 (MIRI)",
+      "old_img": "images/plate_281.jpg",
+      "new_img": "images/plate_0274.jpg"
+    },
+    {
+      "new": 275,
+      "old": 282,
+      "name": "N13 PDR1 (SMC)",
+      "old_img": "images/plate_282.jpg",
+      "new_img": "images/plate_0275.jpg"
+    },
+    {
+      "new": 276,
+      "old": 284,
+      "name": "NGC 1365 Nuclear Ring",
+      "old_img": "images/plate_284.jpg",
+      "new_img": "images/plate_0276.jpg"
+    },
+    {
+      "new": 277,
+      "old": 285,
+      "name": "GRB 250314A Field",
+      "old_img": "images/plate_285.jpg",
+      "new_img": "images/plate_0277.jpg"
+    },
+    {
+      "new": 278,
+      "old": 286,
+      "name": "Abell 2744 GLASS Field",
+      "old_img": "images/plate_286.jpg",
+      "new_img": "images/plate_0278.jpg"
+    },
+    {
+      "new": 279,
+      "old": 287,
+      "name": "Ring Nebula (M57 · MIRI)",
+      "old_img": "images/plate_287.jpg",
+      "new_img": "images/plate_0279.jpg"
+    },
+    {
+      "new": 280,
+      "old": 288,
+      "name": "Southern Ring Nebula (MIRI)",
+      "old_img": "images/plate_288.jpg",
+      "new_img": "images/plate_0280.jpg"
+    },
+    {
+      "new": 281,
+      "old": 289,
+      "name": "NGC 6072 (MIRI)",
+      "old_img": "images/plate_289.jpg",
+      "new_img": "images/plate_0281.jpg"
+    },
+    {
+      "new": 282,
+      "old": 290,
+      "name": "Eskimo Nebula (NGC 2392 · MIRI)",
+      "old_img": "images/plate_290.jpg",
+      "new_img": "images/plate_0282.jpg"
+    },
+    {
+      "new": 283,
+      "old": 291,
+      "name": "Southern Ring Nebula (LW)",
+      "old_img": "images/plate_291.jpg",
+      "new_img": "images/plate_0283.jpg"
+    },
+    {
+      "new": 284,
+      "old": 292,
+      "name": "NGC 6072 (LW)",
+      "old_img": "images/plate_292.jpg",
+      "new_img": "images/plate_0284.jpg"
+    },
+    {
+      "new": 285,
+      "old": 293,
+      "name": "Eskimo Nebula (NGC 2392 · LW)",
+      "old_img": "images/plate_293.jpg",
+      "new_img": "images/plate_0285.jpg"
+    },
+    {
+      "new": 286,
+      "old": 294,
+      "name": "WR 124 (Hen 2-427 · LW)",
+      "old_img": "images/plate_294.jpg",
+      "new_img": "images/plate_0286.jpg"
+    },
+    {
+      "new": 287,
+      "old": 295,
+      "name": "NGC 891 (Edge-On Spiral)",
+      "old_img": "images/plate_295.jpg",
+      "new_img": "images/plate_0287.jpg"
+    },
+    {
+      "new": 288,
+      "old": 296,
+      "name": "Messier 66 (NGC 3627 · MIRI)",
+      "old_img": "images/plate_296.jpg",
+      "new_img": "images/plate_0288.jpg"
+    },
+    {
+      "new": 289,
+      "old": 297,
+      "name": "NGC 1087 (MIRI)",
+      "old_img": "images/plate_297.jpg",
+      "new_img": "images/plate_0289.jpg"
+    },
+    {
+      "new": 290,
+      "old": 298,
+      "name": "NGC 1566 (Spanish Dancer · LW)",
+      "old_img": "images/plate_298.jpg",
+      "new_img": "images/plate_0290.jpg"
+    },
+    {
+      "new": 291,
+      "old": 299,
+      "name": "NGC 1385 (LW)",
+      "old_img": "images/plate_299.jpg",
+      "new_img": "images/plate_0291.jpg"
+    },
+    {
+      "new": 292,
+      "old": 300,
+      "name": "Black Eye Galaxy (M64 · LW)",
+      "old_img": "images/plate_300.jpg",
+      "new_img": "images/plate_0292.jpg"
+    },
+    {
+      "new": 293,
+      "old": 301,
+      "name": "Cartwheel Galaxy (MIRI · Obsidian HDR)",
+      "old_img": "images/plate_301.jpg",
+      "new_img": "images/plate_0293.jpg"
+    },
+    {
+      "new": 294,
+      "old": 302,
+      "name": "Arp 142 (Penguin & Egg · MIRI)",
+      "old_img": "images/plate_302.jpg",
+      "new_img": "images/plate_0294.jpg"
+    },
+    {
+      "new": 295,
+      "old": 303,
+      "name": "Arp 107 (Colliding Pair · MIRI)",
+      "old_img": "images/plate_303.jpg",
+      "new_img": "images/plate_0295.jpg"
+    },
+    {
+      "new": 296,
+      "old": 304,
+      "name": "Stephan's Quintet (NGC 7320 · MIRI)",
+      "old_img": "images/plate_304.jpg",
+      "new_img": "images/plate_0296.jpg"
+    },
+    {
+      "new": 297,
+      "old": 305,
+      "name": "Stephan's Quintet (LW)",
+      "old_img": "images/plate_305.jpg",
+      "new_img": "images/plate_0297.jpg"
+    },
+    {
+      "new": 298,
+      "old": 306,
+      "name": "Cocoon Galaxy Pair (Arp 269 · LW)",
+      "old_img": "images/plate_306.jpg",
+      "new_img": "images/plate_0298.jpg"
+    },
+    {
+      "new": 299,
+      "old": 307,
+      "name": "Whirlpool Galaxy (M51 · LW · F335M)",
+      "old_img": "images/plate_307.jpg",
+      "new_img": "images/plate_0299.jpg"
+    },
+    {
+      "new": 300,
+      "old": 308,
+      "name": "NGC 6300 Ringed Seyfert (LW)",
+      "old_img": "images/plate_308.jpg",
+      "new_img": "images/plate_0300.jpg"
+    },
+    {
+      "new": 301,
+      "old": 309,
+      "name": "NGC 1097 Starburst Ring (LW)",
+      "old_img": "images/plate_309.jpg",
+      "new_img": "images/plate_0301.jpg"
+    },
+    {
+      "new": 302,
+      "old": 310,
+      "name": "Crab Nebula (M1) — E/W Filament (MIRI)",
+      "old_img": "images/plate_310.jpg",
+      "new_img": "images/plate_0302.jpg"
+    },
+    {
+      "new": 303,
+      "old": 311,
+      "name": "Crab Nebula Filament 2 (MIRI)",
+      "old_img": "images/plate_311.jpg",
+      "new_img": "images/plate_0303.jpg"
+    },
+    {
+      "new": 304,
+      "old": 312,
+      "name": "Cassiopeia A Knot 2 (MIRI)",
+      "old_img": "images/plate_312.jpg",
+      "new_img": "images/plate_0304.jpg"
+    },
+    {
+      "new": 305,
+      "old": 313,
+      "name": "Cassiopeia A Knot 3 (MIRI)",
+      "old_img": "images/plate_313.jpg",
+      "new_img": "images/plate_0305.jpg"
+    },
+    {
+      "new": 306,
+      "old": 314,
+      "name": "OMC-2 SW Outflow (LW)",
+      "old_img": "images/plate_314.jpg",
+      "new_img": "images/plate_0306.jpg"
+    },
+    {
+      "new": 307,
+      "old": 315,
+      "name": "OMC-2 NW Outflow (LW)",
+      "old_img": "images/plate_315.jpg",
+      "new_img": "images/plate_0307.jpg"
+    },
+    {
+      "new": 308,
+      "old": 316,
+      "name": "OMC-2 NE Outflow (LW)",
+      "old_img": "images/plate_316.jpg",
+      "new_img": "images/plate_0308.jpg"
+    },
+    {
+      "new": 309,
+      "old": 317,
+      "name": "OMC-3 SE Outflow (LW)",
+      "old_img": "images/plate_317.jpg",
+      "new_img": "images/plate_0309.jpg"
+    },
+    {
+      "new": 310,
+      "old": 318,
+      "name": "IRAS 07299-1651 (LW)",
+      "old_img": "images/plate_318.jpg",
+      "new_img": "images/plate_0310.jpg"
+    },
+    {
+      "new": 311,
+      "old": 319,
+      "name": "Westerlund 1 (SW North Core)",
+      "old_img": "images/plate_319.jpg",
+      "new_img": "images/plate_0311.jpg"
+    },
+    {
+      "new": 312,
+      "old": 320,
+      "name": "Westerlund 2 (SW Core)",
+      "old_img": "images/plate_320.jpg",
+      "new_img": "images/plate_0312.jpg"
+    },
+    {
+      "new": 313,
+      "old": 321,
+      "name": "Westerlund 2 (SW East Field)",
+      "old_img": "images/plate_321.jpg",
+      "new_img": "images/plate_0313.jpg"
+    },
+    {
+      "new": 314,
+      "old": 322,
+      "name": "Westerlund 2 (SW Nebular Ridge)",
+      "old_img": "images/plate_322.jpg",
+      "new_img": "images/plate_0314.jpg"
+    },
+    {
+      "new": 315,
+      "old": 323,
+      "name": "Westerlund 2 (SW South Field)",
+      "old_img": "images/plate_323.jpg",
+      "new_img": "images/plate_0315.jpg"
+    },
+    {
+      "new": 316,
+      "old": 324,
+      "name": "NGC 602 (SMC Cavity · MIRI)",
+      "old_img": "images/plate_324.jpg",
+      "new_img": "images/plate_0316.jpg"
+    },
+    {
+      "new": 317,
+      "old": 325,
+      "name": "Cosmic Cliffs West (NGC 3324 · MIRI)",
+      "old_img": "images/plate_325.jpg",
+      "new_img": "images/plate_0317.jpg"
+    },
+    {
+      "new": 318,
+      "old": 326,
+      "name": "Pillars of Creation (M16 · MIRI)",
+      "old_img": "images/plate_326.jpg",
+      "new_img": "images/plate_0318.jpg"
+    },
+    {
+      "new": 319,
+      "old": 327,
+      "name": "NGC 6822 H II Region (MIRI)",
+      "old_img": "images/plate_327.jpg",
+      "new_img": "images/plate_0319.jpg"
+    },
+    {
+      "new": 320,
+      "old": 328,
+      "name": "NGC 1433 (Double-Ring · MIRI)",
+      "old_img": "images/plate_328.jpg",
+      "new_img": "images/plate_0320.jpg"
+    },
+    {
+      "new": 321,
+      "old": 329,
+      "name": "NGC 7496 (Seyfert · MIRI)",
+      "old_img": "images/plate_329.jpg",
+      "new_img": "images/plate_0321.jpg"
+    },
+    {
+      "new": 322,
+      "old": 330,
+      "name": "Messier 61 (NGC 4303 · MIRI)",
+      "old_img": "images/plate_330.jpg",
+      "new_img": "images/plate_0322.jpg"
+    },
+    {
+      "new": 323,
+      "old": 331,
+      "name": "Messier 100 (NGC 4321 · MIRI)",
+      "old_img": "images/plate_331.jpg",
+      "new_img": "images/plate_0323.jpg"
+    },
+    {
+      "new": 324,
+      "old": 332,
+      "name": "Messier 95 (NGC 3351 · MIRI)",
+      "old_img": "images/plate_332.jpg",
+      "new_img": "images/plate_0324.jpg"
+    },
+    {
+      "new": 325,
+      "old": 333,
+      "name": "NGC 1300 (Barred Spiral · MIRI)",
+      "old_img": "images/plate_333.jpg",
+      "new_img": "images/plate_0325.jpg"
+    },
+    {
+      "new": 326,
+      "old": 334,
+      "name": "SMACS J0723.3-7327 (LW)",
+      "old_img": "images/plate_334.jpg",
+      "new_img": "images/plate_0326.jpg"
+    },
+    {
+      "new": 327,
+      "old": 335,
+      "name": "Abell S1063 (GLIMPSE · LW)",
+      "old_img": "images/plate_335.jpg",
+      "new_img": "images/plate_0327.jpg"
+    },
+    {
+      "new": 328,
+      "old": 336,
+      "name": "Abell 383 (LW)",
+      "old_img": "images/plate_336.jpg",
+      "new_img": "images/plate_0328.jpg"
+    },
+    {
+      "new": 329,
+      "old": 337,
+      "name": "MACS J0717.5+3745 (LW)",
+      "old_img": "images/plate_337.jpg",
+      "new_img": "images/plate_0329.jpg"
+    },
+    {
+      "new": 330,
+      "old": 338,
+      "name": "PLCK G287.0+32.9 (LW)",
+      "old_img": "images/plate_338.jpg",
+      "new_img": "images/plate_0330.jpg"
+    },
+    {
+      "new": 331,
+      "old": 339,
+      "name": "RXC J0600-2007 (LW)",
+      "old_img": "images/plate_339.jpg",
+      "new_img": "images/plate_0331.jpg"
+    },
+    {
+      "new": 332,
+      "old": 340,
+      "name": "MACS J2129-0741 (LW)",
+      "old_img": "images/plate_340.jpg",
+      "new_img": "images/plate_0332.jpg"
+    },
+    {
+      "new": 333,
+      "old": 341,
+      "name": "LDN 1527 (L1527 IRS · LW)",
+      "old_img": "images/plate_341.jpg",
+      "new_img": "images/plate_0333.jpg"
+    },
+    {
+      "new": 334,
+      "old": 342,
+      "name": "Horsehead Nebula (Barnard 33 · LW)",
+      "old_img": "images/plate_342.jpg",
+      "new_img": "images/plate_0334.jpg"
+    },
+    {
+      "new": 335,
+      "old": 343,
+      "name": "Flame Nebula West (NGC 2024 · LW)",
+      "old_img": "images/plate_343.jpg",
+      "new_img": "images/plate_0335.jpg"
+    },
+    {
+      "new": 336,
+      "old": 344,
+      "name": "Flame Nebula East (NGC 2024 · LW)",
+      "old_img": "images/plate_344.jpg",
+      "new_img": "images/plate_0336.jpg"
+    },
+    {
+      "new": 337,
+      "old": 345,
+      "name": "Orion Nebula (Trapezium & Bar · LW)",
+      "old_img": "images/plate_345.jpg",
+      "new_img": "images/plate_0337.jpg"
+    },
+    {
+      "new": 338,
+      "old": 346,
+      "name": "Sombrero Galaxy (M104 · LW)",
+      "old_img": "images/plate_346.jpg",
+      "new_img": "images/plate_0338.jpg"
+    },
+    {
+      "new": 339,
+      "old": 347,
+      "name": "Sombrero Galaxy (M104 · SW)",
+      "old_img": "images/plate_347.jpg",
+      "new_img": "images/plate_0339.jpg"
+    },
+    {
+      "new": 340,
+      "old": 348,
+      "name": "Sombrero Galaxy (M104 · MIRI)",
+      "old_img": "images/plate_348.jpg",
+      "new_img": "images/plate_0340.jpg"
+    },
+    {
+      "new": 341,
+      "old": 349,
+      "name": "Centaurus A (NGC 5128 · LW)",
+      "old_img": "images/plate_349.jpg",
+      "new_img": "images/plate_0341.jpg"
+    },
+    {
+      "new": 342,
+      "old": 350,
+      "name": "NGC 4945 (Starburst Disk · MIRI)",
+      "old_img": "images/plate_350.jpg",
+      "new_img": "images/plate_0342.jpg"
+    },
+    {
+      "new": 343,
+      "old": 351,
+      "name": "Bullet Cluster (1E 0657-56 · LW)",
+      "old_img": "images/plate_351.jpg",
+      "new_img": "images/plate_0343.jpg"
+    },
+    {
+      "new": 344,
+      "old": 352,
+      "name": "MACS J0647.7+7015 (LW)",
+      "old_img": "images/plate_352.jpg",
+      "new_img": "images/plate_0344.jpg"
+    },
+    {
+      "new": 345,
+      "old": 353,
+      "name": "Abell 1689 (LW)",
+      "old_img": "images/plate_353.jpg",
+      "new_img": "images/plate_0345.jpg"
+    },
+    {
+      "new": 346,
+      "old": 354,
+      "name": "El Gordo (ACT-CL J0102-4915 · LW)",
+      "old_img": "images/plate_354.jpg",
+      "new_img": "images/plate_0346.jpg"
+    },
+    {
+      "new": 347,
+      "old": 355,
+      "name": "JADES GOODS-South (PID 1287 · LW)",
+      "old_img": "images/plate_355.jpg",
+      "new_img": "images/plate_0347.jpg"
+    },
+    {
+      "new": 348,
+      "old": 356,
+      "name": "GOODS-North (JADES · LW)",
+      "old_img": "images/plate_356.jpg",
+      "new_img": "images/plate_0348.jpg"
+    },
+    {
+      "new": 349,
+      "old": 357,
+      "name": "CEERS / EGS Deep Field (LW)",
+      "old_img": "images/plate_357.jpg",
+      "new_img": "images/plate_0349.jpg"
+    },
+    {
+      "new": 350,
+      "old": 358,
+      "name": "HUDF / GOODS-S (PID 1180 · LW)",
+      "old_img": "images/plate_358.jpg",
+      "new_img": "images/plate_0350.jpg"
+    },
+    {
+      "new": 351,
+      "old": 359,
+      "name": "Sextans A (Dwarf Irregular · LW)",
+      "old_img": "images/plate_359.jpg",
+      "new_img": "images/plate_0351.jpg"
+    },
+    {
+      "new": 352,
+      "old": 360,
+      "name": "Sextans A (Dwarf Irregular · SW)",
+      "old_img": "images/plate_360.jpg",
+      "new_img": "images/plate_0352.jpg"
+    },
+    {
+      "new": 353,
+      "old": 361,
+      "name": "Sextans A (Deep · SW)",
+      "old_img": "images/plate_361.jpg",
+      "new_img": "images/plate_0353.jpg"
+    },
+    {
+      "new": 354,
+      "old": 362,
+      "name": "IC 1613 (Dwarf Irregular · LW)",
+      "old_img": "images/plate_362.jpg",
+      "new_img": "images/plate_0354.jpg"
+    },
+    {
+      "new": 355,
+      "old": 363,
+      "name": "IC 1613 (Deep · SW)",
+      "old_img": "images/plate_363.jpg",
+      "new_img": "images/plate_0355.jpg"
+    },
+    {
+      "new": 356,
+      "old": 364,
+      "name": "Leo A (Dwarf Irregular · LW)",
+      "old_img": "images/plate_364.jpg",
+      "new_img": "images/plate_0356.jpg"
+    },
+    {
+      "new": 357,
+      "old": 365,
+      "name": "NGC 185 (Dwarf Elliptical · SW)",
+      "old_img": "images/plate_365.jpg",
+      "new_img": "images/plate_0357.jpg"
+    },
+    {
+      "new": 358,
+      "old": 366,
+      "name": "Gomez's Hamburger Disk (MIRI)",
+      "old_img": "images/plate_366.jpg",
+      "new_img": "images/plate_0358.jpg"
+    },
+    {
+      "new": 359,
+      "old": 367,
+      "name": "HH 211 Protostellar Jet (LW)",
+      "old_img": "images/plate_367.jpg",
+      "new_img": "images/plate_0359.jpg"
+    },
+    {
+      "new": 360,
+      "old": 368,
+      "name": "HH 212 Protostellar Outflow (LW)",
+      "old_img": "images/plate_368.jpg",
+      "new_img": "images/plate_0360.jpg"
+    },
+    {
+      "new": 361,
+      "old": 369,
+      "name": "Ring Nebula (M57 · MIRI 5.6–21µm)",
+      "old_img": "images/plate_369.jpg",
+      "new_img": "images/plate_0361.jpg"
+    },
+    {
+      "new": 362,
+      "old": 370,
+      "name": "Wolf-Rayet 124 (Hen 2-427 · MIRI)",
+      "old_img": "images/plate_370.jpg",
+      "new_img": "images/plate_0362.jpg"
+    },
+    {
+      "new": 363,
+      "old": 371,
+      "name": "Wolf-Rayet 124 (Hen 2-427 · SW)",
+      "old_img": "images/plate_371.jpg",
+      "new_img": "images/plate_0363.jpg"
+    },
+    {
+      "new": 364,
+      "old": 372,
+      "name": "Southern Ring Nebula (NGC 3132 · SW)",
+      "old_img": "images/plate_372.jpg",
+      "new_img": "images/plate_0364.jpg"
+    },
+    {
+      "new": 365,
+      "old": 373,
+      "name": "NGC 6072 Planetary Nebula (SW)",
+      "old_img": "images/plate_373.jpg",
+      "new_img": "images/plate_0365.jpg"
+    },
+    {
+      "new": 366,
+      "old": 374,
+      "name": "Kepler SNR (SN 1604 · MIRI 7.7–25.5µm)",
+      "old_img": "images/plate_374.jpg",
+      "new_img": "images/plate_0366.jpg"
+    },
+    {
+      "new": 367,
+      "old": 375,
+      "name": "Phantom Galaxy (M74 / NGC 628 · MIRI)",
+      "old_img": "images/plate_375.jpg",
+      "new_img": "images/plate_0367.jpg"
+    },
+    {
+      "new": 368,
+      "old": 376,
+      "name": "Phantom Galaxy (M74 / NGC 628 · SW)",
+      "old_img": "images/plate_376.jpg",
+      "new_img": "images/plate_0368.jpg"
+    },
+    {
+      "new": 369,
+      "old": 377,
+      "name": "Black Eye Galaxy (M64 · SW)",
+      "old_img": "images/plate_377.jpg",
+      "new_img": "images/plate_0369.jpg"
+    },
+    {
+      "new": 370,
+      "old": 378,
+      "name": "Messier 99 (NGC 4254 · MIRI)",
+      "old_img": "images/plate_378.jpg",
+      "new_img": "images/plate_0370.jpg"
+    },
+    {
+      "new": 371,
+      "old": 379,
+      "name": "Messier 99 (NGC 4254 · LW)",
+      "old_img": "images/plate_379.jpg",
+      "new_img": "images/plate_0371.jpg"
+    },
+    {
+      "new": 372,
+      "old": 380,
+      "name": "Messier 66 (NGC 3627 · LW)",
+      "old_img": "images/plate_380.jpg",
+      "new_img": "images/plate_0372.jpg"
+    },
+    {
+      "new": 373,
+      "old": 381,
+      "name": "Whirlpool Galaxy (M51 · SW · F150W)",
+      "old_img": "images/plate_381.jpg",
+      "new_img": "images/plate_0373.jpg"
+    },
+    {
+      "new": 374,
+      "old": 382,
+      "name": "IRAS 20126+4104 (MIRI)",
+      "old_img": "images/plate_382.jpg",
+      "new_img": "images/plate_0374.jpg"
+    },
+    {
+      "new": 375,
+      "old": 383,
+      "name": "NGC 6357 (Lobster Nebula F11 · MIRI)",
+      "old_img": "images/plate_383.jpg",
+      "new_img": "images/plate_0375.jpg"
+    },
+    {
+      "new": 376,
+      "old": 384,
+      "name": "Abell S1063 (GLIMPSE · Deep SW)",
+      "old_img": "images/plate_384.jpg",
+      "new_img": "images/plate_0376.jpg"
+    },
+    {
+      "new": 377,
+      "old": 385,
+      "name": "SMACS J0723.3-7327 (SW)",
+      "old_img": "images/plate_385.jpg",
+      "new_img": "images/plate_0377.jpg"
+    },
+    {
+      "new": 378,
+      "old": 386,
+      "name": "Bullet Cluster (1E 0657-56 · SW)",
+      "old_img": "images/plate_386.jpg",
+      "new_img": "images/plate_0378.jpg"
+    },
+    {
+      "new": 379,
+      "old": 387,
+      "name": "Abell 370 (CANUCS · LW)",
+      "old_img": "images/plate_387.jpg",
+      "new_img": "images/plate_0379.jpg"
+    },
+    {
+      "new": 380,
+      "old": 388,
+      "name": "MACS J0416.1-2403 (CANUCS · LW)",
+      "old_img": "images/plate_388.jpg",
+      "new_img": "images/plate_0380.jpg"
+    },
+    {
+      "new": 381,
+      "old": 389,
+      "name": "MACS J1149+2223 (CANUCS · LW)",
+      "old_img": "images/plate_389.jpg",
+      "new_img": "images/plate_0381.jpg"
+    },
+    {
+      "new": 382,
+      "old": 390,
+      "name": "MACS J1423.8+2404 (CANUCS · LW)",
+      "old_img": "images/plate_390.jpg",
+      "new_img": "images/plate_0382.jpg"
+    },
+    {
+      "new": 383,
+      "old": 391,
+      "name": "MACS J0417.5-1154 (CANUCS · LW)",
+      "old_img": "images/plate_391.jpg",
+      "new_img": "images/plate_0383.jpg"
+    },
+    {
+      "new": 384,
+      "old": 392,
+      "name": "IC 5332 (PHANGS · MIRI)",
+      "old_img": "images/plate_392.jpg",
+      "new_img": "images/plate_0384.jpg"
+    },
+    {
+      "new": 385,
+      "old": 393,
+      "name": "NGC 2835 (PHANGS · MIRI)",
+      "old_img": "images/plate_393.jpg",
+      "new_img": "images/plate_0385.jpg"
+    },
+    {
+      "new": 386,
+      "old": 394,
+      "name": "NGC 1512 (Ringed Spiral · MIRI)",
+      "old_img": "images/plate_394.jpg",
+      "new_img": "images/plate_0386.jpg"
+    },
+    {
+      "new": 387,
+      "old": 395,
+      "name": "NGC 5068 (Barred Spiral · MIRI)",
+      "old_img": "images/plate_395.jpg",
+      "new_img": "images/plate_0387.jpg"
+    },
+    {
+      "new": 388,
+      "old": 396,
+      "name": "Lost Galaxy (NGC 4535 · MIRI)",
+      "old_img": "images/plate_396.jpg",
+      "new_img": "images/plate_0388.jpg"
+    },
+    {
+      "new": 389,
+      "old": 397,
+      "name": "IC 5332 (PHANGS · LW)",
+      "old_img": "images/plate_397.jpg",
+      "new_img": "images/plate_0389.jpg"
+    },
+    {
+      "new": 390,
+      "old": 398,
+      "name": "NGC 2835 (PHANGS · LW)",
+      "old_img": "images/plate_398.jpg",
+      "new_img": "images/plate_0390.jpg"
+    },
+    {
+      "new": 391,
+      "old": 399,
+      "name": "Cartwheel Galaxy (SW)",
+      "old_img": "images/plate_399.jpg",
+      "new_img": "images/plate_0391.jpg"
+    },
+    {
+      "new": 392,
+      "old": 400,
+      "name": "Arp 220 (IC 4553 · LW)",
+      "old_img": "images/plate_400.jpg",
+      "new_img": "images/plate_0392.jpg"
+    },
+    {
+      "new": 393,
+      "old": 401,
+      "name": "II Zw 96 (MIRI)",
+      "old_img": "images/plate_401.jpg",
+      "new_img": "images/plate_0393.jpg"
+    },
+    {
+      "new": 394,
+      "old": 402,
+      "name": "VV 114 (IC 1623 · MIRI)",
+      "old_img": "images/plate_402.jpg",
+      "new_img": "images/plate_0394.jpg"
+    },
+    {
+      "new": 395,
+      "old": 403,
+      "name": "NGC 604 · M33 (SW)",
+      "old_img": "images/plate_403.jpg",
+      "new_img": "images/plate_0395.jpg"
+    },
+    {
+      "new": 396,
+      "old": 404,
+      "name": "NGC 604 · M33 (LW)",
+      "old_img": "images/plate_404.jpg",
+      "new_img": "images/plate_0396.jpg"
+    },
+    {
+      "new": 397,
+      "old": 405,
+      "name": "NGC 604 · M33 (MIRI)",
+      "old_img": "images/plate_405.jpg",
+      "new_img": "images/plate_0397.jpg"
+    },
+    {
+      "new": 398,
+      "old": 406,
+      "name": "Arp 107 (Colliding Pair · LW)",
+      "old_img": "images/plate_406.jpg",
+      "new_img": "images/plate_0398.jpg"
+    },
+    {
+      "new": 399,
+      "old": 407,
+      "name": "Arp 107 (Colliding Pair · SW)",
+      "old_img": "images/plate_407.jpg",
+      "new_img": "images/plate_0399.jpg"
+    },
+    {
+      "new": 400,
+      "old": 408,
+      "name": "NGC 1365 (Great Barred Spiral · LW)",
+      "old_img": "images/plate_408.jpg",
+      "new_img": "images/plate_0400.jpg"
+    },
+    {
+      "new": 401,
+      "old": 409,
+      "name": "NGC 1433 (Double-Ring · LW)",
+      "old_img": "images/plate_409.jpg",
+      "new_img": "images/plate_0401.jpg"
+    },
+    {
+      "new": 402,
+      "old": 410,
+      "name": "Messier 83 (NGC 5236 · SW)",
+      "old_img": "images/plate_410.jpg",
+      "new_img": "images/plate_0402.jpg"
+    },
+    {
+      "new": 403,
+      "old": 411,
+      "name": "NGC 3351 (M95 · LW)",
+      "old_img": "images/plate_411.jpg",
+      "new_img": "images/plate_0403.jpg"
+    },
+    {
+      "new": 404,
+      "old": 412,
+      "name": "NGC 3351 (M95 · SW)",
+      "old_img": "images/plate_412.jpg",
+      "new_img": "images/plate_0404.jpg"
+    },
+    {
+      "new": 405,
+      "old": 413,
+      "name": "NGC 4321 (M100 · LW)",
+      "old_img": "images/plate_413.jpg",
+      "new_img": "images/plate_0405.jpg"
+    },
+    {
+      "new": 406,
+      "old": 414,
+      "name": "NGC 4303 (M61 · LW)",
+      "old_img": "images/plate_414.jpg",
+      "new_img": "images/plate_0406.jpg"
+    },
+    {
+      "new": 407,
+      "old": 415,
+      "name": "Pillars of Creation · M16 (SW)",
+      "old_img": "images/plate_415.jpg",
+      "new_img": "images/plate_0407.jpg"
+    },
+    {
+      "new": 408,
+      "old": 416,
+      "name": "Pillars of Creation · M16 (LW)",
+      "old_img": "images/plate_416.jpg",
+      "new_img": "images/plate_0408.jpg"
+    },
+    {
+      "new": 409,
+      "old": 417,
+      "name": "Cosmic Cliffs · NGC 3324 (SW)",
+      "old_img": "images/plate_417.jpg",
+      "new_img": "images/plate_0409.jpg"
+    },
+    {
+      "new": 410,
+      "old": 418,
+      "name": "Cosmic Cliffs · NGC 3324 (LW)",
+      "old_img": "images/plate_418.jpg",
+      "new_img": "images/plate_0410.jpg"
+    },
+    {
+      "new": 411,
+      "old": 419,
+      "name": "NGC 1433 (Double-Ring · SW)",
+      "old_img": "images/plate_419.jpg",
+      "new_img": "images/plate_0411.jpg"
+    },
+    {
+      "new": 412,
+      "old": 420,
+      "name": "NGC 1672 (Barred Spiral · SW)",
+      "old_img": "images/plate_420.jpg",
+      "new_img": "images/plate_0412.jpg"
+    },
+    {
+      "new": 413,
+      "old": 421,
+      "name": "NGC 1672 (Barred Spiral · LW)",
+      "old_img": "images/plate_421.jpg",
+      "new_img": "images/plate_0413.jpg"
+    },
+    {
+      "new": 414,
+      "old": 422,
+      "name": "NGC 1097 (Starburst Ring · SW)",
+      "old_img": "images/plate_422.jpg",
+      "new_img": "images/plate_0414.jpg"
+    },
+    {
+      "new": 415,
+      "old": 423,
+      "name": "Westerlund 2 (Core · LW)",
+      "old_img": "images/plate_423.jpg",
+      "new_img": "images/plate_0415.jpg"
+    },
+    {
+      "new": 416,
+      "old": 424,
+      "name": "Westerlund 2 (West Nebula · LW)",
+      "old_img": "images/plate_424.jpg",
+      "new_img": "images/plate_0416.jpg"
+    },
+    {
+      "new": 417,
+      "old": 425,
+      "name": "NGC 346 (SMC Core · LW)",
+      "old_img": "images/plate_425.jpg",
+      "new_img": "images/plate_0417.jpg"
+    },
+    {
+      "new": 418,
+      "old": 426,
+      "name": "Cassiopeia A Center (MIRI)",
+      "old_img": "images/plate_426.jpg",
+      "new_img": "images/plate_0418.jpg"
+    },
+    {
+      "new": 419,
+      "old": 427,
+      "name": "NGC 6822 (Barnard's Galaxy · LW)",
+      "old_img": "images/plate_427.jpg",
+      "new_img": "images/plate_0419.jpg"
+    },
+    {
+      "new": 420,
+      "old": 428,
+      "name": "NGC 1512 (Ringed Spiral · SW)",
+      "old_img": "images/plate_428.jpg",
+      "new_img": "images/plate_0420.jpg"
+    },
+    {
+      "new": 421,
+      "old": 429,
+      "name": "Messier 66 (NGC 3627 · SW)",
+      "old_img": "images/plate_429.jpg",
+      "new_img": "images/plate_0421.jpg"
+    },
+    {
+      "new": 422,
+      "old": 430,
+      "name": "NGC 6300 (Ringed Seyfert · SW)",
+      "old_img": "images/plate_430.jpg",
+      "new_img": "images/plate_0422.jpg"
+    },
+    {
+      "new": 423,
+      "old": 431,
+      "name": "NGC 2903 (Barred Spiral · SW)",
+      "old_img": "images/plate_431.jpg",
+      "new_img": "images/plate_0423.jpg"
+    },
+    {
+      "new": 424,
+      "old": 432,
+      "name": "NGC 2997 (Grand-Design · SW)",
+      "old_img": "images/plate_432.jpg",
+      "new_img": "images/plate_0424.jpg"
+    },
+    {
+      "new": 425,
+      "old": 433,
+      "name": "NGC 5643 (Seyfert Spiral · SW)",
+      "old_img": "images/plate_433.jpg",
+      "new_img": "images/plate_0425.jpg"
+    },
+    {
+      "new": 426,
+      "old": 434,
+      "name": "NGC 1808 (Outflow Spiral · SW)",
+      "old_img": "images/plate_434.jpg",
+      "new_img": "images/plate_0426.jpg"
+    },
+    {
+      "new": 427,
+      "old": 435,
+      "name": "Messier 91 (NGC 4548 · SW)",
+      "old_img": "images/plate_435.jpg",
+      "new_img": "images/plate_0427.jpg"
+    },
+    {
+      "new": 428,
+      "old": 436,
+      "name": "NGC 5248 (Grand-Design · SW)",
+      "old_img": "images/plate_436.jpg",
+      "new_img": "images/plate_0428.jpg"
+    },
+    {
+      "new": 429,
+      "old": 437,
+      "name": "NGC 1433 (Double-Ring · FEAST LW)",
+      "old_img": "images/plate_437.jpg",
+      "new_img": "images/plate_0429.jpg"
+    },
+    {
+      "new": 430,
+      "old": 438,
+      "name": "NGC 1512 (Ringed Spiral · FEAST LW)",
+      "old_img": "images/plate_438.jpg",
+      "new_img": "images/plate_0430.jpg"
+    },
+    {
+      "new": 431,
+      "old": 439,
+      "name": "NGC 1637 (Asymmetric Spiral · LW)",
+      "old_img": "images/plate_439.jpg",
+      "new_img": "images/plate_0431.jpg"
+    },
+    {
+      "new": 432,
+      "old": 440,
+      "name": "NGC 1672 (Barred Spiral · FEAST LW)",
+      "old_img": "images/plate_440.jpg",
+      "new_img": "images/plate_0432.jpg"
+    },
+    {
+      "new": 433,
+      "old": 441,
+      "name": "NGC 1792 (Starburst Spiral · LW)",
+      "old_img": "images/plate_441.jpg",
+      "new_img": "images/plate_0433.jpg"
+    },
+    {
+      "new": 434,
+      "old": 442,
+      "name": "NGC 1808 (Outflow Spiral · LW)",
+      "old_img": "images/plate_442.jpg",
+      "new_img": "images/plate_0434.jpg"
+    },
+    {
+      "new": 435,
+      "old": 443,
+      "name": "NGC 2903 (Barred Spiral · LW)",
+      "old_img": "images/plate_443.jpg",
+      "new_img": "images/plate_0435.jpg"
+    },
+    {
+      "new": 436,
+      "old": 444,
+      "name": "NGC 2997 (Grand-Design · LW)",
+      "old_img": "images/plate_444.jpg",
+      "new_img": "images/plate_0436.jpg"
+    },
+    {
+      "new": 437,
+      "old": 445,
+      "name": "NGC 3351 (M95 · FEAST LW)",
+      "old_img": "images/plate_445.jpg",
+      "new_img": "images/plate_0437.jpg"
+    },
+    {
+      "new": 438,
+      "old": 446,
+      "name": "Messier 66 (NGC 3627 · FEAST LW)",
+      "old_img": "images/plate_446.jpg",
+      "new_img": "images/plate_0438.jpg"
+    },
+    {
+      "new": 439,
+      "old": 447,
+      "name": "NGC 4298 (Virgo Flocculent · LW)",
+      "old_img": "images/plate_447.jpg",
+      "new_img": "images/plate_0439.jpg"
+    },
+    {
+      "new": 440,
+      "old": 448,
+      "name": "Messier 91 (NGC 4548 · LW)",
+      "old_img": "images/plate_448.jpg",
+      "new_img": "images/plate_0440.jpg"
+    },
+    {
+      "new": 441,
+      "old": 449,
+      "name": "NGC 5248 (Grand-Design · LW)",
+      "old_img": "images/plate_449.jpg",
+      "new_img": "images/plate_0441.jpg"
+    },
+    {
+      "new": 442,
+      "old": 450,
+      "name": "NGC 5643 (Seyfert Spiral · LW)",
+      "old_img": "images/plate_450.jpg",
+      "new_img": "images/plate_0442.jpg"
+    },
+    {
+      "new": 443,
+      "old": 451,
+      "name": "NGC 1097 (Starburst Ring · Brα LW)",
+      "old_img": "images/plate_451.jpg",
+      "new_img": "images/plate_0443.jpg"
+    },
+    {
+      "new": 444,
+      "old": 452,
+      "name": "NGC 1433 (Double-Ring · Brα LW)",
+      "old_img": "images/plate_452.jpg",
+      "new_img": "images/plate_0444.jpg"
+    },
+    {
+      "new": 445,
+      "old": 453,
+      "name": "NGC 1512 (Ringed Spiral · Brα LW)",
+      "old_img": "images/plate_453.jpg",
+      "new_img": "images/plate_0445.jpg"
+    },
+    {
+      "new": 446,
+      "old": 454,
+      "name": "NGC 1637 (Asymmetric Spiral · Brα LW)",
+      "old_img": "images/plate_454.jpg",
+      "new_img": "images/plate_0446.jpg"
+    },
+    {
+      "new": 447,
+      "old": 455,
+      "name": "NGC 1672 (Barred Spiral · Brα LW)",
+      "old_img": "images/plate_455.jpg",
+      "new_img": "images/plate_0447.jpg"
+    },
+    {
+      "new": 448,
+      "old": 456,
+      "name": "NGC 1792 (Starburst Spiral · Brα LW)",
+      "old_img": "images/plate_456.jpg",
+      "new_img": "images/plate_0448.jpg"
+    },
+    {
+      "new": 449,
+      "old": 457,
+      "name": "NGC 1808 (Outflow Spiral · Brα LW)",
+      "old_img": "images/plate_457.jpg",
+      "new_img": "images/plate_0449.jpg"
+    },
+    {
+      "new": 450,
+      "old": 458,
+      "name": "NGC 2903 (Barred Spiral · Brα LW)",
+      "old_img": "images/plate_458.jpg",
+      "new_img": "images/plate_0450.jpg"
+    },
+    {
+      "new": 451,
+      "old": 459,
+      "name": "NGC 2997 (Grand-Design · Brα LW)",
+      "old_img": "images/plate_459.jpg",
+      "new_img": "images/plate_0451.jpg"
+    },
+    {
+      "new": 452,
+      "old": 460,
+      "name": "NGC 3351 (M95 · Brα LW)",
+      "old_img": "images/plate_460.jpg",
+      "new_img": "images/plate_0452.jpg"
+    },
+    {
+      "new": 453,
+      "old": 461,
+      "name": "Messier 66 (NGC 3627 · Brα LW)",
+      "old_img": "images/plate_461.jpg",
+      "new_img": "images/plate_0453.jpg"
+    },
+    {
+      "new": 454,
+      "old": 462,
+      "name": "NGC 4298 (Virgo Flocculent · Brα LW)",
+      "old_img": "images/plate_462.jpg",
+      "new_img": "images/plate_0454.jpg"
+    },
+    {
+      "new": 455,
+      "old": 463,
+      "name": "Messier 91 (NGC 4548 · Brα LW)",
+      "old_img": "images/plate_463.jpg",
+      "new_img": "images/plate_0455.jpg"
+    },
+    {
+      "new": 456,
+      "old": 464,
+      "name": "NGC 5248 (Grand-Design · Brα LW)",
+      "old_img": "images/plate_464.jpg",
+      "new_img": "images/plate_0456.jpg"
+    },
+    {
+      "new": 457,
+      "old": 465,
+      "name": "NGC 5643 (Seyfert Spiral · Brα LW)",
+      "old_img": "images/plate_465.jpg",
+      "new_img": "images/plate_0457.jpg"
+    },
+    {
+      "new": 458,
+      "old": 466,
+      "name": "NGC 6300 (Ringed Seyfert · Brα LW)",
+      "old_img": "images/plate_466.jpg",
+      "new_img": "images/plate_0458.jpg"
+    },
+    {
+      "new": 459,
+      "old": 472,
+      "name": "SN 1987A Equatorial Ring (SW)",
+      "old_img": "images/plate_472.jpg",
+      "new_img": "images/plate_0459.jpg"
+    },
+    {
+      "new": 460,
+      "old": 475,
+      "name": "HOPS-394 Protostar (MIRI)",
+      "old_img": "images/plate_475.jpg",
+      "new_img": "images/plate_0460.jpg"
+    },
+    {
+      "new": 461,
+      "old": 476,
+      "name": "HOPS-56 Protostar (MIRI)",
+      "old_img": "images/plate_476.jpg",
+      "new_img": "images/plate_0461.jpg"
+    },
+    {
+      "new": 462,
+      "old": 477,
+      "name": "HOPS-60 Protostar (MIRI)",
+      "old_img": "images/plate_477.jpg",
+      "new_img": "images/plate_0462.jpg"
+    },
+    {
+      "new": 463,
+      "old": 478,
+      "name": "HOPS-73 Protostar (MIRI)",
+      "old_img": "images/plate_478.jpg",
+      "new_img": "images/plate_0463.jpg"
+    },
+    {
+      "new": 464,
+      "old": 479,
+      "name": "HOPS-88 Dark Globule (MIRI)",
+      "old_img": "images/plate_479.jpg",
+      "new_img": "images/plate_0464.jpg"
+    },
+    {
+      "new": 465,
+      "old": 480,
+      "name": "HOPS-95 Cavity Cloud (MIRI)",
+      "old_img": "images/plate_480.jpg",
+      "new_img": "images/plate_0465.jpg"
+    },
+    {
+      "new": 466,
+      "old": 484,
+      "name": "NGC 6357 (Lobster Nebula F105 · MIRI)",
+      "old_img": "images/plate_484.jpg",
+      "new_img": "images/plate_0466.jpg"
+    },
+    {
+      "new": 467,
+      "old": 485,
+      "name": "NGC 6357 (Lobster Nebula F62 · MIRI)",
+      "old_img": "images/plate_485.jpg",
+      "new_img": "images/plate_0467.jpg"
+    },
+    {
+      "new": 468,
+      "old": 486,
+      "name": "NGC 6357 (Lobster Nebula F76 · MIRI)",
+      "old_img": "images/plate_486.jpg",
+      "new_img": "images/plate_0468.jpg"
+    },
+    {
+      "new": 469,
+      "old": 487,
+      "name": "Cassiopeia A Return Field 1 (MIRI)",
+      "old_img": "images/plate_487.jpg",
+      "new_img": "images/plate_0469.jpg"
+    },
+    {
+      "new": 470,
+      "old": 488,
+      "name": "Cassiopeia A Return Field 3 (MIRI)",
+      "old_img": "images/plate_488.jpg",
+      "new_img": "images/plate_0470.jpg"
+    },
+    {
+      "new": 471,
+      "old": 490,
+      "name": "LMC N79 East (E-1 · MIRI)",
+      "old_img": "images/plate_490.jpg",
+      "new_img": "images/plate_0471.jpg"
+    },
+    {
+      "new": 472,
+      "old": 491,
+      "name": "LMC N79 Starburst (LW)",
+      "old_img": "images/plate_491.jpg",
+      "new_img": "images/plate_0472.jpg"
+    },
+    {
+      "new": 473,
+      "old": 492,
+      "name": "LMC N79 Ionized Bubble (SW)",
+      "old_img": "images/plate_492.jpg",
+      "new_img": "images/plate_0473.jpg"
+    },
+    {
+      "new": 474,
+      "old": 494,
+      "name": "NGC 7469 Seyfert Ring (MIRI)",
+      "old_img": "images/plate_494.jpg",
+      "new_img": "images/plate_0474.jpg"
+    },
+    {
+      "new": 475,
+      "old": 495,
+      "name": "NGC 3256 Merger (MIRI)",
+      "old_img": "images/plate_495.jpg",
+      "new_img": "images/plate_0475.jpg"
+    },
+    {
+      "new": 476,
+      "old": 496,
+      "name": "Abell 2744 (Pandora's Cluster · LW)",
+      "old_img": "images/plate_496.jpg",
+      "new_img": "images/plate_0476.jpg"
+    },
+    {
+      "new": 477,
+      "old": 497,
+      "name": "Wolf-Rayet 140 (WR 140 · MIRI)",
+      "old_img": "images/plate_497.jpg",
+      "new_img": "images/plate_0477.jpg"
+    },
+    {
+      "new": 478,
+      "old": 498,
+      "name": "NGC 1326 Starburst Ring (LW)",
+      "old_img": "images/plate_498.jpg",
+      "new_img": "images/plate_0478.jpg"
+    },
+    {
+      "new": 479,
+      "old": 499,
+      "name": "NGC 1365 Nuclear Core (LW)",
+      "old_img": "images/plate_499.jpg",
+      "new_img": "images/plate_0479.jpg"
+    },
+    {
+      "new": 480,
+      "old": 500,
+      "name": "NGC 1326 Starburst Ring (SW)",
+      "old_img": "images/plate_500.jpg",
+      "new_img": "images/plate_0480.jpg"
+    },
+    {
+      "new": 481,
+      "old": 501,
+      "name": "NGC 1365 Bar & Pa-α Knots (SW)",
+      "old_img": "images/plate_501.jpg",
+      "new_img": "images/plate_0481.jpg"
+    },
+    {
+      "new": 482,
+      "old": 503,
+      "name": "NGC 1672 (Barred Spiral · MIRI)",
+      "old_img": "images/plate_503.jpg",
+      "new_img": "images/plate_0482.jpg"
+    },
+    {
+      "new": 483,
+      "old": 504,
+      "name": "NGC 1087 (PHANGS · LW)",
+      "old_img": "images/plate_504.jpg",
+      "new_img": "images/plate_0483.jpg"
+    },
+    {
+      "new": 484,
+      "old": 505,
+      "name": "NGC 1512 (Ringed Spiral · LW)",
+      "old_img": "images/plate_505.jpg",
+      "new_img": "images/plate_0484.jpg"
+    },
+    {
+      "new": 485,
+      "old": 506,
+      "name": "Lost Galaxy (NGC 4535 · LW)",
+      "old_img": "images/plate_506.jpg",
+      "new_img": "images/plate_0485.jpg"
+    },
+    {
+      "new": 486,
+      "old": 508,
+      "name": "NGC 7496 (Seyfert · LW)",
+      "old_img": "images/plate_508.jpg",
+      "new_img": "images/plate_0486.jpg"
+    },
+    {
+      "new": 487,
+      "old": 509,
+      "name": "NGC 891 Extra-Planar Dust E-1kpc (MIRI)",
+      "old_img": "images/plate_509.jpg",
+      "new_img": "images/plate_0487.jpg"
+    },
+    {
+      "new": 488,
+      "old": 510,
+      "name": "NGC 891 Extra-Planar Dust E-2kpc (MIRI)",
+      "old_img": "images/plate_510.jpg",
+      "new_img": "images/plate_0488.jpg"
+    },
+    {
+      "new": 489,
+      "old": 511,
+      "name": "NGC 891 Extra-Planar Dust NE-1kpc (MIRI)",
+      "old_img": "images/plate_511.jpg",
+      "new_img": "images/plate_0489.jpg"
+    },
+    {
+      "new": 490,
+      "old": 512,
+      "name": "NGC 891 Extra-Planar Dust NE-2kpc (MIRI)",
+      "old_img": "images/plate_512.jpg",
+      "new_img": "images/plate_0490.jpg"
+    },
+    {
+      "new": 491,
+      "old": 513,
+      "name": "SN 2022acko Host Field (MIRI)",
+      "old_img": "images/plate_513.jpg",
+      "new_img": "images/plate_0491.jpg"
+    },
+    {
+      "new": 492,
+      "old": 514,
+      "name": "Galactic Center (Sgr A* · MIRI)",
+      "old_img": "images/plate_514.jpg",
+      "new_img": "images/plate_0492.jpg"
+    },
+    {
+      "new": 493,
+      "old": 515,
+      "name": "Centaurus A Active Core (MIRI)",
+      "old_img": "images/plate_515.jpg",
+      "new_img": "images/plate_0493.jpg"
+    },
+    {
+      "new": 494,
+      "old": 516,
+      "name": "Galactic Center Offset Field (MIRI)",
+      "old_img": "images/plate_516.jpg",
+      "new_img": "images/plate_0494.jpg"
+    },
+    {
+      "new": 495,
+      "old": 517,
+      "name": "Galactic Center Offset Field (LW)",
+      "old_img": "images/plate_517.jpg",
+      "new_img": "images/plate_0495.jpg"
+    },
+    {
+      "new": 496,
+      "old": 518,
+      "name": "The Brick (G0.253+0.015 · LW)",
+      "old_img": "images/plate_518.jpg",
+      "new_img": "images/plate_0496.jpg"
+    },
+    {
+      "new": 497,
+      "old": 521,
+      "name": "NGC 6357 (Lobster Nebula F39 · MIRI)",
+      "old_img": "images/plate_521.jpg",
+      "new_img": "images/plate_0497.jpg"
+    },
+    {
+      "new": 498,
+      "old": 522,
+      "name": "NGC 6357 (Lobster Nebula F16 · MIRI)",
+      "old_img": "images/plate_522.jpg",
+      "new_img": "images/plate_0498.jpg"
+    },
+    {
+      "new": 499,
+      "old": 523,
+      "name": "NGC 6357 (Lobster Nebula F94 · MIRI)",
+      "old_img": "images/plate_523.jpg",
+      "new_img": "images/plate_0499.jpg"
+    },
+    {
+      "new": 500,
+      "old": 524,
+      "name": "Cassiopeia A Return Field 2 (MIRI)",
+      "old_img": "images/plate_524.jpg",
+      "new_img": "images/plate_0500.jpg"
+    },
+    {
+      "new": 501,
+      "old": 525,
+      "name": "Southern Pinwheel Galaxy (M83 · LW)",
+      "old_img": "images/plate_525.jpg",
+      "new_img": "images/plate_0501.jpg"
+    },
+    {
+      "new": 502,
+      "old": 526,
+      "name": "Southern Pinwheel Galaxy (M83 · SW)",
+      "old_img": "images/plate_526.jpg",
+      "new_img": "images/plate_0502.jpg"
+    },
+    {
+      "new": 503,
+      "old": 528,
+      "name": "Cocoon Galaxy Pair (NGC 4485/4490 · SW)",
+      "old_img": "images/plate_528.jpg",
+      "new_img": "images/plate_0503.jpg"
+    },
+    {
+      "new": 504,
+      "old": 529,
+      "name": "Whirlpool Galaxy (M51 · LW · F405N)",
+      "old_img": "images/plate_529.jpg",
+      "new_img": "images/plate_0504.jpg"
+    },
+    {
+      "new": 505,
+      "old": 530,
+      "name": "Whirlpool Galaxy (M51 · SW · F187N)",
+      "old_img": "images/plate_530.jpg",
+      "new_img": "images/plate_0505.jpg"
+    },
+    {
+      "new": 506,
+      "old": 531,
+      "name": "Cocoon Galaxy Pair (NGC 4485/4490 · LW)",
+      "old_img": "images/plate_531.jpg",
+      "new_img": "images/plate_0506.jpg"
+    },
+    {
+      "new": 507,
+      "old": 532,
+      "name": "Phantom Galaxy (M74 / NGC 628 · LW)",
+      "old_img": "images/plate_532.jpg",
+      "new_img": "images/plate_0507.jpg"
+    },
+    {
+      "new": 508,
+      "old": 533,
+      "name": "LMC N159 Star-Forming Cloud (LW)",
+      "old_img": "images/plate_533.jpg",
+      "new_img": "images/plate_0508.jpg"
+    },
+    {
+      "new": 509,
+      "old": 534,
+      "name": "LMC N159 South Ridge (LW)",
+      "old_img": "images/plate_534.jpg",
+      "new_img": "images/plate_0509.jpg"
+    },
+    {
+      "new": 510,
+      "old": 535,
+      "name": "SN 1987A Equatorial Ring (LW)",
+      "old_img": "images/plate_535.jpg",
+      "new_img": "images/plate_0510.jpg"
+    },
+    {
+      "new": 511,
+      "old": 537,
+      "name": "SPT0418-47 Einstein Ring (LW)",
+      "old_img": "images/plate_537.jpg",
+      "new_img": "images/plate_0511.jpg"
+    },
+    {
+      "new": 512,
+      "old": 538,
+      "name": "SPT2147-50 Lensed Starburst (LW)",
+      "old_img": "images/plate_538.jpg",
+      "new_img": "images/plate_0512.jpg"
+    },
+    {
+      "new": 513,
+      "old": 543,
+      "name": "GN-z11 Offset Deep Field (LW)",
+      "old_img": "images/plate_543.jpg",
+      "new_img": "images/plate_0513.jpg"
+    },
+    {
+      "new": 514,
+      "old": 544,
+      "name": "SN 1978K Host Field (NGC 1313 · MIRI)",
+      "old_img": "images/plate_544.jpg",
+      "new_img": "images/plate_0514.jpg"
+    },
+    {
+      "new": 515,
+      "old": 545,
+      "name": "SN 1995N Host Field (MIRI)",
+      "old_img": "images/plate_545.jpg",
+      "new_img": "images/plate_0515.jpg"
+    },
+    {
+      "new": 516,
+      "old": 550,
+      "name": "NGC 5728 Seyfert Ring (GATOS · MIRI)",
+      "old_img": "images/plate_550.jpg",
+      "new_img": "images/plate_0516.jpg"
+    },
+    {
+      "new": 517,
+      "old": 551,
+      "name": "NGC 7172 Edge-On Seyfert (GATOS · MIRI)",
+      "old_img": "images/plate_551.jpg",
+      "new_img": "images/plate_0517.jpg"
+    },
+    {
+      "new": 518,
+      "old": 552,
+      "name": "NGC 2992 Seyfert Disk (GATOS · MIRI)",
+      "old_img": "images/plate_552.jpg",
+      "new_img": "images/plate_0518.jpg"
+    },
+    {
+      "new": 519,
+      "old": 553,
+      "name": "NGC 4388 Virgo Seyfert (GATOS · MIRI)",
+      "old_img": "images/plate_553.jpg",
+      "new_img": "images/plate_0519.jpg"
+    },
+    {
+      "new": 520,
+      "old": 555,
+      "name": "NGC 3081 Nuclear Ring (GATOS · MIRI)",
+      "old_img": "images/plate_555.jpg",
+      "new_img": "images/plate_0520.jpg"
+    },
+    {
+      "new": 521,
+      "old": 556,
+      "name": "NGC 3227 Seyfert Nucleus (GATOS · MIRI)",
+      "old_img": "images/plate_556.jpg",
+      "new_img": "images/plate_0521.jpg"
+    },
+    {
+      "new": 522,
+      "old": 558,
+      "name": "Cygnus OB2 Cloud · CPR2002-A38 (MIRI)",
+      "old_img": "images/plate_558.jpg",
+      "new_img": "images/plate_0522.jpg"
+    },
+    {
+      "new": 523,
+      "old": 560,
+      "name": "Cygnus OB2 Cavity · ALS 15181 (MIRI)",
+      "old_img": "images/plate_560.jpg",
+      "new_img": "images/plate_0523.jpg"
+    },
+    {
+      "new": 524,
+      "old": 561,
+      "name": "Circinus Dust Field · CPD-59 5831 (MIRI)",
+      "old_img": "images/plate_561.jpg",
+      "new_img": "images/plate_0524.jpg"
+    },
+    {
+      "new": 525,
+      "old": 562,
+      "name": "Galactic Center Sgr A* Region (RC2 · MIRI)",
+      "old_img": "images/plate_562.jpg",
+      "new_img": "images/plate_0525.jpg"
+    },
+    {
+      "new": 526,
+      "old": 565,
+      "name": "Sco OB1 Dust Field · HD 152249 (MIRI)",
+      "old_img": "images/plate_565.jpg",
+      "new_img": "images/plate_0526.jpg"
+    },
+    {
+      "new": 527,
+      "old": 566,
+      "name": "SN 2017eaw Host Field (NGC 6946 · MIRI)",
+      "old_img": "images/plate_566.jpg",
+      "new_img": "images/plate_0527.jpg"
+    },
+    {
+      "new": 528,
+      "old": 567,
+      "name": "SN 2020jfo Host Field (M61 · MIRI)",
+      "old_img": "images/plate_567.jpg",
+      "new_img": "images/plate_0528.jpg"
+    },
+    {
+      "new": 529,
+      "old": 568,
+      "name": "SN 2021gmj Host Field (NGC 3310 · MIRI)",
+      "old_img": "images/plate_568.jpg",
+      "new_img": "images/plate_0529.jpg"
+    },
+    {
+      "new": 530,
+      "old": 569,
+      "name": "SN 2022acko Dust Arm (NGC 1300 · PID 3295)",
+      "old_img": "images/plate_569.jpg",
+      "new_img": "images/plate_0530.jpg"
+    },
+    {
+      "new": 531,
+      "old": 570,
+      "name": "SN 2022wsp Host Field (NGC 7448 · MIRI)",
+      "old_img": "images/plate_570.jpg",
+      "new_img": "images/plate_0531.jpg"
+    },
+    {
+      "new": 532,
+      "old": 571,
+      "name": "Sickle Nebula Ionization Pillars (G0.18-0.04 · MIRI)",
+      "old_img": "images/plate_571.jpg",
+      "new_img": "images/plate_0532.jpg"
+    },
+    {
+      "new": 533,
+      "old": 572,
+      "name": "Sickle Nebula Ridge (G0.18-0.04 · LW)",
+      "old_img": "images/plate_572.jpg",
+      "new_img": "images/plate_0533.jpg"
+    },
+    {
+      "new": 534,
+      "old": 575,
+      "name": "Red Rectangle Nebula Beam (HD 44179 · MIRI)",
+      "old_img": "images/plate_575.jpg",
+      "new_img": "images/plate_0534.jpg"
+    },
+    {
+      "new": 535,
+      "old": 576,
+      "name": "Abell 370 (PID 5890 · LW)",
+      "old_img": "images/plate_576.jpg",
+      "new_img": "images/plate_0535.jpg"
+    },
+    {
+      "new": 536,
+      "old": 577,
+      "name": "MACS J0416.1-2403 (PID 5890 · LW)",
+      "old_img": "images/plate_577.jpg",
+      "new_img": "images/plate_0536.jpg"
+    },
+    {
+      "new": 537,
+      "old": 578,
+      "name": "MACS J1149+2223 (PID 5890 · LW)",
+      "old_img": "images/plate_578.jpg",
+      "new_img": "images/plate_0537.jpg"
+    },
+    {
+      "new": 538,
+      "old": 580,
+      "name": "JADES-Deep 5 Field (PID 6541 · LW)",
+      "old_img": "images/plate_580.jpg",
+      "new_img": "images/plate_0538.jpg"
+    },
+    {
+      "new": 539,
+      "old": 581,
+      "name": "JADES-Deep 4 Field (PID 6541 · LW)",
+      "old_img": "images/plate_581.jpg",
+      "new_img": "images/plate_0539.jpg"
+    },
+    {
+      "new": 540,
+      "old": 582,
+      "name": "AT 2021biy · NGC 4631 Ridge (MIRI)",
+      "old_img": "images/plate_582.jpg",
+      "new_img": "images/plate_0540.jpg"
+    },
+    {
+      "new": 541,
+      "old": 583,
+      "name": "WR 140 Concentric Shells (PID 3823 · MIRI)",
+      "old_img": "images/plate_583.jpg",
+      "new_img": "images/plate_0541.jpg"
+    },
+    {
+      "new": 542,
+      "old": 584,
+      "name": "NGC 300 · SN 2010da Superbubble (MIRI)",
+      "old_img": "images/plate_584.jpg",
+      "new_img": "images/plate_0542.jpg"
+    },
+    {
+      "new": 543,
+      "old": 585,
+      "name": "SN 2023ixf · M101 Knot (MIRI)",
+      "old_img": "images/plate_585.jpg",
+      "new_img": "images/plate_0543.jpg"
+    },
+    {
+      "new": 544,
+      "old": 586,
+      "name": "SN 2023dbc Host Nebula (PID 6213 · MIRI)",
+      "old_img": "images/plate_586.jpg",
+      "new_img": "images/plate_0544.jpg"
+    },
+    {
+      "new": 545,
+      "old": 587,
+      "name": "SN H0pe Cluster Lens (PLCK G165.7 · LW)",
+      "old_img": "images/plate_587.jpg",
+      "new_img": "images/plate_0545.jpg"
+    },
+    {
+      "new": 546,
+      "old": 588,
+      "name": "Abell 1689 Cluster Core (PID 5782 · LW)",
+      "old_img": "images/plate_588.jpg",
+      "new_img": "images/plate_0546.jpg"
+    },
+    {
+      "new": 547,
+      "old": 589,
+      "name": "PLCK G165.7+67.0 Lens (PID 4744 · LW)",
+      "old_img": "images/plate_589.jpg",
+      "new_img": "images/plate_0547.jpg"
+    },
+    {
+      "new": 548,
+      "old": 590,
+      "name": "MACS J0308+2645 Lens (PID 5293 · LW)",
+      "old_img": "images/plate_590.jpg",
+      "new_img": "images/plate_0548.jpg"
+    },
+    {
+      "new": 549,
+      "old": 591,
+      "name": "PLCK G165.7+67.0 Field (PID 4744 · SW)",
+      "old_img": "images/plate_591.jpg",
+      "new_img": "images/plate_0549.jpg"
+    },
+    {
+      "new": 550,
+      "old": 592,
+      "name": "Circinus Galaxy Nucleus (PID 4225 · MIRI)",
+      "old_img": "images/plate_592.jpg",
+      "new_img": "images/plate_0550.jpg"
+    },
+    {
+      "new": 551,
+      "old": 593,
+      "name": "Nebula Cloud SRC38 (PID 6130 · MIRI)",
+      "old_img": "images/plate_593.jpg",
+      "new_img": "images/plate_0551.jpg"
+    },
+    {
+      "new": 552,
+      "old": 594,
+      "name": "SMC N83-2A Ionization Cloud (MIRI)",
+      "old_img": "images/plate_594.jpg",
+      "new_img": "images/plate_0552.jpg"
+    },
+    {
+      "new": 553,
+      "old": 595,
+      "name": "SMC ST6 Amethyst Nebula (MIRI)",
+      "old_img": "images/plate_595.jpg",
+      "new_img": "images/plate_0553.jpg"
+    },
+    {
+      "new": 554,
+      "old": 596,
+      "name": "SMC ST6 Filament Core (MIRI)",
+      "old_img": "images/plate_596.jpg",
+      "new_img": "images/plate_0554.jpg"
+    },
+    {
+      "new": 555,
+      "old": 597,
+      "name": "Galactic Veil 313-48277 (MIRI)",
+      "old_img": "images/plate_597.jpg",
+      "new_img": "images/plate_0555.jpg"
+    },
+    {
+      "new": 556,
+      "old": 598,
+      "name": "Rose-Teal Cloud 338-51180 (MIRI)",
+      "old_img": "images/plate_598.jpg",
+      "new_img": "images/plate_0556.jpg"
+    },
+    {
+      "new": 557,
+      "old": 599,
+      "name": "LMC Mid-IR Dust Mosaic (PID 4487 · MIRI)",
+      "old_img": "images/plate_599.jpg",
+      "new_img": "images/plate_0557.jpg"
+    },
+    {
+      "new": 558,
+      "old": 600,
+      "name": "Emerald Cloud SRC50 (PID 6130 · MIRI)",
+      "old_img": "images/plate_600.jpg",
+      "new_img": "images/plate_0558.jpg"
+    },
+    {
+      "new": 559,
+      "old": 601,
+      "name": "Jade Cavern SRC55 (PID 6130 · MIRI)",
+      "old_img": "images/plate_601.jpg",
+      "new_img": "images/plate_0559.jpg"
+    },
+    {
+      "new": 560,
+      "old": 602,
+      "name": "Silk Nebula 808-50020 (MIRI)",
+      "old_img": "images/plate_602.jpg",
+      "new_img": "images/plate_0560.jpg"
+    },
+    {
+      "new": 561,
+      "old": 603,
+      "name": "47 Tucanae Outer Halo (NGC 104 · PID 8816 · LW)",
+      "old_img": "images/plate_603.jpg",
+      "new_img": "images/plate_0561.jpg"
+    },
+    {
+      "new": 562,
+      "old": 604,
+      "name": "47 Tucanae Starfield (NGC 104 · PID 6631 · LW)",
+      "old_img": "images/plate_604.jpg",
+      "new_img": "images/plate_0562.jpg"
+    },
+    {
+      "new": 563,
+      "old": 605,
+      "name": "Omega Centauri Field (NGC 5139 · PID 6625 · MIRI)",
+      "old_img": "images/plate_605.jpg",
+      "new_img": "images/plate_0563.jpg"
+    },
+    {
+      "new": 564,
+      "old": 607,
+      "name": "SN 2023ixf Ejecta Knot (PID 7881 · MIRI)",
+      "old_img": "images/plate_607.jpg",
+      "new_img": "images/plate_0564.jpg"
+    },
+    {
+      "new": 565,
+      "old": 608,
+      "name": "V1309 Sco Merger Field (MIRI)",
+      "old_img": "images/plate_608.jpg",
+      "new_img": "images/plate_0565.jpg"
+    },
+    {
+      "new": 566,
+      "old": 610,
+      "name": "LBV AT 2020swt Edge-On Galaxy (MIRI)",
+      "old_img": "images/plate_610.jpg",
+      "new_img": "images/plate_0566.jpg"
+    },
+    {
+      "new": 567,
+      "old": 611,
+      "name": "Phantom Galaxy Outer Rim 1B (M74 · PID 8564 · MIRI)",
+      "old_img": "images/plate_611.jpg",
+      "new_img": "images/plate_0567.jpg"
+    },
+    {
+      "new": 568,
+      "old": 612,
+      "name": "NGC 6384 / SN 2024pxl Spiral Vortex (PID 6580 · MIRI)",
+      "old_img": "images/plate_612.jpg",
+      "new_img": "images/plate_0568.jpg"
+    },
+    {
+      "new": 569,
+      "old": 613,
+      "name": "vdB 133 Reflection Nebula (PID 7772 · MIRI)",
+      "old_img": "images/plate_613.jpg",
+      "new_img": "images/plate_0569.jpg"
+    },
+    {
+      "new": 570,
+      "old": 614,
+      "name": "SN 2023fyq Host Field (PID 6659 · MIRI)",
+      "old_img": "images/plate_614.jpg",
+      "new_img": "images/plate_0570.jpg"
+    },
+    {
+      "new": 571,
+      "old": 615,
+      "name": "NIRCam Center Cluster Field (PID 4573 · SW)",
+      "old_img": "images/plate_615.jpg",
+      "new_img": "images/plate_0571.jpg"
+    },
+    {
+      "new": 572,
+      "old": 619,
+      "name": "Triangulum Galaxy Dust Web (M33 · PID 9622 · MIRI)",
+      "old_img": "images/plate_619.jpg",
+      "new_img": "images/plate_0572.jpg"
+    },
+    {
+      "new": 573,
+      "old": 620,
+      "name": "Messier 94 Starburst Ring (M94 · PID 2016 · MIRI)",
+      "old_img": "images/plate_620.jpg",
+      "new_img": "images/plate_0573.jpg"
+    },
+    {
+      "new": 574,
+      "old": 621,
+      "name": "NGC 4258 Anomalous Arms (M106 · PID 2016 · MIRI)",
+      "old_img": "images/plate_621.jpg",
+      "new_img": "images/plate_0574.jpg"
+    },
+    {
+      "new": 575,
+      "old": 622,
+      "name": "LMC Astrometric Field (PID 1074 · LW)",
+      "old_img": "images/plate_622.jpg",
+      "new_img": "images/plate_0575.jpg"
+    },
+    {
+      "new": 576,
+      "old": 623,
+      "name": "LMC Astrometric Field (PID 1074 · SW)",
+      "old_img": "images/plate_623.jpg",
+      "new_img": "images/plate_0576.jpg"
+    },
+    {
+      "new": 577,
+      "old": 624,
+      "name": "SN Eos Galaxy Cluster (PID 9493 · LW)",
+      "old_img": "images/plate_624.jpg",
+      "new_img": "images/plate_0577.jpg"
+    },
+    {
+      "new": 578,
+      "old": 625,
+      "name": "MACS J1149.6+2223 Lens (PID 1199 · SW)",
+      "old_img": "images/plate_625.jpg",
+      "new_img": "images/plate_0578.jpg"
+    },
+    {
+      "new": 579,
+      "old": 626,
+      "name": "SN 2021aefx Host Spiral (NGC 1566 · PID 2114 · MIRI)",
+      "old_img": "images/plate_626.jpg",
+      "new_img": "images/plate_0579.jpg"
+    },
+    {
+      "new": 580,
+      "old": 627,
+      "name": "HD 37122 Dust Nebula (PID 1029 · MIRI)",
+      "old_img": "images/plate_627.jpg",
+      "new_img": "images/plate_0580.jpg"
+    },
+    {
+      "new": 581,
+      "old": 629,
+      "name": "Ultra Deep Field Parallel (PID 1963 · LW)",
+      "old_img": "images/plate_629.jpg",
+      "new_img": "images/plate_0581.jpg"
+    },
+    {
+      "new": 582,
+      "old": 630,
+      "name": "SN 2014C · NGC 7331 Spiral (PID 2348 · MIRI)",
+      "old_img": "images/plate_630.jpg",
+      "new_img": "images/plate_0582.jpg"
+    },
+    {
+      "new": 583,
+      "old": 631,
+      "name": "M83 Starburst Web (PID 2219 · MIRI)",
+      "old_img": "images/plate_631.jpg",
+      "new_img": "images/plate_0583.jpg"
+    },
+    {
+      "new": 584,
+      "old": 632,
+      "name": "SN 1987A Surrounding Cloud (PID 2763 · MIRI)",
+      "old_img": "images/plate_632.jpg",
+      "new_img": "images/plate_0584.jpg"
+    },
+    {
+      "new": 585,
+      "old": 633,
+      "name": "Abell 2744 Core (PID 2756 · LW)",
+      "old_img": "images/plate_633.jpg",
+      "new_img": "images/plate_0585.jpg"
+    },
+    {
+      "new": 586,
+      "old": 634,
+      "name": "Abell 2744 Core (PID 2756 · SW)",
+      "old_img": "images/plate_634.jpg",
+      "new_img": "images/plate_0586.jpg"
+    },
+    {
+      "new": 587,
+      "old": 635,
+      "name": "2MASS J1546 Dust Cloud (PID 3153 · MIRI)",
+      "old_img": "images/plate_635.jpg",
+      "new_img": "images/plate_0587.jpg"
+    },
+    {
+      "new": 588,
+      "old": 637,
+      "name": "LMC Calibration Starfield (PID 12539 · SW)",
+      "old_img": "images/plate_637.jpg",
+      "new_img": "images/plate_0588.jpg"
+    },
+    {
+      "new": 589,
+      "old": 638,
+      "name": "LMC Calibration Starfield (PID 12539 · LW)",
+      "old_img": "images/plate_638.jpg",
+      "new_img": "images/plate_0589.jpg"
+    },
+    {
+      "new": 590,
+      "old": 639,
+      "name": "GOODS-S Epoch-1a Field (PID 12577 · LW)",
+      "old_img": "images/plate_639.jpg",
+      "new_img": "images/plate_0590.jpg"
+    },
+    {
+      "new": 591,
+      "old": 640,
+      "name": "RXC J0018.5+1626 Cluster (PID 12782 · LW)",
+      "old_img": "images/plate_640.jpg",
+      "new_img": "images/plate_0591.jpg"
+    },
+    {
+      "new": 592,
+      "old": 641,
+      "name": "SN 2026ahvu Host Nebula (PID 16613 · MIRI)",
+      "old_img": "images/plate_641.jpg",
+      "new_img": "images/plate_0592.jpg"
+    },
+    {
+      "new": 593,
+      "old": 643,
+      "name": "PN Tc 1 Planetary Nebula (PID 4706 · MIRI)",
+      "old_img": "images/plate_643.jpg",
+      "new_img": "images/plate_0593.jpg"
+    },
+    {
+      "new": 594,
+      "old": 644,
+      "name": "LMC Deep Starfield (PID 4447 · LW)",
+      "old_img": "images/plate_644.jpg",
+      "new_img": "images/plate_0594.jpg"
+    },
+    {
+      "new": 595,
+      "old": 645,
+      "name": "Sub-Clusters Deep Field (PID 6796 · LW)",
+      "old_img": "images/plate_645.jpg",
+      "new_img": "images/plate_0595.jpg"
+    },
+    {
+      "new": 596,
+      "old": 646,
+      "name": "Sub-Clusters Deep Field (PID 6796 · SW)",
+      "old_img": "images/plate_646.jpg",
+      "new_img": "images/plate_0596.jpg"
+    },
+    {
+      "new": 597,
+      "old": 647,
+      "name": "LMC PAH Dust Filaments (PID 6617 · MIRI)",
+      "old_img": "images/plate_647.jpg",
+      "new_img": "images/plate_0597.jpg"
+    },
+    {
+      "new": 598,
+      "old": 648,
+      "name": "SMP LMC 58 Nebula (PID 1090 · MIRI)",
+      "old_img": "images/plate_648.jpg",
+      "new_img": "images/plate_0598.jpg"
+    },
+    {
+      "new": 599,
+      "old": 649,
+      "name": "Saturn Ring-Plane View (PID 9219 · LW)",
+      "old_img": "images/plate_649.jpg",
+      "new_img": "images/plate_0599.jpg"
+    },
+    {
+      "new": 600,
+      "old": 650,
+      "name": "GOODS-S Ultra-Deep Field (PID 5997 · LW)",
+      "old_img": "images/plate_650.jpg",
+      "new_img": "images/plate_0600.jpg"
+    },
+    {
+      "new": 601,
+      "old": 651,
+      "name": "IC 4687 Interacting Pair (PID 3348 · SW)",
+      "old_img": "images/plate_651.jpg",
+      "new_img": "images/plate_0601.jpg"
+    },
+    {
+      "new": 602,
+      "old": 652,
+      "name": "SN 2011ja / NGC 4945 Arm (PID 2666 · MIRI)",
+      "old_img": "images/plate_652.jpg",
+      "new_img": "images/plate_0602.jpg"
+    },
+    {
+      "new": 603,
+      "old": 653,
+      "name": "SN 2017eaw / NGC 6946 Mid-IR (PID 2666 · MIRI)",
+      "old_img": "images/plate_653.jpg",
+      "new_img": "images/plate_0603.jpg"
+    },
+    {
+      "new": 604,
+      "old": 654,
+      "name": "HOPS-370 Protostar Outflow (PID 1802 · MIRI)",
+      "old_img": "images/plate_654.jpg",
+      "new_img": "images/plate_0604.jpg"
+    },
+    {
+      "new": 605,
+      "old": 657,
+      "name": "Cassiopeia A Return-2 Ejecta (PID 1947 · MIRI)",
+      "old_img": "images/plate_657.jpg",
+      "new_img": "images/plate_0605.jpg"
+    },
+    {
+      "new": 606,
+      "old": 659,
+      "name": "Arp 220 (IC 4553) Starburst Core (PID 2739 · MIRI)",
+      "old_img": "images/plate_659.jpg",
+      "new_img": "images/plate_0606.jpg"
+    },
+    {
+      "new": 607,
+      "old": 660,
+      "name": "JADES Origins Field (PID 3215 · LW)",
+      "old_img": "images/plate_660.jpg",
+      "new_img": "images/plate_0607.jpg"
+    },
+    {
+      "new": 608,
+      "old": 661,
+      "name": "JADES GOODS-S Pointing 4A (PID 1180 · LW)",
+      "old_img": "images/plate_661.jpg",
+      "new_img": "images/plate_0608.jpg"
+    },
+    {
+      "new": 609,
+      "old": 662,
+      "name": "JADES GOODS-N Medium 01 (PID 1181 · LW)",
+      "old_img": "images/plate_662.jpg",
+      "new_img": "images/plate_0609.jpg"
+    },
+    {
+      "new": 610,
+      "old": 663,
+      "name": "JADES GOODS-N Medium 02 (PID 1181 · LW)",
+      "old_img": "images/plate_663.jpg",
+      "new_img": "images/plate_0610.jpg"
+    },
+    {
+      "new": 611,
+      "old": 664,
+      "name": "JADES GOODS-S MEDS0004 (PID 1180 · LW)",
+      "old_img": "images/plate_664.jpg",
+      "new_img": "images/plate_0611.jpg"
+    },
+    {
+      "new": 612,
+      "old": 665,
+      "name": "CEERS / EGS Field MIRI3 (PID 1345 · LW)",
+      "old_img": "images/plate_665.jpg",
+      "new_img": "images/plate_0612.jpg"
+    },
+    {
+      "new": 613,
+      "old": 666,
+      "name": "SN 2023dbc Host Field (PID 9264 · MIRI)",
+      "old_img": "images/plate_666.jpg",
+      "new_img": "images/plate_0613.jpg"
+    },
+    {
+      "new": 614,
+      "old": 667,
+      "name": "GOODS-S Epoch 1A (PID 8060 · LW)",
+      "old_img": "images/plate_667.jpg",
+      "new_img": "images/plate_0614.jpg"
+    },
+    {
+      "new": 615,
+      "old": 668,
+      "name": "GOODS-S Epoch 1B (PID 8060 · LW)",
+      "old_img": "images/plate_668.jpg",
+      "new_img": "images/plate_0615.jpg"
+    },
+    {
+      "new": 616,
+      "old": 669,
+      "name": "EGS Bubbles Deep Field (PID 4287 · LW)",
+      "old_img": "images/plate_669.jpg",
+      "new_img": "images/plate_0616.jpg"
+    },
+    {
+      "new": 617,
+      "old": 670,
+      "name": "J1241+2219-B Gravitational Arc (PID 2566 · LW)",
+      "old_img": "images/plate_670.jpg",
+      "new_img": "images/plate_0617.jpg"
+    },
+    {
+      "new": 618,
+      "old": 671,
+      "name": "PRIMER COSMOS-1 Tile 22 (PID 1837 · LW)",
+      "old_img": "images/plate_671.jpg",
+      "new_img": "images/plate_0618.jpg"
+    },
+    {
+      "new": 619,
+      "old": 672,
+      "name": "PRIMER COSMOS-2 Tile 20 (PID 1837 · LW)",
+      "old_img": "images/plate_672.jpg",
+      "new_img": "images/plate_0619.jpg"
+    },
+    {
+      "new": 620,
+      "old": 673,
+      "name": "PRIMER UDS-1 Tile 9 (PID 1837 · LW)",
+      "old_img": "images/plate_673.jpg",
+      "new_img": "images/plate_0620.jpg"
+    },
+    {
+      "new": 621,
+      "old": 674,
+      "name": "C3D Supernova Deep Field (PID 9372 · LW)",
+      "old_img": "images/plate_674.jpg",
+      "new_img": "images/plate_0621.jpg"
+    },
+    {
+      "new": 622,
+      "old": 675,
+      "name": "PRIMER COSMOS-1 Tile 23 (PID 1837 · LW)",
+      "old_img": "images/plate_675.jpg",
+      "new_img": "images/plate_0622.jpg"
+    },
+    {
+      "new": 623,
+      "old": 676,
+      "name": "PRIMER COSMOS-1 Tile 24 (PID 1837 · LW)",
+      "old_img": "images/plate_676.jpg",
+      "new_img": "images/plate_0623.jpg"
+    },
+    {
+      "new": 624,
+      "old": 677,
+      "name": "PRIMER COSMOS-2 Tile 1 (PID 1837 · LW)",
+      "old_img": "images/plate_677.jpg",
+      "new_img": "images/plate_0624.jpg"
+    },
+    {
+      "new": 625,
+      "old": 678,
+      "name": "PRIMER COSMOS-2 Tile 11 (PID 1837 · LW)",
+      "old_img": "images/plate_678.jpg",
+      "new_img": "images/plate_0625.jpg"
+    },
+    {
+      "new": 626,
+      "old": 679,
+      "name": "PRIMER UDS-1 Tile 19 (PID 1837 · LW)",
+      "old_img": "images/plate_679.jpg",
+      "new_img": "images/plate_0626.jpg"
+    },
+    {
+      "new": 627,
+      "old": 680,
+      "name": "PRIMER UDS-1 Tile 23 (PID 1837 · LW)",
+      "old_img": "images/plate_680.jpg",
+      "new_img": "images/plate_0627.jpg"
+    },
+    {
+      "new": 628,
+      "old": 681,
+      "name": "SN 2021aefx Late-Time Dust Filaments (PID 6023 · MIRI)",
+      "old_img": "images/plate_681.jpg",
+      "new_img": "images/plate_0628.jpg"
+    },
+    {
+      "new": 629,
+      "old": 682,
+      "name": "PRIMER UDS-1 Tile 13 (PID 1837 · LW)",
+      "old_img": "images/plate_682.jpg",
+      "new_img": "images/plate_0629.jpg"
+    },
+    {
+      "new": 630,
+      "old": 683,
+      "name": "SN 1987A (NIRCam SW · Pearl Ring Hero)",
+      "old_img": "images/plate_683.jpg",
+      "new_img": "images/plate_0630.jpg"
+    },
+    {
+      "new": 631,
+      "old": 684,
+      "name": "SN 1987A (NIRCam LW · Full LMC Field)",
+      "old_img": "images/plate_684.jpg",
+      "new_img": "images/plate_0631.jpg"
+    },
+    {
+      "new": 632,
+      "old": 685,
+      "name": "SN 1987A (NIRCam LW · Shock-Ring Closeup)",
+      "old_img": "images/plate_685.jpg",
+      "new_img": "images/plate_0632.jpg"
+    },
+    {
+      "new": 633,
+      "old": 686,
+      "name": "Abell 2744 (Pandora's Cluster) — Deep MIRI Core Hero",
+      "old_img": "images/plate_686.jpg",
+      "new_img": "images/plate_0633.jpg"
+    },
+    {
+      "new": 634,
+      "old": 687,
+      "name": "SN 2023ixf in M101",
+      "old_img": "images/plate_687.jpg",
+      "new_img": "images/plate_0634.jpg"
+    },
+    {
+      "new": 635,
+      "old": 688,
+      "name": "SN 2026OBC (Dec 2026 Epoch)",
+      "old_img": "images/plate_688.jpg",
+      "new_img": "images/plate_0635.jpg"
+    },
+    {
+      "new": 636,
+      "old": 689,
+      "name": "MIRAGE-P11 Deep Field — Clean Interior",
+      "old_img": "images/plate_689.jpg",
+      "new_img": "images/plate_0636.jpg"
+    },
+    {
+      "new": 637,
+      "old": 690,
+      "name": "MIRAGE-P11 Interacting Merger Group & Tidal Pair",
+      "old_img": "images/plate_690.jpg",
+      "new_img": "images/plate_0637.jpg"
+    },
+    {
+      "new": 638,
+      "old": 691,
+      "name": "NEXUS-Center Ultra-Deep Field — Full Clean Interior",
+      "old_img": "images/plate_691.jpg",
+      "new_img": "images/plate_0638.jpg"
+    },
+    {
+      "new": 639,
+      "old": 692,
+      "name": "NEXUS-Center — Hero Spiral Galaxy & Companions",
+      "old_img": "images/plate_692.jpg",
+      "new_img": "images/plate_0639.jpg"
+    },
+    {
+      "new": 640,
+      "old": 693,
+      "name": "Lion Nebula (NGC 2392) — NIRCam LW",
+      "old_img": "images/plate_693.jpg",
+      "new_img": "images/plate_0640.jpg"
+    },
+    {
+      "new": 641,
+      "old": 694,
+      "name": "Lion Nebula (NGC 2392) — MIRI",
+      "old_img": "images/plate_694.jpg",
+      "new_img": "images/plate_0641.jpg"
+    },
+    {
+      "new": 642,
+      "old": 695,
+      "name": "SMACS 0723 Parallel Deep Field (LW)",
+      "old_img": "images/plate_695.jpg",
+      "new_img": "images/plate_0642.jpg"
+    },
+    {
+      "new": 643,
+      "old": 696,
+      "name": "Westerlund 1 Super Star Cluster (LW)",
+      "old_img": "images/plate_696.jpg",
+      "new_img": "images/plate_0643.jpg"
+    },
+    {
+      "new": 644,
+      "old": 697,
+      "name": "NGC 4449 Starburst Dwarf Galaxy (LW · F335M)",
+      "old_img": "images/plate_697.jpg",
+      "new_img": "images/plate_0644.jpg"
+    },
+    {
+      "new": 645,
+      "old": 698,
+      "name": "Ring Nebula (M57 · NGC 6720 · MIRI 10–15 µm)",
+      "old_img": "images/plate_698.jpg",
+      "new_img": "images/plate_0645.jpg"
+    },
+    {
+      "new": 646,
+      "old": 699,
+      "name": "LDN 1527 Protostar Hourglass (MIRI 7.7–18 µm)",
+      "old_img": "images/plate_699.jpg",
+      "new_img": "images/plate_0646.jpg"
+    },
+    {
+      "new": 647,
+      "old": 700,
+      "name": "WR 124 (Hen 2-427 · MIRI)",
+      "old_img": "images/plate_700.jpg",
+      "new_img": "images/plate_0647.jpg"
+    },
+    {
+      "new": 648,
+      "old": 701,
+      "name": "HH 666 · Axis of Evil Pillar & Jet",
+      "old_img": "images/jwst_w53_hh666_carina.jpg",
+      "new_img": "images/plate_0648.jpg"
+    },
+    {
+      "new": 649,
+      "old": 702,
+      "name": "HH 901 · Mystic Mountain Twin Jet",
+      "old_img": "images/jwst_w53_hh901_mystic.jpg",
+      "new_img": "images/plate_0649.jpg"
+    },
+    {
+      "new": 650,
+      "old": 703,
+      "name": "HH 903 · Carina Outflow Bridge",
+      "old_img": "images/jwst_w53_hh903_carina.jpg",
+      "new_img": "images/plate_0650.jpg"
+    },
+    {
+      "new": 651,
+      "old": 704,
+      "name": "HH 902 · Carina Ionization Cliff",
+      "old_img": "images/jwst_w53_hh902_carina.jpg",
+      "new_img": "images/plate_0651.jpg"
+    },
+    {
+      "new": 652,
+      "old": 705,
+      "name": "HH 1019 · Ultra-Deep Pillar Wall",
+      "old_img": "images/jwst_w53_hh1019_carina.jpg",
+      "new_img": "images/plate_0652.jpg"
+    },
+    {
+      "new": 653,
+      "old": 706,
+      "name": "NGC 4449 · Starburst Dwarf Galaxy",
+      "old_img": "images/jwst_w53_ngc4449_dwarf.jpg",
+      "new_img": "images/plate_0653.jpg"
+    },
+    {
+      "new": 654,
+      "old": 707,
+      "name": "HH 1010 · Carina Spire & Crown Pillar",
+      "old_img": "images/jwst_w54_hh1010_carina.jpg",
+      "new_img": "images/plate_0654.jpg"
+    },
+    {
+      "new": 655,
+      "old": 708,
+      "name": "HH 1008 · Serpentine Outflow Pillar",
+      "old_img": "images/jwst_w54_hh1008_carina.jpg",
+      "new_img": "images/plate_0655.jpg"
+    },
+    {
+      "new": 656,
+      "old": 709,
+      "name": "HH 1005 · Carina Spearhead Jet Pillar",
+      "old_img": "images/jwst_w54_hh1005_carina.jpg",
+      "new_img": "images/plate_0656.jpg"
+    },
+    {
+      "new": 657,
+      "old": 710,
+      "name": "HH 1159–1164 · Carina Jet Chain",
+      "old_img": "images/jwst_w54_hh1159_carina.jpg",
+      "new_img": "images/plate_0657.jpg"
+    },
+    {
+      "new": 658,
+      "old": 711,
+      "name": "HH 1007 · Carina Dust Canyon & Globules",
+      "old_img": "images/jwst_w54_hh1007_carina.jpg",
+      "new_img": "images/plate_0658.jpg"
+    },
+    {
+      "new": 659,
+      "old": 712,
+      "name": "HH 211 · Bipolar H₂ Jet (PID 4531)",
+      "old_img": "images/jwst_w55_hh211_bipolar_modA.jpg",
+      "new_img": "images/plate_0659.jpg"
+    },
+    {
+      "new": 660,
+      "old": 713,
+      "name": "Perseus IC 348 · Companion Outflow (PID 4531)",
+      "old_img": "images/jwst_w55_perseus_jet_modB.jpg",
+      "new_img": "images/plate_0660.jpg"
+    },
+    {
+      "new": 661,
+      "old": 714,
+      "name": "ACT-CL J0437.1+0043 · Strong Lens Cluster",
+      "old_img": "images/jwst_w55_act_j0437_lens.jpg",
+      "new_img": "images/plate_0661.jpg"
+    },
+    {
+      "new": 662,
+      "old": 715,
+      "name": "MACS J0940.9+0744 · Cluster & Spiral Field",
+      "old_img": "images/jwst_w55_macs0940_cluster.jpg",
+      "new_img": "images/plate_0662.jpg"
+    },
+    {
+      "new": 663,
+      "old": 716,
+      "name": "Abell 2744 · Pandora's Cluster (62 ks)",
+      "old_img": "images/jwst_w56_abell2744_pandora.jpg",
+      "new_img": "images/plate_0663.jpg"
+    },
+    {
+      "new": 664,
+      "old": 717,
+      "name": "NGC 6397 · Core Globular Cluster",
+      "old_img": "images/jwst_w56_ngc6397_globular.jpg",
+      "new_img": "images/plate_0664.jpg"
+    },
+    {
+      "new": 665,
+      "old": 718,
+      "name": "Omega Centauri (NGC 5139) · Starfield",
+      "old_img": "images/jwst_w56_omega_cen_5139.jpg",
+      "new_img": "images/plate_0665.jpg"
+    },
+    {
+      "new": 666,
+      "old": 719,
+      "name": "Galactic Center · Cloud F Infrared Core",
+      "old_img": "images/jwst_w57_cloud_f_gc.jpg",
+      "new_img": "images/plate_0666.jpg"
+    },
+    {
+      "new": 667,
+      "old": 721,
+      "name": "ULAS J1342+0928 · z=7.54 Quasar Field",
+      "old_img": "images/jwst_w57_qso_j1342_deep.jpg",
+      "new_img": "images/plate_0667.jpg"
+    },
+    {
+      "new": 668,
+      "old": 722,
+      "name": "RXC J2211.7-0350 · Strong Lens Cluster",
+      "old_img": "images/jwst_w58_rxcj2211_lens.jpg",
+      "new_img": "images/plate_0668.jpg"
+    },
+    {
+      "new": 669,
+      "old": 723,
+      "name": "SPT 0202-61 · Companion Spiral Field",
+      "old_img": "images/jwst_w58_spt0202_spiral.jpg",
+      "new_img": "images/plate_0669.jpg"
+    },
+    {
+      "new": 670,
+      "old": 724,
+      "name": "ULAS J1120+0641 · z=7.08 Quasar Field",
+      "old_img": "images/jwst_w58_j1120_quasar.jpg",
+      "new_img": "images/plate_0670.jpg"
+    },
+    {
+      "new": 671,
+      "old": 726,
+      "name": "XLSSC 122 · z=1.98 Proto-Cluster",
+      "old_img": "images/jwst_w59_xlssc122_cluster.jpg",
+      "new_img": "images/plate_0671.jpg"
+    },
+    {
+      "new": 672,
+      "old": 728,
+      "name": "Red Spider Nebula (NGC 6537 · NIRCam)",
+      "old_img": "images/jwst_w60_ngc6537_red_spider_hero.jpg",
+      "new_img": "images/plate_0672.jpg"
+    },
+    {
+      "new": 673,
+      "old": 729,
+      "name": "IC 348 Brown-Dwarf Nursery (30.9h Mosaic · NIRCam)",
+      "old_img": "images/jwst_w61_ic348_mosaic_hero.jpg",
+      "new_img": "images/plate_0673.jpg"
+    },
+    {
+      "new": 674,
+      "old": 730,
+      "name": "IC 348 Core Cluster & Reflection Veil (NIRCam)",
+      "old_img": "images/jwst_w61_ic348_core_hero.jpg",
+      "new_img": "images/plate_0674.jpg"
+    },
+    {
+      "new": 675,
+      "old": 731,
+      "name": "IC 348 North Outflow & Bow-Shock Jet (NIRCam)",
+      "old_img": "images/jwst_w61_ic348_north_jet_hero.jpg",
+      "new_img": "images/plate_0675.jpg"
+    },
+    {
+      "new": 676,
+      "old": 732,
+      "name": "SMC N83 Star-Forming Nebula (NIRCam)",
+      "old_img": "images/jwst_w62_n83_smc_hero.jpg",
+      "new_img": "images/plate_0676.jpg"
+    },
+    {
+      "new": 677,
+      "old": 733,
+      "name": "OMC3-N Bipolar Shock Cavity (Orion · NIRCam)",
+      "old_img": "images/jwst_w62_omc3n_hero.jpg",
+      "new_img": "images/plate_0677.jpg"
+    },
+    {
+      "new": 678,
+      "old": 734,
+      "name": "MRG M0150 Gravitational Lens Arcs (NIRCam)",
+      "old_img": "images/jwst_w63_mrgm0150_hero.jpg",
+      "new_img": "images/plate_0678.jpg"
+    },
+    {
+      "new": 679,
+      "old": 735,
+      "name": "MRG P0918 Ring Galaxy & Lens Cluster (NIRCam)",
+      "old_img": "images/jwst_w63_mrgp0918_hero.jpg",
+      "new_img": "images/plate_0679.jpg"
+    },
+    {
+      "new": 680,
+      "old": 736,
+      "name": "MRG M2129 Lensing Core & S-Arc (NIRCam)",
+      "old_img": "images/jwst_w64_mrgm2129_ul_hero.jpg",
+      "new_img": "images/plate_0680.jpg"
+    },
+    {
+      "new": 681,
+      "old": 737,
+      "name": "MRG S1522 Deep Lens Cluster (East · NIRCam)",
+      "old_img": "images/jwst_w64_mrgs1522_lr_hero.jpg",
+      "new_img": "images/plate_0681.jpg"
+    },
+    {
+      "new": 682,
+      "old": 738,
+      "name": "MRG S1522 Diamond Star Field (West · NIRCam)",
+      "old_img": "images/jwst_w64_mrgs1522_ll_hero.jpg",
+      "new_img": "images/plate_0682.jpg"
+    },
+    {
+      "new": 683,
+      "old": 739,
+      "name": "Black Eye Galaxy (M64 · NGC 4826 · NIRCam)",
+      "old_img": "images/jwst_w65_ngc4826_hero.jpg",
+      "new_img": "images/plate_0683.jpg"
+    },
+    {
+      "new": 684,
+      "old": 740,
+      "name": "Messier 96 (NGC 3368 · NIRCam)",
+      "old_img": "images/jwst_w65_ngc3368_hero.jpg",
+      "new_img": "images/plate_0684.jpg"
+    },
+    {
+      "new": 685,
+      "old": 741,
+      "name": "Messier 90 (NGC 4569 · NIRCam)",
+      "old_img": "images/jwst_w65_ngc4569_hero.jpg",
+      "new_img": "images/plate_0685.jpg"
+    },
+    {
+      "new": 686,
+      "old": 742,
+      "name": "NGC 2775 Flocculent Ring Spiral (NIRCam)",
+      "old_img": "images/jwst_w65_ngc2775_hero.jpg",
+      "new_img": "images/plate_0686.jpg"
+    },
+    {
+      "new": 687,
+      "old": 743,
+      "name": "NGC 4536 Barred Starburst Spiral (NIRCam)",
+      "old_img": "images/plate_743_ngc4536_nircam.jpg",
+      "new_img": "images/plate_0687.jpg"
+    },
+    {
+      "new": 688,
+      "old": 744,
+      "name": "NGC 4654 Grand-Design Spiral (NIRCam)",
+      "old_img": "images/plate_744_ngc4654_nircam.jpg",
+      "new_img": "images/plate_0688.jpg"
+    },
+    {
+      "new": 689,
+      "old": 745,
+      "name": "NGC 1317 Barred Ring Galaxy (NIRCam)",
+      "old_img": "images/plate_745_ngc1317_nircam.jpg",
+      "new_img": "images/plate_0689.jpg"
+    },
+    {
+      "new": 690,
+      "old": 746,
+      "name": "NGC 3596 Pinwheel Spiral (NIRCam)",
+      "old_img": "images/plate_746_ngc3596_nircam.jpg",
+      "new_img": "images/plate_0690.jpg"
+    },
+    {
+      "new": 691,
+      "old": 747,
+      "name": "NGC 5530 Flocculent Spiral (NIRCam)",
+      "old_img": "images/plate_747_ngc5530_nircam.jpg",
+      "new_img": "images/plate_0691.jpg"
+    },
+    {
+      "new": 692,
+      "old": 748,
+      "name": "NGC 1546 Dusty Inclined Spiral (NIRCam)",
+      "old_img": "images/plate_748_ngc1546_nircam.jpg",
+      "new_img": "images/plate_0692.jpg"
+    },
+    {
+      "new": 693,
+      "old": 749,
+      "name": "NGC 4457 Asymmetric Starburst Arc (NIRCam)",
+      "old_img": "images/plate_749_ngc4457_nircam.jpg",
+      "new_img": "images/plate_0693.jpg"
+    },
+    {
+      "new": 694,
+      "old": 750,
+      "name": "NGC 4781 Barred Spiral (NIRCam)",
+      "old_img": "images/plate_750_ngc4781_nircam.jpg",
+      "new_img": "images/plate_0694.jpg"
+    },
+    {
+      "new": 695,
+      "old": 751,
+      "name": "NGC 4941 Seyfert Ring Spiral (NIRCam)",
+      "old_img": "images/plate_751_ngc4941_nircam.jpg",
+      "new_img": "images/plate_0695.jpg"
+    },
+    {
+      "new": 696,
+      "old": 752,
+      "name": "NGC 4951 Dusty Spiral (NIRCam)",
+      "old_img": "images/plate_752_ngc4951_nircam.jpg",
+      "new_img": "images/plate_0696.jpg"
+    },
+    {
+      "new": 697,
+      "old": 753,
+      "name": "NGC 5134 Twin-Arc Spiral (NIRCam)",
+      "old_img": "images/plate_753_ngc5134_nircam.jpg",
+      "new_img": "images/plate_0697.jpg"
+    },
+    {
+      "new": 698,
+      "old": 754,
+      "name": "NGC 2090 Grand Spiral (NIRCam)",
+      "old_img": "images/plate_754_ngc2090_nircam.jpg",
+      "new_img": "images/plate_0698.jpg"
+    },
+    {
+      "new": 699,
+      "old": 755,
+      "name": "NGC 3511 Inclined PAH Spiral (NIRCam)",
+      "old_img": "images/plate_755_ngc3511_nircam.jpg",
+      "new_img": "images/plate_0699.jpg"
+    },
+    {
+      "new": 700,
+      "old": 756,
+      "name": "NGC 2283 Copper Barred Spiral (NIRCam)",
+      "old_img": "images/plate_756_ngc2283_nircam.jpg",
+      "new_img": "images/plate_0700.jpg"
+    },
+    {
+      "new": 701,
+      "old": 757,
+      "name": "NGC 1809 Edge-On Star-Field Spiral (NIRCam)",
+      "old_img": "images/plate_757_ngc1809_nircam.jpg",
+      "new_img": "images/plate_0701.jpg"
+    },
+    {
+      "new": 702,
+      "old": 758,
+      "name": "NGC 4424 Peculiar Starburst & Companion (NIRCam)",
+      "old_img": "images/plate_758_ngc4424_nircam.jpg",
+      "new_img": "images/plate_0702.jpg"
+    },
+    {
+      "new": 703,
+      "old": 759,
+      "name": "IRAS 14348-1447 Twin-Nucleus ULIRG Merger (NIRCam)",
+      "old_img": "images/plate_759_iras14348_nircam.jpg",
+      "new_img": "images/plate_0703.jpg"
+    },
+    {
+      "new": 704,
+      "old": 760,
+      "name": "NGC 2440 — Exotic 4-Band Jewel Remaster ([Fe II] + H2 + PAH + Br-α)",
+      "old_img": "images/plate_760.jpg",
+      "new_img": "images/plate_0704.jpg"
+    },
+    {
+      "new": 705,
+      "old": 761,
+      "name": "NGC 6537 (Red Spider Nebula) — 4-Band Exotic Jewel Remaster",
+      "old_img": "images/plate_761.jpg",
+      "new_img": "images/plate_0705.jpg"
+    },
+    {
+      "new": 706,
+      "old": 762,
+      "name": "HH 46/47 — Molten Ruby & Sapphire Protostellar Jet (LW Exotic Jewel)",
+      "old_img": "images/plate_762.jpg",
+      "new_img": "images/plate_0706.jpg"
+    },
+    {
+      "new": 707,
+      "old": 763,
+      "name": "HOPS 373 — Silk & Ember Reflection Veil (MSA Pre-Image Jewel)",
+      "old_img": "images/plate_763.jpg",
+      "new_img": "images/plate_0707.jpg"
+    },
+    {
+      "new": 708,
+      "old": 764,
+      "name": "SMM1a — Molten Ruby Bow Shock (Serpens Main, MSA Pre-Image)",
+      "old_img": "images/plate_764.jpg",
+      "new_img": "images/plate_0708.jpg"
+    },
+    {
+      "new": 709,
+      "old": 765,
+      "name": "SMM1a — Twin-Star Diffraction & Crimson H2 Shocks (Serpens Main)",
+      "old_img": "images/plate_765.jpg",
+      "new_img": "images/plate_0709.jpg"
+    },
+    {
+      "new": 710,
+      "old": 766,
+      "name": "HOPS 108 — Sapphire Veil & Amethyst Twin Pillars (Orion, MSA Pre-Image)",
+      "old_img": "images/plate_766.jpg",
+      "new_img": "images/plate_0710.jpg"
+    },
+    {
+      "new": 711,
+      "old": 767,
+      "name": "HOPS 108 — Frosted Amethyst Pillars Close-Up (Orion, MSA Pre-Image)",
+      "old_img": "images/plate_767.jpg",
+      "new_img": "images/plate_0711.jpg"
+    },
+    {
+      "new": 712,
+      "old": 768,
+      "name": "Sgr A* & Galactic Center Mini-Spiral (Br-α / F323N Jewel Remaster)",
+      "old_img": "images/plate_768.jpg",
+      "new_img": "images/plate_0712.jpg"
+    },
+    {
+      "new": 713,
+      "old": 769,
+      "name": "The Snake — IRDC G11.11-0.12 Dark Filament (PID 1182, Hole-Healed)",
+      "old_img": "images/plate_769.jpg",
+      "new_img": "images/plate_0713.jpg"
+    },
+    {
+      "new": 714,
+      "old": 770,
+      "name": "G28.333+0.063 — Copper-Rose Cloud & Sapphire Beacon (Cycle 4 IRDC)",
+      "old_img": "images/plate_770.jpg",
+      "new_img": "images/plate_0714.jpg"
+    },
+    {
+      "new": 715,
+      "old": 771,
+      "name": "The Snake Field-1 — Embedded Ruby Protostar Core (IRDC G11.11-0.12)",
+      "old_img": "images/plate_771.jpg",
+      "new_img": "images/plate_0715.jpg"
+    },
+    {
+      "new": 716,
+      "old": 772,
+      "name": "Treasure Chest Nebula — Sapphire & Molten Gold Cavity (Carina)",
+      "old_img": "images/plate_772.jpg",
+      "new_img": "images/plate_0716.jpg"
+    },
+    {
+      "new": 717,
+      "old": 773,
+      "name": "Treasure Chest Core — Amethyst Veil & Diffraction Beacon (Carina)",
+      "old_img": "images/plate_773.jpg",
+      "new_img": "images/plate_0717.jpg"
+    },
+    {
+      "new": 718,
+      "old": 774,
+      "name": "IRAS 4A — NGC 1333 Molten Gold Shock Panorama (Perseus)",
+      "old_img": "images/plate_774.jpg",
+      "new_img": "images/plate_0718.jpg"
+    },
+    {
+      "new": 719,
+      "old": 775,
+      "name": "IRAS 4A — Sapphire Fan & Rose-Gold Bow Shock (NGC 1333)",
+      "old_img": "images/plate_775.jpg",
+      "new_img": "images/plate_0719.jpg"
+    },
+    {
+      "new": 720,
+      "old": 776,
+      "name": "Trumpler 14 — Crescent Bow Shock & Cluster Core (Carina · F466N)",
+      "old_img": "images/plate_776.jpg",
+      "new_img": "images/plate_0720.jpg"
+    },
+    {
+      "new": 721,
+      "old": 777,
+      "name": "NGC 6789 — Resolved Blue Compact Dwarf Core (Draco · Pure LW)",
+      "old_img": "images/plate_777.jpg",
+      "new_img": "images/plate_0721.jpg"
+    },
+    {
+      "new": 722,
+      "old": 778,
+      "name": "NGC 6789 Flanking Field — Ultra-Deep 3-Band Jewel Field (Draco)",
+      "old_img": "images/plate_778.jpg",
+      "new_img": "images/plate_0722.jpg"
+    },
+    {
+      "new": 723,
+      "old": 779,
+      "name": "Sagittarius B2 (GC_129) — Volcanic Amber H II Bubble (Galactic Center)",
+      "old_img": "images/plate_779.jpg",
+      "new_img": "images/plate_0723.jpg"
+    },
+    {
+      "new": 724,
+      "old": 780,
+      "name": "Sagittarius B2 (GC_129) — Protostellar Cavities & Sapphire Foreground (Galactic Center)",
+      "old_img": "images/plate_780.jpg",
+      "new_img": "images/plate_0724.jpg"
+    },
+    {
+      "new": 725,
+      "old": 781,
+      "name": "Arches Cluster (GC_78) — Densest Young Star Cluster in the Milky Way (Galactic Center)",
+      "old_img": "images/plate_781.jpg",
+      "new_img": "images/plate_0725.jpg"
+    },
+    {
+      "new": 726,
+      "old": 782,
+      "name": "The Brick Field (GC_85) — Infrared-Dark Cloud & Twin Amber H II Knots (Galactic Center)",
+      "old_img": "images/plate_782.jpg",
+      "new_img": "images/plate_0726.jpg"
+    },
+    {
+      "new": 727,
+      "old": 783,
+      "name": "SagDIG — Core Starfield",
+      "old_img": "images/plate_783.jpg",
+      "new_img": "images/plate_0727.jpg"
+    },
+    {
+      "new": 728,
+      "old": 784,
+      "name": "Sgr B1 / G0.5 Cloud — GC_117",
+      "old_img": "images/plate_784.jpg",
+      "new_img": "images/plate_0728.jpg"
+    },
+    {
+      "new": 729,
+      "old": 785,
+      "name": "Dust Ridge Cloud d/e — GC_107",
+      "old_img": "images/plate_785.jpg",
+      "new_img": "images/plate_0729.jpg"
+    },
+    {
+      "new": 730,
+      "old": 786,
+      "name": "50 km/s Molecular Cloud — GC_63",
+      "old_img": "images/plate_786.jpg",
+      "new_img": "images/plate_0730.jpg"
+    },
+    {
+      "new": 731,
+      "old": 787,
+      "name": "IC 2006 — Counter-Rotating Ringed Elliptical",
+      "old_img": "images/plate_787.jpg",
+      "new_img": "images/plate_0731.jpg"
+    },
+    {
+      "new": 732,
+      "old": 788,
+      "name": "Uranus — Spun-Copper Rings & Limb Storms (2025 · PID 6379)",
+      "old_img": "images/plate_788.jpg",
+      "new_img": "images/plate_0732.jpg"
+    },
+    {
+      "new": 733,
+      "old": 789,
+      "name": "M87 (Virgo A) — 5,000-ly Relativistic Black Hole Jet (PID 3055 · LW)",
+      "old_img": "images/plate_789.jpg",
+      "new_img": "images/plate_0733.jpg"
+    },
+    {
+      "new": 734,
+      "old": 790,
+      "name": "Terzan 5 — Dense Bulge Starburst Globular Cluster (PID 5502 · LW)",
+      "old_img": "images/plate_790.jpg",
+      "new_img": "images/plate_0734.jpg"
+    },
+    {
+      "new": 735,
+      "old": 791,
+      "name": "Jupiter — Polar Aurorae & Great Red Spot (PID 1373 · Simultaneous)",
+      "old_img": "images/plate_791.jpg",
+      "new_img": "images/plate_0735.jpg"
+    },
+    {
+      "new": 736,
+      "old": 792,
+      "name": "Neptune — Ghostly Rings & Polar Vortex (PID 2739 · 3-Band)",
+      "old_img": "images/plate_792.jpg",
+      "new_img": "images/plate_0736.jpg"
+    },
+    {
+      "new": 737,
+      "old": 793,
+      "name": "NGC 1380 — Fornax Lenticular Spindle & Globular Halo (PID 3055 · LW)",
+      "old_img": "images/plate_793.jpg",
+      "new_img": "images/plate_0737.jpg"
+    },
+    {
+      "new": 738,
+      "old": 794,
+      "name": "NGC 4636 — Giant Virgo Elliptical & Globular Halo (PID 3055 · LW)",
+      "old_img": "images/plate_794.jpg",
+      "new_img": "images/plate_0738.jpg"
+    },
+    {
+      "new": 739,
+      "old": 795,
+      "name": "NGC 4531 — Resolved Virgo Spiral & Translucent Background Galaxies (PID 7763)",
+      "old_img": "images/plate_795.jpg",
+      "new_img": "images/plate_0739.jpg"
+    },
+    {
+      "new": 740,
+      "old": 796,
+      "name": "NGC 4571 — Face-On Virgo Spiral Resolved into Individual Stars (PID 7763)",
+      "old_img": "images/plate_796.jpg",
+      "new_img": "images/plate_0740.jpg"
+    },
+    {
+      "new": 741,
+      "old": 797,
+      "name": "NGC 4550 — Counter-Rotating Edge-On Lenticular Disk (PID 7763)",
+      "old_img": "images/plate_797.jpg",
+      "new_img": "images/plate_0741.jpg"
+    },
+    {
+      "new": 742,
+      "old": 798,
+      "name": "NGC 4606 — Sapphire-Gold Starburst Barred Spiral in Virgo (PID 7763)",
+      "old_img": "images/plate_798.jpg",
+      "new_img": "images/plate_0742.jpg"
+    },
+    {
+      "new": 743,
+      "old": 799,
+      "name": "NGC 4564 — Edge-On Virgo Elliptical Spindle (PID 7763)",
+      "old_img": "images/plate_799.jpg",
+      "new_img": "images/plate_0743.jpg"
+    },
+    {
+      "new": 744,
+      "old": 800,
+      "name": "NGC 4528 — Barred Virgo Lenticular & Inner Cross Bulge (PID 7763)",
+      "old_img": "images/plate_800.jpg",
+      "new_img": "images/plate_0744.jpg"
+    },
+    {
+      "new": 745,
+      "old": 801,
+      "name": "NGC 4551 — Resolved Virgo Elliptical & Globular Halo (PID 7763)",
+      "old_img": "images/plate_801.jpg",
+      "new_img": "images/plate_0745.jpg"
+    },
+    {
+      "new": 746,
+      "old": 802,
+      "name": "NGC 1448 — Inclined Spiral Wing & Molten-Gold Starburst Knots (PID 1685)",
+      "old_img": "images/plate_802.jpg",
+      "new_img": "images/plate_0746.jpg"
+    },
+    {
+      "new": 747,
+      "old": 803,
+      "name": "NGC 4402 — Ram-Pressure Stripped Sapphire & Molten-Amber Spiral (PID 7763)",
+      "old_img": "images/plate_803.jpg",
+      "new_img": "images/plate_0747.jpg"
+    },
+    {
+      "new": 748,
+      "old": 804,
+      "name": "NGC 4452 — Cosmic Lightsaber Edge-On Needle & Crimson Background Spiral (PID 7763)",
+      "old_img": "images/plate_804.jpg",
+      "new_img": "images/plate_0748.jpg"
+    },
+    {
+      "new": 749,
+      "old": 805,
+      "name": "NGC 4299 — Explosive Starburst Pinwheel & Crimson Super-Clusters (PID 7763)",
+      "old_img": "images/plate_805.jpg",
+      "new_img": "images/plate_0749.jpg"
+    },
+    {
+      "new": 750,
+      "old": 806,
+      "name": "NGC 4294 — Explosive Starburst Spiral & Molten-Amber H-II Knots (PID 7763)",
+      "old_img": "images/plate_806.jpg",
+      "new_img": "images/plate_0750.jpg"
+    },
+    {
+      "new": 751,
+      "old": 807,
+      "name": "NGC 4313 — Edge-On Virgo Spiral & Glowing Rust-Copper Dust Lanes (PID 7763)",
+      "old_img": "images/plate_807.jpg",
+      "new_img": "images/plate_0751.jpg"
+    },
+    {
+      "new": 752,
+      "old": 808,
+      "name": "NGC 4438 (Eyes Galaxy · Arp 120) — Twisted Nuclear Dust & Tidal Halo (PID 7763)",
+      "old_img": "images/plate_808.jpg",
+      "new_img": "images/plate_0752.jpg"
+    },
+    {
+      "new": 753,
+      "old": 809,
+      "name": "Baby Cas A — Supernova Infrared Light Echo & Sapphire Diffraction Stars (PID 8527)",
+      "old_img": "images/plate_809.jpg",
+      "new_img": "images/plate_0753.jpg"
+    },
+    {
+      "new": 754,
+      "old": 810,
+      "name": "NGC 4889 — Coma Cluster Supergiant BCG & Edge-On Companion (PID 5989)",
+      "old_img": "images/plate_810.jpg",
+      "new_img": "images/plate_0754.jpg"
+    },
+    {
+      "new": 755,
+      "old": 811,
+      "name": "NGC 4874 — Coma Cluster Giant Elliptical & Satellite Ensemble (PID 5989)",
+      "old_img": "images/plate_811.jpg",
+      "new_img": "images/plate_0755.jpg"
+    },
+    {
+      "new": 756,
+      "old": 812,
+      "name": "Cas A Light Echo 'Chloe' — Sweeping Molten-Ember Dust Wave & Sapphire Stars (PID 8527)",
+      "old_img": "images/plate_812.jpg",
+      "new_img": "images/plate_0756.jpg"
+    },
+    {
+      "new": 757,
+      "old": 813,
+      "name": "NGC 4351 — Resolved Star-Field Spiral & Ruby Background Galaxies (PID 7763)",
+      "old_img": "images/plate_813.jpg",
+      "new_img": "images/plate_0757.jpg"
+    },
+    {
+      "new": 758,
+      "old": 814,
+      "name": "NGC 2442 (Meathook Galaxy) — Sweeping Sapphire & Molten-Amber Starburst Arm (PID 1995)",
+      "old_img": "images/plate_814.jpg",
+      "new_img": "images/plate_0758.jpg"
+    },
+    {
+      "new": 759,
+      "old": 815,
+      "name": "NGC 3972 — Diagonal Crystalline Spiral & Jewel-Box Background Field (PID 1995)",
+      "old_img": "images/plate_815.jpg",
+      "new_img": "images/plate_0759.jpg"
+    },
+    {
+      "new": 760,
+      "old": 816,
+      "name": "NGC 4639 — Grand-Design Barred Virgo Spiral & Sapphire Star Crown (PID 1995)",
+      "old_img": "images/plate_816.jpg",
+      "new_img": "images/plate_0760.jpg"
+    },
+    {
+      "new": 761,
+      "old": 817,
+      "name": "IRAS 04302+2247 (Butterfly Star) — Edge-On Protoplanetary Disk & Sapphire-Gold Wings (PID 2562)",
+      "old_img": "images/plate_817.jpg",
+      "new_img": "images/plate_0761.jpg"
+    },
+    {
+      "new": 762,
+      "old": 818,
+      "name": "NGC 4435 (Eyes Galaxy Companion · Arp 120) — Barred Virgo Lenticular & Dust Core (PID 7763)",
+      "old_img": "images/plate_818.jpg",
+      "new_img": "images/plate_0762.jpg"
+    },
+    {
+      "new": 763,
+      "old": 819,
+      "name": "NGC 4429 — Tilted Virgo Lenticular & Inner Rust-Copper Dust Ring (PID 7763)",
+      "old_img": "images/plate_819.jpg",
+      "new_img": "images/plate_0763.jpg"
+    },
+    {
+      "new": 764,
+      "old": 820,
+      "name": "IRAS 16293-2422 — Molten-Ember Protostellar Outflow & Golden Star (PID 3222)",
+      "old_img": "images/plate_820.jpg",
+      "new_img": "images/plate_0764.jpg"
+    },
+    {
+      "new": 765,
+      "old": 862,
+      "name": "Serpens SMM-1a — Bipolar Protostellar Outflow (PID 5552)",
+      "old_img": "images/plate_862.jpg",
+      "new_img": "images/plate_0765.jpg"
+    },
+    {
+      "new": 766,
+      "old": 864,
+      "name": "Ser-emb-11E — Embedded Protostar Cavity (PID 5552 · Remaster)",
+      "old_img": "images/plate_864.jpg",
+      "new_img": "images/plate_0766.jpg"
+    },
+    {
+      "new": 767,
+      "old": 892,
+      "name": "NGC 4731 — Barred S-Spiral Galaxy (PID 3707 · Remaster)",
+      "old_img": "images/plate_892.jpg",
+      "new_img": "images/plate_0767.jpg"
+    },
+    {
+      "new": 768,
+      "old": 893,
+      "name": "NGC 4496A — Interacting Galaxy Pair (PID 3707 · Remaster)",
+      "old_img": "images/plate_893.jpg",
+      "new_img": "images/plate_0768.jpg"
+    },
+    {
+      "new": 769,
+      "old": 900,
+      "name": "MS 0451-0305 — Giant Lensing Arc (PID 6882 VENUS)",
+      "old_img": "images/plate_900.jpg",
+      "new_img": "images/plate_0769.jpg"
+    },
+    {
+      "new": 770,
+      "old": 901,
+      "name": "Abell 68 — Sapphire-Gold Lensing Arcs (PID 6882 VENUS)",
+      "old_img": "images/plate_901.jpg",
+      "new_img": "images/plate_0770.jpg"
+    },
+    {
+      "new": 771,
+      "old": 904,
+      "name": "IRAS 20551-4250 — Tidal Loop Merger (PID 3368 · Remaster)",
+      "old_img": "images/plate_904.jpg",
+      "new_img": "images/plate_0771.jpg"
+    },
+    {
+      "new": 772,
+      "old": 905,
+      "name": "IRAS 23128-5919 — Twin-Plume Merger (PID 3368 · Remaster)",
+      "old_img": "images/plate_905.jpg",
+      "new_img": "images/plate_0772.jpg"
+    },
+    {
+      "new": 773,
+      "old": 906,
+      "name": "IRAS 07251-4848 — Teardrop Ring Merger (PID 3368 · Remaster)",
+      "old_img": "images/plate_906.jpg",
+      "new_img": "images/plate_0773.jpg"
+    },
+    {
+      "new": 774,
+      "old": 908,
+      "name": "IRAS 22491-1808 — Wishbone Triple-Arm Merger (PID 3368)",
+      "old_img": "images/plate_908.jpg",
+      "new_img": "images/plate_0774.jpg"
+    },
+    {
+      "new": 775,
+      "old": 909,
+      "name": "IRAS 09111-1007 — Starburst Merger Pair (PID 3368 · Remaster)",
+      "old_img": "images/plate_909.jpg",
+      "new_img": "images/plate_0775.jpg"
+    },
+    {
+      "new": 776,
+      "old": 920,
+      "name": "SGAS 1527 — Golden Lensed Cluster (PID 4125 · Remaster)",
+      "old_img": "images/plate_920.jpg",
+      "new_img": "images/plate_0776.jpg"
+    },
+    {
+      "new": 777,
+      "old": 922,
+      "name": "N83 (SMC) — Scarlet Nebula Crown (PID 4567)",
+      "old_img": "images/plate_922.jpg",
+      "new_img": "images/plate_0777.jpg"
+    },
+    {
+      "new": 778,
+      "old": 924,
+      "name": "G28.333+0.063 — Dark Cloud & Embedded Core (PID 8587)",
+      "old_img": "images/plate_924.jpg",
+      "new_img": "images/plate_0778.jpg"
+    },
+    {
+      "new": 779,
+      "old": 926,
+      "name": "PSZ2 G073.97-27.82 — Amber Giant Arcs (PID 5594 · Remaster)",
+      "old_img": "images/plate_926.jpg",
+      "new_img": "images/plate_0779.jpg"
+    },
+    {
+      "new": 780,
+      "old": 929,
+      "name": "MACS J0027.8+2616 — Twin BCG & Tangential Arcs (PID 5594)",
+      "old_img": "images/plate_929.jpg",
+      "new_img": "images/plate_0780.jpg"
+    },
+    {
+      "new": 781,
+      "old": 937,
+      "name": "ACT-CL J1248.2+0743 — Concentric Arc Web (PID 5594)",
+      "old_img": "images/plate_937.jpg",
+      "new_img": "images/plate_0781.jpg"
+    },
+    {
+      "new": 782,
+      "old": 938,
+      "name": "PSZ2 G132.47-17.27 — Sweeping Giant Arc (PID 5594 · Remaster)",
+      "old_img": "images/plate_938.jpg",
+      "new_img": "images/plate_0782.jpg"
+    },
+    {
+      "new": 783,
+      "old": 947,
+      "name": "SPT-CL J0019-2026 — Complete Einstein Ring (PID 5594 · Remaster)",
+      "old_img": "images/plate_947.jpg",
+      "new_img": "images/plate_0783.jpg"
+    },
+    {
+      "new": 784,
+      "old": 948,
+      "name": "RCS 0327 — Twin Giant Lensing Arcs (PID 5594)",
+      "old_img": "images/plate_948.jpg",
+      "new_img": "images/plate_0784.jpg"
+    },
+    {
+      "new": 785,
+      "old": 950,
+      "name": "PSZ2 G284.41+52.45 — Double Lensing Arcs (PID 5594)",
+      "old_img": "images/plate_950.jpg",
+      "new_img": "images/plate_0785.jpg"
+    },
+    {
+      "new": 786,
+      "old": 952,
+      "name": "PSZ2 G271.53-56.57 — Radial Blue-Gold Arcs (PID 5594)",
+      "old_img": "images/plate_952.jpg",
+      "new_img": "images/plate_0786.jpg"
+    },
+    {
+      "new": 787,
+      "old": 957,
+      "name": "SPT-CL J0405-4916 — Symmetric Concentric Arcs (PID 5594)",
+      "old_img": "images/plate_957.jpg",
+      "new_img": "images/plate_0787.jpg"
+    },
+    {
+      "new": 788,
+      "old": 963,
+      "name": "SPT-CL J0638-5358 — Elliptical Quartet & Arcs (PID 5594)",
+      "old_img": "images/plate_963.jpg",
+      "new_img": "images/plate_0788.jpg"
+    },
+    {
+      "new": 789,
+      "old": 968,
+      "name": "SPT-CL J2258-3447 — Twin-Core BCG & Tangential Arcs (PID 5594)",
+      "old_img": "images/plate_968.jpg",
+      "new_img": "images/plate_0789.jpg"
+    },
+    {
+      "new": 790,
+      "old": 973,
+      "name": "3D ISM Luna (R) — Copper Dust Wave (PID 8527 · Remaster)",
+      "old_img": "images/plate_973.jpg",
+      "new_img": "images/plate_0790.jpg"
+    },
+    {
+      "new": 791,
+      "old": 974,
+      "name": "3D ISM Mab (R) — Golden Dust Filament (PID 8527 · Remaster)",
+      "old_img": "images/plate_974.jpg",
+      "new_img": "images/plate_0791.jpg"
+    },
+    {
+      "new": 792,
+      "old": 975,
+      "name": "3D ISM Greebo (R) — Golden Veil Light-Echo Field (PID 8527)",
+      "old_img": "images/plate_975.jpg",
+      "new_img": "images/plate_0792.jpg"
+    },
+    {
+      "new": 793,
+      "old": 978,
+      "name": "3D ISM Chloe (L) — Woven Copper Dust Tapestry (PID 8527)",
+      "old_img": "images/plate_978.jpg",
+      "new_img": "images/plate_0793.jpg"
+    },
+    {
+      "new": 794,
+      "old": 981,
+      "name": "3D ISM Coriander (R) — Bronze Dust Cirrus (PID 8527 · Remaster)",
+      "old_img": "images/plate_981.jpg",
+      "new_img": "images/plate_0794.jpg"
+    },
+    {
+      "new": 795,
+      "old": 986,
+      "name": "3D ISM Maki (L) — Gilded Amber Dust Wisps (PID 8527)",
+      "old_img": "images/plate_986.jpg",
+      "new_img": "images/plate_0795.jpg"
+    },
+    {
+      "new": 796,
+      "old": 993,
+      "name": "HB89-1115+080 — Golden Galaxy Field & Inclined Spiral (PID 1198)",
+      "old_img": "images/plate_993.jpg",
+      "new_img": "images/plate_0796.jpg"
+    },
+    {
+      "new": 797,
+      "old": 994,
+      "name": "LQAC-308-047-001 — Sapphire Spiral & Gold Cluster Swarm (PID 1198)",
+      "old_img": "images/plate_994.jpg",
+      "new_img": "images/plate_0797.jpg"
+    },
+    {
+      "new": 798,
+      "old": 995,
+      "name": "COOLJ1153+0755 — Concentric Einstein Arc Ring (PID 6675)",
+      "old_img": "images/plate_995.jpg",
+      "new_img": "images/plate_0798.jpg"
+    },
+    {
+      "new": 799,
+      "old": 996,
+      "name": "SDSSJ1029+2623 — Giant Ruby Lensing Arc (PID 6675)",
+      "old_img": "images/plate_996.jpg",
+      "new_img": "images/plate_0799.jpg"
+    },
+    {
+      "new": 800,
+      "old": 997,
+      "name": "SDSSJ1326+4806 — Double Concentric Einstein Arc Ring (PID 6675)",
+      "old_img": "images/plate_997.jpg",
+      "new_img": "images/plate_0800.jpg"
+    },
+    {
+      "new": 801,
+      "old": 998,
+      "name": "AzV-398 — SMC Ruby-Copper Dust Filaments (PID 9384)",
+      "old_img": "images/plate_998.jpg",
+      "new_img": "images/plate_0801.jpg"
+    },
+    {
+      "new": 802,
+      "old": 999,
+      "name": "AzV-456 — SMC Crimson Dust Ribbon & Spirals (PID 9384)",
+      "old_img": "images/plate_999.jpg",
+      "new_img": "images/plate_0802.jpg"
+    },
+    {
+      "new": 803,
+      "old": 1000,
+      "name": "PMR 1 (Exposed Cranium · NIRCam Edition) — Sapphire Shell & Gold Filaments (PID 9224)",
+      "old_img": "images/plate_1000.jpg",
+      "new_img": "images/plate_0803.jpg"
+    },
+    {
+      "new": 804,
+      "old": 1001,
+      "name": "SGAS J1723+3411 — TEMPLATES Golden Einstein Arc Cluster (PID 1355)",
+      "old_img": "images/plate_1001.jpg",
+      "new_img": "images/plate_0804.jpg"
+    },
+    {
+      "new": 805,
+      "old": 1002,
+      "name": "B14-65666 Field — Resolved Spiral Pair & Deep Galaxies (PID 1840)",
+      "old_img": "images/plate_1002.jpg",
+      "new_img": "images/plate_0805.jpg"
+    },
+    {
+      "new": 806,
+      "old": 1004,
+      "name": "Milky Way Nuclear Star Cluster (Cycle 4 · F212N/F480M)",
+      "old_img": "images/plate_1004.jpg",
+      "new_img": "images/plate_0806.jpg"
+    },
+    {
+      "new": 807,
+      "old": 1005,
+      "name": "LDN 57 — Sapphire & Gold 6-Spike Chain (PID 1187)",
+      "old_img": "images/ldn57_prestellar_core_nircam.jpg",
+      "new_img": "images/plate_0807.jpg"
+    },
+    {
+      "new": 808,
+      "old": 1006,
+      "name": "ACT-CL J0105.5+1323 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1006.jpg",
+      "new_img": "images/plate_0808.jpg"
+    },
+    {
+      "new": 809,
+      "old": 1007,
+      "name": "ACT-CL J0152.7-1357 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1007.jpg",
+      "new_img": "images/plate_0809.jpg"
+    },
+    {
+      "new": 810,
+      "old": 1008,
+      "name": "ACT-CL J2327.4-0204 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1008.jpg",
+      "new_img": "images/plate_0810.jpg"
+    },
+    {
+      "new": 811,
+      "old": 1009,
+      "name": "MACS J1621.4+3810 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1009.jpg",
+      "new_img": "images/plate_0811.jpg"
+    },
+    {
+      "new": 812,
+      "old": 1010,
+      "name": "PSZ2 G045.32-38.46 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1010.jpg",
+      "new_img": "images/plate_0812.jpg"
+    },
+    {
+      "new": 813,
+      "old": 1011,
+      "name": "PSZ2 G046.10+27.18 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1011.jpg",
+      "new_img": "images/plate_0813.jpg"
+    },
+    {
+      "new": 814,
+      "old": 1012,
+      "name": "PSZ2 G116.95-53.55 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1012.jpg",
+      "new_img": "images/plate_0814.jpg"
+    },
+    {
+      "new": 815,
+      "old": 1013,
+      "name": "PSZ2 G324.04+48.79 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1013.jpg",
+      "new_img": "images/plate_0815.jpg"
+    },
+    {
+      "new": 816,
+      "old": 1016,
+      "name": "GRB091109B Host Field (NIRCam · F150W2/F322W2)",
+      "old_img": "images/plate_1016.jpg",
+      "new_img": "images/plate_0816.jpg"
+    },
+    {
+      "new": 817,
+      "old": 1017,
+      "name": "SPT-CL J0043-2037 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1017.jpg",
+      "new_img": "images/plate_0817.jpg"
+    },
+    {
+      "new": 818,
+      "old": 1018,
+      "name": "SPT-CL J0252-2100 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1018.jpg",
+      "new_img": "images/plate_0818.jpg"
+    },
+    {
+      "new": 819,
+      "old": 1019,
+      "name": "SPT-CL J0254-5857 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1019.jpg",
+      "new_img": "images/plate_0819.jpg"
+    },
+    {
+      "new": 820,
+      "old": 1020,
+      "name": "SPT-CL J0304-5404 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1020.jpg",
+      "new_img": "images/plate_0820.jpg"
+    },
+    {
+      "new": 821,
+      "old": 1021,
+      "name": "SPT-CL J0404-4418 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1021.jpg",
+      "new_img": "images/plate_0821.jpg"
+    },
+    {
+      "new": 822,
+      "old": 1024,
+      "name": "SPT-CL J0553-3342 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1024.jpg",
+      "new_img": "images/plate_0822.jpg"
+    },
+    {
+      "new": 823,
+      "old": 1025,
+      "name": "SPT-CL J0557-4113 (SLICE · F150W2/F322W2)",
+      "old_img": "images/plate_1025.jpg",
+      "new_img": "images/plate_0823.jpg"
+    },
+    {
+      "new": 824,
+      "old": 1037,
+      "name": "HH 1006 · Carina Molten Shock Ribbon",
+      "old_img": "images/hh1006_carina_nircam_5408.jpg",
+      "new_img": "images/plate_0824.jpg"
+    },
+    {
+      "new": 825,
+      "old": 1038,
+      "name": "HH 1013 · Carina Dust Cavern & Shocks",
+      "old_img": "images/hh1013_carina_nircam_5408.jpg",
+      "new_img": "images/plate_0825.jpg"
+    },
+    {
+      "new": 826,
+      "old": 1039,
+      "name": "G287.10-0.73 · Carina Backlit Jet Spire",
+      "old_img": "images/g287p10_m0p73_carina_5408.jpg",
+      "new_img": "images/plate_0826.jpg"
+    },
+    {
+      "new": 827,
+      "old": 1040,
+      "name": "G288.16-1.17 · Carina Embedded Protostar Jewel",
+      "old_img": "images/g288p16_m1p17_carina_5408.jpg",
+      "new_img": "images/plate_0827.jpg"
+    },
+    {
+      "new": 828,
+      "old": 1041,
+      "name": "Digel Cloud 1A · Outer Galaxy Protocluster",
+      "old_img": "images/digel_cloud_1a_1237.jpg",
+      "new_img": "images/plate_0828.jpg"
+    },
+    {
+      "new": 829,
+      "old": 1042,
+      "name": "Digel Cloud 1B · Outer Galaxy Filament Veil",
+      "old_img": "images/digel_cloud_1b_1237.jpg",
+      "new_img": "images/plate_0829.jpg"
+    },
+    {
+      "new": 830,
+      "old": 1043,
+      "name": "G11.92-0.61 · Infrared-Dark Protostar Cloud",
+      "old_img": "images/g11p92_m0p61_8887.jpg",
+      "new_img": "images/plate_0830.jpg"
+    },
+    {
+      "new": 831,
+      "old": 1044,
+      "name": "G14.33-0.64 · Emerald & Crimson Dust Rim",
+      "old_img": "images/g14p33_m0p64_8887.jpg",
+      "new_img": "images/plate_0831.jpg"
+    },
+    {
+      "new": 832,
+      "old": 1047,
+      "name": "La Pequeña · Pearl-Gold Galaxy Field",
+      "old_img": "images/la_pequena_2775.jpg",
+      "new_img": "images/plate_0832.jpg"
+    },
+    {
+      "new": 833,
+      "old": 1048,
+      "name": "LDN 483 · Amber-Indigo Dark Cloud",
+      "old_img": "images/ldn483_2151.jpg",
+      "new_img": "images/plate_0833.jpg"
+    },
+    {
+      "new": 834,
+      "old": 1049,
+      "name": "ZTF20 · FU Ori Outburst Dust Canyon",
+      "old_img": "images/ztf20_fuori_12486.jpg",
+      "new_img": "images/plate_0834.jpg"
+    },
+    {
+      "new": 835,
+      "old": 1050,
+      "name": "SGAS 1429 · 6-Band Lensing Cluster & Blue Arcs",
+      "old_img": "images/sgas1429_4125_6f.jpg",
+      "new_img": "images/plate_0835.jpg"
+    },
+    {
+      "new": 836,
+      "old": 1051,
+      "name": "SGAS 2111 · 6-Band Clumpy Giant Einstein Arc",
+      "old_img": "images/sgas2111_4125_6f.jpg",
+      "new_img": "images/plate_0836.jpg"
+    },
+    {
+      "new": 837,
+      "old": 1052,
+      "name": "RCS 0224-0002 · 4-Band Concentric Einstein Arcs",
+      "old_img": "images/rcs0224_3433_4f.jpg",
+      "new_img": "images/plate_0837.jpg"
+    },
+    {
+      "new": 838,
+      "old": 1053,
+      "name": "GSC 08152-02121 · Rose & Sage PAH Silk Veil",
+      "old_img": "images/gsc08152_2183_miri.jpg",
+      "new_img": "images/plate_0838.jpg"
+    },
+    {
+      "new": 839,
+      "old": 1054,
+      "name": "GSC 03157-00327 · Jade & Amethyst Storm Cloud",
+      "old_img": "images/gsc03157_2183_miri.jpg",
+      "new_img": "images/plate_0839.jpg"
+    },
+    {
+      "new": 840,
+      "old": 1055,
+      "name": "VI Cyg 1 · Rose-Quartz OB2 Nebula Tapestry",
+      "old_img": "images/vicyg1_2183_miri.jpg",
+      "new_img": "images/plate_0840.jpg"
+    },
+    {
+      "new": 841,
+      "old": 1056,
+      "name": "LS 4992 · Amethyst & Copper PAH Field",
+      "old_img": "images/ls4992_2183_miri.jpg",
+      "new_img": "images/plate_0841.jpg"
+    },
+    {
+      "new": 842,
+      "old": 1057,
+      "name": "TYC 6272-339-1 · Lavender & Ivory PAH Silk Wave",
+      "old_img": "images/tyc6272_2183_miri.jpg",
+      "new_img": "images/plate_0842.jpg"
+    },
+    {
+      "new": 843,
+      "old": 1058,
+      "name": "TYC 8989-436-1 · Charcoal-Mauve Dust Cloud",
+      "old_img": "images/tyc8989_2183_miri.jpg",
+      "new_img": "images/plate_0843.jpg"
+    },
+    {
+      "new": 844,
+      "old": 1059,
+      "name": "CD-40 11169 · Violet-Sage Nebula Veil",
+      "old_img": "images/cd40_11169_2183_miri.jpg",
+      "new_img": "images/plate_0844.jpg"
+    },
+    {
+      "new": 845,
+      "old": 1060,
+      "name": "G16.59-0.05 · Amber-Emerald Protostar Cloud",
+      "old_img": "images/g16p59_8887_miri.jpg",
+      "new_img": "images/plate_0845.jpg"
+    },
+    {
+      "new": 846,
+      "old": 1061,
+      "name": "IRAS 16071-5142 · Jade & Copper Protocluster",
+      "old_img": "images/iras16071_8887_miri.jpg",
+      "new_img": "images/plate_0846.jpg"
+    },
+    {
+      "new": 847,
+      "old": 1062,
+      "name": "G19.01-0.03 · Turquoise & Plum Nebula Cavern",
+      "old_img": "images/g19p01_8887_miri.jpg",
+      "new_img": "images/plate_0847.jpg"
+    },
+    {
+      "new": 848,
+      "old": 1063,
+      "name": "G35.03+0.35 · Rose-Pearl & Teal Dust Pillars",
+      "old_img": "images/g35p03_8887_miri.jpg",
+      "new_img": "images/plate_0848.jpg"
+    },
+    {
+      "new": 849,
+      "old": 1064,
+      "name": "NGC 3147 · Grand-Design Face-On Spiral",
+      "old_img": "images/ngc3147_2875_fits_polished.jpg",
+      "new_img": "images/plate_0849.jpg"
+    },
+    {
+      "new": 850,
+      "old": 1065,
+      "name": "NGC 4689 · 4-Band Velvet Spiral",
+      "old_img": "images/ngc4689_3707_4f.jpg",
+      "new_img": "images/plate_0850.jpg"
+    },
+    {
+      "new": 851,
+      "old": 1066,
+      "name": "IC 1954 · Barred Spiral & Ruby PAH Filaments",
+      "old_img": "images/ic1954_3707_3f.jpg",
+      "new_img": "images/plate_0851.jpg"
+    },
+    {
+      "new": 852,
+      "old": 1067,
+      "name": "NGC 685 · Barred Spiral & PAH Starburst Knots",
+      "old_img": "images/ngc0685_3707_3f.jpg",
+      "new_img": "images/plate_0852.jpg"
+    },
+    {
+      "new": 853,
+      "old": 1068,
+      "name": "NGC 3137 · Tilted Amethyst & Copper Spiral",
+      "old_img": "images/ngc3137_3707_3f.jpg",
+      "new_img": "images/plate_0853.jpg"
+    },
+    {
+      "new": 854,
+      "old": 1069,
+      "name": "NGC 5042 · Loose-Arm Spiral Galaxy",
+      "old_img": "images/ngc5042_3707_3f.jpg",
+      "new_img": "images/plate_0854.jpg"
+    },
+    {
+      "new": 855,
+      "old": 1070,
+      "name": "NGC 4540 · Rose-Pearl Barred Virgo Spiral",
+      "old_img": "images/ngc4540_3707_3f.jpg",
+      "new_img": "images/plate_0855.jpg"
+    },
+    {
+      "new": 856,
+      "old": 1071,
+      "name": "NGC 4694 · Porcelain Tidal Lenticular",
+      "old_img": "images/ngc4694_3707_3f.jpg",
+      "new_img": "images/plate_0856.jpg"
+    },
+    {
+      "new": 857,
+      "old": 1072,
+      "name": "NGC 7456 · Edge-Tilted Sapphire Dust Spiral",
+      "old_img": "images/ngc7456_3707_3f.jpg",
+      "new_img": "images/plate_0857.jpg"
+    },
+    {
+      "new": 858,
+      "old": 1073,
+      "name": "NGC 3370 · Dusty Sapphire-Rose Spiral",
+      "old_img": "images/ngc3370_2875_ctr.jpg",
+      "new_img": "images/plate_0858.jpg"
+    },
+    {
+      "new": 859,
+      "old": 1074,
+      "name": "NGC 6723 Outer Starfield · 4-Band Globular Flank",
+      "old_img": "images/ngc6723_8960_v45.jpg",
+      "new_img": "images/plate_0859.jpg"
+    },
+    {
+      "new": 860,
+      "old": 1075,
+      "name": "Messier 22 (NGC 6656) Outer Starfield · 4-Band Flank",
+      "old_img": "images/m22_8960_v45_polished.jpg",
+      "new_img": "images/plate_0860.jpg"
+    },
+    {
+      "new": 861,
+      "old": 1076,
+      "name": "SN Zwicky Field · 4-Band Deep Galaxy & Lens Field",
+      "old_img": "images/sn_zwicky_2905_v45.jpg",
+      "new_img": "images/plate_0861.jpg"
+    },
+    {
+      "new": 862,
+      "old": 1077,
+      "name": "NGC 134 Parallel Deep Field · 3-Band Galaxy Field",
+      "old_img": "images/ngc134_parallel_deep_8277.jpg",
+      "new_img": "images/plate_0862.jpg"
+    },
+    {
+      "new": 863,
+      "old": 1078,
+      "name": "G19.88-0.53 · Emerald-Sage Protostar Dust Veil",
+      "old_img": "images/g19p88_8887_miri_clean.jpg",
+      "new_img": "images/plate_0863.jpg"
+    },
+    {
+      "new": 864,
+      "old": 1079,
+      "name": "SPT-CL J2325-4111 (ACO S 1121) — 8-Band Golden Core & Tangential Arcs (PID 6882)",
+      "old_img": "images/plate_1079.jpg",
+      "new_img": "images/plate_0864.jpg"
+    },
+    {
+      "new": 865,
+      "old": 1080,
+      "name": "Abell 209 — 8-Band Golden BCG & Tangential Arc (PID 6882)",
+      "old_img": "images/plate_1080.jpg",
+      "new_img": "images/plate_0865.jpg"
+    }
+  ]
+}

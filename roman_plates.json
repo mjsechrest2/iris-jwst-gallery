@@ -597,15 +597,15 @@
     "fov": "Skycell 054m53x58y38 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780 million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.73 hr (6,221s F062) · 5-band HDR master",
-    "note": "Full-resolution Roman WFI ASDF close-up centering a brilliant blue-rimmed lenticular galaxy surrounded by amber and golden background spirals and sharp multi-point diffraction-spiked stars. Remastered with the IRIS v2 5-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing).",
+    "note": "Full-resolution Roman WFI ASDF close-up centering a brilliant blue-rimmed lenticular galaxy surrounded by amber and golden background spirals and sharp multi-point diffraction-spiked stars. Remastered with the IRIS v2 5-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing). [Remastered 2026-12-31 from raw STScI PID 1061 S3 L3 coadds (F213/F146/F062, exact 1200×1200 matched crop): rescued blown-out white cookie-cutter oval revealing barred spiral arms & dust lanes (RGB>=248: 47,196 → 0), silky-clean obsidian sky ([0,0,0] → [5,5,6], d<5: 86.66% → 0.00%, CN=0.00).]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x58y38_lenticular_ring_closeup.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x58y38_lenticular_ring_closeup.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x58y38_lenticular_ring_closeup.jpg?v=20261231early_a3128_w1",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x58y38_lenticular_ring_closeup.jpg?v=20261231early_a3128_w1"
   },
   {
     "plate": "R-74",
@@ -863,15 +863,15 @@
     "fov": "Skycell 054m53x62y37 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.80 hr (6,471s F062) · 5-band HDR master",
-    "note": "Full-resolution 5-band HDR close-up of a massive cluster elliptical grazed by a blazing 12-point foreground Roman diffraction star, surrounded by golden background spirals and faint tidal debris.",
+    "note": "Full-resolution 5-band HDR close-up of a massive cluster elliptical grazed by a blazing 12-point foreground Roman diffraction star, surrounded by golden background spirals and faint tidal debris. [Remastered 2026-12-31 from raw STScI PID 1061 S3 L3 coadds (F213/F146/F062, exact 1200×1200 matched crop): rescued hard-edged white-clipped elliptical into smooth natural halo & satellites (RGB>=248: 57,236 → 0), silky-clean obsidian sky ([0,0,0] → [5,5,6], d<5: 80.70% → 0.00%, CN=0.01).]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x62y37_giant_elliptical_diffraction_star.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y37_giant_elliptical_diffraction_star.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x62y37_giant_elliptical_diffraction_star.jpg?v=20261231early_a3128_w1",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y37_giant_elliptical_diffraction_star.jpg?v=20261231early_a3128_w1"
   },
   {
     "plate": "R-88",
@@ -1395,15 +1395,15 @@
     "fov": "Skycell 054m53x62y40 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.74 hr (6,279s F062) · 5-band HDR master",
-    "note": "First live showcase of the IRIS v2.1 iterative masked star-core inpainting engine: a blazing sapphire-and-gold foreground double star displaying clean, pinhole-free cores across deep Abell 3128 background galaxies.",
+    "note": "First live showcase of the IRIS v2.1 iterative masked star-core inpainting engine: a blazing sapphire-and-gold foreground double star displaying clean, pinhole-free cores across deep Abell 3128 background galaxies. [Remastered 2026-12-31 from raw STScI PID 1061 S3 L3 coadds (F213/F146/F062, exact 1200×1200 matched crop): eliminated severe bloom & core clipping (RGB>=248: 70,466 → 0), silky-clean obsidian sky ([0,0,0] → [5,5,6], d<5: 80.78% → 0.00%, CN=0.00).]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x62y40_sapphire_gold_double_star.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y40_sapphire_gold_double_star.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x62y40_sapphire_gold_double_star.jpg?v=20261231early_a3128_w1",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y40_sapphire_gold_double_star.jpg?v=20261231early_a3128_w1"
   },
   {
     "plate": "R-116",
@@ -1490,15 +1490,15 @@
     "fov": "Skycell 054m53x61y65 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.84 hr (6,636s F062) · 5-band HDR master",
-    "note": "Milestone 802nd observatory plate: a luminous blue lenticular disk revealing a warm golden edge-on background galaxy along its upper rim, paired with a sapphire face-on spiral upper-right.",
+    "note": "Milestone 802nd observatory plate: a luminous blue lenticular disk revealing a warm golden edge-on background galaxy along its upper rim, paired with a sapphire face-on spiral upper-right. [Remastered 2026-12-31 from raw STScI PID 1061 S3 L3 coadds (F213/F146/F062, exact 1200×1200 matched crop): rescued blown-out white egg revealing sweeping grand-design spiral arms & rim companion (RGB>=248: 47,244 → 0), silky-clean obsidian sky ([0,0,0] → [5,5,6], d<5: 87.30% → 0.00%, CN=0.01).]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x61y65_lenticular_rim_spiral.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x61y65_lenticular_rim_spiral.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x61y65_lenticular_rim_spiral.jpg?v=20261231early_a3128_w1",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x61y65_lenticular_rim_spiral.jpg?v=20261231early_a3128_w1"
   },
   {
     "plate": "R-121",

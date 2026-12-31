@@ -958,15 +958,15 @@
     "fov": "Skycell 054m53x60y58 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.41 hr (5,077s F062) · 5-band HDR master",
-    "note": "Full-resolution 5-band HDR close-up showing twin giant cluster ellipticals with pinpoint resolved globular-cluster halos paired beside a warm golden 12-point foreground star.",
+    "note": "Full-resolution 5-band HDR close-up showing twin giant cluster ellipticals with pinpoint resolved globular-cluster halos paired beside a warm golden 12-point foreground star. [Remastered 20261231early_a3128_w2: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x60y58_twin_globular_halo_ellipticals.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x60y58_twin_globular_halo_ellipticals.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x60y58_twin_globular_halo_ellipticals.jpg?v=20261231early_a3128_w2",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x60y58_twin_globular_halo_ellipticals.jpg?v=20261231early_a3128_w2"
   },
   {
     "plate": "R-93",
@@ -1091,15 +1091,15 @@
     "fov": "Skycell 054m53x56y40 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.48 hr (5,312s F062) · 5-band HDR master",
-    "note": "Dramatic 5-band HDR close-up of a massive tilted spiral disk with a warm creamy-gold core and dusty rim flanked by a blazing sapphire 12-point foreground star and golden star upper-left.",
+    "note": "Dramatic 5-band HDR close-up of a massive tilted spiral disk with a warm creamy-gold core and dusty rim flanked by a blazing sapphire 12-point foreground star and golden star upper-left. [Remastered 20261231early_a3128_w2: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x56y40_tilted_disk_sapphire_star.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x56y40_tilted_disk_sapphire_star.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x56y40_tilted_disk_sapphire_star.jpg?v=20261231early_a3128_w2",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x56y40_tilted_disk_sapphire_star.jpg?v=20261231early_a3128_w2"
   },
   {
     "plate": "R-100",
@@ -1243,15 +1243,15 @@
     "fov": "Skycell 054m53x58y65 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.43 hr (5,153s F062) · 5-band HDR master",
-    "note": "High-resolution 5-band crop centering on a grand-design ice-blue spiral with a golden companion perched on its western rim, framed by an inclined disk galaxy above and two smaller spirals to the left.",
+    "note": "High-resolution 5-band crop centering on a grand-design ice-blue spiral with a golden companion perched on its western rim, framed by an inclined disk galaxy above and two smaller spirals to the left. [Remastered 20261231early_a3128_w2: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x58y65_interacting_quartet.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x58y65_interacting_quartet.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x58y65_interacting_quartet.jpg?v=20261231early_a3128_w2",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x58y65_interacting_quartet.jpg?v=20261231early_a3128_w2"
   },
   {
     "plate": "R-108",
@@ -1262,15 +1262,15 @@
     "fov": "Skycell 054m53x58y65 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.43 hr (5,153s F062) · 5-band HDR master",
-    "note": "Full-resolution crop capturing a luminous tilted blue galaxy grazed along its right edge by a foreground golden star, set against a razor-thin amber edge-on galaxy to the left and distant cluster members.",
+    "note": "Full-resolution crop capturing a luminous tilted blue galaxy grazed along its right edge by a foreground golden star, set against a razor-thin amber edge-on galaxy to the left and distant cluster members. [Remastered 20261231early_a3128_w2: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x58y65_tilted_blue_disk_gold_star.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x58y65_tilted_blue_disk_gold_star.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x58y65_tilted_blue_disk_gold_star.jpg?v=20261231early_a3128_w2",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x58y65_tilted_blue_disk_gold_star.jpg?v=20261231early_a3128_w2"
   },
   {
     "plate": "R-109",

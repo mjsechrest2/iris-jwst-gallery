@@ -47136,5 +47136,25 @@
     "upscale_factor": 1.0,
     "fov_arcsec": "66.0×66.0",
     "aspect_ratio": "1:1"
+  },
+  {
+    "plate": "R-2657",
+    "slug": "roman-fornax-twin-golden-spirals-group-62y64",
+    "name": "Twin Golden Spirals & Sapphire Companion Group (Fornax 052m38x62y64)",
+    "category": "Galaxies",
+    "instrument": "Roman WFI (4-Band L3)",
+    "fov": "66.0″ × 66.0″ (1.1′)",
+    "coords": "3h23m22.1s, -36d56m23.4s (Fornax)",
+    "distance": "Deep Extragalactic · PID 1060 (052m38x62y64)",
+    "wavelengths": "F062 · F146 · F158 · F213",
+    "release_date": "2026-12-31",
+    "exposure": "Deep 4-band L3 coadd (PID 1060)",
+    "note": "Zero-spike native 1:1 1200×1200 4-band Roman WFI coadd (F062+F146+F158+F213, 100% coverage, star-balanced HDR) uniting a golden-cored grand-design spiral with sweeping blue outer arms, a second crisp golden ringed spiral above it, a luminous amber elliptical, and a cobalt companion dwarf floating in velvet obsidian. QC: sky=[9,13,14], sat=0.057%, dark<5=0.00%.",
+    "credit": "NASA / STScI / MAST · PID 1060 · Mastered by OURANOS IRIS",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/",
+    "size": "1200×1200",
+    "native_px": "1200×1200",
+    "img": "images/roman-fornax-twin-golden-spirals-group-62y64.jpg",
+    "thumb": "thumbs/roman-fornax-twin-golden-spirals-group-62y64.jpg"
   }
 ]

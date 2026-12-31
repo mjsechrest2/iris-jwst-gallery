@@ -7393,5 +7393,23 @@
     "note": "4-filter ACS/WFC Level-3 DRC composite (F435W/F502N/F555W/F658N, 5,000 s total) of the Vela supernova remnant shock wave NGC 2736 (Pencil Nebula) resolving electric-cyan [O III] and vermilion [N II] ribbons slicing across velvet black space. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 9698 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9698_01_acs_wfc_f435w_j8ko01_drc.fits"
+  },
+  {
+    "plate": "H-386",
+    "slug": "hb_w12_g346",
+    "name": "PLCKESZ G346.59+35.04 (RELICS Galaxy Cluster)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST ACS/WFC",
+    "pid": "14096",
+    "constellation": "Libra",
+    "distance": "~2.8 billion ly",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "6,441 s total (2,098 / 2,074 / 2,269 s)",
+    "size": "1221×1221",
+    "img": "images/hubble/hb_w12_g346.jpg?v=20261231hbw12",
+    "thumb": "thumbs/hubble/hb_w12_g346.jpg?v=20261231hbw12",
+    "note": "Deep 3-filter ACS/WFC Level-3 DRC composite (F435W/F606W/F814W, 6,441 s total) of the galaxy cluster PLCKESZ G346.59+35.04 featuring a sapphire face-on flocculent spiral, an interacting pair near center, and dozens of crisp golden ellipticals. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 14096 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14096_w1_acs_wfc_f435w_jczgw1_drc.fits"
   }
 ]

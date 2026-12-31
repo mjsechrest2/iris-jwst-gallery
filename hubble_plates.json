@@ -6997,5 +6997,23 @@
     "note": "4-filter WFC3/UVIS Level-3 DRC composite (F475W/F555W/F656N/F814W) capturing the sweeping ruby-crimson Hα shock arcs of LMC supernova remnant DEM L249 across a dense sapphire-and-pearl starfield. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 13282 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13282_07_wfc3_uvis_f475w_icco07_drc.fits"
+  },
+  {
+    "plate": "H-364",
+    "slug": "hb_w5r_ngc2818_clean",
+    "name": "NGC 2818 (Cluster Planetary Nebula)",
+    "category": "Planetary Nebulae",
+    "instrument": "HST WFPC2/PC",
+    "pid": "11956",
+    "constellation": "Pyxis",
+    "distance": "~10,400 ly",
+    "wavelengths": "F469N / F502N / F656N / F658N / F673N",
+    "exposure": "9,600 s total (2,000 / 2,000 / 1,600 / 2,000 / 2,000 s)",
+    "size": "1184×950",
+    "img": "images/hubble/hb_w5r_ngc2818_clean.jpg?v=20261231hbw5r",
+    "thumb": "thumbs/hubble/hb_w5r_ngc2818_clean.jpg?v=20261231hbw5r",
+    "note": "5-filter pure narrowband WFPC2 Level-3 DRZ composite (F469N/F502N/F656N/F658N/F673N) dead-centered on the sculpted bipolar planetary nebula NGC 2818 displaying luminous emerald-teal ionized shells framed by molten-amber outer wings. Clean border trim; clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 11956 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11956_06_wfpc2_pc_f469n_ub9606_drz.fits"
   }
 ]

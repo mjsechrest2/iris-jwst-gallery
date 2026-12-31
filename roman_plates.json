@@ -220,12 +220,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Pristine high-density Milky Way disk field resolving thousands of hot sapphire and cool amber stars across 0.62 to 1.84 µm. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Pristine high-density Milky Way disk field resolving thousands of hot sapphire and cool amber stars across 0.62 to 1.84 µm. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053). [Remastered 2026-12-31 from raw STScI S3 L3 coadds (v02003001001/003/005): cropped 100%-valid interior removing off-edge cream/beige corners, removed electric-blue sky wash (sky [3,6,19] → [7,6,5], R-B -16.0 → +2.0, CN 8.86 → 1.11), RGB>=248: 24,636 → 0, dark<5: 5.44% → 0.00%, healed 369 saturated star-core pinholes.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
-    "size": "984×1039",
-    "img": "images/roman/roman_wfi_1053_280m09x69y42_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m09x69y42_f062_f129_f184.jpg?v=20261229earlyretro"
+    "size": "1080×1080",
+    "img": "images/roman/roman_wfi_1053_280m09x69y42_f062_f129_f184.jpg?v=20261231early_ac3",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m09x69y42_f062_f129_f184.jpg?v=20261231early_ac3"
   },
   {
     "plate": "R-24",
@@ -239,12 +239,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Foreground Milky Way dust gradient dimming the upper-left corner against a glittering sapphire-and-gold stellar carpet (PID 1053). [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [4,3,56] → [8,8,10], GCAST -27.0 → -1.0), clipped star cores neutralized, clip 0.19% → 0.0000%.]. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Foreground Milky Way dust gradient dimming the upper-left corner against a glittering sapphire-and-gold stellar carpet (PID 1053). [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [4,3,56] → [8,8,10], GCAST -27.0 → -1.0), clipped star cores neutralized, clip 0.19% → 0.0000%.]. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053). [Remastered 2026-12-31 from raw STScI S3 L3 coadds (v02003001001/003/005): cropped 100%-valid interior removing off-edge cream/beige corner, removed electric-blue sky wash (sky [4,7,17] → [7,6,6], R-B -13.0 → +1.0, CN 10.03 → 1.26), RGB>=248: 25,323 → 0, dark<5: 4.59% → 0.00%, healed 656 saturated star-core pinholes.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
-    "size": "1059×936",
-    "img": "images/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg?v=20261229earlyretro"
+    "size": "1080×1080",
+    "img": "images/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg?v=20261231early_ac3",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m09x63y41_f062_f129_f184.jpg?v=20261231early_ac3"
   },
   {
     "plate": "R-25",
@@ -334,12 +334,12 @@
     "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1047",
-    "note": "Spotless high-contrast LMC starfield pairing optical/NIR F062 with wide-band F146 and F213 infrared channels (r=0.77). (Museum remaster: F062/F129/F213 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1047).",
+    "note": "Spotless high-contrast LMC starfield pairing optical/NIR F062 with wide-band F146 and F213 infrared channels (r=0.77). (Museum remaster: F062/F129/F213 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1047). [Remastered 2026-12-31 from raw STScI S3 L3 coadds (F213/F129/F062): cropped 100%-valid interior removing off-edge cream/beige corner, adaptive-ceiling arcsinh HDR (sky [3,6,11] → [5,6,8], R-B -8.0 → -3.0, CN 5.25 → 0.99), RGB>=248: 19,459 → 0, dark<5: 8.17% → 0.00%, healed 209 saturated star-core pinholes.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1047) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1047/L3/",
-    "size": "1067×887",
-    "img": "images/roman/roman_wfi_1047_082m68x64y32_f062_f146_f213.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1047_082m68x64y32_f062_f146_f213.jpg?v=20261229earlyretro"
+    "size": "1080×1080",
+    "img": "images/roman/roman_wfi_1047_082m68x64y32_f062_f146_f213.jpg?v=20261231early_ac3",
+    "thumb": "thumbs/roman/roman_wfi_1047_082m68x64y32_f062_f146_f213.jpg?v=20261231early_ac3"
   },
   {
     "plate": "R-38",
@@ -372,12 +372,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Rich multi-colored Scutum disk starfield forged from Roman WFI L3 skycell mosaics. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053).",
+    "note": "Rich multi-colored Scutum disk starfield forged from Roman WFI L3 skycell mosaics. (Museum remaster: F062/F129/F184 background-neutralized linked-luminance arcsinh, 1080×1080, clip=0.00%, S3 L3 preview RGB, PID 1053). [Remastered 2026-12-31 from raw STScI S3 L3 coadds (v01001001001/002/003): cropped 100%-valid interior removing off-edge cream/beige corner & green border seam, adaptive-ceiling arcsinh HDR (sky [4,6,15] → [7,6,6], R-B -11.0 → +1.0, CN 7.35 → 1.46), RGB>=248: 15,316 → 0, dark<5: 4.94% → 0.00%, healed 934 saturated star-core pinholes.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
-    "size": "880×1061",
-    "img": "images/roman/roman_wfi_1053_280m03x46y42_f062_f129_f184.jpg?v=20261229earlyretro",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m03x46y42_f062_f129_f184.jpg?v=20261229earlyretro"
+    "size": "1080×1080",
+    "img": "images/roman/roman_wfi_1053_280m03x46y42_f062_f129_f184.jpg?v=20261231early_ac3",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m03x46y42_f062_f129_f184.jpg?v=20261231early_ac3"
   },
   {
     "plate": "R-49",

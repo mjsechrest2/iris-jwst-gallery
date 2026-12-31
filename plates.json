@@ -17935,5 +17935,25 @@
     "exposure": "788.1 s",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI · PID 8887 (Archival) · OURANOS IRIS"
+  },
+  {
+    "plate": 1064,
+    "label": "#1064",
+    "name": "NGC 3147 · Grand-Design Face-On Spiral",
+    "constellation": "Draco",
+    "distance": "~130 million ly",
+    "category": "Galaxies",
+    "pid": "2875",
+    "filters": "F090W / F150W / F277W",
+    "edition": "FITS v4 HDR",
+    "img": "images/ngc3147_2875_fits_polished.jpg?v=20261231jwst_v4fits_wa",
+    "thumb": "thumbs/ngc3147_2875_fits_polished.jpg?v=20261231jwst_v4fits_wa",
+    "size": "1026×1031",
+    "band": "NIRCam (SW+LW)",
+    "pure_band": false,
+    "instrument": "JWST NIRCam",
+    "exposure": "9,190.7 s",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI · PID 2875 (Archival) · OURANOS IRIS"
   }
 ]

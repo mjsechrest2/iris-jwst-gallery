@@ -7969,5 +7969,41 @@
     "note": "3-filter HST ACS/WFC Level-3 DRC composite (F555W/F658N/F814W, PID 9788/17070, 4,816 s total) showcasing the glowing golden circumnuclear starburst ring and sweeping dark dust lanes of barred spiral galaxy NGC 6951. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 9788 / 17070 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_17070_80_acs_wfc_f555w_jey380_drc.fits"
+  },
+  {
+    "plate": "H-418",
+    "slug": "dw_par_p12572_f21",
+    "name": "Pure Parallel Field J0951+5304 (Galaxy Zoo)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST WFC3/IR",
+    "pid": "12572",
+    "constellation": "Ursa Major",
+    "distance": "~Extragalactic",
+    "wavelengths": "F098M / F125W / F160W",
+    "exposure": "3,009 s total",
+    "size": "888×875",
+    "img": "images/hubble/dw_par_p12572_f21.jpg?v=20261231dw1",
+    "thumb": "thumbs/hubble/dw_par_p12572_f21.jpg?v=20261231dw1",
+    "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F098M/F125W/F160W, PID 12572, 3,009 s total) rendered whole-frame with zero press release. Features a ringed galaxy with close companion, a face-on grand-design spiral lower-center, an elliptical and irregular pair lower-left, and dozens of distant edge-on disks across velvet black sky. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12572 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ibug0ygmq_drz.fits"
+  },
+  {
+    "plate": "H-419",
+    "slug": "dw_par_p12905_f02",
+    "name": "BoRG-58 Pure Parallel Field (Galaxy Cluster)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST WFC3/IR",
+    "pid": "12905",
+    "constellation": "Boötes",
+    "distance": "~Extragalactic",
+    "wavelengths": "F098M / F125W / F160W",
+    "exposure": "6,424 s total",
+    "size": "928×863",
+    "img": "images/hubble/dw_par_p12905_f02.jpg?v=20261231dw1",
+    "thumb": "thumbs/hubble/dw_par_p12905_f02.jpg?v=20261231dw1",
+    "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F098M/F125W/F160W, PID 12905, 6,424 s total) rendered whole-frame. Resolves a luminous face-on ring galaxy near the lower margin, a bright elliptical, a clumpy blue starburst knot, and over a hundred distant galaxies scattered across dark Boötes sky. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12905 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ic2v04030_drz.fits"
   }
 ]

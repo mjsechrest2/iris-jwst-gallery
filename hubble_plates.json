@@ -8077,5 +8077,23 @@
     "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F098M/F125W/F160W, PID 12572, 4,412 s total) rendered whole-frame with zero press release. A tight diagonal trio of resolved spirals (two face-on, one edge-on) anchors the center beside a luminous elliptical galaxy at lower-right and dozens of distant background galaxies across dark Boötes sky. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 12572 · OURANOS IRIS",
     "source_url": "mast:HST/product/ibug13010_drz.fits"
+  },
+  {
+    "plate": "H-424",
+    "slug": "dw_sn_ngc3485",
+    "name": "NGC 3485 (S-Curve Barred Spiral Galaxy)",
+    "category": "Galaxies",
+    "instrument": "HST WFPC2/PC",
+    "pid": "9042",
+    "constellation": "Leo",
+    "distance": "Extragalactic",
+    "wavelengths": "F450W / F606W / F814W",
+    "exposure": "960 s total",
+    "size": "1162×1125",
+    "img": "images/hubble/dw_sn_ngc3485.jpg?v=20261231dw4",
+    "thumb": "thumbs/hubble/dw_sn_ngc3485.jpg?v=20261231dw4",
+    "note": "3-filter HST WFPC2/PC Level-3 DRZ snapshot (F450W/F606W/F814W, PID 9042, 960 s total). Sculptural S-curve barred grand-design spiral in warm amber and ivory with sparkling aquamarine star-forming arcs along both outer arms; bottom 35 px cropped to remove a corner detector speck. One faint hairline WFPC2 boundary remains subtly visible across the upper-right bar edge. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 9042 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_9042_i2_wfpc2_pc_f450w_u6eai2_drz.fits"
   }
 ]

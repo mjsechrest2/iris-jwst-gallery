@@ -1509,15 +1509,15 @@
     "fov": "Skycell 054m53x61y65 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.84 hr (6,636s F062) · 5-band HDR master",
-    "note": "Ultra-deep 5-band crop centering on a tilted ice-blue elliptical flanked by a bright cream halo upper-right and a trio of delicate cream and golden grand-design spirals along the left margin.",
+    "note": "Ultra-deep 5-band crop centering on a tilted ice-blue elliptical flanked by a bright cream halo upper-right and a trio of delicate cream and golden grand-design spirals along the left margin. [Remastered 20261231early_a3128_w4: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x61y65_tilted_elliptical_trio.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x61y65_tilted_elliptical_trio.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x61y65_tilted_elliptical_trio.jpg?v=20261231early_a3128_w4",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x61y65_tilted_elliptical_trio.jpg?v=20261231early_a3128_w4"
   },
   {
     "plate": "R-122",
@@ -1718,15 +1718,15 @@
     "fov": "Skycell 054m53x62y57 crop (1200×1200)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.80 hr (6,472s F062) · 5-band HDR master",
-    "note": "Crown-jewel interacting galaxy pair (450:1650, 100:1300): a highly inclined warm-core spiral with blue outer disk bridging directly into a luminous blue-white elliptical companion.",
+    "note": "Crown-jewel interacting galaxy pair (450:1650, 100:1300): a highly inclined warm-core spiral with blue outer disk bridging directly into a luminous blue-white elliptical companion. [Remastered 20261231early_a3128_w4: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1061_054m53x62y57_interacting_pair.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y57_interacting_pair.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x62y57_interacting_pair.jpg?v=20261231early_a3128_w4",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x62y57_interacting_pair.jpg?v=20261231early_a3128_w4"
   },
   {
     "plate": "R-133",
@@ -1775,15 +1775,15 @@
     "fov": "Skycell 054m53x63y58 crop (1500×1500)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.83 hr (6,579s F062) · 5-band HDR master",
-    "note": "Press-release-grade 5-band cutout (2400:3900, 1900:3400) pairing a dramatic inclined blue star-forming spiral with a clumpy lower-left tail directly beneath a crisp face-on blue spiral and golden elliptical core group.",
+    "note": "Press-release-grade 5-band cutout (2400:3900, 1900:3400) pairing a dramatic inclined blue star-forming spiral with a clumpy lower-left tail directly beneath a crisp face-on blue spiral and golden elliptical core group. [Remastered 20261231early_a3128_w4: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1500×1500",
-    "img": "images/roman/roman_asdf_1061_054m53x63y58_clumpy_spiral_pair.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x63y58_clumpy_spiral_pair.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x63y58_clumpy_spiral_pair.jpg?v=20261231early_a3128_w4",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x63y58_clumpy_spiral_pair.jpg?v=20261231early_a3128_w4"
   },
   {
     "plate": "R-136",
@@ -1794,15 +1794,15 @@
     "fov": "Skycell 054m53x63y58 crop (1400×1400)",
     "coords": "Horologium (RA ~52.7°, Dec ~-52.5°)",
     "distance": "~780+ million ly",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.83 hr (6,579s F062) · 5-band HDR master",
-    "note": "Dramatic cluster group cutout (3350:4750, 3300:4700): tilted blue-white elliptical/S0 beside a warm cream-golden cD-like galaxy showing asymmetric diffuse halo and embedded blue compact satellite, framed by an edge-on blue spiral above.",
+    "note": "Dramatic cluster group cutout (3350:4750, 3300:4700): tilted blue-white elliptical/S0 beside a warm cream-golden cD-like galaxy showing asymmetric diffuse halo and embedded blue compact satellite, framed by an edge-on blue spiral above. [Remastered 20261231early_a3128_w4: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1061) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
     "size": "1400×1400",
-    "img": "images/roman/roman_asdf_1061_054m53x63y58_elliptical_cd_group.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1061_054m53x63y58_elliptical_cd_group.jpg"
+    "img": "images/roman/roman_asdf_1061_054m53x63y58_elliptical_cd_group.jpg?v=20261231early_a3128_w4",
+    "thumb": "thumbs/roman/roman_asdf_1061_054m53x63y58_elliptical_cd_group.jpg?v=20261231early_a3128_w4"
   },
   {
     "plate": "R-137",

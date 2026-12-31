@@ -18115,5 +18115,25 @@
     "exposure": "816.0 s",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI · PID 3707 (Archival) · OURANOS IRIS"
+  },
+  {
+    "plate": 1073,
+    "label": "#1073",
+    "name": "NGC 3370 · Dusty Sapphire-Rose Spiral",
+    "constellation": "Leo",
+    "distance": "~98 million ly",
+    "category": "Galaxies",
+    "pid": "2875",
+    "filters": "F090W / F150W / F277W",
+    "edition": "FITS v4 HDR",
+    "img": "images/ngc3370_2875_ctr.jpg?v=20261231jwst_v4fits_wo1",
+    "thumb": "thumbs/ngc3370_2875_ctr.jpg?v=20261231jwst_v4fits_wo1",
+    "size": "1192×1188",
+    "band": "NIRCam (SW+LW)",
+    "pure_band": false,
+    "instrument": "JWST NIRCam",
+    "exposure": "7,988.2 s",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI · PID 2875 (Archival) · OURANOS IRIS"
   }
 ]

@@ -10182,26 +10182,6 @@
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
-    "plate": 512,
-    "label": "Plate 512",
-    "name": "SPT2147-50 Lensed Starburst (LW)",
-    "constellation": "Indus",
-    "distance": "z = 3.76",
-    "category": "Clusters & Lenses",
-    "pid": "1355",
-    "filters": "F277W / F356W / F444W",
-    "edition": "MAST L3 · Obsidian Remaster",
-    "size": "1486×1499",
-    "band": "LW",
-    "pure_band": true,
-    "instrument": "NIRCam (LW)",
-    "exposure": "487s",
-    "is_coord_only": false,
-    "img": "images/plate_0512.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0512.jpg?v=20261231jwst_renum_865",
-    "credit": "NASA/ESA/CSA/STScI"
-  },
-  {
     "plate": 513,
     "label": "Plate 513",
     "name": "GN-z11 Offset Deep Field (LW)",

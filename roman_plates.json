@@ -45472,5 +45472,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_nep1015_x55y61_g2.jpg",
     "thumb": "thumbs/roman/roman_nep1015_x55y61_g2.jpg"
+  },
+  {
+    "plate": "R-2577",
+    "slug": "roman_nep1015_x57y60_g1",
+    "name": "NEP Barred Grand-Design Spiral & Blue Star",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2' (1200×1200 native)",
+    "coords": "NEP 270p65 (skycell x57y60)",
+    "distance": "North Ecliptic Pole Deep Field",
+    "wavelengths": "0.76–1.77 µm (F087 / F129 / F158)",
+    "release_date": "2026-12-30",
+    "exposure": "PID 1015 full-depth L3 coadd (460+ MB/band)",
+    "note": "Final-wave full-depth Roman WFI PID 1015 (F087/F129/F158) field centered on a prominent grand-design barred spiral galaxy with sweeping symmetric arms, a distant elliptical upper-left, and a crisp blue 12-point foreground star left. Mastered with iterative core inpainting and CR despeckling. (area=2,191, cn 2.33)",
+    "credit": "NASA / STScI / MAST · Roman WFI PID 1015 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman",
+    "size": "1200×1200",
+    "img": "images/roman/roman_nep1015_x57y60_g1.jpg",
+    "thumb": "thumbs/roman/roman_nep1015_x57y60_g1.jpg"
+  },
+  {
+    "plate": "R-2578",
+    "slug": "roman_nep1015_x59y43_g1",
+    "name": "NEP Edge-On Spindle & Interacting Galaxy Trio",
+    "category": "Galaxies",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2' (1200×1200 native)",
+    "coords": "NEP 270p65 (skycell x59y43)",
+    "distance": "North Ecliptic Pole Deep Field",
+    "wavelengths": "0.76–1.77 µm (F087 / F129 / F158)",
+    "release_date": "2026-12-30",
+    "exposure": "PID 1015 full-depth L3 coadd (460+ MB/band)",
+    "note": "Final-wave full-depth Roman WFI PID 1015 (F087/F129/F158) field anchored by a sharp edge-on spindle galaxy at center, a compact interacting galaxy group upper-left, and a bright spiral galaxy near the top edge. Horizontal mirror twin x57y59_g1 rejected. (area=791, cn 3.92)",
+    "credit": "NASA / STScI / MAST · Roman WFI PID 1015 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman",
+    "size": "1200×1200",
+    "img": "images/roman/roman_nep1015_x59y43_g1.jpg",
+    "thumb": "thumbs/roman/roman_nep1015_x59y43_g1.jpg"
   }
 ]

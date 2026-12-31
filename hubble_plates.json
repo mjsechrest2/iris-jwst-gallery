@@ -7897,5 +7897,23 @@
     "note": "3-filter HST ACS/WFC Level-3 DRC composite (F475W/F625W/F775W, 5,210 s total) resolving dense aquamarine, sapphire, and pearl star clouds across ram-pressure-shaped Fornax dwarf irregular galaxy NGC 1427A. Right border trimmed cleanly past an edge-clipped background spiral; clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 9689 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9689_01_acs_wfc_f475w_j8kk01_drc.fits"
+  },
+  {
+    "plate": "H-414",
+    "slug": "hb_w27_ngc7217",
+    "name": "NGC 7217 (Concentric Dust-Ring Spiral · Core Close-Up)",
+    "category": "Galaxies",
+    "instrument": "HST WFPC2/PC",
+    "pid": "9042 / 11128",
+    "constellation": "Pegasus",
+    "distance": "~50 million ly",
+    "wavelengths": "F450W / F606W / F814W",
+    "exposure": "1,580 s total",
+    "size": "753×674",
+    "img": "images/hubble/hb_w27_ngc7217.jpg?v=20261231hbw27",
+    "thumb": "thumbs/hubble/hb_w27_ngc7217.jpg?v=20261231hbw27",
+    "note": "3-filter HST WFPC2/PC Level-3 DRZ close-up (F450W/F606W/F814W, PID 9042/11128, 1,580 s total) of the tightly wound bronze-and-ivory concentric flocculent dust rings surrounding the luminous pearl nucleus of spiral galaxy NGC 7217. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 9042 / 11128 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11128_24_wfpc2_pc_f450w_u9zu24_drz.fits"
   }
 ]

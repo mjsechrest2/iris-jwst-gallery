@@ -17125,5 +17125,25 @@
     "exposure": "12,455 s across 8 bands (F090W–F444W, PID 6882)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI · PID 6882 (Archival) · OURANOS IRIS"
+  },
+  {
+    "plate": 866,
+    "label": "Plate 866",
+    "name": "Abell 521 — 8-Band Giant Orange J-Arc (L2 _cal.fits, PID 6882)",
+    "constellation": "Eridanus",
+    "distance": "~3.0 Gly (z=0.247)",
+    "category": "Clusters & Lenses",
+    "pid": "6882",
+    "filters": "F090W / F115W / F150W / F200W / F277W / F356W / F410M / F444W",
+    "edition": "MAST L2 _cal.fits · 8-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0866.jpg?v=20261231jwst_l2_a521",
+    "thumb": "thumbs/plate_0866.jpg?v=20261231jwst_l2_a521",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "80 native L2 _cal.fits exposures across 8 bands (F090W–F444W, PID 6882)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI · PID 6882 (Archival L2) · OURANOS IRIS"
   }
 ]

@@ -6781,5 +6781,41 @@
     "note": "Zero-PR Hubble CANDELS HLSP GOODS-N 60mas optical+NIR deep field tile (10800..12000, 14350..15550), rendered directly from STScI science coadds (F606W / F125W / F160W, native 1200×1200, Pierre Standard neutral obsidian floor).",
     "credit": "NASA / ESA / STScI / CANDELS Team (Grogin, Koekemoer et al.)",
     "source_url": "https://archive.stsci.edu/missions/hlsp/candels/goods-n/gn-tot/v1.0/60mas-all/"
+  },
+  {
+    "plate": "H-352",
+    "slug": "hb_w2_necklace_y07_silk",
+    "name": "Necklace Nebula (PN G054.2-03.4)",
+    "category": "Planetary Nebulae",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12675",
+    "constellation": "Sagitta",
+    "distance": "~15,000 ly",
+    "wavelengths": "F502N / F555W / F656N / F658N",
+    "exposure": "6,180 s total (2,000 / 180 / 2,000 / 2,000 s)",
+    "size": "1221×1221",
+    "img": "images/hubble/hb_w2_necklace_y07_silk.jpg?v=20261231hbw2",
+    "thumb": "thumbs/hubble/hb_w2_necklace_y07_silk.jpg?v=20261231hbw2",
+    "note": "4-filter WFC3/UVIS Level-3 DRC skycell mosaic (F502N/F555W/F656N/F658N) resolving the glowing coral-rose Hα/[N II] knot ring and cometary tails encircling an aquamarine [O III] shell and pearl central star. Mild edge-preserving halo polish; clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12675 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_skycell-p1749x16y07_wfc3_uvis_f502n_all_drc.fits"
+  },
+  {
+    "plate": "H-353",
+    "slug": "hb_w2_mrk1486_clean",
+    "name": "Markarian 1486 (Edge-On Starburst Superwind)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12310",
+    "constellation": "Ursa Major",
+    "distance": "~450 million ly",
+    "wavelengths": "F336W / F438W / F502N / F673N / F775W",
+    "exposure": "5,361 s total (1,020 / 850 / 2,000 / 871 / 620 s)",
+    "size": "780×780",
+    "img": "images/hubble/hb_w2_mrk1486_clean.jpg?v=20261231hbw2",
+    "thumb": "thumbs/hubble/hb_w2_mrk1486_clean.jpg?v=20261231hbw2",
+    "note": "5-filter UV-to-optical WFC3/UVIS Level-3 DRC composite of Markarian 1486 resolving glowing bipolar [O III]/[S II] outflow winds bursting off the edge-on starburst disk. Single-filter cosmic-ray blobs removed cleanly; clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12310 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_12310_35_wfc3_uvis_f336w_ibjc35_drc.fits"
   }
 ]

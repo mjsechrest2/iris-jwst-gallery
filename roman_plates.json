@@ -45510,5 +45510,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_nep1015_x59y43_g1.jpg",
     "thumb": "thumbs/roman/roman_nep1015_x59y43_g1.jpg"
+  },
+  {
+    "plate": "R-2579",
+    "slug": "roman_cosmos_1049_1095_149p03x28y40_g1",
+    "name": "COSMOS Golden Ringed Spiral & Companion Elliptical (1049∩1095)",
+    "category": "Galaxies & Clusters",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2' (1200×1200 native)",
+    "coords": "10h 01m 50.4s, +02° 12' 19.3\" (149p03x28y40)",
+    "distance": "Deep Extragalactic Field (COSMOS)",
+    "wavelengths": "0.48–1.77 µm (F062 / F106 / F158 cross-program)",
+    "release_date": "2026-12-30",
+    "exposure": "PID 1049+1095 L3 coadd (F106 176s)",
+    "note": "Cross-program COSMOS deep-field stack combining MAST PID 1049 (F062+F158) and PID 1095 (F106) on skycell 149p03x28y40. Razor-sharp golden ringed spiral galaxy framed beside a compact elliptical companion and a prismatic 12-point foreground star in silky obsidian space (area=611, cn 6.02). [Pierre v4.0 Golden Gate · iterative pinhole inpaint · native 1200×1200]",
+    "credit": "NASA / STScI / MAST · Roman WFI PID 1049 + 1095 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman",
+    "size": "1200×1200",
+    "img": "images/roman/roman_cosmos_1049_1095_149p03x28y40_g1.jpg",
+    "thumb": "thumbs/roman/roman_cosmos_1049_1095_149p03x28y40_g1.jpg"
+  },
+  {
+    "plate": "R-2580",
+    "slug": "roman_cosmos_1049_1095_149p03x33y42_g1",
+    "name": "COSMOS Inclined Spiral & Twin-Elliptical Trio (1049∩1095)",
+    "category": "Galaxies & Clusters",
+    "instrument": "Roman WFI",
+    "fov": "2.2' × 2.2' (1200×1200 native)",
+    "coords": "10h 00m 22.5s, +02° 21' 08.4\" (149p03x33y42)",
+    "distance": "Deep Extragalactic Field (COSMOS)",
+    "wavelengths": "0.48–1.77 µm (F062 / F106 / F158 cross-program)",
+    "release_date": "2026-12-30",
+    "exposure": "PID 1049+1095 L3 coadd (F106 247s)",
+    "note": "Cross-program COSMOS deep-field stack combining MAST PID 1049 (F062+F158) and PID 1095 (F106) on skycell 149p03x33y42. Compact inclined spiral paired with twin luminous elliptical galaxies, a faint blue irregular dwarf at lower right, and a glittering 12-point star near the right edge across silky obsidian sky (area=441, cn 4.78). [Pierre v4.0 Golden Gate · iterative pinhole inpaint · native 1200×1200]",
+    "credit": "NASA / STScI / MAST · Roman WFI PID 1049 + 1095 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/search/ui/#/roman",
+    "size": "1200×1200",
+    "img": "images/roman/roman_cosmos_1049_1095_149p03x33y42_g1.jpg",
+    "thumb": "thumbs/roman/roman_cosmos_1049_1095_149p03x33y42_g1.jpg"
   }
 ]

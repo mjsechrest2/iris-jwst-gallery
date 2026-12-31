@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""IRIS JWST Archival Pipeline v2.0 — Hard-Gated, Contact-Sheet-First, Honest, Deduped.
+"""IRIS JWST Archival Pipeline v2.1 — Hard-Gated, Contact-Sheet-First, Honest, Deduped.
 
 Upgrades v1.0 with every production defect gate learned across Waves 1-7 and 63 realignments:
   - SW+LW / RGB cross-channel phase-correlation alignment gate (>1.25 px shift fails)
@@ -148,12 +148,22 @@ def check_quadrant_seams(im: Image.Image) -> Dict[str, Any]:
     win = max(6, min(14, min(h, w) // 80))
     def max_band_step(v: "np.ndarray", lo_f: float, hi_f: float) -> Tuple[float, int]:
         n = v.size
-        lo, hi = max(win, int(n * lo_f)), min(n - win, int(n * hi_f))
+        lo, hi = max(win + 2, int(n * lo_f)), min(n - win - 2, int(n * hi_f))
         best_s, best_i = 0.0, -1
         for i in range(lo, hi):
-            diff = abs(float(np.median(v[i : i + win]) - np.median(v[i - win : i])))
-            if diff > best_s:
-                best_s, best_i = diff, i
+            left_med = float(np.median(v[i - win : i]))
+            right_med = float(np.median(v[i : i + win]))
+            jump = right_med - left_med
+            # Local flatness check: compare edge gradient right at boundary vs interior spread
+            edge_jump = float(np.median(v[i : i + 2]) - np.median(v[i - 2 : i]))
+            if abs(jump) > 3.5 and (edge_jump * jump) > 0:
+                sharp = min(abs(jump), abs(edge_jump))
+                # Penalize smooth linear ramps
+                inner_l = abs(float(np.median(v[i - 2 : i]) - left_med))
+                inner_r = abs(float(np.median(v[i : i + 2]) - right_med))
+                score = sharp - 0.5 * (inner_l + inner_r)
+                if score > best_s:
+                    best_s, best_i = score, i
         return best_s, best_i
     h_cands = [
         max_band_step(np.percentile(lum, 30, axis=1), 0.12, 0.94),
@@ -201,13 +211,19 @@ def check_cutout_and_aspect(im: Image.Image) -> Dict[str, Any]:
 
     is_blk = lum < 1.5
     blk_frac = float(is_blk.mean())
-    # Center split gap: vertical or horizontal stripe in middle 70% that is >80% pure black
+    # Center split gap: black canyon bounded on BOTH sides by luminous pixels (avoids Uranus/Neptune FP)
     col_blk = is_blk.mean(axis=0)
     row_blk = is_blk.mean(axis=1)
-    if (col_blk[int(w * 0.18) : int(w * 0.82)] > 0.82).sum() >= max(4, int(w * 0.015)):
-        flags.append("CENTER_SPLIT_GAP_V")
-    if (row_blk[int(h * 0.18) : int(h * 0.82)] > 0.82).sum() >= max(4, int(h * 0.015)):
-        flags.append("CENTER_SPLIT_GAP_H")
+    col_hi = (lum > 3.5).mean(axis=0)
+    row_hi = (lum > 3.5).mean(axis=1)
+    gap_v = np.where(col_blk[int(w * 0.18) : int(w * 0.82)] > 0.82)[0] + int(w * 0.18)
+    if gap_v.size >= max(4, int(w * 0.015)):
+        if col_hi[: int(gap_v[0])].max(initial=0.0) > 0.08 and col_hi[int(gap_v[-1]) + 1 :].max(initial=0.0) > 0.08:
+            flags.append("CENTER_SPLIT_GAP_V")
+    gap_h = np.where(row_blk[int(h * 0.18) : int(h * 0.82)] > 0.82)[0] + int(h * 0.18)
+    if gap_h.size >= max(4, int(h * 0.015)):
+        if row_hi[: int(gap_h[0])].max(initial=0.0) > 0.12 and row_hi[int(gap_h[-1]) + 1 :].max(initial=0.0) > 0.08:
+            flags.append("CENTER_SPLIT_GAP_H")
 
     # White/bright flat bar on outer 2.5% strip (P1061 class)
     bar_h = max(3, int(h * 0.02))
@@ -584,7 +600,7 @@ def score_directory(
         return {k: v for k, v in x.items() if k != "sig"}
 
     audit = {
-        "pipeline_version": "2.0",
+        "pipeline_version": "2.1",
         "date": dt.date.today().isoformat(),
         "input_dir": str(in_dir),
         "pid_cap": pid_cap,
@@ -615,7 +631,7 @@ def cmd_audit(args: argparse.Namespace) -> int:
         if not res["artifact_ok"]:
             n_fail += 1
         results.append(res)
-    summary = {"pipeline_version": "2.0", "total": len(results), "failed": n_fail, "passed": len(results) - n_fail, "results": results}
+    summary = {"pipeline_version": "2.1", "total": len(results), "failed": n_fail, "passed": len(results) - n_fail, "results": results}
     if args.json:
         Path(args.json).write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"total": len(results), "passed": len(results) - n_fail, "failed": n_fail}, indent=2))
@@ -649,7 +665,7 @@ def cmd_selftest(_: argparse.Namespace) -> int:
     assert any("QUAD_SEAM_STEP" in f for f in v_q["hard_fails"]), f"Missed quad seam: {v_q}"
 
     # 4. Center vertical split gap MUST FAIL
-    cg = base.copy()
+    cg = base.copy() + 6.0
     cg[:, 154:166, :] = 0.0
     v_cg = audit_plate_v2(Image.fromarray(np.clip(cg, 0, 255).astype(np.uint8)))
     assert any("CENTER_SPLIT_GAP" in f for f in v_cg["hard_fails"]), f"Missed center gap: {v_cg}"
@@ -677,7 +693,7 @@ def cmd_selftest(_: argparse.Namespace) -> int:
 
     print(json.dumps({
         "selftest_pass": True,
-        "pipeline_version": "2.0",
+        "pipeline_version": "2.1",
         "gates_verified": [
             "clean_control_pass",
             "rgb_phase_alignment",
@@ -694,7 +710,7 @@ def cmd_selftest(_: argparse.Namespace) -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="IRIS JWST Archival Pipeline v2.0")
+    ap = argparse.ArgumentParser(description="IRIS JWST Archival Pipeline v2.1")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("selftest", help="Run deterministic v2.0 gate selftest")
 

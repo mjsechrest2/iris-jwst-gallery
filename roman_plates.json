@@ -182,12 +182,12 @@
     "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1053",
-    "note": "Wide-band Roman WFI composite of a rich Sagittarius galactic disk starfield from public AWS S3 program 1053. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,66] → [8,8,11], GCAST -31.5 → -1.5), clipped star cores neutralized, clip 0.20% → 0.0000%.]. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=3.0, soft tanh highlight roll-off, per-channel clip=0.005% (down from 1.536%), S3 L3 preview RGB).",
+    "note": "Wide-band Roman WFI composite of a rich Sagittarius galactic disk starfield from public AWS S3 program 1053. [Remastered 2026-12-29: fixed severe Dec 8 F062 blue background wash (BG [3,3,66] → [8,8,11], GCAST -31.5 → -1.5), clipped star cores neutralized, clip 0.20% → 0.0000%.]. (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=3.0, soft tanh highlight roll-off, per-channel clip=0.005% (down from 1.536%), S3 L3 preview RGB). [Remastered 2026-12-31 from raw STScI S3 L3 coadds (F184/F129/F062, 99.72% coverage): eliminated gritty electric-blue noise wash & satellite streak (sky [11,12,14] → [6,6,7], R-B -3.0 → -1.0, CN 10.06 → 0.79), RGB>=248: 932 → 0, dark<5: 0.31% → 0.00%, healed 609 saturated core pinholes.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1053) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1053/L3/",
-    "size": "1047×1039",
-    "img": "images/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261230wc_early20",
-    "thumb": "thumbs/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261230wc_early20"
+    "size": "1080×1080",
+    "img": "images/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261231early_ac4",
+    "thumb": "thumbs/roman/roman_wfi_1053_280m12x70y68_f062_f129_f184.jpg?v=20261231early_ac4"
   },
   {
     "plate": "R-18",
@@ -464,15 +464,15 @@
     "fov": "Skycell 160m57x56y32",
     "coords": "Carina (RA ~160°, Dec ~-57°)",
     "distance": "7,500 ly",
-    "wavelengths": "F062 / F129 / F213",
+    "wavelengths": "F062 / F129 / F184",
     "release_date": "2026-12-08",
     "exposure": "3-band S3 L3 preview RGB · PID 1059",
-    "note": "Sweeping dark molecular dust arch carving through electric sapphire, violet, and emerald ionized gas in commissioning program 1059 (diff=0.60). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.006% (down from 1.243%), 1080×1080, S3 L3 preview RGB, PID 1059).",
+    "note": "Sweeping dark molecular dust arch carving through electric sapphire, violet, and emerald ionized gas in commissioning program 1059 (diff=0.60). (Pierre jewel-tone remaster 2026-12-30: neutral velvet obsidian sky cast=1.0, soft tanh highlight roll-off, per-channel clip=0.006% (down from 1.243%), 1080×1080, S3 L3 preview RGB, PID 1059). [Remastered 2026-12-31 from raw STScI S3 L3 coadds (F184/F129/F062, 100.00% coverage): eliminated oversaturated cobalt/neon star wash, recovered sculpted dark rust-obsidian dust pillar & silver-sapphire wall (sky [13,14,14] → [8,7,7], R-B -1.0 → +1.0, CN 6.76 → 4.91), RGB>=248: 718 → 0, dark<5: 0.07% → 0.00%, healed 389 saturated core pinholes.]",
     "credit": "Data: NASA/STScI (MAST S3 PID 1059) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1059/L3/",
-    "size": "1000×989",
-    "img": "images/roman/roman_wfi_1059_160m57x56y32_f062_f106_f158.jpg?v=20261230wcretro26",
-    "thumb": "thumbs/roman/roman_wfi_1059_160m57x56y32_f062_f106_f158.jpg?v=20261230wcretro26"
+    "size": "1080×1080",
+    "img": "images/roman/roman_wfi_1059_160m57x56y32_f062_f106_f158.jpg?v=20261231early_ac4",
+    "thumb": "thumbs/roman/roman_wfi_1059_160m57x56y32_f062_f106_f158.jpg?v=20261231early_ac4"
   },
   {
     "plate": "R-67",

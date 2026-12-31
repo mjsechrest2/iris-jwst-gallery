@@ -17955,5 +17955,25 @@
     "exposure": "9,190.7 s",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI · PID 2875 (Archival) · OURANOS IRIS"
+  },
+  {
+    "plate": 1065,
+    "label": "#1065",
+    "name": "NGC 4689 · 4-Band Velvet Spiral",
+    "constellation": "Coma Berenices",
+    "distance": "~50 million ly",
+    "category": "Galaxies",
+    "pid": "3707",
+    "filters": "F150W / F200W / F300M / F335M",
+    "edition": "FITS v4 HDR",
+    "img": "images/ngc4689_3707_4f.jpg?v=20261231jwst_v4fits_wd",
+    "thumb": "thumbs/ngc4689_3707_4f.jpg?v=20261231jwst_v4fits_wd",
+    "size": "868×866",
+    "band": "NIRCam (SW+LW)",
+    "pure_band": false,
+    "instrument": "JWST NIRCam",
+    "exposure": "1,202.5 s",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI · PID 3707 (Archival) · OURANOS IRIS"
   }
 ]

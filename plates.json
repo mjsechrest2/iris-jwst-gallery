@@ -2600,26 +2600,6 @@
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
-    "plate": 131,
-    "label": "Plate 131",
-    "name": "WR 140 Outer Dust Shells (Legacy Crop · MIRI)",
-    "constellation": "RA 305.1°, Dec +43.9°",
-    "distance": "Uncataloged",
-    "category": "Nebulae & Star Forming",
-    "pid": "1349",
-    "filters": "F1500W / F2100W / F770W",
-    "edition": "MAST L3 · Obsidian Remaster",
-    "img": "images/plate_0131.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0131.jpg?v=20261231jwst_renum_865",
-    "size": "501×480",
-    "band": "MIRI",
-    "pure_band": true,
-    "instrument": "MIRI",
-    "exposure": "1431s+",
-    "is_coord_only": true,
-    "credit": "NASA/ESA/CSA/STScI"
-  },
-  {
     "plate": 132,
     "label": "Plate 132",
     "name": "G286",
@@ -10259,26 +10239,6 @@
     "is_coord_only": false,
     "img": "images/plate_0514.jpg?v=20261231jwst_rem_b1_14f1p",
     "thumb": "thumbs/plate_0514.jpg?v=20261231jwst_rem_b1_14f1p",
-    "credit": "NASA/ESA/CSA/STScI"
-  },
-  {
-    "plate": 515,
-    "label": "Plate 515",
-    "name": "SN 1995N Host Field (MIRI)",
-    "constellation": "Libra",
-    "distance": "~78 Mly",
-    "category": "Protostars & Supernovae",
-    "pid": "1860",
-    "filters": "F560W / F770W / F1000W",
-    "edition": "MAST L3 · Obsidian Remaster",
-    "size": "583×944",
-    "band": "MIRI",
-    "pure_band": true,
-    "instrument": "MIRI",
-    "exposure": "1332s",
-    "is_coord_only": false,
-    "img": "images/plate_0515.jpg?v=20261231jwst_rem_b1_14f1p",
-    "thumb": "thumbs/plate_0515.jpg?v=20261231jwst_rem_b1_14f1p",
     "credit": "NASA/ESA/CSA/STScI"
   },
   {

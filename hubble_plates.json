@@ -7015,5 +7015,23 @@
     "note": "5-filter pure narrowband WFPC2 Level-3 DRZ composite (F469N/F502N/F656N/F658N/F673N) dead-centered on the sculpted bipolar planetary nebula NGC 2818 displaying luminous emerald-teal ionized shells framed by molten-amber outer wings. Clean border trim; clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 11956 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_11956_06_wfpc2_pc_f469n_ub9606_drz.fits"
+  },
+  {
+    "plate": "H-365",
+    "slug": "hb_w6r_ngc4650a_clean",
+    "name": "NGC 4650A (Polar Ring Galaxy)",
+    "category": "Interacting Galaxy",
+    "instrument": "HST WFPC2/PC",
+    "pid": "8399",
+    "constellation": "Centaurus",
+    "distance": "~136 million ly",
+    "wavelengths": "F450W / F606W / F814W",
+    "exposure": "18,900 s total (7,700 / 3,540 / 7,660 s)",
+    "size": "1061×1199",
+    "img": "images/hubble/hb_w6r_ngc4650a_clean.jpg?v=20261231hbw6r",
+    "thumb": "thumbs/hubble/hb_w6r_ngc4650a_clean.jpg?v=20261231hbw6r",
+    "note": "Deep 3-filter WFPC2 Level-3 DRZ composite (F450W/F606W/F814W, 18,900 s total) dead-centered on the rare polar-ring galaxy NGC 4650A displaying a warped sapphire star-forming ring crossing a golden-ivory lenticular core with dark dust lanes. Right edge trimmed; clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 8399 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_8399_01_wfpc2_pc_f450w_u5ef01_drz.fits"
   }
 ]

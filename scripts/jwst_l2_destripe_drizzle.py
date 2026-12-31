@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""IRIS JWST Upstream Level-2 (_cal.fits) Pre-Drizzle 1/f Destriper & WCS Coadd v1.0.
+"""IRIS JWST Upstream Level-2 (_cal.fits) Pre-Drizzle 1/f Destriper & WCS Coadd v1.1.
 
 Implements the pro JWST workflow for eliminating tilted 1/f readout banding before rotation:
   1. Queries STScI MAST CAOM for Level-2 (`calib_level=2`) `_cal.fits` exposures by PID/target/filter.
@@ -260,6 +260,78 @@ def list_mast_l2_cal(
     }
 
 
+
+def list_l2_cal_via_products(
+    pid: str,
+    target: Optional[str] = None,
+    filters: Optional[List[str]] = None,
+    max_l3_obs: int = 8,
+    max_files_per_obs: int = 200,
+) -> Dict[str, Any]:
+    """Query Level-3 obsids by PID, then pull exact child `_cal.fits` URIs via Mast.Caom.Products."""
+    fl: List[Dict[str, Any]] = [
+        {"paramName": "obs_collection", "values": ["JWST"]},
+        {"paramName": "proposal_id", "values": [str(pid).strip()]},
+        {"paramName": "dataproduct_type", "values": ["image"]},
+        {"paramName": "calib_level", "values": [3]},
+    ]
+    if filters:
+        fl.append({"paramName": "filters", "values": [f.strip().upper() for f in filters if f.strip()]})
+    l3 = mast_query({
+        "service": "Mast.Caom.Filtered",
+        "format": "json",
+        "params": {
+            "columns": "obsid,obs_id,target_name,instrument_name,filters,t_exptime",
+            "filters": fl,
+        },
+        "pagesize": max_l3_obs * 4,
+        "page": 1,
+    }).get("data", [])
+    if target:
+        t_norm = "".join(ch for ch in target.upper() if ch.isalnum())
+        l3 = [r for r in l3 if t_norm in "".join(ch for ch in str(r.get("target_name", "")).upper() if ch.isalnum())]
+    l3 = l3[:max_l3_obs]
+    if not l3:
+        return {"pid": str(pid), "target_filter": target, "l3_obs_checked": 0, "total_cal_fits": 0, "by_filter": {}}
+
+    by_filter: Dict[str, List[Dict[str, Any]]] = {}
+    total_mb = 0.0
+    total_cal = 0
+    for obs in l3:
+        obsid = str(obs.get("obsid"))
+        flt = str(obs.get("filters") or "?")
+        prods = mast_query({
+            "service": "Mast.Caom.Products",
+            "format": "json",
+            "params": {"obsid": obsid},
+            "pagesize": max_files_per_obs,
+            "page": 1,
+        }, timeout=35).get("data", [])
+        for pr in prods:
+            fn = str(pr.get("productFilename") or "")
+            sub = str(pr.get("productSubGroupDescription") or "").upper()
+            if fn.endswith("_cal.fits") and sub in ("CAL", ""):
+                sz_mb = round(float(pr.get("size") or 0.0) / (1024 * 1024), 1)
+                total_mb += sz_mb
+                total_cal += 1
+                by_filter.setdefault(flt, []).append({
+                    "filename": fn,
+                    "size_mb": sz_mb,
+                    "dataURI": pr.get("dataURI"),
+                    "target": obs.get("target_name"),
+                    "instrument": obs.get("instrument_name"),
+                })
+    return {
+        "pid": str(pid),
+        "target_filter": target,
+        "l3_obs_checked": len(l3),
+        "total_cal_fits": total_cal,
+        "total_size_mb": round(total_mb, 1),
+        "counts_by_filter": {k: len(v) for k, v in sorted(by_filter.items())},
+        "sample_by_filter": {k: v[:3] for k, v in sorted(by_filter.items())},
+    }
+
+
 # ---------------------------------------------------------------------------
 # 3. Inverse-WCS Tangent-Plane Coadd & RGB Mastering
 # ---------------------------------------------------------------------------
@@ -368,9 +440,15 @@ def cmd_destripe_fits(args: argparse.Namespace) -> int:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="IRIS JWST Level-2 (_cal.fits) Pre-Drizzle Destriper v1.0")
+    ap = argparse.ArgumentParser(description="IRIS JWST Level-2 (_cal.fits) Pre-Drizzle Destriper v1.1")
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("selftest", help="Run synthetic 4-amp NIRCam 1/f destripe selftest")
+
+    p_c = sub.add_parser("mast-cal", help="List child Level-2 _cal.fits via Mast.Caom.Products")
+    p_c.add_argument("--pid", required=True)
+    p_c.add_argument("--target", default="")
+    p_c.add_argument("--filters", default="")
+    p_c.add_argument("--max-obs", type=int, default=6)
 
     p_m = sub.add_parser("mast-list", help="List public Level-2 _cal.fits observations for a PID/target")
     p_m.add_argument("--pid", required=True)
@@ -386,6 +464,10 @@ def main() -> int:
     args = ap.parse_args()
     if args.cmd == "selftest":
         return cmd_selftest(args)
+    if args.cmd == "mast-cal":
+        fls = [f.strip() for f in args.filters.split(",") if f.strip()] or None
+        print(json.dumps(list_l2_cal_via_products(args.pid, target=args.target or None, filters=fls, max_l3_obs=args.max_obs), indent=2))
+        return 0
     if args.cmd == "mast-list":
         fls = [f.strip() for f in args.filters.split(",") if f.strip()] or None
         print(json.dumps(list_mast_l2_cal(args.pid, target=args.target or None, filters=fls, max_obs=args.max_obs), indent=2))

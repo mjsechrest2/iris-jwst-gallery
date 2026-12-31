@@ -7681,5 +7681,41 @@
     "note": "4-filter HST WFC3/UVIS Level-3 DRC composite (F438W/F555W/F658N/F814W, 4,267 s total) showing the sapphire-pearl orthogonal bulge and silhouetted dark dust arms of Virgo spiral NGC 4698. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 18103 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_skycell-p1548x03y05_wfc3_uvis_f438w_all_drc.fits"
+  },
+  {
+    "plate": "H-402",
+    "slug": "hb_w18_eso400",
+    "name": "ESO 400-43 (Opalescent Starburst Dwarf)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "14066",
+    "constellation": "Microscopium",
+    "distance": "~270 million ly",
+    "wavelengths": "F438W / F606W / F814W",
+    "exposure": "5,528 s total",
+    "size": "1221×1221",
+    "img": "images/hubble/hb_w18_eso400.jpg?v=20261231hbw18",
+    "thumb": "thumbs/hubble/hb_w18_eso400.jpg?v=20261231hbw18",
+    "note": "3-filter HST WFC3/UVIS Level-3 DRC composite (F438W/F606W/F814W, 5,528 s total) showing the shimmering mint-and-lavender star-forming clumps and detached luminous knot of compact starburst galaxy ESO 400-43. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 14066 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_14066_04_wfc3_uvis_f438w_icx104_drc.fits"
+  },
+  {
+    "plate": "H-403",
+    "slug": "hb_w18_ic2574",
+    "name": "IC 2574 (Supergiant Shell & Starburst Knots)",
+    "category": "Galaxies",
+    "instrument": "HST ACS/WFC",
+    "pid": "9755",
+    "constellation": "Ursa Major",
+    "distance": "~13 million ly",
+    "wavelengths": "F435W / F555W / F658N / F814W",
+    "exposure": "20,000 s total",
+    "size": "1221×1221",
+    "img": "images/hubble/hb_w18_ic2574.jpg?v=20261231hbw18",
+    "thumb": "thumbs/hubble/hb_w18_ic2574.jpg?v=20261231hbw18",
+    "note": "Deep 4-filter HST ACS/WFC Level-3 DRC composite (F435W/F555W/F658N/F814W, 20,000 s total) resolving dense sapphire-and-diamond stellar fields above luminous amber-gold Hα superbubbles inside dwarf galaxy IC 2574. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 9755 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9755_01_acs_wfc_f435w_j8qw01_drc.fits"
   }
 ]

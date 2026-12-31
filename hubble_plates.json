@@ -8041,5 +8041,41 @@
     "note": "3-filter HST WFPC2/PC Level-3 DRZ snapshot (F450W/F606W/F814W, PID 9042, 960 s total). Champagne-toned central bar and diffuse disk surrounded by sparkling aquamarine star-forming knots; left 155 px cropped to remove a corner detector notch. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 9042 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9042_k8_wfpc2_pc_f450w_u6eak8_drz.fits"
+  },
+  {
+    "plate": "H-422",
+    "slug": "dw_ir_p11700_f04",
+    "name": "Pure Parallel Field J1632+3733 (Galaxy Group)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST WFC3/IR",
+    "pid": "11700",
+    "constellation": "Hercules",
+    "distance": "Extragalactic",
+    "wavelengths": "F098M / F125W / F160W",
+    "exposure": "4,312 s total",
+    "size": "740×774",
+    "img": "images/hubble/dw_ir_p11700_f04.jpg?v=20261231dw3",
+    "thumb": "thumbs/hubble/dw_ir_p11700_f04.jpg?v=20261231dw3",
+    "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F098M/F125W/F160W, PID 11700, 4,312 s total) rendered whole-frame with zero press release. Packed with resolved morphology: an inclined spiral and edge-on companion at center, a face-on grand-design spiral at left edge, a second face-on spiral lower-left, a haloed face-on galaxy lower-right, and interacting background pairs across velvet black Hercules sky. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 11700 · OURANOS IRIS",
+    "source_url": "mast:HST/product/ib8d2y010_drz.fits"
+  },
+  {
+    "plate": "H-423",
+    "slug": "dw_ir_p12572_f03",
+    "name": "Pure Parallel Field J1510+1114 (Spiral Trio & Field)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST WFC3/IR",
+    "pid": "12572",
+    "constellation": "Boötes",
+    "distance": "Extragalactic",
+    "wavelengths": "F098M / F125W / F160W",
+    "exposure": "4,412 s total",
+    "size": "750×743",
+    "img": "images/hubble/dw_ir_p12572_f03.jpg?v=20261231dw3",
+    "thumb": "thumbs/hubble/dw_ir_p12572_f03.jpg?v=20261231dw3",
+    "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F098M/F125W/F160W, PID 12572, 4,412 s total) rendered whole-frame with zero press release. A tight diagonal trio of resolved spirals (two face-on, one edge-on) anchors the center beside a luminous elliptical galaxy at lower-right and dozens of distant background galaxies across dark Boötes sky. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12572 · OURANOS IRIS",
+    "source_url": "mast:HST/product/ibug13010_drz.fits"
   }
 ]

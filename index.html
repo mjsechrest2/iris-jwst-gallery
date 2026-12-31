@@ -2575,6 +2575,11 @@
         <button type="button" class="cx-view-btn" id="cxViewGrouped" aria-pressed="false">Grouped by Location</button>
         <button type="button" class="cx-view-btn" id="cxViewAll" aria-pressed="false">All Plates</button>
       </div>
+      <div class="cx-view-toggle" role="group" aria-label="Sort Chandra plates by date">
+        <button type="button" class="cx-view-btn active" id="cxSortDefault" aria-pressed="true" title="Default curated order">Default</button>
+        <button type="button" class="cx-view-btn" id="cxSortNewest" aria-pressed="false" title="Sort newest release date first">Newest</button>
+        <button type="button" class="cx-view-btn" id="cxSortOldest" aria-pressed="false" title="Sort oldest release date first">Oldest</button>
+      </div>
       <input type="search" class="cx-search" id="cxSearch" placeholder="Search object, constellation, ObsID, or CH-#…" aria-label="Search Chandra locations and plates" />
     </div>
     <div class="roman-filter-btns" id="cxCatBar"></div>
@@ -2916,7 +2921,7 @@ let visibleCount = pageSize;
 let idx = 0;
 let lbIdx = 0;
 
-const ASSET_V = "20261230nep1015_5"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
+const ASSET_V = "20261230cxsort"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
 const totalEl = document.getElementById("totalCount");
 const telemetryEl = document.getElementById("telemetry");
 const catPills = document.getElementById("catPills");
@@ -4696,13 +4701,26 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
   // Gallery state & filters
   let activeCategory = "All";
   let viewGrouping = "top100";
+  let sortOrder = "default";
   let searchQuery = "";
   const cats = ["All", "Star-Forming & Nebulae", "Supernova Remnants", "Black Holes & Jets", "Galaxies & Mergers", "Clusters & Groups", "Galactic Core", "Deep Fields", "Solar System"];
   const catBar = document.getElementById("cxCatBar");
   const btnTop100Cx = document.getElementById("cxViewTop100");
   const btnGrouped = document.getElementById("cxViewGrouped");
   const btnAll = document.getElementById("cxViewAll");
+  const btnSortDefault = document.getElementById("cxSortDefault");
+  const btnSortNewest = document.getElementById("cxSortNewest");
+  const btnSortOldest = document.getElementById("cxSortOldest");
   const searchInput = document.getElementById("cxSearch");
+
+  function syncSortBtns() {
+    if (btnSortDefault) { btnSortDefault.classList.toggle("active", sortOrder === "default"); btnSortDefault.setAttribute("aria-pressed", String(sortOrder === "default")); }
+    if (btnSortNewest) { btnSortNewest.classList.toggle("active", sortOrder === "newest"); btnSortNewest.setAttribute("aria-pressed", String(sortOrder === "newest")); }
+    if (btnSortOldest) { btnSortOldest.classList.toggle("active", sortOrder === "oldest"); btnSortOldest.setAttribute("aria-pressed", String(sortOrder === "oldest")); }
+  }
+  if (btnSortDefault) btnSortDefault.onclick = () => { sortOrder = "default"; syncSortBtns(); renderChandraGallery(); };
+  if (btnSortNewest) btnSortNewest.onclick = () => { sortOrder = "newest"; syncSortBtns(); renderChandraGallery(); };
+  if (btnSortOldest) btnSortOldest.onclick = () => { sortOrder = "oldest"; syncSortBtns(); renderChandraGallery(); };
 
   function syncViewBtns() {
     if (btnTop100Cx) { btnTop100Cx.classList.toggle("active", viewGrouping === "top100"); btnTop100Cx.setAttribute("aria-pressed", String(viewGrouping === "top100")); }
@@ -4731,7 +4749,17 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
       if (isGrouped) return entry.searchBlob.includes(q);
       return (`${entry.plate} ${entry.name} ${entry.short_name||""} ${entry.target||""} ${entry.location||""} ${entry.constellation||""} ${entry.obs_ids||""} ${entry.note||""}`).toLowerCase().includes(q);
     };
-    const list = pool.filter((e) => matchCat(e, activeCategory) && matchQ(e));
+    const list = pool.filter((e) => matchCat(e, activeCategory) && matchQ(e)).slice();
+    if (sortOrder === "newest" || sortOrder === "oldest") {
+      const dir = sortOrder === "newest" ? -1 : 1;
+      const getDate = (e) => String((isGrouped ? (e.cover && e.cover.release_date) : e.release_date) || "");
+      const getNum = (e) => parseInt(String((isGrouped ? (e.cover && e.cover.plate) : e.plate) || "").replace(/\D/g, ""), 10) || 0;
+      list.sort((a, b) => {
+        const da = getDate(a), db = getDate(b);
+        if (da !== db) return da < db ? -dir : dir;
+        return (getNum(a) - getNum(b)) * dir;
+      });
+    }
 
     if (catBar) {
       catBar.innerHTML = "";
@@ -4747,7 +4775,7 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
     }
 
     const CX_PAGE_SIZE = 72;
-    const renderKey = `${viewGrouping}|${activeCategory}|${q}`;
+    const renderKey = `${viewGrouping}|${activeCategory}|${q}|${sortOrder}`;
     if (window.__cxRenderKey !== renderKey) {
       window.__cxRenderKey = renderKey;
       window.__cxRenderLimit = CX_PAGE_SIZE;

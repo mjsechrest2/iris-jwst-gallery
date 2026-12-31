@@ -7879,5 +7879,23 @@
     "note": "3-filter HST WFC3/IR Level-3 DRZ near-infrared composite (F110W/F128N/F164N, 1,895 s total) revealing the crimson-scarlet [Fe II]/Paβ outflow knots erupting above the rose-and-ivory reflection cavity of massive protostar G35.2-0.74N. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 17086 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ievy01010_drz.fits"
+  },
+  {
+    "plate": "H-413",
+    "slug": "hb_w26r_ngc1427a_crop",
+    "name": "NGC 1427A (Fornax Starburst Irregular)",
+    "category": "Galaxies",
+    "instrument": "HST ACS/WFC",
+    "pid": "9689",
+    "constellation": "Eridanus",
+    "distance": "~52 million ly",
+    "wavelengths": "F475W / F625W / F775W",
+    "exposure": "5,210 s total (1,960 / 1,820 / 1,430 s)",
+    "size": "1118×1081",
+    "img": "images/hubble/hb_w26r_ngc1427a_crop.jpg?v=20261231hbw26r",
+    "thumb": "thumbs/hubble/hb_w26r_ngc1427a_crop.jpg?v=20261231hbw26r",
+    "note": "3-filter HST ACS/WFC Level-3 DRC composite (F475W/F625W/F775W, 5,210 s total) resolving dense aquamarine, sapphire, and pearl star clouds across ram-pressure-shaped Fornax dwarf irregular galaxy NGC 1427A. Right border trimmed cleanly past an edge-clipped background spiral; clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 9689 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9689_01_acs_wfc_f475w_j8kk01_drc.fits"
   }
 ]

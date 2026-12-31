@@ -1182,15 +1182,19 @@
   border-radius: 10px; margin: 10px 0;
   border: 1px solid rgba(148,163,184,0.12);
   touch-action: none;
-  cursor: grab;
+  cursor: default;
 }
 .cx-lb-stage.dragging { cursor: grabbing; }
 .cx-lb-img {
-  max-width: none; max-height: none;
+  max-width: 100%; max-height: 100%;
+  width: auto; height: auto;
+  object-fit: contain;
+  display: block;
   transform-origin: center center;
   user-select: none; -webkit-user-drag: none;
   box-shadow: 0 24px 64px rgba(0,0,0,0.85);
   border-radius: 2px;
+  cursor: zoom-in;
   will-change: transform;
 }
 .cx-lb-nav {
@@ -4640,6 +4644,7 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
   function applyLbZoom() {
     if (!lbImg) return;
     lbImg.style.transform = `scale(${lbZoom})`;
+    lbImg.style.cursor = lbZoom > 1 ? "zoom-out" : "zoom-in";
     if (lbZoomPct) lbZoomPct.textContent = `${Math.round(lbZoom * 100)}%`;
   }
 
@@ -4691,6 +4696,7 @@ if (csc) csc.textContent = `${CHANDRA_PLATES.length} CXC`;
   if (lbZoomOut) lbZoomOut.onclick = () => { lbZoom = Math.max(0.5, +(lbZoom - 0.25).toFixed(2)); applyLbZoom(); };
   if (lbZoomFit) lbZoomFit.onclick = () => { lbZoom = 1; applyLbZoom(); };
   if (lbZoom100) lbZoom100.onclick = () => { lbZoom = 1.5; applyLbZoom(); };
+  if (lbImg) lbImg.ondblclick = () => { lbZoom = lbZoom > 1 ? 1 : 2; applyLbZoom(); };
   if (lb) lb.addEventListener("click", (e) => { if (e.target === lb) closeLightbox(); });
   document.addEventListener("keydown", (e) => {
     if (!lbOpen) return;

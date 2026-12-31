@@ -7375,5 +7375,23 @@
     "note": "3-filter WFPC2 Level-3 DRZ composite (F450W/F606W/F814W, 960 s total) of the dusty multi-arm face-on spiral galaxy NGC 3041 displaying warm gold arms and scattered outer sapphire star-forming knots. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 9042 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9042_h2_wfpc2_pc_f450w_u6eah2_drz.fits"
+  },
+  {
+    "plate": "H-385",
+    "slug": "hb_w4_pencil_neb",
+    "name": "NGC 2736 (Pencil Nebula Shock Wave)",
+    "category": "Nebulae & Star Forming",
+    "instrument": "HST ACS/WFC",
+    "pid": "9698",
+    "constellation": "Vela",
+    "distance": "~815 ly",
+    "wavelengths": "F435W / F502N / F555W / F658N",
+    "exposure": "5,000 s total (700 / 2,200 / 700 / 1,400 s)",
+    "size": "1221×1221",
+    "img": "images/hubble/hb_w4_pencil_neb.jpg?v=20261231hbw4",
+    "thumb": "thumbs/hubble/hb_w4_pencil_neb.jpg?v=20261231hbw4",
+    "note": "4-filter ACS/WFC Level-3 DRC composite (F435W/F502N/F555W/F658N, 5,000 s total) of the Vela supernova remnant shock wave NGC 2736 (Pencil Nebula) resolving electric-cyan [O III] and vermilion [N II] ribbons slicing across velvet black space. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 9698 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_9698_01_acs_wfc_f435w_j8ko01_drc.fits"
   }
 ]

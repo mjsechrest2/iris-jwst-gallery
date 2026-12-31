@@ -7861,5 +7861,23 @@
     "note": "3-filter pure narrowband HST WFC3/IR Level-3 DRZ composite (F128N/F164N/F167N, 7,191 s total) tightly framed onto the turbulent turquoise-emerald [Fe II] bow-shock outflow of Orion protostar HOPS 153. Note: the cross-shaped star beside the shock is an optical diffraction spike pattern, not a jet. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 17467 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_17467_04_wfc3_ir_f128n_if9u04_drz.fits"
+  },
+  {
+    "plate": "H-412",
+    "slug": "hb_w24_g352",
+    "name": "G35.2-0.74N (Ruby Protostar Outflow · Near-IR)",
+    "category": "Nebulae & Star Forming",
+    "instrument": "HST WFC3/IR",
+    "pid": "17086",
+    "constellation": "Aquila",
+    "distance": "~7,200 ly",
+    "wavelengths": "F110W / F128N / F164N",
+    "exposure": "1,895 s total",
+    "size": "860×927",
+    "img": "images/hubble/hb_w24_g352.jpg?v=20261231hbw24",
+    "thumb": "thumbs/hubble/hb_w24_g352.jpg?v=20261231hbw24",
+    "note": "3-filter HST WFC3/IR Level-3 DRZ near-infrared composite (F110W/F128N/F164N, 1,895 s total) revealing the crimson-scarlet [Fe II]/Paβ outflow knots erupting above the rose-and-ivory reflection cavity of massive protostar G35.2-0.74N. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 17086 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/ievy01010_drz.fits"
   }
 ]

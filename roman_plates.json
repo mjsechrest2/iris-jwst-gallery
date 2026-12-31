@@ -505,12 +505,12 @@
     "wavelengths": "F062 / F146 / F158 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.35 hr (full-res ASDF crop) · 4-band HDR master",
-    "note": "Full-resolution close-up extracted straight from Roman's 5000×5000 calibrated _coadd.asdf science mosaic, revealing an interacting galaxy pair linked by a luminous sapphire star-forming tidal ring and bridge. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing).",
+    "note": "Full-resolution close-up extracted straight from Roman's 5000×5000 calibrated _coadd.asdf science mosaic, revealing an interacting galaxy pair linked by a luminous sapphire star-forming tidal ring and bridge. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing). [Remastered 20261231early_ac1: 4-band F062/F146/F158/F213 adaptive-ceiling arcsinh HDR; cured dead-black sky crush & blown-out cores, 0.000% RGB>=248 clip, velvet obsidian sky, matching thumb regenerated.]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1060) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1060/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1060_052m38x65y58_interacting_pair.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1060_052m38x65y58_interacting_pair.jpg"
+    "img": "images/roman/roman_asdf_1060_052m38x65y58_interacting_pair.jpg?v=20261231early_ac1",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x65y58_interacting_pair.jpg?v=20261231early_ac1"
   },
   {
     "plate": "R-69",
@@ -524,12 +524,12 @@
     "wavelengths": "F062 / F146 / F158 / F213",
     "release_date": "2026-12-22",
     "exposure": "1.35 hr (full-res ASDF crop) · 4-band HDR master",
-    "note": "Full-resolution Roman WFI ASDF close-up of twin bright elliptical/lenticular galaxies framed by golden background spiral galaxies and crisp 6-point diffraction spikes. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing).",
+    "note": "Full-resolution Roman WFI ASDF close-up of twin bright elliptical/lenticular galaxies framed by golden background spiral galaxies and crisp 6-point diffraction spikes. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing). [Remastered 20261231early_ac1: 4-band F062/F146/F158/F213 adaptive-ceiling arcsinh HDR; cured dead-black sky crush & blown-out cores, 0.000% RGB>=248 clip, velvet obsidian sky, matching thumb regenerated.]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1060) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1060/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1060_052m38x65y58_twin_galaxies.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1060_052m38x65y58_twin_galaxies.jpg"
+    "img": "images/roman/roman_asdf_1060_052m38x65y58_twin_galaxies.jpg?v=20261231early_ac1",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x65y58_twin_galaxies.jpg?v=20261231early_ac1"
   },
   {
     "plate": "R-70",
@@ -543,12 +543,12 @@
     "wavelengths": "F062 / F146 / F158 / F213",
     "release_date": "2026-12-22",
     "exposure": "2.71 hr (9,772s F062) · 4-band HDR master",
-    "note": "Full-resolution Roman WFI ASDF close-up featuring a crisp golden face-on spiral galaxy centered above an edge-on spindle companion against a clean obsidian sky, calibrated from 32-bit float _coadd.asdf arrays. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing).",
+    "note": "Full-resolution Roman WFI ASDF close-up featuring a crisp golden face-on spiral galaxy centered above an edge-on spindle companion against a clean obsidian sky, calibrated from 32-bit float _coadd.asdf arrays. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing). [Remastered 20261231early_ac1: 4-band F062/F146/F158/F213 adaptive-ceiling arcsinh HDR; cured dead-black sky crush & blown-out cores, 0.000% RGB>=248 clip, velvet obsidian sky, matching thumb regenerated.]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1060) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1060/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1060_052m38x58y35_golden_spiral_spindle.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1060_052m38x58y35_golden_spiral_spindle.jpg"
+    "img": "images/roman/roman_asdf_1060_052m38x58y35_golden_spiral_spindle.jpg?v=20261231early_ac1",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x58y35_golden_spiral_spindle.jpg?v=20261231early_ac1"
   },
   {
     "plate": "R-71",
@@ -562,12 +562,12 @@
     "wavelengths": "F062 / F146 / F158 / F213",
     "release_date": "2026-12-22",
     "exposure": "2.75 hr (9,913s F062) · 4-band HDR master",
-    "note": "Ultra-deep calibrated 32-bit float close-up from the Fornax A field selected with anti-star extendedness filtering, showcasing golden and sapphire spiral galaxies without satellite trails or dither banding. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing).",
+    "note": "Ultra-deep calibrated 32-bit float close-up from the Fornax A field selected with anti-star extendedness filtering, showcasing golden and sapphire spiral galaxies without satellite trails or dither banding. Remastered with the IRIS v2 4-band LRGB HDR engine (super-luminance, HDR core roll-off, wavelet detail, and saturated core healing). [Remastered 20261231early_ac1: 4-band F062/F146/F158/F213 adaptive-ceiling arcsinh HDR; cured dead-black sky crush & blown-out cores, 0.000% RGB>=248 clip, velvet obsidian sky, matching thumb regenerated.]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1060) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1060/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1060_052m38x61y62_spiral_starburst_closeup.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1060_052m38x61y62_spiral_starburst_closeup.jpg"
+    "img": "images/roman/roman_asdf_1060_052m38x61y62_spiral_starburst_closeup.jpg?v=20261231early_ac1",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x61y62_spiral_starburst_closeup.jpg?v=20261231early_ac1"
   },
   {
     "plate": "R-72",

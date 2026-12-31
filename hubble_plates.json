@@ -6961,5 +6961,41 @@
     "note": "3-filter pure narrowband WFPC2 Level-3 DRZ composite (F502N/F656N/F658N) of the binary-shaped bipolar planetary nebula NGC 2346 showing its pearl-cyan waist and blazing vermilion wings. Edge-preserving narrowband halo polish; clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 7129 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_7129_05_wfpc2_pc_f502n_u3tf05_drz.fits"
+  },
+  {
+    "plate": "H-362",
+    "slug": "hb_w6_ngc6884_clean",
+    "name": "NGC 6884 (Braided Planetary Nebula)",
+    "category": "Planetary Nebulae",
+    "instrument": "HST WFPC2/PC",
+    "pid": "8390",
+    "constellation": "Cygnus",
+    "distance": "~6,500 ly",
+    "wavelengths": "F502N / F555W / F658N",
+    "exposure": "1,620 s total (560 / 260 / 800 s)",
+    "size": "979×980",
+    "img": "images/hubble/hb_w6_ngc6884_clean.jpg?v=20261231hbw6",
+    "thumb": "thumbs/hubble/hb_w6_ngc6884_clean.jpg?v=20261231hbw6",
+    "note": "3-filter WFPC2 Level-3 DRZ composite (F502N/F555W/F658N) resolving the luminous electric-sapphire [O III] ring laced with fiery coral-vermilion [N II] knots around its central star. Clean margin crop; clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 8390 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_8390_08_wfpc2_pc_f502n_u5hc08_drz.fits"
+  },
+  {
+    "plate": "H-363",
+    "slug": "hb_w6_deml249_ha",
+    "name": "DEM L249 (LMC Supernova Remnant)",
+    "category": "Nebulae & Star Forming",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "13282",
+    "constellation": "Dorado",
+    "distance": "~163,000 ly",
+    "wavelengths": "F475W / F555W / F656N / F814W",
+    "exposure": "4,741 s total (1,070 / 1,190 / 1,350 / 1,131 s)",
+    "size": "1216×1215",
+    "img": "images/hubble/hb_w6_deml249_ha.jpg?v=20261231hbw6",
+    "thumb": "thumbs/hubble/hb_w6_deml249_ha.jpg?v=20261231hbw6",
+    "note": "4-filter WFC3/UVIS Level-3 DRC composite (F475W/F555W/F656N/F814W) capturing the sweeping ruby-crimson Hα shock arcs of LMC supernova remnant DEM L249 across a dense sapphire-and-pearl starfield. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 13282 · OURANOS IRIS",
+    "source_url": "https://mast.stsci.edu/api/v0.1/Download/file?uri=mast:HST/product/hst_13282_07_wfc3_uvis_f475w_icco07_drc.fits"
   }
 ]

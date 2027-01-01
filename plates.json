@@ -14268,5 +14268,25 @@
     "exposure": "80 native L2 _cal.fits exposures across 8 bands (F090W–F444W, PID 6882)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI · PID 6882 (Archival L2) · OURANOS IRIS"
+  },
+  {
+    "plate": 721,
+    "label": "PLATE 721 · MS 2137-2353",
+    "name": "MS 2137-2353 — 8-Band Radial & Tangential Einstein Arcs (L2 _cal.fits, PID 6882)",
+    "constellation": "Capricornus",
+    "distance": "z=0.313 (~3.6 Gly)",
+    "category": "Galaxies",
+    "pid": "6882",
+    "filters": "F090W / F115W / F150W / F200W / F277W / F356W / F410M / F444W",
+    "edition": "MAST L2 _cal.fits · 8-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0721.jpg?v=20261231jwst_l2_ms2137",
+    "thumb": "thumbs/plate_0721.jpg?v=20261231jwst_l2_ms2137",
+    "size": "1200×1200",
+    "band": "NIRCam 8-Band SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "JWST NIRCam (8-Band)",
+    "exposure": "80 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI"
   }
 ]

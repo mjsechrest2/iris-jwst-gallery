@@ -17185,5 +17185,25 @@
     "exposure": "80 native L2 _cal.fits exposures across 7 bands (F115W–F444W, PID 6882)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI · PID 6882 (Archival L2) · OURANOS IRIS"
+  },
+  {
+    "plate": 872,
+    "label": "Plate 872",
+    "name": "RX J1532+3021 — 8-Band Cool-Core BCG & Hα Filaments (L2 _cal.fits, PID 6882)",
+    "constellation": "Corona Borealis",
+    "distance": "~4.9 Gly (z=0.363)",
+    "category": "Clusters & Lenses",
+    "pid": "6882",
+    "filters": "F090W / F115W / F150W / F200W / F277W / F356W / F410M / F444W",
+    "edition": "MAST L2 _cal.fits · 8-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0872.jpg?v=20261231jwst_l2_wave3_rxj1532",
+    "thumb": "thumbs/plate_0872.jpg?v=20261231jwst_l2_wave3_rxj1532",
+    "size": "1200×1200",
+    "band": "SW+LW",
+    "pure_band": false,
+    "instrument": "NIRCam (SW+LW)",
+    "exposure": "80 native L2 _cal.fits exposures across 8 bands (F090W–F444W, PID 6882)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI · PID 6882 (Archival L2) · OURANOS IRIS"
   }
 ]

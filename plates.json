@@ -14288,5 +14288,25 @@
     "exposure": "80 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI"
+  },
+  {
+    "plate": 722,
+    "label": "PLATE 722 · RXC J0600-2007",
+    "name": "RXC J0600-2007 — 8-Band Strong-Lensing Cluster (L2 _cal.fits, PID 6882)",
+    "constellation": "Lepus",
+    "distance": "z=0.46 (~4.8 Gly)",
+    "category": "Galaxies",
+    "pid": "6882",
+    "filters": "F090W / F115W / F150W / F200W / F277W / F356W / F410M / F444W",
+    "edition": "MAST L2 _cal.fits · 8-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0722.jpg?v=20270101jwst_l2_rxcj0600",
+    "thumb": "thumbs/plate_0722.jpg?v=20270101jwst_l2_rxcj0600",
+    "size": "1340×1340",
+    "band": "NIRCam 8-Band SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "JWST NIRCam (8-Band)",
+    "exposure": "72 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI"
   }
 ]

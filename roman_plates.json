@@ -47807,5 +47807,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_nep1042_270p65x57y59.jpg?v=20270101nep1042_w5",
     "thumb": "thumbs/roman/roman_nep1042_270p65x57y59.jpg?v=20270101nep1042_w5"
+  },
+  {
+    "plate": "R-2494",
+    "slug": "roman_nep1042_270p65x52y55",
+    "name": "NEP Deep Field 270p65 — Disturbed Golden-Sapphire Tidal Galaxy & Deep Field (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 269.668°, Dec +64.979°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP gem from skycell 270p65x52y55 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Sweeping golden-and-sapphire disturbed/tidal galaxy upper-left alongside twin sapphire-gold foreground stars, a crisp golden inclined galaxy lower-right, and over 120 resolved deep-field detections on silky [5,5,5] obsidian sky (clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021002_270p65x52y55_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_nep1042_270p65x52y55.jpg?v=20270101nep1042_w6",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x52y55.jpg?v=20270101nep1042_w6"
+  },
+  {
+    "plate": "R-2495",
+    "slug": "roman_nep1042_270p65x56y60",
+    "name": "NEP Deep Field 270p65 — Pearl Elliptical & Amber 12-Spike Beacon (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 268.961°, Dec +65.321°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP composition from skycell 270p65x56y60 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Luminous pearl elliptical/lenticular galaxy lower-center balanced by a golden-amber 12-spike Roman diffraction beacon upper-left against silky [5,5,5] obsidian sky (clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021001_270p65x56y60_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_nep1042_270p65x56y60.jpg?v=20270101nep1042_w6",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x56y60.jpg?v=20270101nep1042_w6"
   }
 ]

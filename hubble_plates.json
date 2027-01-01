@@ -8115,24 +8115,6 @@
     "source_url": "mast:HST/product/hst_13011_01_wfc3_uvis_f438w_ic1y01_drc.fits"
   },
   {
-    "plate": "H-427",
-    "slug": "mw5_ngc7793_2",
-    "name": "NGC 7793 Region (Starburst Core & OB Knots)",
-    "category": "Galaxies",
-    "instrument": "HST WFC3/UVIS",
-    "pid": "13364",
-    "constellation": "Sculptor",
-    "distance": "Extragalactic",
-    "wavelengths": "F275W / F438W / F814W",
-    "exposure": "4,267 s total",
-    "size": "1163×1163",
-    "img": "images/hubble/mw5_ngc7793_2.jpg?v=20270101mw5",
-    "thumb": "thumbs/hubble/mw5_ngc7793_2.jpg?v=20270101mw5",
-    "note": "3-filter HST WFC3/UVIS Level-3 DRC mosaic (F275W/F438W/F814W, PID 13364, 4,267 s total). High-resolution portrait of the central amber starburst region and bright nuclear star cluster of NGC 7793, framed by sparkling electric-blue OB star-forming associations on velvety black sky. clip = 0.00%; gap = 0.00%.",
-    "credit": "NASA / ESA / STScI MAST Level-3 · PID 13364 · OURANOS IRIS",
-    "source_url": "mast:HST/product/hst_13364_45_wfc3_uvis_f275w_icdm45_drc.fits"
-  },
-  {
     "plate": "H-428",
     "slug": "mw5_j2348_3054",
     "name": "J2348-3054 Deep Field (WFC3/IR)",
@@ -8185,24 +8167,6 @@
     "note": "3-filter HST WFC3/UVIS Level-3 DRC mosaic (F336W/F657N/F814W, PID 11360, 3,104 s total). High-resolution portrait of the copper-and-ivory H-alpha starburst ribbon in NGC 4592, sparkling with glowing ionized knots and resolved young blue star clusters on spotless black Virgo sky. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 11360 · OURANOS IRIS",
     "source_url": "mast:HST/product/hst_11360_39_wfc3_uvis_f336w_ib6w39_drc.fits"
-  },
-  {
-    "plate": "H-431",
-    "slug": "mw6_g033_91",
-    "name": "G033.91+0.11 (Violet Ultracompact HII Shell)",
-    "category": "Nebulae",
-    "instrument": "HST WFC3/IR",
-    "pid": "17188",
-    "constellation": "Aquila",
-    "distance": "Milky Way (~23 kly)",
-    "wavelengths": "F128N / F160W / F164N",
-    "exposure": "2,050 s total",
-    "size": "1053×1159",
-    "img": "images/hubble/mw6_g033_91.jpg?v=20270101mw6",
-    "thumb": "thumbs/hubble/mw6_g033_91.jpg?v=20270101mw6",
-    "note": "3-filter HST WFC3/IR Level-3 DRZ narrowband/broad mosaic (F128N/F160W/F164N, PID 17188, 2,050 s total). Amethyst-violet and lilac ultracompact HII shock shell embedded in a rich golden Aquila starfield; right 105 px cropped to remove an edge-star diffraction flare and corner edge. clip = 0.00%.",
-    "credit": "NASA / ESA / STScI MAST Level-3 · PID 17188 · OURANOS IRIS",
-    "source_url": "mast:HST/product/iew309020_drz.fits"
   },
   {
     "plate": "H-432",

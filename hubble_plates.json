@@ -8257,5 +8257,41 @@
     "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F105W/F140W/F160W, PID 13767, 2,309 s total; unnamed ANY parallel, zero press release). Features a resolved face-on spiral galaxy at mid-right, a second face-on spiral along the bottom border, an inclined disk lower-center, and twin diffraction-spiked foreground stars on spotless Serpens sky. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 13767 · OURANOS IRIS",
     "source_url": "mast:HST/product/icph5ghyq_drz.fits"
+  },
+  {
+    "plate": "H-437",
+    "slug": "dw_b3_f05",
+    "name": "Pure Parallel Field J0953+5153 (Twin Spirals)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST WFC3/IR",
+    "pid": "13767",
+    "constellation": "Ursa Major",
+    "distance": "Extragalactic",
+    "wavelengths": "F105W / F140W / F160W",
+    "exposure": "2,709 s total",
+    "size": "879×795",
+    "img": "images/hubble/dw_b3_f05.jpg?v=20270101dw9",
+    "thumb": "thumbs/hubble/dw_b3_f05.jpg?v=20270101dw9",
+    "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F105W/F140W/F160W, PID 13767, 2,709 s total; unnamed ANY parallel, zero press release). Twin face-on grand-design spiral galaxies frame opposite corners of the field (lower-left and upper-right), accompanied by an edge-on needle upper-left and crisp distant ellipticals across spotless Ursa Major sky. clip = 0.00%; gap = 0.03%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 13767 · OURANOS IRIS",
+    "source_url": "mast:HST/product/icph2rh2q_drz.fits"
+  },
+  {
+    "plate": "H-438",
+    "slug": "dw_b3_f07",
+    "name": "Pure Parallel Field J0953+5157 (Galaxy Pair & Group)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST WFC3/IR",
+    "pid": "13767",
+    "constellation": "Ursa Major",
+    "distance": "Extragalactic",
+    "wavelengths": "F105W / F140W / F160W",
+    "exposure": "2,709 s total",
+    "size": "764×795",
+    "img": "images/hubble/dw_b3_f07.jpg?v=20270101dw9",
+    "thumb": "thumbs/hubble/dw_b3_f07.jpg?v=20270101dw9",
+    "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F105W/F140W/F160W, PID 13767, 2,709 s total; unnamed ANY parallel, zero press release). Spike-free deep field featuring a bright inclined and elliptical pair upper-center, a luminous haloed galaxy lower-left, an edge-on disk lower-right, and faint galaxies over dark Ursa Major sky. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 13767 · OURANOS IRIS",
+    "source_url": "mast:HST/product/icph2zgzq_drz.fits"
   }
 ]

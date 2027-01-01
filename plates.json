@@ -14328,5 +14328,25 @@
     "exposure": "80 overlapping L2 _cal.fits frames (PID 6882 VENUS, 4-dither zero-gap)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI"
+  },
+  {
+    "plate": 724,
+    "label": "PLATE 724 · RXC J0032+1808",
+    "name": "RXC J0032+1808 — 8-Band Ellipticals, Golden Spiral & Multiple Arcs (L2 _cal.fits, PID 6882)",
+    "constellation": "Andromeda",
+    "distance": "z=0.396 (~4.3 Gly)",
+    "category": "Galaxies",
+    "pid": "6882",
+    "filters": "F090W / F115W / F150W / F200W / F277W / F356W / F410M / F444W",
+    "edition": "MAST L2 _cal.fits · 8-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0724.jpg?v=20270101jwst_l2_rxcj0032",
+    "thumb": "thumbs/plate_0724.jpg?v=20270101jwst_l2_rxcj0032",
+    "size": "1120×1120",
+    "band": "NIRCam 8-Band SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "JWST NIRCam (8-Band)",
+    "exposure": "64 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI"
   }
 ]

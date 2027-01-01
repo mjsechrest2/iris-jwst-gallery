@@ -31935,8 +31935,8 @@
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1060/L3/r01060_p_v01001001002001_052m38x61y64",
     "size": "1600×1600",
-    "img": "images/roman/roman_asdf_1060_052m38x61y64_full_1600.jpg?v=20261231roman_overhaul",
-    "thumb": "thumbs/roman/roman_asdf_1060_052m38x61y64_full_1600.jpg?v=20261231roman_overhaul"
+    "img": "images/roman/roman_asdf_1060_052m38x61y64_full_1600.jpg?v=20270101roman_b2",
+    "thumb": "thumbs/roman/roman_asdf_1060_052m38x61y64_full_1600.jpg?v=20270101roman_b2"
   },
   {
     "plate": "R-1682",
@@ -36803,25 +36803,6 @@
     "thumb": "thumbs/roman/roman_wfi_1085_280p38x62y61_f062_1080.jpg?v=20261231roman_overhaul"
   },
   {
-    "plate": "R-1938",
-    "slug": "roman_wfi_1026_280p38x35y54_f146_1080",
-    "name": "Lyra 280p38 Copper 6-Point Starburst Jewelbox",
-    "category": "Stars & Fields",
-    "instrument": "Roman WFI (L3 S3)",
-    "fov": "Skycell 280p38x35y54",
-    "coords": "RA ~280°, Dec +38°",
-    "distance": "Milky Way (Lyra)",
-    "wavelengths": "F146",
-    "release_date": "2026-12-29",
-    "exposure": "Single-band L3 skycell · PID 1026",
-    "note": "Molten-copper WFI F146 starfield with blazing diamond-white 6-point Roman starburst cores (0.2% edge mask).",
-    "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
-    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1026/L3/r01026_p_v01001001001001_280p38x35y54_f146_preview.png",
-    "size": "1080×1080",
-    "img": "images/roman/roman_wfi_1026_280p38x35y54_f146_1080.jpg?v=20261231roman_overhaul",
-    "thumb": "thumbs/roman/roman_wfi_1026_280p38x35y54_f146_1080.jpg?v=20261231roman_overhaul"
-  },
-  {
     "plate": "R-1939",
     "slug": "kepler-264p65x31y45-prismatic-elliptical-curtain",
     "name": "Kepler Deep Field — Prismatic Elliptical & Spike Curtain",
@@ -36856,8 +36837,8 @@
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1042/L3/",
     "size": "1200×1200",
-    "img": "images/roman/kepler-264p65x55y66-sapphire-gold-diagonal.jpg?v=20261231roman_overhaul",
-    "thumb": "thumbs/roman/kepler-264p65x55y66-sapphire-gold-diagonal.jpg?v=20261231roman_overhaul"
+    "img": "images/roman/kepler-264p65x55y66-sapphire-gold-diagonal.jpg?v=20270101roman_b2",
+    "thumb": "thumbs/roman/kepler-264p65x55y66-sapphire-gold-diagonal.jpg?v=20270101roman_b2"
   },
   {
     "plate": "R-1941",
@@ -42107,8 +42088,8 @@
     "credit": "NASA / STScI / Roman WFI · IRIS Processing",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001005001_054m53x55y38_f106_coadd.asdf",
     "size": "1200×1200",
-    "img": "images/roman/roman_wfi_p1061_054m53x55y38_h2_x1164y3800_1200.jpg?v=20261231roman_overhaul",
-    "thumb": "thumbs/roman/roman_wfi_p1061_054m53x55y38_h2_x1164y3800_1200.jpg?v=20261231roman_overhaul"
+    "img": "images/roman/roman_wfi_p1061_054m53x55y38_h2_x1164y3800_1200.jpg?v=20270101roman_b2",
+    "thumb": "thumbs/roman/roman_wfi_p1061_054m53x55y38_h2_x1164y3800_1200.jpg?v=20270101roman_b2"
   },
   {
     "plate": "R-2204",
@@ -42126,8 +42107,8 @@
     "credit": "NASA / STScI / Roman WFI · IRIS Processing",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1061/L3/r01061_p_v01001001005001_054m53x55y38_f106_coadd.asdf",
     "size": "1200×1200",
-    "img": "images/roman/roman_wfi_p1061_054m53x55y38_h3_x0y3800_1200.jpg?v=20261231roman_overhaul",
-    "thumb": "thumbs/roman/roman_wfi_p1061_054m53x55y38_h3_x0y3800_1200.jpg?v=20261231roman_overhaul"
+    "img": "images/roman/roman_wfi_p1061_054m53x55y38_h3_x0y3800_1200.jpg?v=20270101roman_b2",
+    "thumb": "thumbs/roman/roman_wfi_p1061_054m53x55y38_h3_x0y3800_1200.jpg?v=20270101roman_b2"
   },
   {
     "plate": "R-2205",
@@ -43608,8 +43589,8 @@
     "credit": "NASA / STScI / Roman WFI · IRIS Processing",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1089/L3/r01089_p_v03033001006001_056m46x54y33_f106_coadd.asdf",
     "size": "1200×1200",
-    "img": "images/roman/roman_wfi_p1089_056m46x54y33_h3_x2408y0_1200.jpg?v=20261231roman_overhaul",
-    "thumb": "thumbs/roman/roman_wfi_p1089_056m46x54y33_h3_x2408y0_1200.jpg?v=20261231roman_overhaul"
+    "img": "images/roman/roman_wfi_p1089_056m46x54y33_h3_x2408y0_1200.jpg?v=20270101roman_b2",
+    "thumb": "thumbs/roman/roman_wfi_p1089_056m46x54y33_h3_x2408y0_1200.jpg?v=20270101roman_b2"
   },
   {
     "plate": "R-2283",
@@ -45470,8 +45451,8 @@
     "credit": "NASA / STScI / MAST · Roman WFI PID 1015 · OURANOS IRIS",
     "source_url": "https://mast.stsci.edu/search/ui/#/roman",
     "size": "1200×1200",
-    "img": "images/roman/roman_nep1015_x55y61_g2.jpg?v=20261231roman_overhaul",
-    "thumb": "thumbs/roman/roman_nep1015_x55y61_g2.jpg?v=20261231roman_overhaul"
+    "img": "images/roman/roman_nep1015_x55y61_g2.jpg?v=20270101roman_b2",
+    "thumb": "thumbs/roman/roman_nep1015_x55y61_g2.jpg?v=20270101roman_b2"
   },
   {
     "plate": "R-2381",

@@ -3542,15 +3542,15 @@
     "fov": "Skycell 142p27x62y41 crop (900×900)",
     "coords": "Leo/Cancer border (RA 141.92°, Dec +27.49° ref)",
     "distance": "Extragalactic background field",
-    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-23",
     "exposure": "949.3s/band (v040030) · 5-band HDR",
-    "note": "Crisp 900×900 cutout (1550:2450, 1800:2700) highlighting a giant creamy-white elliptical galaxy paired with an oval lenticular and golden compact companion.",
+    "note": "Crisp 900×900 cutout (1550:2450, 1800:2700) highlighting a giant creamy-white elliptical galaxy paired with an oval lenticular and golden compact companion. [Remastered 20261231early_w11: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1020) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1020/L3/",
     "size": "900×900",
-    "img": "images/roman/roman_asdf_1020_142p27x62y41_elliptical_pair.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1020_142p27x62y41_elliptical_pair.jpg"
+    "img": "images/roman/roman_asdf_1020_142p27x62y41_elliptical_pair.jpg?v=20261231early_w11",
+    "thumb": "thumbs/roman/roman_asdf_1020_142p27x62y41_elliptical_pair.jpg?v=20261231early_w11"
   },
   {
     "plate": "R-229",
@@ -3599,15 +3599,15 @@
     "fov": "Skycell 156p18x69y47 crop (550×550)",
     "coords": "Leo (RA 155.77°, Dec +17.92° ref)",
     "distance": "Extragalactic background field",
-    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-23",
     "exposure": "1,052.2s/band (v030020) · 5-band HDR",
-    "note": "Flagship 550×550 cutout (3760:4310, 2680:3230) of a textbook face-on grand-design spiral displaying golden-cream arms, blue star-forming knots, and an amber companion tucked on the left arm.",
+    "note": "Flagship 550×550 cutout (3760:4310, 2680:3230) of a textbook face-on grand-design spiral displaying golden-cream arms, blue star-forming knots, and an amber companion tucked on the left arm. [Remastered 20261231early_w11: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1020) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1020/L3/",
     "size": "550×550",
-    "img": "images/roman/roman_asdf_1020_156p18x69y47_grand_design_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1020_156p18x69y47_grand_design_hero.jpg"
+    "img": "images/roman/roman_asdf_1020_156p18x69y47_grand_design_hero.jpg?v=20261231early_w11",
+    "thumb": "thumbs/roman/roman_asdf_1020_156p18x69y47_grand_design_hero.jpg?v=20261231early_w11"
   },
   {
     "plate": "R-232",
@@ -3713,15 +3713,15 @@
     "fov": "Skycell 261p72x68y62 crop (1200×1200)",
     "coords": "Draco (RA 261.0°, Dec +71.93° ref)",
     "distance": "Extragalactic deep field",
-    "wavelengths": "F087 / F106 / F129 / F158 / F184",
+    "wavelengths": "F087 / F129 / F184",
     "release_date": "2026-12-23",
     "exposure": "17,215s total · F158 5,755s · 5-band HDR",
-    "note": "Deep 1200×1200 cutout (500:1700, 150:1350) showcasing a sweeping face-on spiral (upper-left), chromatic twin stars, interacting golden pair (center), and diffuse LSB galaxy (right).",
+    "note": "Deep 1200×1200 cutout (500:1700, 150:1350) showcasing a sweeping face-on spiral (upper-left), chromatic twin stars, interacting golden pair (center), and diffuse LSB galaxy (right). [Remastered 20261231early_w11: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1084) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1084/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1084_261p72x68y62_spiral_lsb.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1084_261p72x68y62_spiral_lsb.jpg"
+    "img": "images/roman/roman_asdf_1084_261p72x68y62_spiral_lsb.jpg?v=20261231early_w11",
+    "thumb": "thumbs/roman/roman_asdf_1084_261p72x68y62_spiral_lsb.jpg?v=20261231early_w11"
   },
   {
     "plate": "R-238",
@@ -4055,15 +4055,15 @@
     "fov": "Skycell 083m06x45y51 crop (900×900)",
     "coords": "Orion (RA 83.45°, Dec -5.81°)",
     "distance": "Extragalactic background galaxy",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F146 / F213",
     "release_date": "2026-12-23",
     "exposure": "644.4s/band (v03005001) · 5-band HDR",
-    "note": "Museum-grade 900×900 cutout (1950:2850, 2075:2975) of a luminous golden barred grand-design spiral resolved with knotty flocculent outer arms and faint companions.",
+    "note": "Museum-grade 900×900 cutout (1950:2850, 2075:2975) of a luminous golden barred grand-design spiral resolved with knotty flocculent outer arms and faint companions. [Remastered 20261231early_w11: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1083) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
     "size": "900×900",
-    "img": "images/roman/roman_asdf_1083_083m06x45y51_barred_spiral_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1083_083m06x45y51_barred_spiral_hero.jpg"
+    "img": "images/roman/roman_asdf_1083_083m06x45y51_barred_spiral_hero.jpg?v=20261231early_w11",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x45y51_barred_spiral_hero.jpg?v=20261231early_w11"
   },
   {
     "plate": "R-256",

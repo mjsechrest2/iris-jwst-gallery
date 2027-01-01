@@ -47883,5 +47883,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_nep1042_270p65x59y54.jpg?v=20270101nep1042_w7",
     "thumb": "thumbs/roman/roman_nep1042_270p65x59y54.jpg?v=20270101nep1042_w7"
+  },
+  {
+    "slug": "roman_nep1042_270p65x60y59",
+    "name": "NEP Deep Field 270p65 — Grand-Design Spiral, Sapphire Dwarf & Needle Trio (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 268.213°, Dec +65.235°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP centerpiece from skycell 270p65x60y59 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Full uncut grand-design spiral galaxy with glowing pearl-gold nucleus and swirling sapphire arms flanked by a vivid blue companion dwarf on the left and a razor-thin amber edge-on needle galaxy on the right, set across 165 deep-field detections on silky [5,5,5] obsidian sky (clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021001_270p65x60y59_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2498",
+    "img": "images/roman/roman_nep1042_270p65x60y59.jpg?v=20270101nep1042_w8",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x60y59.jpg?v=20270101nep1042_w8"
+  },
+  {
+    "slug": "roman_nep1042_270p65x60y58",
+    "name": "NEP Deep Field 270p65 — Golden Giant Elliptical & 134-Galaxy Cluster Field (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 268.192°, Dec +65.161°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP deep cluster field from skycell 270p65x60y58 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Rich field of 134 extended detections anchored by a luminous golden giant elliptical with twin close knots upper-left, an inclined amber spiral beside it, and a sapphire diffraction star lower-left on silky [5,5,5] obsidian sky (clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021001_270p65x60y58_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2499",
+    "img": "images/roman/roman_nep1042_270p65x60y58.jpg?v=20270101nep1042_w8",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x60y58.jpg?v=20270101nep1042_w8"
   }
 ]

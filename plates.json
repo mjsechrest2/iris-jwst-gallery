@@ -11781,21 +11781,6 @@
     "credit": "NASA/ESA/CSA/STScI"
   },
   {
-    "plate": 669,
-    "label": "PLATE 669 · SPT 0202-61",
-    "name": "SPT 0202-61 · Companion Spiral Field",
-    "constellation": "Horologium",
-    "distance": "~5.0 Gly",
-    "category": "Galaxies",
-    "pid": "3743",
-    "filters": "F200W / F356W / F444W",
-    "edition": "Museum HDR · Zero-Gap NIRCam",
-    "img": "images/plate_0669.jpg?v=20261231jwst_renum_865",
-    "thumb": "thumbs/plate_0669.jpg?v=20261231jwst_renum_865",
-    "size": "1528×1496",
-    "credit": "NASA/ESA/CSA/STScI"
-  },
-  {
     "plate": 670,
     "label": "PLATE 670 · ULAS J1120+0641",
     "name": "ULAS J1120+0641 · z=7.08 Quasar Field",

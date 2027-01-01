@@ -2041,15 +2041,15 @@
     "fov": "Skycell 156p12x41y30 crop (1350×1350)",
     "coords": "Leo (RA 156.44°, Dec +10.37°)",
     "distance": "Extragalactic deep field",
-    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-22",
     "exposure": "855s/band (v030010, post-focus) · 5-of-7 band HDR",
-    "note": "Razor-sharp hero portrait (2200:3550, 2200:3550) isolating an edge-on amber disk/dust-lane embedded inside a luminous creamy-gold S0 lenticular bulge, accompanied by a tiny blue S-shaped spiral upper-left.",
+    "note": "Razor-sharp hero portrait (2200:3550, 2200:3550) isolating an edge-on amber disk/dust-lane embedded inside a luminous creamy-gold S0 lenticular bulge, accompanied by a tiny blue S-shaped spiral upper-left. [Remastered 20261231early_w9_r149: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1020) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1020/L3/",
     "size": "1350×1350",
-    "img": "images/roman/roman_asdf_1020_156p12x41y30_disk_in_bulge_s0.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1020_156p12x41y30_disk_in_bulge_s0.jpg"
+    "img": "images/roman/roman_asdf_1020_156p12x41y30_disk_in_bulge_s0.jpg?v=20261231early_w9_r149",
+    "thumb": "thumbs/roman/roman_asdf_1020_156p12x41y30_disk_in_bulge_s0.jpg?v=20261231early_w9_r149"
   },
   {
     "plate": "R-150",

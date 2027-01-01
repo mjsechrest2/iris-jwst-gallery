@@ -9,7 +9,7 @@ Updated: 2027-01-01 · Live JWST count: **698** (max `Plate 726`) · **25** bori
 | `#648` | `6675` | F115W / F150W / F444W | SDSSJ1029+2623 — Giant Ruby Lensing Arc (PID 6675) | DONE (L2) |
 | `#085` | `6882` | F277W / F356W / F444W | MACSJ0308+2645 | DONE (L2) |
 | `#088` | `6882` | F277W / F356W / F444W | MACSJ1206 0847 | DONE (L2) |
-| `#089` | `6882` | F277W / F356W / F444W | RXCJ0018+1626 | queued |
+| `#089` | `6882` | F277W / F356W / F444W | RXCJ0018+1626 | DONE (L2) |
 | `#091` | `6882` | F277W / F356W / F444W | RXCJ0911+1746 | queued |
 | `#094` | `6882` | F277W / F356W / F444W | SMACSJ2131 4019 | queued |
 | `#143` | `3859` | F250M / F444W / F480M | HSCJ2236+0032 | queued |

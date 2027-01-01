@@ -8293,5 +8293,23 @@
     "note": "3-filter HST WFC3/IR Level-3 DRZ pure-parallel field (F105W/F140W/F160W, PID 13767, 2,709 s total; unnamed ANY parallel, zero press release). Spike-free deep field featuring a bright inclined and elliptical pair upper-center, a luminous haloed galaxy lower-left, an edge-on disk lower-right, and faint galaxies over dark Ursa Major sky. clip = 0.00%; gap = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 13767 · OURANOS IRIS",
     "source_url": "mast:HST/product/icph2zgzq_drz.fits"
+  },
+  {
+    "plate": "H-439",
+    "slug": "dw_acs_p10195_03",
+    "name": "ACS Pure Parallel J1425+3538 (Twin Spirals)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST ACS/WFC",
+    "pid": "10195",
+    "constellation": "Boötes",
+    "distance": "Extragalactic",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "2,250 s total",
+    "size": "1125×779",
+    "img": "images/hubble/dw_acs_p10195_03.jpg?v=20270101dw10",
+    "thumb": "thumbs/hubble/dw_acs_p10195_03.jpg?v=20270101dw10",
+    "note": "3-filter HST ACS/WFC Level-3 DRC pure-parallel field (F435W/F606W/F814W, PID 10195, 2,250 s total; unnamed ANY parallel, zero press release). Features a sharp ivory-and-emerald face-on grand-design spiral beside a foreground red star, a golden barred spiral to its left, a close pair of golden spirals lower-center, and dozens of distant galaxies across Boötes sky. Isolated thin single-visit CR ticks cleaned locally. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 10195 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_10195_42_acs_wfc_f435w_j92442_drc.fits"
   }
 ]

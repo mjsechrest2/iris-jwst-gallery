@@ -13830,5 +13830,25 @@
     "exposure": "60 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI"
+  },
+  {
+    "plate": 727,
+    "label": "PLATE 727 · SGAS 1226+2152",
+    "name": "SGAS 1226+2152 — Fiery Boomerang & Giant Crimson Einstein Arc (6-Band L2 _cal.fits, PID 1355)",
+    "constellation": "Coma Berenices",
+    "distance": "z=2.93 (~11.4 Gly)",
+    "category": "Galaxies",
+    "pid": "1355",
+    "filters": "F115W / F150W / F200W / F277W / F356W / F444W",
+    "edition": "MAST L2 _cal.fits · 6-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0727.jpg?v=20270101jwst_l2_sgas1226",
+    "thumb": "thumbs/plate_0727.jpg?v=20270101jwst_l2_sgas1226",
+    "size": "1320×1320",
+    "band": "NIRCam 6-Band SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "JWST NIRCam (6-Band)",
+    "exposure": "39 overlapping L2 _cal.fits frames (PID 1355 TEMPLATES)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI"
   }
 ]

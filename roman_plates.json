@@ -4549,15 +4549,15 @@
     "fov": "1.18′ × 1.18′",
     "coords": "Draco / PFAC (RA 265.43°, Dec +73.20°)",
     "distance": "Extragalactic (z ~ 0.2–2+)",
-    "wavelengths": "F087 / F106 / F129 / F158 / F184",
+    "wavelengths": "F087 / F129 / F184",
     "release_date": "2026-12-23",
     "exposure": "2,253–2,296s/band (3.15 hr total) · 5-band HDR",
-    "note": "Native 1:1 resolution crop (1200×1200 px) pairing a smooth, warm golden elliptical galaxy with a crisp blue-white face-on spiral galaxy immediately north, flanked by an inclined amber disk galaxy below-right and a background galaxy swarm.",
+    "note": "Native 1:1 resolution crop (1200×1200 px) pairing a smooth, warm golden elliptical galaxy with a crisp blue-white face-on spiral galaxy immediately north, flanked by an inclined amber disk galaxy below-right and a background galaxy swarm. [Remastered 20261231early_w13: silky-obsidian sky, zero clip]",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1084/L3/r01084_p_v13002001002001_270p72x68y68_f158_coadd.asdf",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1084_270p72x68y68_elliptical_spiral_pair_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y68_elliptical_spiral_pair_hero.jpg"
+    "img": "images/roman/roman_asdf_1084_270p72x68y68_elliptical_spiral_pair_hero.jpg?v=20261231early_w13",
+    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y68_elliptical_spiral_pair_hero.jpg?v=20261231early_w13"
   },
   {
     "plate": "R-282",
@@ -4568,15 +4568,15 @@
     "fov": "1.18′ × 1.18′",
     "coords": "Draco / PFAC (RA 265.43°, Dec +73.20°)",
     "distance": "Extragalactic (z ~ 0.2–2+)",
-    "wavelengths": "F087 / F106 / F129 / F158 / F184",
+    "wavelengths": "F087 / F129 / F184",
     "release_date": "2026-12-23",
     "exposure": "2,253–2,296s/band (3.15 hr total) · 5-band HDR",
-    "note": "Native 1:1 resolution crop highlighting a razor-thin golden edge-on disk galaxy, an adjacent warm lenticular galaxy, and a disturbed multi-core merger enveloped in amber star-forming plumes and tidal debris.",
+    "note": "Native 1:1 resolution crop highlighting a razor-thin golden edge-on disk galaxy, an adjacent warm lenticular galaxy, and a disturbed multi-core merger enveloped in amber star-forming plumes and tidal debris. [Remastered 20261231early_w13: silky-obsidian sky, zero clip]",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1084/L3/r01084_p_v13002001002001_270p72x68y68_f158_coadd.asdf",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1084_270p72x68y68_edgeon_merger_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y68_edgeon_merger_hero.jpg"
+    "img": "images/roman/roman_asdf_1084_270p72x68y68_edgeon_merger_hero.jpg?v=20261231early_w13",
+    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y68_edgeon_merger_hero.jpg?v=20261231early_w13"
   },
   {
     "plate": "R-283",
@@ -4606,15 +4606,15 @@
     "fov": "1.18′ × 1.18′",
     "coords": "Draco / PFAC (RA 265.47°, Dec +73.06°)",
     "distance": "Extragalactic (z ~ 0.1–1)",
-    "wavelengths": "F087 / F106 / F129 / F158 / F184",
+    "wavelengths": "F087 / F129 / F184",
     "release_date": "2026-12-23",
     "exposure": "1,894–2,987s/band (2.93 hr total) · 5-band HDR",
-    "note": "Native 1:1 resolution hero crop centered on a luminous inclined spiral galaxy showing a creamy-gold bulge, crisp dark dust structure, and blue-white star-forming knots along its outer arms, accompanied by a faint blue satellite galaxy to the east-southeast.",
+    "note": "Native 1:1 resolution hero crop centered on a luminous inclined spiral galaxy showing a creamy-gold bulge, crisp dark dust structure, and blue-white star-forming knots along its outer arms, accompanied by a faint blue satellite galaxy to the east-southeast. [Remastered 20261231early_w13: silky-obsidian sky, zero clip]",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1084/L3/r01084_p_v09001001001001_270p72x68y66_f158_coadd.asdf",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1084_270p72x68y66_inclined_spiral_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y66_inclined_spiral_hero.jpg"
+    "img": "images/roman/roman_asdf_1084_270p72x68y66_inclined_spiral_hero.jpg?v=20261231early_w13",
+    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y66_inclined_spiral_hero.jpg?v=20261231early_w13"
   },
   {
     "plate": "R-285",
@@ -4625,15 +4625,15 @@
     "fov": "1.18′ × 1.18′",
     "coords": "Draco / PFAC (RA 265.47°, Dec +73.06°)",
     "distance": "Extragalactic (z ~ 0.1–1)",
-    "wavelengths": "F087 / F106 / F129 / F158 / F184",
+    "wavelengths": "F087 / F129 / F184",
     "release_date": "2026-12-23",
     "exposure": "1,894–2,987s/band (2.93 hr total) · 5-band HDR",
-    "note": "Native 1:1 resolution crop featuring a well-resolved face-on spiral galaxy on the left with a golden core and tightly wound blue-white arms, framed against an obsidian field of faint elliptical and orange edge-on galaxies.",
+    "note": "Native 1:1 resolution crop featuring a well-resolved face-on spiral galaxy on the left with a golden core and tightly wound blue-white arms, framed against an obsidian field of faint elliptical and orange edge-on galaxies. [Remastered 20261231early_w13: silky-obsidian sky, zero clip]",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1084/L3/r01084_p_v09001001001001_270p72x68y66_f158_coadd.asdf",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1084_270p72x68y66_faceon_spiral_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y66_faceon_spiral_hero.jpg"
+    "img": "images/roman/roman_asdf_1084_270p72x68y66_faceon_spiral_hero.jpg?v=20261231early_w13",
+    "thumb": "thumbs/roman/roman_asdf_1084_270p72x68y66_faceon_spiral_hero.jpg?v=20261231early_w13"
   },
   {
     "plate": "R-286",

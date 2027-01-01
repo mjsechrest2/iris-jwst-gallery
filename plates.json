@@ -14349,5 +14349,25 @@
     "exposure": "64 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI"
+  },
+  {
+    "plate": 725,
+    "label": "PLATE 725 · TN J1338-1942",
+    "name": "TN J1338-1942 — z=4.11 Radio Galaxy Protocluster (6-Band L2 _cal.fits, PID 1176)",
+    "constellation": "Virgo",
+    "distance": "z=4.11 (~12.2 Gly)",
+    "category": "Galaxies",
+    "pid": "1176",
+    "filters": "F150W / F182M / F210M / F300M / F335M / F360M",
+    "edition": "MAST L2 _cal.fits · 6-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0725.jpg?v=20270101jwst_l2_tnj1338",
+    "thumb": "thumbs/plate_0725.jpg?v=20270101jwst_l2_tnj1338",
+    "size": "1200×1200",
+    "band": "NIRCam 6-Band SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "JWST NIRCam (6-Band)",
+    "exposure": "39 overlapping L2 _cal.fits frames (PID 1176 PEARLS)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI"
   }
 ]

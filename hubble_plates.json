@@ -8221,5 +8221,23 @@
     "note": "3-filter HST WFC3/IR Level-3 DRZ field (F110W/F125W/F160W, PID 15518, 1,944 s total). Compact merging galaxy group anchored by a face-on spiral in close tidal interaction with a luminous companion, flanked by elliptical and irregular neighbors against spotless dark Canes Venatici sky. clip = 0.00%; gap = 0.04%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 15518 · OURANOS IRIS",
     "source_url": "mast:HST/product/idxx01040_drz.fits"
+  },
+  {
+    "plate": "H-433",
+    "slug": "mw7_sdss2222",
+    "name": "SDSS J2222+2745 (Sapphire Einstein Arcs)",
+    "category": "Galaxy Clusters",
+    "instrument": "HST ACS/WFC",
+    "pid": "13337",
+    "constellation": "Pegasus",
+    "distance": "Extragalactic (z = 0.49 lens)",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "14,832 s total",
+    "size": "1163×1163",
+    "img": "images/hubble/mw7_sdss2222.jpg?v=20270101mw7",
+    "thumb": "thumbs/hubble/mw7_sdss2222.jpg?v=20270101mw7",
+    "note": "3-filter HST ACS/WFC Level-3 DRC mosaic (F435W/F606W/F814W, PID 13337, 14,832 s total; no ESA/Hubble press release). Strong gravitational lensing galaxy cluster showing a sweeping sapphire giant arc above a golden central galaxy group, twin counter-arcs below, and an inclined spiral galaxy along the left edge against spotless Pegasus sky. clip = 0.00%; gap = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 13337 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_13337_01_acs_wfc_f435w_jcac01_drc.fits"
   }
 ]

@@ -7,7 +7,7 @@ Updated: 2027-01-01 · Live JWST count: **698** (max `Plate 726`) · **25** bori
 |---|---|---|---|---|
 | `#647` | `6675` | F115W / F150W / F444W | COOLJ1153+0755 — Concentric Einstein Arc Ring (PID 6675) | DONE (L2) |
 | `#648` | `6675` | F115W / F150W / F444W | SDSSJ1029+2623 — Giant Ruby Lensing Arc (PID 6675) | DONE (L2) |
-| `#085` | `6882` | F277W / F356W / F444W | MACSJ0308+2645 | queued |
+| `#085` | `6882` | F277W / F356W / F444W | MACSJ0308+2645 | DONE (L2) |
 | `#088` | `6882` | F277W / F356W / F444W | MACSJ1206 0847 | queued |
 | `#089` | `6882` | F277W / F356W / F444W | RXCJ0018+1626 | queued |
 | `#091` | `6882` | F277W / F356W / F444W | RXCJ0911+1746 | queued |

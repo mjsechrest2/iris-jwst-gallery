@@ -2572,7 +2572,7 @@
       Hubble Archive <span class="tab-pill" id="hubbleTabCount">442 Plates</span>
     </button>
     <button class="obs-tab" id="tabEuclid" type="button" aria-pressed="false">
-      Euclid Survey <span class="tab-pill" id="euclidTabCount">0 Plates</span>
+      Euclid Survey <span class="tab-pill" id="euclidTabCount">5 Plates</span>
     </button>
     <button class="obs-tab" id="tabRubin" type="button" aria-pressed="false">
       Rubin LSST <span class="tab-pill" id="rubinTabCount">0 Plates</span>
@@ -3054,7 +3054,7 @@
       <p>ESA&rsquo;s optical and near-infrared dark-universe surveyor combining razor-sharp VIS (<strong>I<sub>E</sub></strong>) morphology with NISP (<strong>Y<sub>E</sub>, J<sub>E</sub>, H<sub>E</sub></strong>) photometry. Built for ultra-wide gravitational lensing clusters, Euclid Early Release Observations (ERO), Q1 deep fields, and paired cross-archive comparison with JWST and Roman.</p>
     </div>
     <div class="roman-stats">
-      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="euclidStatCount">0 Plates</div></div>
+      <div class="roman-stat"><div class="rs-k">Plates</div><div class="rs-v" id="euclidStatCount">5 Plates</div></div>
       <div class="roman-stat"><div class="rs-k">Instruments</div><div class="rs-v">VIS &middot; NISP</div></div>
       <div class="roman-stat"><div class="rs-k">Bands</div><div class="rs-v">I<sub>E</sub> &middot; Y &middot; J &middot; H</div></div>
       <div class="roman-stat"><div class="rs-k">Archive</div><div class="rs-v">ESA / IRSA</div></div>
@@ -3177,7 +3177,7 @@ let visibleCount = pageSize;
 let idx = 0;
 let lbIdx = 0;
 
-const ASSET_V = "20270101alma_wave1"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
+const ASSET_V = "20270101euclid_wave1_e001_e005"; const bustUrl = u => u ? (u.includes("?") ? u : u + "?v=" + ASSET_V) : u;
 const totalEl = document.getElementById("totalCount");
 const telemetryEl = document.getElementById("telemetry");
 const catPills = document.getElementById("catPills");

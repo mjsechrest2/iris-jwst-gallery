@@ -47712,5 +47712,43 @@
     "size": "1200×1200",
     "img": "images/roman/roman_nep1042_270p65x53y56.jpg?v=20270101nep1042_w3",
     "thumb": "thumbs/roman/roman_nep1042_270p65x53y56.jpg?v=20270101nep1042_w3"
+  },
+  {
+    "plate": "R-2489",
+    "slug": "roman_nep1042_270p65x55y56",
+    "name": "NEP Deep Field 270p65 — Blue-Pearl Interacting Pair & Face-On Spiral (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.8′ × 2.8′ (1500×1500 native → 1200×1200)",
+    "coords": "RA 269.119°, Dec +65.041°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP gem from skycell 270p65x55y56 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Luminous blue-pearl elliptical/lenticular galaxy paired with a vivid sapphire face-on spiral companion directly above, plus a resolved pearl-and-sapphire grand-design spiral at lower right and dozens of amber and blue background galaxies on silky [5,5,5] obsidian sky (clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v01001001021001_270p65x55y56_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_nep1042_270p65x55y56.jpg?v=20270101nep1042_w4",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x55y56.jpg?v=20270101nep1042_w4"
+  },
+  {
+    "plate": "R-2490",
+    "slug": "roman_nep1042_270p65x55y58",
+    "name": "NEP Deep Field 270p65 — Giant Luminous Elliptical Halo (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.8′ × 2.8′ (1500×1500 native → 1200×1200)",
+    "coords": "RA 269.122°, Dec +65.213°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP centerpiece from skycell 270p65x55y58 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Massive luminous golden-ivory giant elliptical/lenticular galaxy with an extended outer halo speckled with faint star clusters and background galaxies, plus an inclined golden spiral upper-right. Raw NaN mask blob inside the upper-left halo seamlessly healed via normalized convolution before stretch (sky=[5,5,5], clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v01001001021001_270p65x55y58_f146_coadd.asdf",
+    "size": "1200×1200",
+    "img": "images/roman/roman_nep1042_270p65x55y58.jpg?v=20270101nep1042_w4",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x55y58.jpg?v=20270101nep1042_w4"
   }
 ]

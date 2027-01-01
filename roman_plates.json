@@ -4777,15 +4777,15 @@
     "fov": "Skycell 156p12x30y59 crop (800×800 px @ 1:1 native)",
     "coords": "Leo (RA 155.77°, Dec +11.84° ref)",
     "distance": "Extragalactic",
-    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-23",
     "exposure": "862.2s/band avg (v030010) · 99.98% cov · 5-of-7 band HDR",
-    "note": "1:1 native close-up of a massive boxy lenticular (S0) galaxy showing a razor-thin warm amber edge-on disk bisected through its luminous golden bulge, accompanied by a compact reddened satellite galaxy on its eastern halo rim.",
+    "note": "1:1 native close-up of a massive boxy lenticular (S0) galaxy showing a razor-thin warm amber edge-on disk bisected through its luminous golden bulge, accompanied by a compact reddened satellite galaxy on its eastern halo rim. [Remastered 20261231early_w12: silky-obsidian sky, zero clip]",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1020/L3/r01020_p_v03001001004001_156p12x30y59_f129_coadd.asdf",
     "size": "800×800",
-    "img": "images/roman/roman_asdf_1020_156p12x30y59_edgeon_bulge_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1020_156p12x30y59_edgeon_bulge_hero.jpg"
+    "img": "images/roman/roman_asdf_1020_156p12x30y59_edgeon_bulge_hero.jpg?v=20261231early_w12",
+    "thumb": "thumbs/roman/roman_asdf_1020_156p12x30y59_edgeon_bulge_hero.jpg?v=20261231early_w12"
   },
   {
     "plate": "R-294",
@@ -4796,15 +4796,15 @@
     "fov": "Skycell 156p12x30y59 crop (850×650 px @ 1:1 native)",
     "coords": "Leo (RA 155.77°, Dec +11.84° ref)",
     "distance": "Extragalactic",
-    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-23",
     "exposure": "862.2s/band avg (v030010) · 99.98% cov · 5-of-7 band HDR",
-    "note": "1:1 native crop pairing a large inclined golden spiral/lenticular galaxy displaying faint amber dust lanes and embedded knots with a smooth elliptical companion below, a bright sapphire foreground star, and scattered background red galaxies.",
+    "note": "1:1 native crop pairing a large inclined golden spiral/lenticular galaxy displaying faint amber dust lanes and embedded knots with a smooth elliptical companion below, a bright sapphire foreground star, and scattered background red galaxies. [Remastered 20261231early_w12: silky-obsidian sky, zero clip]",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1020/L3/r01020_p_v03001001004001_156p12x30y59_f129_coadd.asdf",
     "size": "850×650",
-    "img": "images/roman/roman_asdf_1020_156p12x30y59_spiral_pair_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1020_156p12x30y59_spiral_pair_hero.jpg"
+    "img": "images/roman/roman_asdf_1020_156p12x30y59_spiral_pair_hero.jpg?v=20261231early_w12",
+    "thumb": "thumbs/roman/roman_asdf_1020_156p12x30y59_spiral_pair_hero.jpg?v=20261231early_w12"
   },
   {
     "plate": "R-295",
@@ -4834,15 +4834,15 @@
     "fov": "Skycell 156p21x54y29 crop (600×600 px @ 1:1 native)",
     "coords": "Leo (RA 155.77°, Dec +21.04° ref)",
     "distance": "Extragalactic",
-    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-23",
     "exposure": "924.9s/band avg (v030020) · 99.97% cov · 5-of-7 band HDR",
-    "note": "1:1 native portrait of a crisp face-on grand-design spiral featuring tightly wound arms punctuated by blue star-forming knots wrapping around a warm golden barred bulge, flanked by an edge-on companion to the west and distant amber galaxies to the south.",
+    "note": "1:1 native portrait of a crisp face-on grand-design spiral featuring tightly wound arms punctuated by blue star-forming knots wrapping around a warm golden barred bulge, flanked by an edge-on companion to the west and distant amber galaxies to the south. [Remastered 20261231early_w12: silky-obsidian sky, zero clip]",
     "credit": "NASA / STScI / Nancy Grace Roman Space Telescope / IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1020/L3/r01020_p_v03002001004001_156p21x54y29_f129_coadd.asdf",
     "size": "600×600",
-    "img": "images/roman/roman_asdf_1020_156p21x54y29_grand_design_spiral_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1020_156p21x54y29_grand_design_spiral_hero.jpg"
+    "img": "images/roman/roman_asdf_1020_156p21x54y29_grand_design_spiral_hero.jpg?v=20261231early_w12",
+    "thumb": "thumbs/roman/roman_asdf_1020_156p21x54y29_grand_design_spiral_hero.jpg?v=20261231early_w12"
   },
   {
     "plate": "R-297",

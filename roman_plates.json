@@ -2763,15 +2763,15 @@
     "fov": "Skycell 261p72x37y67 crop (1200×1200)",
     "coords": "Draco / PFAC (RA 264.29°, Dec +73.15°)",
     "distance": "Extragalactic ultra-deep field",
-    "wavelengths": "F087 / F106 / F129 / F158 / F184",
+    "wavelengths": "F087 / F129 / F184",
     "release_date": "2026-12-22",
     "exposure": "2,632–5,859s/band (4.75 hr total) · 5-band HDR",
-    "note": "Crisp 1200×1200 cutout (1725:2925, 2750:3950) centering a tilted golden disk galaxy with inner ring/bulge structure, inclined upper-right spirals, and an interacting crimson pair left.",
+    "note": "Crisp 1200×1200 cutout (1725:2925, 2750:3950) centering a tilted golden disk galaxy with inner ring/bulge structure, inclined upper-right spirals, and an interacting crimson pair left. [Remastered 20261231early_w10: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1084) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1084/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1084_261p72x37y67_pfac_ringed_spiral.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1084_261p72x37y67_pfac_ringed_spiral.jpg"
+    "img": "images/roman/roman_asdf_1084_261p72x37y67_pfac_ringed_spiral.jpg?v=20261231early_w10",
+    "thumb": "thumbs/roman/roman_asdf_1084_261p72x37y67_pfac_ringed_spiral.jpg?v=20261231early_w10"
   },
   {
     "plate": "R-188",
@@ -2782,15 +2782,15 @@
     "fov": "Skycell 261p72x37y67 crop (1200×1200)",
     "coords": "Draco / PFAC (RA 264.29°, Dec +73.15°)",
     "distance": "Extragalactic ultra-deep field",
-    "wavelengths": "F087 / F106 / F129 / F158 / F184",
+    "wavelengths": "F087 / F129 / F184",
     "release_date": "2026-12-22",
     "exposure": "2,632–5,859s/band (4.75 hr total) · 5-band HDR",
-    "note": "Showpiece 1200×1200 cutout (950:2150, 450:1650): giant warm-gold diffuse elliptical with outer shell, face-on flocculent spiral, grand-design spiral on the right edge, and edge-on pair.",
+    "note": "Showpiece 1200×1200 cutout (950:2150, 450:1650): giant warm-gold diffuse elliptical with outer shell, face-on flocculent spiral, grand-design spiral on the right edge, and edge-on pair. [Remastered 20261231early_w10: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1084) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1084/L3/",
     "size": "1200×1200",
-    "img": "images/roman/roman_asdf_1084_261p72x37y67_pfac_shell_trio.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1084_261p72x37y67_pfac_shell_trio.jpg"
+    "img": "images/roman/roman_asdf_1084_261p72x37y67_pfac_shell_trio.jpg?v=20261231early_w10",
+    "thumb": "thumbs/roman/roman_asdf_1084_261p72x37y67_pfac_shell_trio.jpg?v=20261231early_w10"
   },
   {
     "plate": "R-189",
@@ -2896,15 +2896,15 @@
     "fov": "Skycell 083m06x32y55 crop (900×900)",
     "coords": "Orion (RA 84.40°, Dec -5.52°)",
     "distance": "Extragalactic background behind M42",
-    "wavelengths": "F062 / F106 / F146 / F158 / F213",
+    "wavelengths": "F062 / F106 / F213",
     "release_date": "2026-12-22",
     "exposure": "691s/band (v03005, Oct 8) · 5-band HDR",
-    "note": "All-time Roman crown jewel cutout (3750:4650, 4100:5000): razor-sharp golden grand-design spiral resolved into clumpy star-forming knots, spiral arms, and dust lanes behind two crisp foreground stars.",
+    "note": "All-time Roman crown jewel cutout (3750:4650, 4100:5000): razor-sharp golden grand-design spiral resolved into clumpy star-forming knots, spiral arms, and dust lanes behind two crisp foreground stars. [Remastered 20261231early_w10: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1083) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1083/L3/",
     "size": "900×900",
-    "img": "images/roman/roman_asdf_1083_083m06x32y55_orion_clumpy_spiral_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1083_083m06x32y55_orion_clumpy_spiral_hero.jpg"
+    "img": "images/roman/roman_asdf_1083_083m06x32y55_orion_clumpy_spiral_hero.jpg?v=20261231early_w10",
+    "thumb": "thumbs/roman/roman_asdf_1083_083m06x32y55_orion_clumpy_spiral_hero.jpg?v=20261231early_w10"
   },
   {
     "plate": "R-195",
@@ -3086,15 +3086,15 @@
     "fov": "Skycell 156p18x56y71 crop (1150×1150)",
     "coords": "Leo (RA 155.77°, Dec +17.92°)",
     "distance": "Extragalactic background field",
-    "wavelengths": "F062 / F106 / F129 / F158 / F213",
+    "wavelengths": "F062 / F129 / F213",
     "release_date": "2026-12-23",
     "exposure": "~1,009s/band (v030020) · 5-band HDR",
-    "note": "Hero 1150×1150 cutout (1600:2750, 2180:3330) of a cream-gold inclined spiral displaying dark dust lanes and bright arms flanked by compact amber-red companion spirals.",
+    "note": "Hero 1150×1150 cutout (1600:2750, 2180:3330) of a cream-gold inclined spiral displaying dark dust lanes and bright arms flanked by compact amber-red companion spirals. [Remastered 20261231early_w10: silky-obsidian sky, zero clip]",
     "credit": "Data: NASA/STScI (MAST S3 ASDF PID 1020) · Composite: IRIS",
     "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1020/L3/",
     "size": "1150×1150",
-    "img": "images/roman/roman_asdf_1020_156p18x56y71_inclined_spiral_hero.jpg",
-    "thumb": "thumbs/roman/roman_asdf_1020_156p18x56y71_inclined_spiral_hero.jpg"
+    "img": "images/roman/roman_asdf_1020_156p18x56y71_inclined_spiral_hero.jpg?v=20261231early_w10",
+    "thumb": "thumbs/roman/roman_asdf_1020_156p18x56y71_inclined_spiral_hero.jpg?v=20261231early_w10"
   },
   {
     "plate": "R-205",

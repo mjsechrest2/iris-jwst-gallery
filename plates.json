@@ -14310,5 +14310,25 @@
     "exposure": "39 overlapping L2 _cal.fits frames (PID 1176 PEARLS)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI"
+  },
+  {
+    "plate": 726,
+    "label": "PLATE 726 · RXJ 2129+0005",
+    "name": "RXJ 2129+0005 — 6-Band Lensing Cluster & Interacting Spiral (L2 _cal.fits, PID 6882)",
+    "constellation": "Aquarius",
+    "distance": "z=0.235 (~2.8 Gly)",
+    "category": "Galaxies",
+    "pid": "6882",
+    "filters": "F090W / F150W / F210M / F300M / F410M / F444W",
+    "edition": "MAST L2 _cal.fits · 6-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0726.jpg?v=20270101jwst_l2_rxj2129",
+    "thumb": "thumbs/plate_0726.jpg?v=20270101jwst_l2_rxj2129",
+    "size": "1240×1240",
+    "band": "NIRCam 6-Band SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "JWST NIRCam (6-Band)",
+    "exposure": "60 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI"
   }
 ]

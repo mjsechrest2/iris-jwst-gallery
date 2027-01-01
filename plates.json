@@ -14308,5 +14308,25 @@
     "exposure": "72 overlapping L2 _cal.fits frames (PID 6882 VENUS)",
     "is_coord_only": false,
     "credit": "NASA/ESA/CSA/STScI"
+  },
+  {
+    "plate": 723,
+    "label": "PLATE 723 · MACS J2214-1359",
+    "name": "MACS J2214-1359 — 8-Band BCG & Sweeping Crimson Giant Arc (L2 _cal.fits, PID 6882)",
+    "constellation": "Aquarius",
+    "distance": "z=0.503 (~5.2 Gly)",
+    "category": "Galaxies",
+    "pid": "6882",
+    "filters": "F090W / F115W / F150W / F200W / F277W / F356W / F410M / F444W",
+    "edition": "MAST L2 _cal.fits · 8-Band Native-Axis 1/f Destripe & Drizzle",
+    "img": "images/plate_0723.jpg?v=20270101jwst_l2_macsj2214",
+    "thumb": "thumbs/plate_0723.jpg?v=20270101jwst_l2_macsj2214",
+    "size": "1440×1440",
+    "band": "NIRCam 8-Band SW/LW",
+    "pure_band": "NIRCam",
+    "instrument": "JWST NIRCam (8-Band)",
+    "exposure": "80 overlapping L2 _cal.fits frames (PID 6882 VENUS, 4-dither zero-gap)",
+    "is_coord_only": false,
+    "credit": "NASA/ESA/CSA/STScI"
   }
 ]

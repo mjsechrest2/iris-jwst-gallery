@@ -8401,5 +8401,23 @@
     "note": "3-filter HST WFC3/UVIS Level-3 DRC mosaic (F336W/F438W/F814W, PID 12185, 3,882 s total; no ESA/Hubble press release). Sculptural vertical terracotta-and-ivory megamaser spiral galaxy with sparkling sapphire-white knots tracing its tightly wound arms across dark Hercules sky. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 12185 · OURANOS IRIS",
     "source_url": "mast:HST/product/hst_12185_09_wfc3_uvis_f336w_ibig09_drc.fits"
+  },
+  {
+    "plate": "H-445",
+    "slug": "mw12_eso121_sc03",
+    "name": "ESO 121-SC03 (Ancient LMC Star Cluster)",
+    "category": "Star Clusters",
+    "instrument": "HST ACS/WFC",
+    "pid": "10595",
+    "constellation": "Pictor",
+    "distance": "LMC (~163 kly)",
+    "wavelengths": "F435W / F606W / F814W",
+    "exposure": "2,588 s total",
+    "size": "1085×1162",
+    "img": "images/hubble/mw12_eso121_sc03.jpg?v=20270101mw12",
+    "thumb": "thumbs/hubble/mw12_eso121_sc03.jpg?v=20270101mw12",
+    "note": "3-filter HST ACS/WFC Level-3 DRC mosaic (F435W/F606W/F814W, PID 10595, 2,588 s total; no ESA/Hubble press release). Ancient Large Magellanic Cloud age-gap star cluster resolving pinpoint ice-blue and champagne stars across spotless Pictor sky, with a faint irregular background galaxy along the upper margin. clip = 0.00%; gap = 0.32%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 10595 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_10595_06_acs_wfc_f435w_j9es06_drc.fits"
   }
 ]

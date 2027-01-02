@@ -9067,5 +9067,41 @@
     "note": "3-filter cross-instrument HST ACS/WFC + WFC3/IR Level-3 mosaic (F475W/F814W/F160W, PID 13657/9822, 6,668 s total; no ESA/Hubble press release). Rich deep-field tapestry of hyperluminous amber, copper, and ruby-crimson starburst galaxies and tiny interacting knots scattered across dark Sextans sky. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 13657/9822 · OURANOS IRIS",
     "source_url": "mast:HST/product/hst_9822_3u_acs_wfc_f475w_j8pu3u_drc.fits"
+  },
+  {
+    "plate": "H-482",
+    "slug": "mw24_3c220_3",
+    "name": "3C 220.3 (Crimson Einstein Ring & Radio Galaxy)",
+    "category": "Gravitational Lenses",
+    "instrument": "HST WFC3/IR/WFC3/UVIS",
+    "pid": "13506",
+    "constellation": "Camelopardalis",
+    "distance": "Extragalactic",
+    "wavelengths": "F606W / F814W / F160W",
+    "exposure": "2,640 s total",
+    "size": "875×875",
+    "img": "images/hubble/mw24_3c220_3.jpg?v=20270102mw24",
+    "thumb": "thumbs/hubble/mw24_3c220_3.jpg?v=20270102mw24",
+    "note": "3-filter cross-instrument HST WFC3/UVIS + WFC3/IR Level-3 mosaic (F606W/F814W/F160W, PID 13506, 2,640 s total; no ESA/Hubble press release). A glowing crimson-ruby 360-degree Einstein ring formed by a lensed z = 2.221 submillimeter galaxy wrapping around the golden z = 0.685 radio galaxy nucleus and its companion knot on pure velvet black in Camelopardalis. Bottom-left foreground star cropped out; 3,114 isolated single-band green/blue cosmic-ray pixels outside the ring seamlessly median-infilled. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 13506 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_13506_01_wfc3_uvis_f606w_icfr01_drc.fits"
+  },
+  {
+    "plate": "H-483",
+    "slug": "mw24_sdss0903",
+    "name": "SDSS J0903+4116 (Sapphire-Arc SLACS Lens Group)",
+    "category": "Gravitational Lenses",
+    "instrument": "HST ACS/WFC/WFC3/IR/WFC3/UVIS",
+    "pid": "10886/11202/12898",
+    "constellation": "Lynx",
+    "distance": "Extragalactic",
+    "wavelengths": "F390W / F814W / F160W",
+    "exposure": "6,797 s total",
+    "size": "990×990",
+    "img": "images/hubble/mw24_sdss0903.jpg?v=20270102mw24",
+    "thumb": "thumbs/hubble/mw24_sdss0903.jpg?v=20270102mw24",
+    "note": "3-filter cross-instrument HST WFC3/UVIS + ACS/WFC + WFC3/IR Level-3 mosaic (F390W/F814W/F160W, PID 10886/11202/12898, 6,797 s total; no ESA/Hubble press release). A compact SLACS galaxy group of liquid-gold ellipticals anchored by a central strong lens wrapped in crisp sapphire-blue lensed arcs and knots against deep velvet black in Lynx. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 10886/11202/12898 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_12898_09_wfc3_uvis_f390w_ibzi09_drc.fits"
   }
 ]

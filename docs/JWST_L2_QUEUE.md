@@ -23,8 +23,8 @@ Updated: 2027-01-01 · Live JWST count: **698** (max `Plate 726`) · **25** bori
 | `#106` | `9438` | F277W / F360M / F480M | G033.007+01.150 | queued |
 | `#108` | `9438` | F277W / F360M / F480M | G028.320+01.243 | queued |
 | `#081` | `9546` | F277W / F335M / F444W | Protostellar System | queued |
-| `#127` | `3322` | F300M / F356W / F460M | TRIANGULUM OUTER | queued |
-| `#128` | `3322` | F300M / F356W / F460M | TRIANGULUM INNER | queued |
+| `#127` | `3322` | F300M / F356W / F460M | TRIANGULUM OUTER | PURGED (boring starfield) |
+| `#128` | `3322` | F300M / F356W / F460M | TRIANGULUM INNER | PURGED (boring starfield) |
 | `#077` | `4147` | F150W2 / F182M / F212N | SGR C | queued |
 | `#068` | `5365` | F300M / F410M / F480M | SGRB2 NIRCAM | queued |
 | `#420` | `3958` | F335M / F444W / F480M | Sickle Nebula Ridge (G0.18-0.04 · LW) | queued |

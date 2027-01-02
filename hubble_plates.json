@@ -8941,5 +8941,23 @@
     "note": "3-filter cross-instrument HST WFC3/UVIS + WFC3/IR Level-3 mosaic (F606W/F814W/F160W, PID 15223/15467, 7,639 s total; no ESA/Hubble press release). Sweeping rose-quartz and emerald-jade gravitationally lensed crescent curving around twin golden nuclei in a dramatic optical-plus-infrared strong lens portrait in dark Ursa Major sky. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 15223/15467 · OURANOS IRIS",
     "source_url": "mast:HST/product/hst_15223_01_wfc3_uvis_f606w_idg501_drc.fits"
+  },
+  {
+    "plate": "H-475",
+    "slug": "mw20_j1356",
+    "name": "J1356-2313 (Ruby-Copper Einstein Horseshoe Ring)",
+    "category": "Gravitational Lenses",
+    "instrument": "HST WFC3/IR/WFC3/UVIS",
+    "pid": "16876",
+    "constellation": "Hydra",
+    "distance": "Extragalactic",
+    "wavelengths": "F606W / F814W / F160W",
+    "exposure": "7,093 s total",
+    "size": "1050×1050",
+    "img": "images/hubble/mw20_j1356.jpg?v=20270102mw20",
+    "thumb": "thumbs/hubble/mw20_j1356.jpg?v=20270102mw20",
+    "note": "3-filter cross-instrument HST WFC3/UVIS + WFC3/IR Level-3 mosaic (F606W/F814W/F160W, PID 16876, 7,093 s total; no ESA/Hubble press release). Nearly complete glowing ruby-crimson, rose-gold, and ice-silver Einstein horseshoe ring curving cleanly around a champagne-amber elliptical lens galaxy amidst tiny sapphire background galaxies in velvet-black Hydra sky. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 16876 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_16876_03_wfc3_uvis_f606w_iesh03_drc.fits"
   }
 ]

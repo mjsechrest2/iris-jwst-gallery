@@ -682,5 +682,24 @@
     "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
     "img": "euclid/img/mcg_11_21_29.jpg",
     "thumb": "euclid/thumbs/mcg_11_21_29_thumb.jpg"
+  },
+  {
+    "plate": "E-037",
+    "name": "PGC 61158 — Face-On Grand-Design Spiral",
+    "target": "PGC 61158",
+    "instrument": "Euclid VIS + NISP",
+    "field": "EDF-North",
+    "tile": "102160058",
+    "constellation": "Draco",
+    "distance": "~310 Mly",
+    "wavelengths": "VIS I_E (B) · NISP Y_E+J_E (G) · J_E+H_E (R)",
+    "size": "1280×1280 px (from 1200×1200 @ 0.1″/px)",
+    "ra": 269.2417,
+    "dec": 67.4969,
+    "note": "Spotless dead-center face-on grand-design spiral galaxy in Euclid Deep Field North displaying delicate blue star-forming arms wrapping around a warm luminous nucleus amid dozens of distant background galaxies. Mastered with Euclid Obsidian HDR v3.0 (BGMOD+ restoration, despiked=218, hf_chroma=0.005, med_sky=8.0, dead_black=0.001%).",
+    "credit": "ESA/Euclid/Euclid Consortium/NASA (Q1 MER) · IRIS Mastering",
+    "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
+    "img": "euclid/img/pgc_61158.jpg",
+    "thumb": "euclid/thumbs/pgc_61158_thumb.jpg"
   }
 ]

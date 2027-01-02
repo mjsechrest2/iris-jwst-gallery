@@ -48035,5 +48035,24 @@
     "plate": "R-2505",
     "img": "images/roman/roman_nep1042_270p65x55y46.jpg?v=20270101nep1042_w13",
     "thumb": "thumbs/roman/roman_nep1042_270p65x55y46.jpg?v=20270101nep1042_w13"
+  },
+  {
+    "slug": "roman_nep1042_270p65x54y45",
+    "name": "NEP Deep Field 270p65 — Golden Spiral with Spiked Core & Twin Beacon (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.8′ × 2.8′ (1500×1500 native → 1200×1200)",
+    "coords": "RA 269.098°, Dec +64.898°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP discovery from skycell 270p65x54y45 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Perfectly centered golden-amber spiral galaxy featuring a brilliant 12-spike central point source (superposed foreground star or compact bright nucleus) flanked by a matching 12-spike sapphire-gold beacon star on silky [5,5,5] obsidian sky (1500×1500 native → 1200×1200, clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021002_270p65x54y45_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2506",
+    "img": "images/roman/roman_nep1042_270p65x54y45.jpg?v=20270101nep1042_w14",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x54y45.jpg?v=20270101nep1042_w14"
   }
 ]

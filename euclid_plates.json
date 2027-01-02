@@ -701,5 +701,43 @@
     "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
     "img": "euclid/img/pgc_61158.jpg",
     "thumb": "euclid/thumbs/pgc_61158_thumb.jpg"
+  },
+  {
+    "plate": "E-038",
+    "name": "ESO 201-24 — V-Shaped Colliding Galaxy Merger",
+    "target": "ESO 201-24",
+    "instrument": "Euclid VIS + NISP",
+    "field": "EDF-South",
+    "tile": "102021499",
+    "constellation": "Horologium",
+    "distance": "~340 Mly",
+    "wavelengths": "VIS I_E (B) · NISP Y_E+J_E (G) · J_E+H_E (R)",
+    "size": "1280×1280 px (from 1100×1100 @ 0.1″/px)",
+    "ra": 63.0463,
+    "dec": -48.1681,
+    "note": "Dramatic interacting galaxy merger in Euclid Deep Field South uniting ESO 201-24 and ESO 201-24A across a broad luminous tidal bridge, with a crisp background spiral galaxy poised right behind the western lobe. Mastered with Euclid Obsidian HDR v3.0 (BGMOD+ restoration, despiked=500, hf_chroma=0.001, med_sky=7.0, dead_black=0.003%).",
+    "credit": "ESA/Euclid/Euclid Consortium/NASA (Q1 MER) · IRIS Mastering",
+    "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
+    "img": "euclid/img/eso_201_24.jpg",
+    "thumb": "euclid/thumbs/eso_201_24_thumb.jpg"
+  },
+  {
+    "plate": "E-039",
+    "name": "PGC 61253 — Barred Blue-Armed Spiral",
+    "target": "PGC 61253",
+    "instrument": "Euclid VIS + NISP",
+    "field": "EDF-North",
+    "tile": "102160059",
+    "constellation": "Draco",
+    "distance": "~320 Mly",
+    "wavelengths": "VIS I_E (B) · NISP Y_E+J_E (G) · J_E+H_E (R)",
+    "size": "1280×1280 px (from 1100×1100 @ 0.1″/px)",
+    "ra": 270.0325,
+    "dec": 67.4594,
+    "note": "Centered barred spiral galaxy in Euclid Deep Field North revealing delicate electric-blue sweeping arms around a warm golden core against a deep field of distant background galaxies. Mastered with Euclid Obsidian HDR v3.0 (BGMOD+ restoration, despiked=668, hf_chroma=0.002, med_sky=8.0, dead_black=0.016%).",
+    "credit": "ESA/Euclid/Euclid Consortium/NASA (Q1 MER) · IRIS Mastering",
+    "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
+    "img": "euclid/img/pgc_61253.jpg",
+    "thumb": "euclid/thumbs/pgc_61253_thumb.jpg"
   }
 ]

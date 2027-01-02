@@ -9031,5 +9031,41 @@
     "note": "3-filter cross-instrument HST WFC3/UVIS + WFC3/IR Level-3 mosaic (F475W/F814W/F110W, PID 15133/17446, 4,772 s total; no ESA/Hubble press release). Serene porcelain-alabaster lenticular galaxy etched with sweeping sepia-bronze dust arcs across its southern bowl in spotless dark Ursa Major sky. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 13324/17446 · OURANOS IRIS",
     "source_url": "mast:HST/product/hst_13324_08_wfc3_uvis_f475w_ic8a08_drc.fits"
+  },
+  {
+    "plate": "H-480",
+    "slug": "mw23_bdf521",
+    "name": "BDF-521 Deep Field (Grand-Design Spiral Quartet)",
+    "category": "Deep Fields",
+    "instrument": "HST ACS/WFC/WFC3/IR",
+    "pid": "12487/13688",
+    "constellation": "Pisces Austrinus",
+    "distance": "Extragalactic",
+    "wavelengths": "F606W / F814W / F160W",
+    "exposure": "17,476 s total",
+    "size": "1110×1026",
+    "img": "images/hubble/mw23_bdf521.jpg?v=20270102mw23",
+    "thumb": "thumbs/hubble/mw23_bdf521.jpg?v=20270102mw23",
+    "note": "3-filter cross-instrument HST ACS/WFC + WFC3/IR Level-3 mosaic (F606W/F814W/F160W, PID 12487/13688, 17,476 s = 4.85 hours total; no ESA/Hubble press release). Deep velvet-black extragalactic field uniting three razor-sharp pearl-silver grand-design face-on spirals, a vertical edge-on disk, a sapphire irregular galaxy, and hundreds of distant amber and ivory galaxies in Pisces Austrinus. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12487/13688 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_13688_56_acs_wfc_f606w_jcms56_drc.fits"
+  },
+  {
+    "plate": "H-481",
+    "slug": "mw23_hylirg36",
+    "name": "HyLIRG-36 Field (Amber & Ruby Starbursts)",
+    "category": "Deep Fields",
+    "instrument": "HST ACS/WFC/WFC3/IR",
+    "pid": "13657/9822",
+    "constellation": "Sextans",
+    "distance": "Extragalactic",
+    "wavelengths": "F475W / F814W / F160W",
+    "exposure": "6,668 s total",
+    "size": "1050×1075",
+    "img": "images/hubble/mw23_hylirg36.jpg?v=20270102mw23",
+    "thumb": "thumbs/hubble/mw23_hylirg36.jpg?v=20270102mw23",
+    "note": "3-filter cross-instrument HST ACS/WFC + WFC3/IR Level-3 mosaic (F475W/F814W/F160W, PID 13657/9822, 6,668 s total; no ESA/Hubble press release). Rich deep-field tapestry of hyperluminous amber, copper, and ruby-crimson starburst galaxies and tiny interacting knots scattered across dark Sextans sky. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 13657/9822 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_9822_3u_acs_wfc_f475w_j8pu3u_drc.fits"
   }
 ]

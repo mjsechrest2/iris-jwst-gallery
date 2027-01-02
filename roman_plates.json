@@ -48016,5 +48016,24 @@
     "plate": "R-2504",
     "img": "images/roman/roman_nep1042_270p65x59y52.jpg?v=20270101nep1042_w12",
     "thumb": "thumbs/roman/roman_nep1042_270p65x59y52.jpg?v=20270101nep1042_w12"
+  },
+  {
+    "slug": "roman_nep1042_270p65x55y46",
+    "name": "NEP Deep Field 270p65 — Showstopper Barred Ring Spiral & Companion (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.9′ × 2.9′ (1600×1600 native → 1200×1200)",
+    "coords": "RA 269.318°, Dec +64.938°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Crown-jewel unseen zero-press-release PID 1042 NEP discovery from skycell 270p65x55y46 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Commanding barred grand-design face-on spiral galaxy (>604,000 px footprint) featuring an ivory-gold core, amber dust lanes, knotted sapphire star-forming ring, faint outer tidal plumes, and a barred spiral companion below. Perfectly centered at 1600×1600 native (→1200×1200) with 99.83% 3-band overlap; isolated hot pixels healed via local 9×9 median on silky [5,5,5] obsidian sky (clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021002_270p65x55y46_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2505",
+    "img": "images/roman/roman_nep1042_270p65x55y46.jpg?v=20270101nep1042_w13",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x55y46.jpg?v=20270101nep1042_w13"
   }
 ]

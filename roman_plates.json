@@ -47997,5 +47997,24 @@
     "plate": "R-2503",
     "img": "images/roman/roman_nep1042_270p65x52y50.jpg?v=20270101nep1042_w11",
     "thumb": "thumbs/roman/roman_nep1042_270p65x52y50.jpg?v=20270101nep1042_w11"
+  },
+  {
+    "slug": "roman_nep1042_270p65x59y52",
+    "name": "NEP Deep Field 270p65 — Golden-Ivory Giant Elliptical & Sapphire Beacon (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 268.390°, Dec +64.716°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP trophy from skycell 270p65x59y52 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Auto-recentered golden-ivory giant elliptical galaxy with a sweeping luminous halo paired directly below a crisp sapphire 12-spike foreground star across 66 detections on silky [5,5,5] obsidian sky (ov=0.995, clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v06003001003004_270p65x59y52_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2504",
+    "img": "images/roman/roman_nep1042_270p65x59y52.jpg?v=20270101nep1042_w12",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x59y52.jpg?v=20270101nep1042_w12"
   }
 ]

@@ -25,11 +25,11 @@ Updated: 2027-01-01 · Live JWST count: **698** (max `Plate 726`) · **25** bori
 | `#081` | `9546` | F277W / F335M / F444W | Protostellar System | queued |
 | `#127` | `3322` | F300M / F356W / F460M | TRIANGULUM OUTER | PURGED (boring starfield) |
 | `#128` | `3322` | F300M / F356W / F460M | TRIANGULUM INNER | PURGED (boring starfield) |
-| `#077` | `4147` | F150W2 / F182M / F212N | SGR C | queued |
-| `#068` | `5365` | F300M / F410M / F480M | SGRB2 NIRCAM | queued |
-| `#420` | `3958` | F335M / F444W / F480M | Sickle Nebula Ridge (G0.18-0.04 · LW) | queued |
-| `#436` | `4225` | F770W / F1000W / F1130W | Circinus Galaxy Nucleus (PID 4225 · MIRI) | queued |
-| `#153` | `8290` | F250M / F300M / F335M | ESO 350 IG 038 | queued |
+| `#077` | `4147` | F150W2 / F182M / F212N | SGR C | PURGED (artifacted/low-value) |
+| `#068` | `5365` | F300M / F410M / F480M | SGRB2 NIRCAM | PURGED (artifacted/low-value) |
+| `#420` | `3958` | F335M / F444W / F480M | Sickle Nebula Ridge (G0.18-0.04 · LW) | PURGED (artifacted/low-value) |
+| `#436` | `4225` | F770W / F1000W / F1130W | Circinus Galaxy Nucleus (PID 4225 · MIRI) | PURGED (artifacted/low-value) |
+| `#153` | `8290` | F250M / F300M / F335M | ESO 350 IG 038 | PURGED (artifacted/low-value) |
 | `#079` | `9548` | F115W / F187N / F212N | Double Shell PN | queued |
 | `#070` | `9079` | F090W / F182M / F210M | Fomalhaut (α PsA · SW) | queued |
 | `#103` | `3768` | F356W / F444W;F405N / F444W;F470N | G286 | queued |

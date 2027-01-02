@@ -47978,5 +47978,24 @@
     "plate": "R-2502",
     "img": "images/roman/roman_nep1042_270p65x62y54.jpg?v=20270101nep1042_w10",
     "thumb": "thumbs/roman/roman_nep1042_270p65x62y54.jpg?v=20270101nep1042_w10"
+  },
+  {
+    "slug": "roman_nep1042_270p65x52y50",
+    "name": "NEP Deep Field 270p65 — Inclined Sapphire Spiral & Amber Companion (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 269.685°, Dec +64.591°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-01",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP trophy from skycell 270p65x52y50 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Clean inclined sapphire-and-ivory spiral galaxy paired with a tilted amber disk galaxy above across 74 extended detections with zero diffraction-star glare on silky [5,5,5] obsidian sky (ov=0.995, clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v02001001021002_270p65x52y50_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2503",
+    "img": "images/roman/roman_nep1042_270p65x52y50.jpg?v=20270101nep1042_w11",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x52y50.jpg?v=20270101nep1042_w11"
   }
 ]

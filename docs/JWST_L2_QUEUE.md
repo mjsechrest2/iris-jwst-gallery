@@ -15,7 +15,7 @@ Updated: 2027-01-01 · Live JWST count: **698** (max `Plate 726`) · **25** bori
 | `#143` | `3859` | F250M / F444W / F480M | HSCJ2236+0032 | PURGED (low-value) |
 | `#133` | `2774` | F360M / F410M / F444W;F405N | ULASJ1120+0641 host | PURGED (low-value) |
 | `#136` | `1764` | F250M / F360M / F430M | J0313 1806 | PURGED (low-value) |
-| `#422` | `5890` | F360M / F460M / F480M | Abell 370 (PID 5890 · LW) | queued |
+| `#422` | `5890` | F360M / F460M / F480M | Abell 370 (PID 5890 · LW) | DONE (L2) |
 
 ## Priority 2 — Nebulae, Protostars & Iconic Galactic Fields
 | Plate | PID | Filters | Target | Status |

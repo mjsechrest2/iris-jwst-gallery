@@ -8815,5 +8815,41 @@
     "note": "3-filter HST WFC3/UVIS Level-3 DRC mosaic (F438W/F606W/F814W, PID 14189/16734 BELLS GALLERY, 4,509 s total; no ESA/Hubble press release). Amber-copper elliptical galaxy encircled by a segmented multi-node sapphire-and-jade Einstein ring beside a luminous golden elliptical companion in dark Lynx sky. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 14189/16734 · OURANOS IRIS",
     "source_url": "mast:HST/product/hst_16734_14_wfc3_uvis_f438w_iep214_drc.fits"
+  },
+  {
+    "plate": "H-468",
+    "slug": "mw18_kug0942",
+    "name": "KUG 0942+551 (Opal & Sea-Glass Starburst Dwarf)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12018",
+    "constellation": "Ursa Major",
+    "distance": "Extragalactic",
+    "wavelengths": "F438W / F606W / F814W",
+    "exposure": "1,960 s total",
+    "size": "725×706",
+    "img": "images/hubble/mw18_kug0942.jpg?v=20270102mw18",
+    "thumb": "thumbs/hubble/mw18_kug0942.jpg?v=20270102mw18",
+    "note": "3-filter HST WFC3/UVIS Level-3 DRC subarray mosaic (F438W/F606W/F814W, PID 12018, 1,960 s total; no ESA/Hubble press release). Diagonal opal-pearl and sea-glass metal-poor starburst dwarf galaxy resolved into individual young sapphire, teal, and warm amber stars against spotless dark Ursa Major sky. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12018 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_12018_22_wfc3_uvis_f438w_ibdp22_drc.fits"
+  },
+  {
+    "plate": "H-469",
+    "slug": "mw18_6df0405",
+    "name": "6dF J0405-3648 (Emerald Dwarf & Amber Galaxy)",
+    "category": "Galaxies",
+    "instrument": "HST WFC3/UVIS",
+    "pid": "12018",
+    "constellation": "Eridanus",
+    "distance": "Extragalactic",
+    "wavelengths": "F438W / F606W / F814W",
+    "exposure": "1,800 s total",
+    "size": "735×767",
+    "img": "images/hubble/mw18_6df0405.jpg?v=20270102mw18",
+    "thumb": "thumbs/hubble/mw18_6df0405.jpg?v=20270102mw18",
+    "note": "3-filter HST WFC3/UVIS Level-3 DRC subarray mosaic (F438W/F606W/F814W, PID 12018, 1,800 s total; no ESA/Hubble press release). Resolved emerald-and-pearl starfield starburst dwarf galaxy punctuated with warm amber supergiants and balanced against a golden-amber edge-on background galaxy upper-right in dark Eridanus sky. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 12018 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_12018_03_wfc3_uvis_f438w_ibdp03_drc.fits"
   }
 ]

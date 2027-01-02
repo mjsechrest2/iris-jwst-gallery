@@ -739,5 +739,43 @@
     "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
     "img": "euclid/img/pgc_61253.jpg",
     "thumb": "euclid/thumbs/pgc_61253_thumb.jpg"
+  },
+  {
+    "plate": "E-040",
+    "name": "ESO 481-29 — Golden-Core Spiral with Blue Outer Ring",
+    "target": "ESO 481-29",
+    "instrument": "Euclid VIS + NISP",
+    "field": "EDF-Fornax",
+    "tile": "102046111",
+    "constellation": "Fornax",
+    "distance": "~220 Mly",
+    "wavelengths": "VIS I_E (B) · NISP Y_E+J_E (G) · J_E+H_E (R)",
+    "size": "1280×1280 px (from 1100×1100 @ 0.1″/px)",
+    "ra": 52.26,
+    "dec": -26.4453,
+    "note": "Centered spiral galaxy in Euclid Deep Field Fornax with a luminous golden core wrapped in faint blue star-forming knots and a deep field of background galaxies, accompanied by a smoothly healed foreground star at lower-left. Mastered with Euclid Obsidian HDR v4.2 (NISP destreaking & core-healing, cores=3913, streaks=78123, chr=9267, hot=246, hf_chroma=0.000, med_sky=7.0, dead_black=0.000%, line_score=0.55).",
+    "credit": "ESA/Euclid/Euclid Consortium/NASA (Q1 MER) · IRIS Mastering",
+    "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
+    "img": "euclid/img/eso_481_29.jpg",
+    "thumb": "euclid/thumbs/eso_481_29_thumb.jpg"
+  },
+  {
+    "plate": "E-041",
+    "name": "ESO 482-6 — Luminous Lenticular Galaxy & Diffraction Star",
+    "target": "ESO 482-6",
+    "instrument": "Euclid VIS + NISP",
+    "field": "EDF-Fornax",
+    "tile": "102046113",
+    "constellation": "Fornax",
+    "distance": "~240 Mly",
+    "wavelengths": "VIS I_E (B) · NISP Y_E+J_E (G) · J_E+H_E (R)",
+    "size": "1280×1280 px (from 1100×1100 @ 0.1″/px)",
+    "ra": 53.2458,
+    "dec": -26.4725,
+    "note": "Spotless lenticular galaxy in Euclid Deep Field Fornax featuring a smooth warm core, soft silver-blue outer halo, and rich field of distant background spirals, paired with a crisp six-spike foreground star at lower-right. Mastered with Euclid Obsidian HDR v4.2 (NISP destreaking & core-healing, cores=1109, streaks=92358, chr=5601, hot=206, hf_chroma=0.000, med_sky=7.0, dead_black=0.000%, line_score=1.25).",
+    "credit": "ESA/Euclid/Euclid Consortium/NASA (Q1 MER) · IRIS Mastering",
+    "source_url": "https://irsa.ipac.caltech.edu/Missions/euclid.html",
+    "img": "euclid/img/eso_482_6.jpg",
+    "thumb": "euclid/thumbs/eso_482_6_thumb.jpg"
   }
 ]

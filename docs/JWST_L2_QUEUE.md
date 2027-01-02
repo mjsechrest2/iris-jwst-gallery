@@ -31,11 +31,11 @@ Updated: 2027-01-01 · Live JWST count: **698** (max `Plate 726`) · **25** bori
 | `#436` | `4225` | F770W / F1000W / F1130W | Circinus Galaxy Nucleus (PID 4225 · MIRI) | PURGED (artifacted/low-value) |
 | `#153` | `8290` | F250M / F300M / F335M | ESO 350 IG 038 | PURGED (artifacted/low-value) |
 | `#079` | `9548` | F115W / F187N / F212N | Double Shell PN | queued |
-| `#070` | `9079` | F090W / F182M / F210M | Fomalhaut (α PsA · SW) | queued |
+| `#070` | `9079` | F090W / F182M / F210M | Fomalhaut (α PsA · SW) | PURGED (artifacted/low-value) |
 | `#103` | `3768` | F356W / F444W;F405N / F444W;F470N | G286 | queued |
 | `#157` | `5451` | F300M / F360M / F444W | ECHOW1 NIRCAM | queued |
 | `#311` | `6556` | F090W / F150W / F200W | Arp 107 (Colliding Pair · SW) | queued |
-| `#241` | `1947` | F560W / F770W / F1500W | Cassiopeia A Knot 3 (MIRI) | queued |
+| `#241` | `1947` | F560W / F770W / F1500W | Cassiopeia A Knot 3 (MIRI) | PURGED (artifacted/low-value) |
 
 ## Purged (Not Worth L2 Drizzle)
 `#086`, `#090`, `#092`, `#096`, `#098`, `#102`, `#107`, `#119`, `#120`, `#122`, `#124`, `#126`, `#130`, `#134`, `#137`, `#140`, `#145`, `#146`, `#147`, `#148`, `#156`, `#162`, `#165`, `#167`, `#680`

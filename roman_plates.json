@@ -48054,5 +48054,43 @@
     "plate": "R-2506",
     "img": "images/roman/roman_nep1042_270p65x54y45.jpg?v=20270101nep1042_w14",
     "thumb": "thumbs/roman/roman_nep1042_270p65x54y45.jpg?v=20270101nep1042_w14"
+  },
+  {
+    "slug": "roman_nep1042_270p65x56y44_s",
+    "name": "NEP Deep Field 270p65 — Golden Lenticular & Sapphire Beacon (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 268.966°, Dec +65.056°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-02",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP discovery from the southern quadrant of skycell 270p65x56y44 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Centered golden-ivory inclined elliptical/lenticular galaxy with a bright warm core and faint companion, paired with a razor-sharp 12-spike sapphire beacon star on silky [5,5,5] obsidian sky (1400×1400 native → 1200×1200, ov=0.9965, clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021002_270p65x56y44_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2507",
+    "img": "images/roman/roman_nep1042_270p65x56y44_s.jpg?v=20270102nep1042_w15",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x56y44_s.jpg?v=20270102nep1042_w15"
+  },
+  {
+    "slug": "roman_nep1042_270p65x56y44_n",
+    "name": "NEP Deep Field 270p65 — Pearl-Amber Giant Elliptical & Dwarf Field (PID 1042 · 3-Band)",
+    "category": "Galaxies & Deep Fields",
+    "instrument": "Roman WFI",
+    "fov": "~2.6′ × 2.6′ (1400×1400 native → 1200×1200)",
+    "coords": "RA 268.980°, Dec +65.025°",
+    "distance": "Extragalactic (North Ecliptic Pole)",
+    "wavelengths": "F062 (0.62 µm) · F146 (1.46 µm) · F184 (1.84 µm)",
+    "release_date": "2027-01-02",
+    "exposure": "PID 1042 L3 3-band mosaic",
+    "note": "Unseen zero-press-release PID 1042 NEP discovery from the northern quadrant of skycell 270p65x56y44 (STScI public S3 L3 F062/F146/F184 _coadd.asdf). Massive pearl-and-amber giant face-on elliptical galaxy with a diffuse golden outer halo set in a dense deep field with a compact sapphire clumpy dwarf galaxy upper-left on silky [5,5,5] obsidian sky (1400×1400 native → 1200×1200, ov=0.9995, clip=0).",
+    "credit": "NASA, STScI · IRIS Master (PID 1042)",
+    "source_url": "https://stpubdata.s3.amazonaws.com/roman/public/1042/L3/r01042_p_v05001001021002_270p65x56y44_f146_coadd.asdf",
+    "size": "1200×1200",
+    "plate": "R-2508",
+    "img": "images/roman/roman_nep1042_270p65x56y44_n.jpg?v=20270102nep1042_w15",
+    "thumb": "thumbs/roman/roman_nep1042_270p65x56y44_n.jpg?v=20270102nep1042_w15"
   }
 ]

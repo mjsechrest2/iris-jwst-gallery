@@ -37,7 +37,7 @@ Enforced by `scripts/iris_triage_sheet.py`:
 
 ### JWST
 - Prefer `>= 3` pure explicit filters with balanced SW + LW coverage.
-- Master from public MAST Level-3 `_i2d.fits` with core healing and smooth `arcsinh` + `tanh` roll-off.
+- Master from public MAST Level-2b `_cal.fits` with native-axis `1/f` destriping before drizzle (`scripts/jwst_l2_destripe_drizzle.py`), adaptive SNR-calibrated `arcsinh` stretch, and the 28-metric post-export anti-striping hard gate (`scripts/jwst_destripe_qc.py`).
 - Require `1600 px+` native framing when available; clean unlabeled hero frame with brief top location title only.
 
 ### Roman WFI

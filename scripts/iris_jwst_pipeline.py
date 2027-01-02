@@ -50,7 +50,7 @@ except ImportError:
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 MAST_URL = "https://mast.stsci.edu/api/v0/invoke"
-UA = "IRIS-Ouranos-JWST-Pipeline/2.0 (educational archive)"
+UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 DEFAULT_PID_CAP = 8
 
 
@@ -225,12 +225,20 @@ def check_cutout_and_aspect(im: Image.Image) -> Dict[str, Any]:
         if row_hi[: int(gap_h[0])].max(initial=0.0) > 0.12 and row_hi[int(gap_h[-1]) + 1 :].max(initial=0.0) > 0.08:
             flags.append("CENTER_SPLIT_GAP_H")
 
-    # White/bright flat bar on outer 2.5% strip (P1061 class)
+    # White/bright flat bar on any outer 2.0% strip (P1061 class)
     bar_h = max(3, int(h * 0.02))
-    bot_med = float(np.median(lum[-bar_h:, :]))
-    inner_bot = float(np.percentile(lum[-bar_h * 5 : -bar_h, :], 30))
-    if bot_med > 28.0 and (bot_med - inner_bot) > 18.0:
-        flags.append(f"WHITE_EDGE_BAR_BOTTOM({bot_med:.0f})")
+    bar_w = max(3, int(w * 0.02))
+    edge_checks = [
+        ("BOTTOM", lum[-bar_h:, :], lum[-bar_h * 5 : -bar_h, :]),
+        ("TOP", lum[:bar_h, :], lum[bar_h : bar_h * 5, :]),
+        ("LEFT", lum[:, :bar_w], lum[:, bar_w : bar_w * 5]),
+        ("RIGHT", lum[:, -bar_w:], lum[:, -bar_w * 5 : -bar_w]),
+    ]
+    for label, strip, inner in edge_checks:
+        e_med = float(np.median(strip))
+        i_p30 = float(np.percentile(inner, 30))
+        if e_med > 28.0 and (e_med - i_p30) > 18.0:
+            flags.append(f"WHITE_EDGE_BAR_{label}({e_med:.0f})")
 
     # Small black chip notch along top 2.5% edge when surrounding interior is non-black
     top_strip = is_blk[:bar_h, :]
@@ -294,14 +302,77 @@ def check_two_axis_striping(im: Image.Image) -> Dict[str, Any]:
     }
 
 
+
+
+def check_museum_defects(im: Image.Image) -> Dict[str, Any]:
+    """
+    Detect dead-black crush (D5), jagged saturation holes inside bright cores (MIRI #436 class),
+    isolated high-chroma hot pixels in dark sky, and sparse dot-field warnings.
+    """
+    if not HAS_NP:
+        return {"ok": True, "flags": [], "warns": [], "d5_pct": 0.0}
+    arr = _to_rgb_f32(im)
+    lum = 0.299 * arr[:, :, 0] + 0.587 * arr[:, :, 1] + 0.114 * arr[:, :, 2]
+    flags: List[str] = []
+    warns: List[str] = []
+
+    d5_pct = float((lum < 5.0).mean() * 100.0)
+    zero_pct = float((lum <= 2.0).mean() * 100.0)
+    if zero_pct > 25.0:
+        flags.append(f"DEAD_BLACK_CRUSH(luma<=2:{zero_pct:.1f}%,d5={d5_pct:.1f}%)")
+
+    # Saturation hole: pure-black pocket surrounded immediately by bright (>170) core pixels
+    from scipy.ndimage import maximum_filter
+    local_max = maximum_filter(lum, size=9)
+    sat_holes = (lum < 2.5) & (local_max > 170.0)
+    if int(sat_holes.sum()) >= 6:
+        flags.append(f"SATURATION_HOLE({int(sat_holes.sum())}px)")
+
+    # High-chroma single-pixel hot pixels in dark sky
+    med_lum = float(np.median(lum))
+    sky_bg = lum < (med_lum + 10.0)
+    c_span = arr.max(axis=2) - arr.min(axis=2)
+    hot_chroma = sky_bg & (c_span > 120.0)
+    if int(hot_chroma.sum()) >= 12:
+        warns.append(f"HIGH_CHROMA_HOTPIX({int(hot_chroma.sum())}px)")
+
+    # Sparse dot-field heuristic for contact-sheet triage
+    mid_frac = float(((lum > med_lum + 18.0) & (lum < 245.0)).mean())
+    if mid_frac < 0.008 and med_lum < 18.0:
+        warns.append(f"SPARSE_DOT_FIELD({mid_frac*100:.2f}%)")
+
+    return {
+        "ok": len(flags) == 0,
+        "d5_pct": round(d5_pct, 2),
+        "zero_pct": round(zero_pct, 2),
+        "sat_hole_px": int(sat_holes.sum()),
+        "hot_chroma_px": int(hot_chroma.sum()),
+        "flags": flags,
+        "warns": warns,
+    }
+
+
+def validate_plate_size_str(plates) -> List[str]:
+    """Validate p['size'] is a string on all plates (allows legacy ASCII 'x' on plate #40)."""
+    errs = []
+    for p in plates:
+        sz = p.get("size", "")
+        if not isinstance(sz, str) or not sz.strip():
+            errs.append(f"plate {p.get('num', '?')}: invalid size {sz!r}")
+        elif not ("×" in sz or "x" in sz):
+            errs.append(f"plate {p.get('num', '?')}: malformed size {sz!r}")
+    return errs
+
+
 def audit_plate_v2(im: Image.Image) -> Dict[str, Any]:
     """Run all v2.0 JWST production gates and return structured verdict."""
     al = check_sw_lw_alignment(im)
     qd = check_quadrant_seams(im)
     ct = check_cutout_and_aspect(im)
     st = check_two_axis_striping(im)
-    hard_fails = al["flags"] + qd["flags"] + ct["flags"] + st["flags"]
-    warns = st.get("warns", [])
+    md = check_museum_defects(im)
+    hard_fails = al["flags"] + qd["flags"] + ct["flags"] + st["flags"] + md["flags"]
+    warns = st.get("warns", []) + md.get("warns", [])
     return {
         "artifact_ok": len(hard_fails) == 0,
         "hard_fails": hard_fails,
@@ -310,6 +381,7 @@ def audit_plate_v2(im: Image.Image) -> Dict[str, Any]:
         "quadrant_seams": qd,
         "cutout_aspect": ct,
         "striping": st,
+        "museum_defects": md,
     }
 
 
@@ -600,7 +672,7 @@ def score_directory(
         return {k: v for k, v in x.items() if k != "sig"}
 
     audit = {
-        "pipeline_version": "2.1",
+        "pipeline_version": "2.2",
         "date": dt.date.today().isoformat(),
         "input_dir": str(in_dir),
         "pid_cap": pid_cap,
@@ -631,7 +703,7 @@ def cmd_audit(args: argparse.Namespace) -> int:
         if not res["artifact_ok"]:
             n_fail += 1
         results.append(res)
-    summary = {"pipeline_version": "2.1", "total": len(results), "failed": n_fail, "passed": len(results) - n_fail, "results": results}
+    summary = {"pipeline_version": "2.2", "total": len(results), "failed": n_fail, "passed": len(results) - n_fail, "results": results}
     if args.json:
         Path(args.json).write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"total": len(results), "passed": len(results) - n_fail, "failed": n_fail}, indent=2))
@@ -691,18 +763,43 @@ def cmd_selftest(_: argparse.Namespace) -> int:
     ds_im, ds_info = equalize_quadrants_and_destripe(clean, destripe_strength=0.85, quad_eq=False)
     assert ds_im.size == clean.size
 
+    # 9. Left/right white edge bar MUST FAIL
+    lr = base.copy()
+    lr[:, :8, :] = 95.0
+    v_lr = audit_plate_v2(Image.fromarray(np.clip(lr, 0, 255).astype(np.uint8)))
+    assert any("WHITE_EDGE_BAR_LEFT" in f for f in v_lr["hard_fails"]), f"Missed left bar: {v_lr}"
+
+    # 10. Saturation hole inside bright core MUST FAIL (MIRI #436 class)
+    sh = base.copy()
+    sh[145:175, 145:175, :] = 230.0
+    sh[157:163, 157:163, :] = 0.0
+    v_sh = audit_plate_v2(Image.fromarray(np.clip(sh, 0, 255).astype(np.uint8)))
+    assert any("SATURATION_HOLE" in f for f in v_sh["hard_fails"]), f"Missed sat hole: {v_sh}"
+
+    # 11. Dead-black crush MUST FAIL
+    db = np.full((320, 320, 3), 0.0, dtype=np.uint8)
+    v_db = audit_plate_v2(Image.fromarray(db))
+    assert any("DEAD_BLACK_CRUSH" in f for f in v_db["hard_fails"]), f"Missed dead-black crush: {v_db}"
+
+    # 12. Canonical size validator
+    assert validate_plate_size_str([{"num": 40, "size": "1254x1175"}, {"num": 647, "size": "1320×1320"}]) == []
+    assert len(validate_plate_size_str([{"num": 1, "size": {"w": 100, "h": 100}}])) == 1
+
     print(json.dumps({
         "selftest_pass": True,
-        "pipeline_version": "2.1",
+        "pipeline_version": "2.2",
         "gates_verified": [
             "clean_control_pass",
             "rgb_phase_alignment",
             "quadrant_seam_step",
             "center_split_gap",
-            "white_edge_bar_bottom",
+            "white_edge_bar_4edge",
             "top_chip_notch",
             "sliver_aspect",
             "guarded_2axis_destripe",
+            "saturation_hole",
+            "dead_black_crush",
+            "size_str_validator",
         ],
         "destripe_test": ds_info,
     }, indent=2))

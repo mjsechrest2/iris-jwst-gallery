@@ -24,7 +24,7 @@ jobs:
           node-version: "20"
 
       - name: Install Python dependencies
-        run: python3 -m pip install --quiet numpy pillow scipy
+        run: python3 -m pip install --quiet numpy pillow scipy astropy requests
 
       - name: Run pipeline selftests
         run: |
@@ -32,6 +32,7 @@ jobs:
           python3 scripts/iris_triage_sheet.py selftest
           python3 scripts/iris_jwst_pipeline.py selftest
           python3 scripts/framing_pipeline.py selftest
+          python3 -m unittest scripts/test_jwst_destripe_qc.py -v
 
       - name: Audit ALL 10 collections, parity, assets, counts & audit_report.json
         run: python3 scripts/iris_triage_sheet.py audit-all --strict-counts --check-files

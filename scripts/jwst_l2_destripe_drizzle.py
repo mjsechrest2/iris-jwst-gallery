@@ -44,6 +44,55 @@ UA = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/craw
 MAST_INVOKE_URL = "https://mast.stsci.edu/api/v0/invoke"
 MAST_DL_URL = "https://mast.stsci.edu/api/v0.1/Download/file?uri="
 
+
+# Canonical NIRCam pivot wavelengths (microns) for all SW/LW W, M, and N filters
+NIRCAM_FILTER_UM = {
+    "F070W": 0.704, "F090W": 0.901, "F115W": 1.154, "F140M": 1.404, "F150W": 1.501,
+    "F162M": 1.626, "F164N": 1.644, "F182M": 1.845, "F187N": 1.874, "F200W": 1.990,
+    "F210M": 2.093, "F212N": 2.120,
+    "F250M": 2.503, "F277W": 2.786, "F300M": 2.996, "F322W2": 3.247, "F323N": 3.237,
+    "F335M": 3.365, "F356W": 3.563, "F360M": 3.621, "F405N": 4.055, "F410M": 4.092,
+    "F430M": 4.280, "F444W": 4.421, "F460M": 4.624, "F466N": 4.654, "F470N": 4.707,
+    "F480M": 4.834,
+}
+
+
+def assign_nircam_rgb_bands(available_filters):
+    """
+    Assign available NIRCam filters to (B_specs, G_specs, R_specs) weighted lists.
+    Uses canonical broadband groupings when all 3 channels are populated, and falls
+    back cleanly to wavelength-sorted chromatic splitting for M/N-only or custom sets
+    (e.g. F360M/F460M/F480M, F115W/F187N/F212N, F277W/F360M/F480M, F356W/F405N/F470N).
+    """
+    avail = sorted({str(f).strip().upper() for f in available_filters if str(f).strip()})
+    canon_b = [("F070W", 1.15), ("F090W", 1.15), ("F115W", 1.05), ("F140M", 0.90), ("F150W", 0.85), ("F162M", 0.80)]
+    canon_g = [("F182M", 0.75), ("F187N", 0.80), ("F200W", 0.80), ("F210M", 0.70), ("F212N", 0.75),
+               ("F250M", 0.90), ("F277W", 1.05), ("F300M", 0.90), ("F335M", 0.95)]
+    canon_r = [("F356W", 1.00), ("F360M", 1.00), ("F405N", 1.05), ("F410M", 1.10), ("F430M", 1.05),
+               ("F444W", 1.30), ("F460M", 1.15), ("F470N", 1.15), ("F480M", 1.25)]
+    b = [(k, w) for k, w in canon_b if k in avail]
+    g = [(k, w) for k, w in canon_g if k in avail]
+    r = [(k, w) for k, w in canon_r if k in avail]
+    if b and g and r:
+        return b, g, r
+    # Wavelength-sorted fallback for arbitrary 2+ filter sets
+    ordered = sorted(avail, key=lambda k: NIRCAM_FILTER_UM.get(k, 99.0))
+    n = len(ordered)
+    if n == 0:
+        return [], [], []
+    if n == 1:
+        f = ordered[0]
+        return [(f, 1.0)], [(f, 1.0)], [(f, 1.0)]
+    if n == 2:
+        return [(ordered[0], 1.0)], [(ordered[0], 0.5), (ordered[1], 0.5)], [(ordered[1], 1.0)]
+    i1 = max(1, n // 3)
+    i2 = max(i1 + 1, (2 * n) // 3)
+    return (
+        [(k, 1.0) for k in ordered[:i1]],
+        [(k, 1.0) for k in ordered[i1:i2]],
+        [(k, 1.0) for k in ordered[i2:]],
+    )
+
 # JWST DQ bitmasks to exclude from sky statistics and drizzle stack
 DQ_DO_NOT_USE = 1 << 0
 DQ_SATURATED = 1 << 1
@@ -53,17 +102,51 @@ DQ_HOT = 1 << 11
 DQ_BAD_MASK = DQ_DO_NOT_USE | DQ_SATURATED | DQ_DEAD | DQ_HOT
 
 
-def mast_invoke(service, params, timeout=90):
-    payload = urllib.parse.urlencode(
-        {"request": json.dumps({"service": service, "params": params, "format": "json"})}
-    ).encode()
-    req = urllib.request.Request(
-        MAST_INVOKE_URL,
-        data=payload,
-        headers={"User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded"},
+def mast_invoke(service, params, timeout=90, retries=4):
+    payload = json.dumps({"service": service, "params": params, "format": "json"})
+    last_err = None
+    for attempt in range(retries):
+        try:
+            r = requests.post(
+                MAST_INVOKE_URL,
+                data={"request": payload},
+                headers={"User-Agent": UA},
+                timeout=timeout,
+            )
+            r.raise_for_status()
+            return r.json()
+        except Exception as exc:
+            last_err = exc
+            if attempt == retries - 1:
+                raise
+            time.sleep(0.8 * (attempt + 1))
+    raise RuntimeError(f"MAST invoke failed: {last_err}")
+
+
+def fetch_mast_cal_manifest(pid, filters=None, timeout=90):
+    """Query MAST CAOM for public JWST Level-2b `_cal.fits` URIs grouped by filter."""
+    fl = [
+        {"paramName": "obs_collection", "values": ["JWST"]},
+        {"paramName": "proposal_id", "values": [str(pid).strip()]},
+        {"paramName": "instrument_name", "values": ["NIRCAM/IMAGE"]},
+        {"paramName": "calib_level", "values": [2]},
+        {"paramName": "dataproduct_type", "values": ["image"]},
+    ]
+    if filters:
+        fl.append({"paramName": "filters", "values": [f.strip().upper() for f in filters if f.strip()]})
+    res = mast_invoke(
+        "Mast.Caom.Filtered",
+        {"columns": "obsid,obs_id,filters,s_ra,s_dec,dataURL", "filters": fl},
+        timeout=timeout,
     )
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode())
+    bands = {}
+    for row in res.get("data", []):
+        uri = str(row.get("dataURL") or "").strip()
+        flt = str(row.get("filters") or "").strip().upper()
+        if not uri or not flt or not uri.endswith("_cal.fits"):
+            continue
+        bands.setdefault(flt, []).append(uri)
+    return {k: sorted(set(v)) for k, v in sorted(bands.items())}
 
 
 def http_range(sess, url, start, end, retries=5):
@@ -275,8 +358,9 @@ def drizzle_stack_exposures(frames, ra_grid, dec_grid, size, sigma_rej=3.0):
         v_interp = map_coordinates(valid.astype(np.float32), [py, px], order=1, mode="constant", cval=0.0)
         ok = inb & (v_interp > 0.85)
         sampled = map_coordinates(sci, [py, px], order=3, mode="constant", cval=0.0).astype(np.float32)
-        # Re-zero small sky offset if any
-        if ok.sum() > 500:
+        # Re-zero only when overlap covers enough sky to avoid biasing partial SW cross-gap corners
+        ok_frac = float(ok.sum()) / max(float(size * size), 1.0)
+        if ok.sum() >= 2000 and ok_frac >= 0.35:
             sm, _ = sigma_clip_sky(sampled[ok])
             sampled = np.where(ok, sampled - sm, 0.0)
         stack.append(sampled)
@@ -322,7 +406,8 @@ def drizzle_stack_exposures(frames, ra_grid, dec_grid, size, sigma_rej=3.0):
 
 
 def render_museum_rgb(R_in, G_in, B_in, out_jpg, out_thumb=None, q=120.0, vmax_pct=99.95,
-                      sat=1.20, black_base=6.5, jpg_q=95, target_rgb_ratio=(1.14, 1.00, 0.80)):
+                      sat=1.20, black_base=6.5, jpg_q=95, target_rgb_ratio=(1.14, 1.00, 0.80),
+                      adaptive_knee=True):
     """
     Self-calibrated warm-gold elliptical balance + linked-luminance arcsinh stretch
     + pure-sky neutral obsidian floor + soft highlight rolloff.
@@ -370,8 +455,16 @@ def render_museum_rgb(R_in, G_in, B_in, out_jpg, out_thumb=None, q=120.0, vmax_p
     lum_lin = lum_lin - l_med
 
     vmax = float(np.percentile(lum_lin, vmax_pct))
+    q_eff = float(q)
+    if adaptive_knee and l_mad > 0:
+        # Prevent blowing up sky noise on faint high-z targets (low dynamic range over sky MAD)
+        snr_peak = vmax / max(l_mad, 1e-6)
+        if snr_peak < 180.0:
+            q_eff = max(18.0, min(q_eff, snr_peak * 0.45))
+        # Ensure faint-sky soft knee stays comfortably above noise floor
+        vmax = max(vmax, 12.0 * l_mad)
     x = np.maximum(lum_lin, 0.0) / max(vmax, 1e-6)
-    stretched_l = np.arcsinh(q * x) / np.arcsinh(q)
+    stretched_l = np.arcsinh(q_eff * x) / np.arcsinh(q_eff)
 
     eps = max(l_mad * 0.2, 1e-6)
     scale = np.where(lum_lin > eps, stretched_l / np.maximum(lum_lin, eps), 0.0)
@@ -414,7 +507,7 @@ def render_museum_rgb(R_in, G_in, B_in, out_jpg, out_thumb=None, q=120.0, vmax_p
 
 def run_target(target_name, pid, ra0, dec0, bands_map, out_jpg, out_thumb=None,
                size=1200, ps_arcsec=0.040, q=120.0, vmax_pct=99.95, sat=1.20, black_base=6.5,
-               max_workers=4, max_cals_per_band=None):
+               max_workers=4, max_cals_per_band=None, cache_dir=None, adaptive_knee=True):
     """
     `bands_map`: dict of {FILTER: list_of_cal_data_uris}
     """
@@ -429,7 +522,15 @@ def run_target(target_name, pid, ra0, dec0, bands_map, out_jpg, out_thumb=None,
 
     band_images = {}
     t_start = time.time()
+    if cache_dir:
+        os.makedirs(cache_dir, exist_ok=True)
     for filt, uris in sorted(bands_map.items()):
+        if cache_dir:
+            cf = os.path.join(cache_dir, f"{target_name}_{filt}_{size}.npy")
+            if os.path.exists(cf):
+                print(f"  [{target_name}] {filt}: loaded cached drizzle from {cf}", flush=True)
+                band_images[filt] = np.load(cf).astype(np.float32)
+                continue
         if max_cals_per_band:
             uris = uris[:max_cals_per_band]
         print(f"  [{target_name}] {filt}: checking {len(uris)} L2 _cal.fits exposures...", flush=True)
@@ -451,6 +552,10 @@ def run_target(target_name, pid, ra0, dec0, bands_map, out_jpg, out_thumb=None,
         print(f"    -> destriped & keeping {len(frames)} overlapping native frames", flush=True)
         img, wmap = drizzle_stack_exposures(frames, ra_grid, dec_grid, size, sigma_rej=3.0)
         band_images[filt] = img
+        if cache_dir and img.size > 0:
+            tmp_cf = os.path.join(cache_dir, f".{target_name}_{filt}_{size}.tmp.npy")
+            np.save(tmp_cf, img.astype(np.float32))
+            os.replace(tmp_cf, os.path.join(cache_dir, f"{target_name}_{filt}_{size}.npy"))
         del frames
 
     # Combine broadband NIRCam stacks
@@ -463,11 +568,16 @@ def run_target(target_name, pid, ra0, dec0, bands_map, out_jpg, out_thumb=None,
                 den += w
         return num / max(den, 1e-6)
 
-    B = stack_group([("F090W", 1.15), ("F115W", 1.05), ("F150W", 0.85)])
-    G = stack_group([("F200W", 0.80), ("F210M", 0.70), ("F277W", 1.05), ("F300M", 0.90)])
-    R = stack_group([("F356W", 1.00), ("F410M", 1.10), ("F444W", 1.30)])
+    b_specs, g_specs, r_specs = assign_nircam_rgb_bands(band_images.keys())
+    B = stack_group(b_specs)
+    G = stack_group(g_specs)
+    R = stack_group(r_specs)
+    print(f"  [{target_name}] RGB mapping: B={[k for k,_ in b_specs]} G={[k for k,_ in g_specs]} R={[k for k,_ in r_specs]}", flush=True)
 
-    render_museum_rgb(R, G, B, out_jpg, out_thumb=out_thumb, q=q, vmax_pct=vmax_pct, sat=sat, black_base=black_base)
+    render_museum_rgb(
+        R, G, B, out_jpg, out_thumb=out_thumb, q=q, vmax_pct=vmax_pct,
+        sat=sat, black_base=black_base, adaptive_knee=adaptive_knee,
+    )
     passed, failures, metrics = audit_jpeg_striping(out_jpg)
     dt = time.time() - t_start
     status = "PASS" if passed else "BLOCK"
@@ -480,30 +590,63 @@ def run_target(target_name, pid, ra0, dec0, bands_map, out_jpg, out_thumb=None,
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--manifest", required=True, help="JSON mapping target -> {ra, dec, pid, ps_arcsec, q, vmax_pct, bands: {FILT: [uri,...]}}")
+    p.add_argument("--manifest", default=None, help="Optional JSON mapping target -> {ra, dec, pid, ps_arcsec, q, vmax_pct, bands: {FILT: [uri,...]}}")
     p.add_argument("--target", required=True)
+    p.add_argument("--pid", default=None, help="JWST Proposal ID (used when --manifest is omitted)")
+    p.add_argument("--ra", type=float, default=None, help="Exact target RA in degrees (used when --manifest is omitted)")
+    p.add_argument("--dec", type=float, default=None, help="Exact target Dec in degrees (used when --manifest is omitted)")
+    p.add_argument("--filters", default="", help="Comma-separated filter allowlist for standalone MAST query")
+    p.add_argument("--ps-arcsec", type=float, default=0.040)
+    p.add_argument("--q", type=float, default=120.0)
+    p.add_argument("--vmax-pct", type=float, default=99.95)
+    p.add_argument("--sat", type=float, default=1.20)
+    p.add_argument("--black-base", type=float, default=6.5)
+    p.add_argument("--cache-dir", default=None, help="Directory for resumable per-band .npy drizzle caches")
+    p.add_argument("--max-cals-per-band", type=int, default=None)
+    p.add_argument("--no-adaptive-knee", action="store_true")
     p.add_argument("--out-jpg", required=True)
     p.add_argument("--out-thumb", default=None)
     p.add_argument("--max-workers", type=int, default=4)
     p.add_argument("--size", type=int, default=1200)
     args = p.parse_args()
-    with open(args.manifest) as f:
-        m = json.load(f)
-    cfg = m[args.target]
+    if args.manifest:
+        with open(args.manifest) as f:
+            m = json.load(f)
+        cfg = m[args.target]
+        pid, ra, dec, bands = cfg["pid"], cfg["ra"], cfg["dec"], cfg["bands"]
+        ps_arcsec = cfg.get("ps_arcsec", args.ps_arcsec)
+        q = cfg.get("q", args.q)
+        vmax_pct = cfg.get("vmax_pct", args.vmax_pct)
+        sat = cfg.get("sat", args.sat)
+        black_base = cfg.get("black_base", args.black_base)
+    else:
+        if args.pid is None or args.ra is None or args.dec is None:
+            p.error("Either --manifest or all of (--pid, --ra, --dec) are required.")
+        fls = [f.strip().upper() for f in args.filters.split(",") if f.strip()] or None
+        bands = fetch_mast_cal_manifest(args.pid, filters=fls)
+        if not bands:
+            raise SystemExit(f"No public JWST NIRCam L2 _cal.fits found for PID {args.pid}")
+        pid, ra, dec = args.pid, args.ra, args.dec
+        ps_arcsec, q, vmax_pct, sat, black_base = args.ps_arcsec, args.q, args.vmax_pct, args.sat, args.black_base
+
     passed, _, _ = run_target(
         args.target,
-        cfg["pid"],
-        cfg["ra"],
-        cfg["dec"],
-        cfg["bands"],
+        pid,
+        ra,
+        dec,
+        bands,
         args.out_jpg,
         out_thumb=args.out_thumb,
         size=args.size,
-        ps_arcsec=cfg.get("ps_arcsec", 0.040),
-        q=cfg.get("q", 120.0),
-        vmax_pct=cfg.get("vmax_pct", 99.95),
-        sat=cfg.get("sat", 1.20),
+        ps_arcsec=ps_arcsec,
+        q=q,
+        vmax_pct=vmax_pct,
+        sat=sat,
+        black_base=black_base,
         max_workers=args.max_workers,
+        max_cals_per_band=args.max_cals_per_band,
+        cache_dir=args.cache_dir,
+        adaptive_knee=not args.no_adaptive_knee,
     )
     sys.exit(0 if passed else 1)
 

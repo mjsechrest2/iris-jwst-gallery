@@ -11,7 +11,7 @@ Updated: 2027-01-01 · Live JWST count: **698** (max `Plate 726`) · **25** bori
 | `#088` | `6882` | F277W / F356W / F444W | MACSJ1206 0847 | DONE (L2) |
 | `#089` | `6882` | F277W / F356W / F444W | RXCJ0018+1626 | DONE (L2) |
 | `#091` | `6882` | F277W / F356W / F444W | RXCJ0911+1746 | DONE (L2) |
-| `#094` | `6882` | F277W / F356W / F444W | SMACSJ2131 4019 | queued |
+| `#094` | `6882` | F277W / F356W / F444W | SMACSJ2131 4019 | DONE (L2) |
 | `#143` | `3859` | F250M / F444W / F480M | HSCJ2236+0032 | queued |
 | `#133` | `2774` | F360M / F410M / F444W;F405N | ULASJ1120+0641 host | queued |
 | `#136` | `1764` | F250M / F360M / F430M | J0313 1806 | queued |

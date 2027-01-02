@@ -8959,5 +8959,23 @@
     "note": "3-filter cross-instrument HST WFC3/UVIS + WFC3/IR Level-3 mosaic (F606W/F814W/F160W, PID 16876, 7,093 s total; no ESA/Hubble press release). Nearly complete glowing ruby-crimson, rose-gold, and ice-silver Einstein horseshoe ring curving cleanly around a champagne-amber elliptical lens galaxy amidst tiny sapphire background galaxies in velvet-black Hydra sky. clip = 0.00%.",
     "credit": "NASA / ESA / STScI MAST Level-3 · PID 16876 · OURANOS IRIS",
     "source_url": "mast:HST/product/hst_16876_03_wfc3_uvis_f606w_iesh03_drc.fits"
+  },
+  {
+    "plate": "H-476",
+    "slug": "mw21_des0105",
+    "name": "DES J0105+0144 (Rose-Quartz & Aqua Einstein Ring)",
+    "category": "Gravitational Lenses",
+    "instrument": "HST ACS/WFC/WFC3/IR/WFC3/UVIS",
+    "pid": "16773/17307",
+    "constellation": "Cetus",
+    "distance": "Extragalactic",
+    "wavelengths": "F200LP / F606W / F140W",
+    "exposure": "1,872 s total",
+    "size": "1060×1010",
+    "img": "images/hubble/mw21_des0105.jpg?v=20270102mw21",
+    "thumb": "thumbs/hubble/mw21_des0105.jpg?v=20270102mw21",
+    "note": "3-filter cross-instrument HST WFC3/UVIS + ACS/WFC + WFC3/IR Level-3 mosaic (F200LP/F606W/F140W, PID 16773/17307/15867, 1,872 s total; no ESA/Hubble press release). Pearlescent rose-quartz giant elliptical galaxy wrapped in a razor-sharp ice-aqua and silver segmented Einstein ring amidst companion ellipticals in velvet-black Cetus sky. clip = 0.00%.",
+    "credit": "NASA / ESA / STScI MAST Level-3 · PID 16773/17307 · OURANOS IRIS",
+    "source_url": "mast:HST/product/hst_16773_b6_wfc3_uvis_f200lp_ienhb6_drc.fits"
   }
 ]
